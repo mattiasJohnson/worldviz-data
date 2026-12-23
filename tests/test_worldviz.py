@@ -14,7 +14,7 @@ from pathlib import Path
 from unittest import mock
 
 from worldviz import build, check, htmltext, inbox, merge, model, nightly, review, verify
-from worldviz.feeds import factbook, german_states, minerals, trade, wikidata
+from worldviz.feeds import factbook, german_states, minerals, presidents, trade, wikidata
 from worldviz.model import Page, Ref, holder, load, load_all, parse, render
 
 PAGE = """---
@@ -193,6 +193,44 @@ class Feeds(unittest.TestCase):
         self.assertEqual(dict(got["1", "Exports", "partner"]), {"2": 5.0, "3": 2.5})
         self.assertEqual(dict(got["1", "Exports", "product"]), {"01": 7.5})
         self.assertNotIn(("8", "Exports", "partner"), got)
+
+
+class Presidents(unittest.TestCase):
+    """Who won: only people who then held the office count."""
+
+    def land(self, *terms):
+        p = page()
+        p.tables["Head of state"] = [{"Name": n, "Office": "President", "From": a, "To": z, "Ref": "[^w]", "By": "feed:wikidata"} for n, a, z in terms]
+        return p
+
+    def won(self, p, *found):
+        return [(r["Date"], r["Winner"]) for r in presidents.winners(p, list(found), [])]
+
+    def test_two_separate_terms_are_two_wins(self):
+        p = self.land(("Ann", "2017-01-20", "2021-01-20"), ("Bo", "2021-01-20", "2025-01-20"), ("Ann", "2025-01-20", ""))
+        self.assertEqual(self.won(p, ("2016-11-08", "Ann"), ("2016-11-08", "Vice"), ("2020-11-03", "Bo"), ("2024-11-05", "Ann")),
+                         [("2016-11-08", "Ann"), ("2020-11-03", "Bo"), ("2024-11-05", "Ann")])
+
+    def test_the_round_that_decided_counts(self):
+        p = self.land(("Ann", "2017-01-26", ""))
+        self.assertEqual(self.won(p, ("2016-05-22", "Ann"), ("2016-12-04", "Ann"), ("2022-10-09", "Ann")), [("2016-12-04", "Ann"), ("2022-10-09", "Ann")])
+
+    def test_a_winner_who_never_took_office_is_left_out(self):
+        self.assertEqual(self.won(self.land(("Ann", "2010-01-01", "")), ("2009-11-01", "Bo")), [])
+
+    def test_the_feed_does_not_repeat_an_election_a_person_wrote_down(self):
+        p = self.land(("Ann", "2015-02-03", ""))
+        p.meta["wikidata"] = "Q1"
+        p.tables["Presidential elections"] = [{"Date": "2022-01-29", "Winner": "Ann", "Ref": "[^a]", "By": "agent"}]
+        with mock.patch.object(presidents, "asked", return_value=({"Q1": [["2022-01-24", "Q2"], ["2015-01-31", "Q2"]]}, "2026-02-02")), mock.patch.object(presidents, "name", return_value="Ann"), \
+                mock.patch.object(presidents, "KNOWN", mock.Mock(exists=lambda: True, read_text=lambda **k: '{"Q2": ["Ann", "Ann"]}')):
+            presidents.run([p], "2026-02-02")
+        self.assertEqual([r["Date"] for r in p.tables["Presidential elections"]], ["2015-01-31", "2022-01-29"])
+
+    def test_a_new_winner_waits_for_the_owner(self):
+        p = page()
+        p.tables["Presidential elections"] = [{"Date": "2025-01-01", "Winner": "Bo New", "Ref": "[^w]", "By": "feed:presidents"}]
+        self.assertIn("winner of a presidential election", " ".join(review.reasons(page(), p, "2026-06-01")))
 
 
 class Inbox(unittest.TestCase):

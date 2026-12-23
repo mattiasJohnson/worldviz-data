@@ -22,6 +22,8 @@ def get(url: str, accept: str = "*/*", tries: int = 3) -> bytes:
                 raise
             wait = e.headers.get("Retry-After", "")
             pause = int(wait) if wait.isdigit() else 3 * 2**n
+            if e.code == 429 and url.startswith("https://query.wikidata.org/"):  # it allows one question a minute when busy
+                pause = max(pause, 65)
             if pause > LONGEST_WAIT:  # do as the server asks: come back later rather than knock again
                 raise
             time.sleep(pause)

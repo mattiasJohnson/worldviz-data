@@ -258,7 +258,7 @@ A parliamentary republic led in practice by the prime minister.[^power]
 | 2006-05-10 | Giorgio Napolitano | [^wikidata-elections] | feed:presidents |
 | 2013-04-20 | Giorgio Napolitano | [^wikidata-elections] | feed:presidents |
 | 2015-01-31 | Sergio Mattarella | [^wikidata-elections] | feed:presidents |
-| 2022-01-24 | Sergio Mattarella | [^wikidata-elections] | feed:presidents |
+| 2022-01-29 | Sergio Mattarella | [^election-2022-01-29] | agent |
 
 ## Upcoming elections
 
@@ -289,3 +289,4 @@ A parliamentary republic led in practice by the prime minister.[^power]
 [^wikidata-p6]: [Wikidata: Italy, head of government](https://www.wikidata.org/wiki/Q38#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Italy](https://en.wikipedia.org/wiki/Prime_Minister_of_Italy) "In practice, the prime minister is the country's political leader and de facto chief executive." (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Italy](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ38%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-2022-01-29]: [Wikipedia: 2022 Italian presidential election](https://en.wikipedia.org/wiki/2022_Italian_presidential_election) "held in Rome between 24 and 29 January 2022 ... culminating in incumbent president Sergio Mattarella being confirmed for a second term"

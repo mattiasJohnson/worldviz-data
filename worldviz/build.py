@@ -58,6 +58,14 @@ def office_rows(page: Page) -> dict:
     return out
 
 
+def votes(page: Page) -> list[dict]:
+    """The days on which its parliament was elected, each once."""
+    out: dict[str, dict] = {}
+    for r in rows(page, "Parliament"):
+        out.setdefault(r["from"], {"date": r["from"], "src": r["src"]})
+    return [out[d] for d in sorted(out)]
+
+
 def series(wanted) -> dict:
     """{page: {series: values}} for the files whose name `wanted` accepts."""
     out: dict = {}
@@ -126,8 +134,8 @@ def table(page: Page, section: str, head: list[str], found: list[list[str]]) -> 
         return ('<div class="scroll"><table><thead><tr>' + "".join(f"<th>{esc(h)}</th>" for h in head) + "</tr></thead><tbody>"
                 + "".join("<tr>" + "".join(f"<td>{inline(v)}</td>" for v in vals) + "</tr>" for vals in found) + "</tbody></table></div>")
     facts = [dict(zip(head, vals)) for vals in found]
-    if "From" in head:
-        facts.sort(key=lambda r: r["From"], reverse=True)
+    if when := next((h for h in ("From", "Date") if h in head and section != "Upcoming elections"), ""):
+        facts.sort(key=lambda r: r[when], reverse=True)
     ongoing = TABLES[section] is LEADER
     shown = [h for h in head if h not in ("Ref", "By", "Unit") and (any(r[h] for r in facts) or h == "To" and ongoing)]
 
@@ -261,9 +269,10 @@ def index(pages: list[Page], cfg: dict) -> dict:
         for section in ("Head of government", "Head of state", "Real power"):
             for r in reversed(p.tables.get(section, [])):
                 if r["Name"] not in DELEGATES:
-                    s = seen.setdefault((r["Name"],), {"office": r["Office"] or section, "from": r["From"], "to": r["To"] or "now", "section": section})
-                    s["from"] = min(s["from"], r["From"])
-        facts += [[n, name, f"{s['office']}, {s['from'][:4]}–{s['to'][:4]}", f"{anchor(s['section'])}-{anchor(name)}"] for (name,), s in seen.items()]
+                    s = seen.setdefault((r["Name"],), {"office": r["Office"] or section, "section": section, "terms": []})
+                    if s["section"] == section:
+                        s["terms"].insert(0, (r["From"][:4], (r["To"] or "now")[:4]))
+        facts += [[n, name, f"{s['office']}, " + ", ".join(a if a == z else f"{a}–{z}" for a, z in s["terms"]), f"{anchor(s['section'])}-{anchor(name)}"] for (name,), s in seen.items()]
         seats = p.tables.get("Parliament", [])
         last = {r["Chamber"]: r["From"] for r in seats}
         facts += [[n, r["Party"], f"{r['Seats']} seat{'' if r['Seats'] == '1' else 's'}, {r['Chamber']}", f"parliament-{anchor(r['Chamber'])}"] for r in seats if r["From"] == last[r["Chamber"]]]
@@ -330,7 +339,7 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
         "disputed": (d := rows(disputed, "Disputed places")), "disputedSources": sources(disputed, d),
     })
     every = states + regions
-    write(dist / "data/leaders.json", {p.slug: {**(o := office_rows(p)), "src": sources(p, [r for rs in o.values() for r in rs])} for p in every})
+    write(dist / "data/leaders.json", {p.slug: {**(o := {**office_rows(p), "won": rows(p, "Presidential elections"), "votes": votes(p)}), "src": sources(p, [r for rs in o.values() for r in rs])} for p in every})
     for section, name in (("Parliament", "parties"), ("Resources", "resources"), ("Upcoming elections", "elections"), ("People", "groups"), ("Trade", "trade")):
         write(dist / f"data/{name}.json", {p.slug: {"rows": r, "src": sources(p, r)} for p in every if (r := rows(p, section))})
     write(dist / "data/economy.json", series(lambda n: n not in PEOPLE and not n.startswith(("energy-", "electricity-"))))

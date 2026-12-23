@@ -38,7 +38,7 @@ def asked(countries: list[str], today: str) -> tuple[dict[str, list[list[str]]],
     try:
         answer = get_json("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(ASK % " ".join("wd:" + c for c in countries)))["results"]["bindings"]
     except (OSError, ValueError):
-        if set(countries) <= kept["won"].keys():
+        if kept["won"]:
             return kept["won"], kept["asked"]
         raise
     out: dict[str, set] = {c: set() for c in countries}
@@ -86,7 +86,13 @@ def run(pages, today: str) -> list[str]:
     found, on = asked(sorted({p.meta["wikidata"] for p in pages}), today)
     known = json.loads(KNOWN.read_text(encoding="utf-8")) if KNOWN.exists() else {}
     for page in pages:
+        if page.meta["wikidata"] not in found:
+            notes.append(f"{page.name}, Presidential elections: not asked yet, because Wikidata was too busy")
+            continue
         called = [(d, name(dict(zip(("title", "label"), known[w])), page.name)) for d, w in found[page.meta["wikidata"]] if w in known]
         rows = [{**r, "Ref": "[^wikidata-elections]"} for r in winners(page, [(d, n) for d, n in called if n], notes)]
+        # an agent or a person already wrote this election down, perhaps under another day of the same vote
+        ours = [r for r in page.tables.get("Presidential elections", []) if not r["By"].startswith("feed:")]
+        rows = [r for r in rows if not any(r["Winner"] == o["Winner"] and r["Date"] != o["Date"] and abs(days(r["Date"], o["Date"])) <= SAME for o in ours)]
         notes += merge(page, "Presidential elections", "presidents", rows, [Ref("wikidata-elections", f"Wikidata: presidential elections, {page.name}", link(page.meta["wikidata"]), "", on, "feed:presidents")])
     return notes
