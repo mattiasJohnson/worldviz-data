@@ -28,6 +28,10 @@ python3 -m worldviz verify    # are the quoted words still on the source pages?
 
 How to update the data, by hand or with an agent: [AGENTS.md](AGENTS.md). What each source allows: [LICENCES.md](LICENCES.md).
 
+## Every week
+
+Claude reads a small part of the wiki again, confirms who leads the key countries and fills a few gaps. The steps and limits are in [WEEKLY.md](WEEKLY.md); change that file to change the check.
+
 ## Every night
 
 The job [Nightly update](https://github.com/mattiasJohnson/worldviz-data/actions/workflows/update.yml) runs `python3 -m worldviz nightly`: it fetches the databases, checks everything and publishes what may publish by itself. A change of leader, a border change and other sensitive news waits instead. Then an [issue](https://github.com/mattiasJohnson/worldviz-data/issues) asks the owner, who answers `publish` to let it through.
