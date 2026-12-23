@@ -151,10 +151,10 @@ def history(page: Page, cfg: dict) -> str:
 
 
 def shell(title: str, inner: str, cfg: dict, slug: str = "") -> str:
-    script = f'<script src="{esc(cfg["wiki_url"])}wiki.js" data-page="{esc(slug)}" data-inbox="{esc(cfg["inbox_url"])}" defer></script>' if slug and cfg["inbox_url"] else ""
+    script = f'<script src="{esc(cfg["files"])}wiki.js" data-page="{esc(slug)}" data-inbox="{esc(cfg["inbox_url"])}" defer></script>' if slug and cfg["inbox_url"] else ""
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>{esc(title)} · {esc(cfg['title'])}</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="{esc(cfg['map_url'])}favicon.svg"><link rel="stylesheet" href="{esc(cfg['wiki_url'])}wiki.css">{script}</head>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="{esc(cfg['files'])}favicon.svg"><link rel="stylesheet" href="{esc(cfg['files'])}wiki.css">{script}</head>
 <body><nav><a href="{esc(cfg['map_url'])}"><b>{esc(cfg['title'])}</b> map</a><a href="{esc(cfg['wiki_url'])}">All pages</a></nav><main>{inner}</main>
 <footer>Facts carry their own sources. Borders come from CShapes 2.0 and party seats from the Inter-Parliamentary Union, both under
 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. This site is free and carries no ads.</footer></body></html>
@@ -174,7 +174,10 @@ def write(path: Path, data) -> None:
 
 def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW) -> None:
     cfg = json.loads((view / "config.json").read_text())
-    cfg["inbox_url"] = os.environ.get("WORLDVIZ_INBOX_URL", cfg["inbox_url"])  # the job that puts the site online knows whether there is an inbox
+    # the job that puts the site online knows the addresses, and whether there is an inbox
+    cfg |= {k: os.environ[e] for k, e in (("map_url", "WORLDVIZ_MAP_URL"), ("wiki_url", "WORLDVIZ_WIKI_URL"), ("inbox_url", "WORLDVIZ_INBOX_URL")) if e in os.environ}
+    apart = cfg["wiki_url"].startswith("https://")  # the wiki has an address of its own, and dist/wiki is a website by itself
+    cfg["files"] = "/" if apart else cfg["wiki_url"]  # where a wiki page finds its style, flags and icon
     pages = pages or load_all()
     shutil.rmtree(dist, ignore_errors=True)
     shutil.copytree(view, dist, ignore=shutil.ignore_patterns("wiki.css", "wiki.js", "config.json"))
@@ -204,10 +207,19 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
     group = lambda title, ps: f"<h2>{title}</h2><ul>" + "".join(f'<li><a href="{esc(cfg["wiki_url"])}{p.slug}/">{esc(p.name)}</a></li>' for p in ps) + "</ul>" if ps else ""
     write(wiki / "index.html", shell("Wiki", "<h1>Wiki</h1><p>Every page is a text file with sourced tables. The map reads the same tables.</p>"
           + group("Countries", states) + group("Regions", regions) + group("Relations between countries", pairs) + group("Other", [disputed]), cfg))
-    for f in ("wiki.css", "wiki.js"):
+    write(wiki / "pages.json", {"wiki": cfg["wiki_url"], "countries": {p.slug: p.name for p in states}, "relations": {p.slug: p.name for p in pairs}})
+    for f in ("wiki.css", "wiki.js", "favicon.svg"):
         shutil.copy(view / f, wiki / f)
-    write(dist / "404.html", shell("Not found", "<h1>There is no such page</h1><p>Try the map, or the list of all pages.</p>", cfg))
+    shutil.copytree(view / "flags", wiki / "flags")
+    lost = shell("Not found", "<h1>There is no such page</h1><p>Try the map, or the list of all pages.</p>", cfg)
+    write(dist / "404.html", lost)
+    if apart:
+        write(wiki / "404.html", lost)
+        shutil.copy(view / "_headers", wiki / "_headers")
+        shutil.copy(view / "wiki.css", dist / "wiki.css")  # for the map's own 404 page
+        write(dist / ".assetsignore", "wiki\n")  # the map's website leaves the wiki out
+        write(dist / "_redirects", f"/wiki {cfg['wiki_url']} 301\n/wiki/* {cfg['wiki_url']}:splat 301\n")
 
 
 def picture(page: Page, cfg: dict) -> str:
-    return f'<img class="flag" src="{esc(cfg["map_url"])}flags/{esc(page.meta["flag"])}.svg" alt="Flag of {esc(page.name)}">' if page.meta.get("flag") else ""
+    return f'<img class="flag" src="{esc(cfg["files"])}flags/{esc(page.meta["flag"])}.svg" alt="Flag of {esc(page.name)}">' if page.meta.get("flag") else ""

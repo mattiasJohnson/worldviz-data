@@ -36,4 +36,4 @@ The job [Nightly update](https://github.com/mattiasJohnson/worldviz-data/actions
 
 The same command works on a server or in a session: it only makes commits, on `main` and on the branch `waiting`, and leaves the pushing to you.
 
-The website is made from this repository with `python3 -m worldviz build`. Its own design files are kept elsewhere; `WORLDVIZ_VIEW` names their folder and `WORLDVIZ_DIST` the folder for the result.
+The website is made from this repository with `python3 -m worldviz build`. Its own design files are kept elsewhere; `WORLDVIZ_VIEW` names their folder and `WORLDVIZ_DIST` the folder for the result. `WORLDVIZ_WIKI_URL` gives the wiki an address of its own.

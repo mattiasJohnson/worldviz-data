@@ -3,10 +3,10 @@
 The website works without this. With it, visitors can flag a fact and ask for a page about two countries. Everything they send waits for you.
 
 ```
-visitor -> worldviz.mattias.tech/inbox/ -> Cloudflare worker -> worldviz-api.mattias.tech -> inbox on your server
+visitor -> wiki.worldviz.mattias.tech/inbox/ -> Cloudflare worker -> worldviz-api.mattias.tech -> inbox on your server
 ```
 
-Visitors only talk to the website. The worker adds a secret key, and the inbox ignores anyone without it.
+The buttons are on the wiki pages, and visitors only talk to the website. The worker adds a secret key, and the inbox ignores anyone without it.
 
 ## Switch it on
 
@@ -22,7 +22,7 @@ Visitors only talk to the website. The worker adds a secret key, and the inbox i
    - the variable `INBOX_ORIGIN`: `https://worldviz-api.mattias.tech`
 4. Run the Deploy job there. The buttons appear on the site.
 
-Your page is https://worldviz.mattias.tech/inbox/ and its password is `WORLDVIZ_INBOX_TOKEN` in `/etc/worldviz.env`.
+Your page is https://wiki.worldviz.mattias.tech/inbox/ and its password is `WORLDVIZ_INBOX_TOKEN` in `/etc/worldviz.env`.
 
 To switch it off, delete the variable `INBOX_ORIGIN` and run Deploy again.
 
