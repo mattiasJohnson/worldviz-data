@@ -19,10 +19,18 @@ no_elections: yes
 
 Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July 2026 Ortega said the country will hold no more elections, so none is listed here.[^no-elections]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Managua |  |  | [^factbook] | feed:factbook |
+| Area | 130370 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Anastasio Somoza García | President, or ruler through others | 1937-01-01 | 1956-09-29 | [^leader-somoza] | agent |
 | = Head of state |  | 2025-02-18 |  | [^co-presidents][^co-office] | agent |
 
 ## Head of state
@@ -191,6 +199,13 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 | Parliament | Alliance for the Republic (APRE) | 1 | 2021-11-07 |  | [^ipu-2021-11-07] | feed:ipu |
 | Parliament | YATAMA (Sons of Mother Earth") | 1 | 2021-11-07 |  | [^ipu-2021-11-07] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 12000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -221,6 +236,8 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 | Aged under 15 | 28.31 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.21 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 75.1 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 59.44 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -8371 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -230,6 +247,10 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 | GDP per person | 3173 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 9249214319 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 12198485705 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.92 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.08 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.04 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 3.84 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -283,6 +304,7 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 | Energy use per person | 613.29 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 43.27 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 47.02 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.83 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 4520000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 5420000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -335,3 +357,11 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 [^stands-sandinista-national-liberation-front]: [Wikipedia: Sandinista National Liberation Front](https://en.wikipedia.org/wiki/Sandinista_National_Liberation_Front) "Political position Left-wing to far-left" (checked 2026-12-23 by agent)
 [^party-daniel-ortega-and-rosario-murillo-2]: [Wikipedia: Rosario Murillo](https://en.wikipedia.org/wiki/Rosario_Murillo) "Party FSLN (1969–present)" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Nicaragua](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ380285%20wd%3AQ352550%20wd%3AQ352555%20wd%3AQ569276%20wd%3AQ888515%20wd%3AQ888696%20wd%3AQ578353%20wd%3AQ560938%20wd%3AQ17994383%20wd%3AQ536417%20wd%3AQ435386%20wd%3AQ142505%20wd%3AQ727025%20wd%3AQ887460%20wd%3AQ3647363%20wd%3AQ438858%20wd%3AQ549094%20wd%3AQ338314%20wd%3AQ727208%20wd%3AQ650211%20wd%3AQ888522%20wd%3AQ312622%20wd%3AQ888739%20wd%3AQ435184%20wd%3AQ740452%20wd%3AQ888462%20wd%3AQ529610%20wd%3AQ182848%20wd%3AQ3649027%20wd%3AQ888703%20wd%3AQ218443%20wd%3AQ57402%20wd%3AQ114142%20wd%3AQ356647%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, Nicaragua](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Nicaragua](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Nicaragua](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=NI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Nicaragua](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=NI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Nicaragua](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Nicaragua](https://data.worldbank.org/indicator/SM.POP.NETM?locations=NI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Nicaragua](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=NI) (checked 2026-12-23 by feed:worldbank)
+[^leader-somoza]: [Wikipedia: Anastasio Somoza García](https://en.wikipedia.org/wiki/Anastasio_Somoza_García) "was the leader of Nicaragua from 1936 until his assassination in 1956 ... from 1 January 1937 to 1 May 1947 and from 21 May 1950 until his assassination on 29 September 1956, ruling for the rest of the time as an unelected military dictator" (checked 2026-12-23 by agent)

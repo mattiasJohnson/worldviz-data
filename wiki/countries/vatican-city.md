@@ -19,6 +19,12 @@ skip: worldbank; trade
 
 A city state ruled by the pope, who holds supreme legislative, executive and judicial power.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Vatican City |  |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -64,6 +70,13 @@ A city state ruled by the pope, who holds supreme legislative, executive and jud
 | Ethnic group | Swiss |  | 2017 | [^factbook] | feed:factbook |
 | Ethnic group | Argentinian |  | 2017 | [^factbook] | feed:factbook |
 | Ethnic group | Other nationalities from around the world |  | 2017 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 1000 | people | 2024 | [^factbook] | feed:factbook |
+| Living in towns and cities | 100 | percent | 2023 | [^factbook] | feed:factbook |
 
 [^factbook]: [CIA World Factbook, final edition: Vatican City](https://github.com/factbook/factbook.json/blob/master/europe/vt.json) (checked 2026-12-23 by feed:factbook)
 [^wikidata-p35]: [Wikidata: Vatican City, head of state](https://www.wikidata.org/wiki/Q237#P35) (checked 2026-12-23 by feed:wikidata)

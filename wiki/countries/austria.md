@@ -17,6 +17,13 @@ government_office: Q1006398
 
 A federal republic led by its chancellor.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Vienna |  |  | [^factbook] | feed:factbook |
+| Area | 83871 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -158,6 +165,19 @@ A federal republic led by its chancellor.[^power]
 | Parliament | NEOS (“New Austria”) | 18 | 2024-09-29 |  | [^ipu-2024-09-29] | feed:ipu |
 | Parliament | Greens | 16 | 2024-09-29 |  | [^ipu-2024-09-29] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| European Union |  | 1995-01-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 22000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -191,6 +211,8 @@ A federal republic led by its chancellor.[^power]
 | Aged under 15 | 14.15 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.31 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 69.72 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 11254 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -200,6 +222,10 @@ A federal republic led by its chancellor.[^power]
 | GDP per person | 63602 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 321303843821 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 307330749191 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.67 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.53 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.58 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.12 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -253,6 +279,7 @@ A federal republic led by its chancellor.[^power]
 | Energy use per person | 3294 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 60.69 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 56.16 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 6.32 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 73220000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 75840000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -342,3 +369,11 @@ A federal republic led by its chancellor.[^power]
 [^figl]: [Wikipedia: Leopold Figl](https://en.wikipedia.org/wiki/Leopold_Figl) "Chancellor of Austria In office 20 December 1945 – 2 April 1953" (checked 2026-12-23 by agent)
 [^first-chancellor]: [Wikipedia: Chancellor of Austria](https://en.wikipedia.org/wiki/Chancellor_of_Austria) "implemented as head of the executive branch of the First Austrian Republic" (checked 2026-12-23 by agent)
 [^end-1938]: [Wikipedia: Austria](https://en.wikipedia.org/wiki/Austria) "On 13 March 1938, Austria was annexed by the Third Reich and ceased to exist as an independent country" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Austria](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Austria](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Austria](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Austria](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Austria](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Austria](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Austria](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Austria AT 1 January 1995" (checked 2026-12-23 by agent)

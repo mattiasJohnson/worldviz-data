@@ -17,6 +17,13 @@ government_office: Q1335939
 
 A federal republic where the president is head of state, commands the armed forces and selects the prime minister, who leads the government.[^power] The presidency of Hassan Sheikh Mohamud has been disputed since 2026.[^presidency-disputed] Real power is left empty, because of that dispute.
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Mogadishu |  |  | [^factbook] | feed:factbook |
+| Area | 637657 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -106,6 +113,19 @@ A federal republic where the president is head of state, commands the armed forc
 | Hamza Abdi Barre | Union for Peace and Development Party |  |  | [^wikidata-parties] | feed:parties |
 | Hassan Sheikh Mohamud | Union for Peace and Development Party | 2018 |  | [^wikidata-parties] | feed:parties |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+| Arab League |  | 1974-02-14 |  | [^in-arab-league] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Active armed forces | 20000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -129,6 +149,8 @@ A federal republic where the president is head of state, commands the armed forc
 | Aged under 15 | 46.55 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 6.01 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 58.97 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 55.14 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 12077 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -138,6 +160,10 @@ A federal republic where the president is head of state, commands the armed forc
 | GDP per person | 673.32 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 2689000000 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 9884000000 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.08 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Unemployment | 18.95 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 11.24 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Inflation | 6.8 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -198,6 +224,7 @@ A federal republic where the president is head of state, commands the armed forc
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 79.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 0.05 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -234,3 +261,11 @@ A federal republic where the president is head of state, commands the armed forc
 [^wikidata-elections]: [Wikidata: presidential elections, Somalia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ1045%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Somalia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ157197%20wd%3AQ308215%20wd%3AQ209828%20wd%3AQ732062%20wd%3AQ319160%20wd%3AQ1395957%20wd%3AQ215585%20wd%3AQ270783%20wd%3AQ646182%20wd%3AQ319153%20wd%3AQ558575%20wd%3AQ470991%20wd%3AQ202437%20wd%3AQ328807%20wd%3AQ1397035%20wd%3AQ732073%20wd%3AQ572660%20wd%3AQ355468%20wd%3AQ1380263%20wd%3AQ451302%20wd%3AQ57899%20wd%3AQ4381342%20wd%3AQ15302843%20wd%3AQ28824125%20wd%3AQ99605101%20wd%3AQ112598575%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^presidency-disputed]: [Wikipedia: Hassan Sheikh Mohamud](https://en.wikipedia.org/wiki/Hassan_Sheikh_Mohamud) "is serving as president of Somalia since 2022, his presidency being disputed since 2026" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Somalia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Somalia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Somalia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Somalia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Somalia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Somalia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SO) (checked 2026-12-23 by feed:worldbank)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Somalia ( 1974-02-14 ) 14 February 1974" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Somalia 1963-05-25" (checked 2026-12-23 by agent)

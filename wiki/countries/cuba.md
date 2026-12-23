@@ -18,10 +18,20 @@ leave_out: Dictatorship of Fulgencio Batista
 
 A one-party state. The most powerful office is first secretary of the Communist Party, held by Miguel Díaz-Canel.[^party-leader] Some commentators still see his predecessor Raúl Castro as the real leader.[^raul-castro]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Havana |  |  | [^factbook] | feed:factbook |
+| Area | 110860 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Fulgencio Batista | Head of the army | 1934 | 1940 | [^leader-batista] | agent |
+| Fidel Castro | Prime Minister, and President from 1976 | 1959 | 2008 | [^leader-fidel] | agent |
+| Raúl Castro | President, and First Secretary of the Communist Party from 2011 | 2008 | 2021-04-19 | [^leader-raul] | agent |
 | Miguel Díaz-Canel | First Secretary of the Communist Party | 2021-04-19 |  | [^party-leader][^diaz-canel] | agent |
 
 ## Head of state
@@ -85,6 +95,12 @@ A one-party state. The most powerful office is first secretary of the Communist 
 | Fulgencio Batista | Progressive Action Party | 1949 | 1959 | [^wikidata-parties] | feed:parties |
 | Fidel Castro | Communist Party of Cuba | 1965-10-03 |  | [^wikidata-parties] | feed:parties |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Active armed forces | 50000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -111,6 +127,8 @@ A one-party state. The most powerful office is first secretary of the Communist 
 | Aged under 15 | 15.02 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.45 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.26 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 77.23 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -22244 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -120,6 +138,10 @@ A one-party state. The most powerful office is first secretary of the Communist 
 | GDP per person | 9605 | US dollars | 2020 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 8769000000 | US dollars | 2020 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 8067000000 | US dollars | 2020 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | -1.06 | percent in a year | 2024 | [^worldbank-growth] | feed:worldbank |
+| Unemployment | 1.75 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.57 | percent of GDP | 2020 | [^worldbank-resource-income] | feed:worldbank |
+| Inflation | 76.1 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -173,6 +195,7 @@ A one-party state. The most powerful office is first secretary of the Communist 
 | Energy use per person | 777.37 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 95.04 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 69.26 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 1.91 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 19430000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 19430000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -234,3 +257,12 @@ A one-party state. The most powerful office is first secretary of the Communist 
 [^raul-castro]: [Wikipedia: Raúl Castro](https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro) "is still considered the de facto leader of the country by some commentators" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Cuba](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ322173%20wd%3AQ554259%20wd%3AQ880250%20wd%3AQ365703%20wd%3AQ1043038%20wd%3AQ878835%20wd%3AQ655779%20wd%3AQ11270%20wd%3AQ449356%20wd%3AQ11256%20wd%3AQ46809%20wd%3AQ1932603%20wd%3AQ7290573%20wd%3AQ7299798%20wd%3AQ79358625%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^wikidata-elections]: [Wikidata: presidential elections, Cuba](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ241%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^worldbank-growth]: [World Bank: GDP growth, Cuba](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Cuba](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Cuba](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Cuba](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Cuba](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Cuba](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CU) (checked 2026-12-23 by feed:worldbank)
+[^leader-batista]: [Wikipedia: Fulgencio Batista](https://en.wikipedia.org/wiki/Fulgencio_Batista) "From 1934 to 1940 he was the de facto leader of Cuba" (checked 2026-12-23 by agent)
+[^leader-fidel]: [Wikipedia: Fidel Castro](https://en.wikipedia.org/wiki/Fidel_Castro) "He served as prime minister from 1959 to 1976, president from 1976 to 2008 ... In 2006, Castro transferred his responsibilities to Vice President Raúl Castro, who was elected to the presidency by the National Assembly in 2008" (checked 2026-12-23 by agent)
+[^leader-raul]: [Wikipedia: Raúl Castro](https://en.wikipedia.org/wiki/Raúl_Castro) "served as the leader of Cuba from 2008 to 2021 ... Raúl Castro remained First Secretary of the Central Committee of the Communist Party , and hence the de facto leader of Cuba, until he resigned on 19 April 2021" (checked 2026-12-23 by agent)

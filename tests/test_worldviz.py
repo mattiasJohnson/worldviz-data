@@ -489,6 +489,46 @@ class FactbookGroups(unittest.TestCase):
         self.assertEqual(groups("Muslim (official; 90% Sunni)")[1], [("Muslim (official; 90% Sunni)", "")])
 
 
+class FactbookFigures(unittest.TestCase):
+    def test_soldiers_keep_their_range(self):
+        self.assertEqual(factbook.soldiers("approximately 40-50,000 active personnel (2025)"), ("40000-50000", "2025"))
+        self.assertEqual(factbook.soldiers("estimated 850,000-1 million active troops (2025)"), ("850000-1000000", "2025"))
+        self.assertIsNone(factbook.soldiers("authorized 9,000 active personnel (2025)"))
+
+    def test_a_yearly_figure_needs_a_year_that_is_not_too_old(self):
+        self.assertEqual(factbook.years({"a 2024": {"text": "2.5% of GDP (2024 est.)"}, "a 2010": {"text": "1% of GDP (2010 est.)"}}), {"2024": "2.5"})
+
+    def test_a_capital_keeps_what_it_is_for(self):
+        self.assertEqual(factbook.capital("Washington, D.C."), "Washington D.C.")
+
+
+class ByHand(unittest.TestCase):
+    def test_a_feed_never_half_fills_a_parliament(self):
+        p = page()
+        row = lambda party, start, by: {"Chamber": "House", "Party": party, "Seats": "5", "From": start, "To": "", "Ref": "[^a]", "By": by}
+        p.tables["Parliament"] = [row("Reds", "2025", "agent")]
+        merge.merge(p, "Parliament", "x", [row("Blues", "2026-01-01", "feed:x")], [])
+        self.assertEqual([r["Party"] for r in p.tables["Parliament"]], ["Reds"])
+
+    def test_a_checked_row_reaches_the_map_and_an_unchecked_one_does_not(self):
+        p = page()
+        p.tables["Defence"] = [{"Fact": "Military spending", "Value": "4.5", "Unit": "", "Year": "2025", "Ref": "[^a]", "By": "agent"}]
+        self.assertEqual(build.by_hand([p]), {"military-spending": [("testland", 2025, 4.5, "https://example.org/a", "2026-01-01")]})
+        p.refs["a"].checked = ""
+        self.assertEqual(build.by_hand([p]), {})
+
+    def test_an_own_figure_replaces_that_year(self):
+        own = {"gdp": [("sweden", 2020, 1.0, "https://example.org/", "2026-01-01")]}
+        rows = dict(build.series(lambda n: n == "gdp", own)["sweden"]["gdp"]["rows"])
+        self.assertEqual(rows[2020], 1.0)
+        self.assertGreater(rows[2019], 1e11)
+
+    def test_only_known_groups_are_accepted(self):
+        p = page()
+        p.tables["Memberships"] = [{"Group": "Club", "Note": "", "From": "2000", "To": "", "Ref": "[^a]", "By": "agent"}]
+        self.assertTrue(any("'Group'" in e for e in check.check_page(p)[0]))
+
+
 class Nightly(unittest.TestCase):
     """The real pages in a throwaway repository, with a made-up update."""
 

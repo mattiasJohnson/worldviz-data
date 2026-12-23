@@ -10,6 +10,13 @@ factbook: central-america-n-caribbean/vq.json
 
 # U.S. Virgin Islands
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Charlotte Amalie |  |  | [^factbook] | feed:factbook |
+| Area | 1910 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -45,6 +52,8 @@ factbook: central-america-n-caribbean/vq.json
 | Aged under 15 | 16.46 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.97 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 80.77 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 95.39 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -357 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -54,6 +63,9 @@ factbook: central-america-n-caribbean/vq.json
 | GDP per person | 44321 | US dollars | 2022 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 4549000000 | US dollars | 2022 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 5058000000 | US dollars | 2022 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | -1.31 | percent in a year | 2022 | [^worldbank-growth] | feed:worldbank |
+| Unemployment | 11.44 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.21 | percent of GDP | 2020 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Energy
 
@@ -69,6 +81,7 @@ factbook: central-america-n-caribbean/vq.json
 | Electricity from gas | 0 | percent | 2023 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2023 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 97.1 | percent | 2023 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 0 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^governed]: [Wikipedia: United States Virgin Islands](https://en.wikipedia.org/wiki/United_States_Virgin_Islands) "unincorporated territory of the United States ... The United States took possession of the islands on March 31, 1917" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, U.S. Virgin Islands](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=VI) (checked 2026-12-23 by feed:worldbank)
@@ -82,3 +95,9 @@ factbook: central-america-n-caribbean/vq.json
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, U.S. Virgin Islands](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=VI) (checked 2026-12-23 by feed:worldbank)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: U.S. Virgin Islands](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/vq.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, U.S. Virgin Islands](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=VI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, U.S. Virgin Islands](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=VI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, U.S. Virgin Islands](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=VI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, U.S. Virgin Islands](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=VI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, U.S. Virgin Islands](https://data.worldbank.org/indicator/SM.POP.NETM?locations=VI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, U.S. Virgin Islands](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=VI) (checked 2026-12-23 by feed:worldbank)

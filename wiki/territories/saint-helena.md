@@ -11,6 +11,13 @@ skip: worldbank
 
 # Saint Helena, Ascension and Tristan da Cunha
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Jamestown |  |  | [^factbook] | feed:factbook |
+| Area | 394 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -38,6 +45,16 @@ skip: worldbank
 | Ethnic group | South Africa | 3.6 | 2021 | [^factbook] | feed:factbook |
 | Ethnic group | Ascension | 2.8 | 2021 | [^factbook] | feed:factbook |
 | Ethnic group | Other | 3.9 | 2021 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 7943 | people | 2024 | [^factbook] | feed:factbook |
+| Aged 65 and over | 19.2 | percent | 2024 | [^factbook] | feed:factbook |
+| Births per woman | 1.61 | children | 2025 | [^factbook] | feed:factbook |
+| Life expectancy at birth | 80.9 | years | 2024 | [^factbook] | feed:factbook |
+| Living in towns and cities | 40.7 | percent | 2023 | [^factbook] | feed:factbook |
 
 ## Energy
 

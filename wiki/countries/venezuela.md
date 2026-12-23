@@ -19,6 +19,13 @@ leave_out: Juan Guaidó
 
 The United States captured President Nicolás Maduro in January 2026, and Delcy Rodríguez became acting president, though both say that Maduro is still the legal president.[^acting-president] Real power is left empty since then, because she holds the office while the U.S. Secretary of State, Marco Rubio, is described as controlling the country.[^us-control] From 2019 to 2023 Juan Guaidó also claimed the presidency and many countries recognised the claim, but this list follows who held the office in Caracas.[^guaido]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Caracas |  |  | [^factbook] | feed:factbook |
+| Area | 912050 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
@@ -132,6 +139,31 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 | Parliament | Democratic Unity Roundtable alliance (MUD) | 109 | 2015-12-06 | 2020-12-06 | [^ipu-2015-12-06] | feed:ipu |
 | Parliament | United Socialist Party of Venezuela (PSUV) | 55 | 2015-12-06 | 2020-12-06 | [^ipu-2015-12-06] | feed:ipu |
 | Parliament | Not listed by the source | 3 | 2015-12-06 | 2020-12-06 | [^ipu-2015-12-06] | feed:ipu |
+| National Assembly | Great Patriotic Pole (GPPSB) | 253 | 2025-05-25 |  | [^assembly-2025] | agent |
+| National Assembly | UNT – UNICA | 11 | 2025-05-25 |  | [^assembly-2025] | agent |
+| National Assembly | Democratic Action (AD) | 7 | 2025-05-25 |  | [^assembly-2025] | agent |
+| National Assembly | Neighborhood Force (FV) | 4 | 2025-05-25 |  | [^assembly-2025] | agent |
+| National Assembly | Indigenous seats | 3 | 2025-05-25 |  | [^assembly-2025] | agent |
+| National Assembly | Venezuela First (PV) | 2 | 2025-05-25 |  | [^assembly-2025] | agent |
+| National Assembly | Cambiemos Movimiento Ciudadano (CMC) | 1 | 2025-05-25 |  | [^assembly-2025] | agent |
+| National Assembly | El Cambio | 1 | 2025-05-25 |  | [^assembly-2025] | agent |
+| National Assembly | Copei | 1 | 2025-05-25 |  | [^assembly-2025] | agent |
+| National Assembly | Pencil Alliance (LÁPIZ) | 1 | 2025-05-25 |  | [^assembly-2025] | agent |
+| National Assembly | Not listed by the source | 1 | 2025-05-25 |  | [^assembly-2025] | agent |
+
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| OPEC | founding member | 1960 |  | [^in-opec] | agent |
+| Mercosur | suspended since 2016-12-01 | 2012-07-31 |  | [^in-mercosur][^mercosur-suspended] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.6 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 125000-150000 | people | 2025 | [^factbook] | feed:factbook |
 
 ## People
 
@@ -168,6 +200,8 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 | Aged under 15 | 24.92 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.08 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.67 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 89.32 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -100467 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -177,6 +211,10 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 | GDP per person | 3495 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 14852682003 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 10074121350 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.57 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 252.04 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.31 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 11.85 | percent of GDP | 2014 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -230,6 +268,7 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 | Energy use per person | 1457 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 83.69 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -100.59 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.39 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 80130000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 80130000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -296,3 +335,14 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 [^wikidata-parties]: [Wikidata: party membership of leaders, Venezuela](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ2497541%20wd%3AQ936988%20wd%3AQ2497578%20wd%3AQ2585466%20wd%3AQ878504%20wd%3AQ676987%20wd%3AQ332081%20wd%3AQ311401%20wd%3AQ459118%20wd%3AQ879003%20wd%3AQ295790%20wd%3AQ455661%20wd%3AQ727036%20wd%3AQ1064011%20wd%3AQ143499%20wd%3AQ311323%20wd%3AQ8440%20wd%3AQ1227076%20wd%3AQ58132%20wd%3AQ15081116%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-united-socialist-party-of-venezuela]: [Wikipedia: United Socialist Party of Venezuela](https://en.wikipedia.org/wiki/United_Socialist_Party_of_Venezuela) "Political position Left-wing to far-left" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Venezuela](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ717%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^worldbank-growth]: [World Bank: GDP growth, Venezuela](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Venezuela](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Venezuela](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Venezuela](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Venezuela](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Venezuela](https://data.worldbank.org/indicator/SM.POP.NETM?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Venezuela](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "It was founded on 14 September 1960 in Baghdad by the first five members: Iran , Iraq , Kuwait , Saudi Arabia and Venezuela ... Venezuela South America Since 1960" (checked 2026-12-23 by agent)
+[^in-mercosur]: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) "Venezuela (suspended) Caracas 916,445 km (353,841 sq mi) 28,199,867 31.52/km (81.6/sq mi) 0.709 31 July 2012" (checked 2026-12-23 by agent)
+[^mercosur-suspended]: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) "Venezuela is a full member but has been suspended since 1 December 2016" (checked 2026-12-23 by agent)
+[^assembly-2025]: [Wikipedia: National Assembly (Venezuela)](https://en.wikipedia.org/wiki/National_Assembly_%28Venezuela%29) "Seats 285 Political groups Majority (256) GPPSB (253) Indigenous seats (3) Minority (28) UNT – UNICA (11) AD (7) FV (4) PV (2) CMC (1) El Cambio (1) Copei (1) LÁPIZ (1) Committees 15 standing committees Length of term 5 years Elections Voting system Parallel voting : Party-list proportional representation (149 seats) First-past-the-post (136 seats) First election 30 July 2000 Last election 25 May 2025" (checked 2026-12-23 by agent)

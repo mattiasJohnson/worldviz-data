@@ -17,6 +17,13 @@ government_office: Q532240
 
 A country ruled by the Taliban since 2021, where all power is concentrated in the hands of the supreme leader and his clerical advisors.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Kabul |  |  | [^factbook] | feed:factbook |
+| Area | 652230 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -87,6 +94,12 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 | Abdul Kabir | Taliban |  |  | [^wikidata-parties] | feed:parties |
 | Hasan Akhund | Taliban |  |  | [^wikidata-parties] | feed:parties |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3.3 | percent of GDP | 2019 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -131,6 +144,8 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 | Aged under 15 | 42.56 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.76 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 66.29 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 25.94 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -74404 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -140,6 +155,10 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 | GDP per person | 416.87 | US dollars | 2024 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 2791715131 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 12100101719 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.87 | percent in a year | 2024 | [^worldbank-growth] | feed:worldbank |
+| Inflation | -6.6 | percent in a year | 2024 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 13.35 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.43 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -200,6 +219,7 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 3 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 10.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 0.28 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -247,3 +267,10 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 [^wikidata-elections]: [Wikidata: presidential elections, Afghanistan](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ889%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Afghanistan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ310247%20wd%3AQ63831%20wd%3AQ63827%20wd%3AQ207728%20wd%3AQ193968%20wd%3AQ172388%20wd%3AQ24237654%20wd%3AQ1317228%20wd%3AQ317450%20wd%3AQ2995293%20wd%3AQ4665452%20wd%3AQ108444479%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^power]: [Wikipedia: Politics of Afghanistan](https://en.wikipedia.org/wiki/Politics_of_Afghanistan) "The structure is centralised and autocratic , with all power concentrated in the hands of the supreme leader and his clerical advisors ... Most recently, the Taliban seized power in 2021" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Afghanistan](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Afghanistan](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Afghanistan](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Afghanistan](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=AF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Afghanistan](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Afghanistan](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Afghanistan](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AF) (checked 2026-12-23 by feed:worldbank)

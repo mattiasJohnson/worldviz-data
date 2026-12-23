@@ -17,6 +17,13 @@ government_office: Q16009376
 
 A republic where the prime minister and cabinet govern.[^power] The president's role is mostly formal.[^president-role]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Tirana |  |  | [^factbook] | feed:factbook |
+| Area | 28748 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -154,6 +161,20 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 | Parliament | Together Movement (BASHKE) | 1 | 2025-05-11 |  | [^ipu-2025-05-11] | feed:ipu |
 | Parliament | Albania Becomes Initiative (NISMA-SHB) | 1 | 2025-05-11 |  | [^ipu-2025-05-11] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Warsaw Pact | founding member | 1955-05-14 | 1968-09-13 | [^in-warsaw-pact] | agent |
+| NATO |  | 2009-04-01 |  | [^in-nato] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 7500 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -183,6 +204,8 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 | Aged under 15 | 16.61 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.34 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 79.78 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 58.87 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -24230 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -192,6 +215,10 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 | GDP per person | 12986 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 11304183101 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 12985289516 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.66 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.15 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 10.93 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.44 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -255,6 +282,7 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 | Energy use per person | 887.72 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 51.42 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 29.06 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 1.79 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -319,3 +347,12 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 [^jacomoni-start]: [Wikipedia: Francesco Jacomoni](https://en.wikipedia.org/wiki/Francesco_Jacomoni) "on 22 April he became the country's Viceroy" (checked 2026-12-23 by agent)
 [^alia-power]: [Wikipedia: Ramiz Alia](https://en.wikipedia.org/wiki/Ramiz_Alia) "second and last leader of the People's Socialist Republic of Albania from 1985 to 1991" (checked 2026-12-23 by agent)
 [^berisha-pm]: [Wikipedia: Sali Berisha](https://en.wikipedia.org/wiki/Sali_Berisha) "32nd Prime Minister of Albania In office 8 September 2005 – 11 September 2013" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Albania](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Albania](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Albania](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Albania](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=AL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Albania](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Albania](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Albania](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AL) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Albania Tirana 1 April 2009" (checked 2026-12-23 by agent)
+[^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of ... People's Republic of Albania ... formally withdrew on 13 September 1968" (checked 2026-12-23 by agent)

@@ -17,6 +17,13 @@ government_office: Q862638
 
 A constitutional monarchy where the prime minister and cabinet govern.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Belmopan |  |  | [^factbook] | feed:factbook |
+| Area | 22966 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -62,6 +69,12 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Parliament | People's United Party (PUP) | 26 | 2025-03-12 |  | [^ipu-2025-03-12] | feed:ipu |
 | Parliament | United Democratic Party (UDP) | 5 | 2025-03-12 |  | [^ipu-2025-03-12] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -100,6 +113,8 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Aged under 15 | 26.27 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.02 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 73.74 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 41.56 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 360 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -109,6 +124,10 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | GDP per person | 7884 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1751499129 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 1730925246 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.92 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.06 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 8.86 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.52 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -161,6 +180,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|
 | Energy use per person | 601.15 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 0.93 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 470000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 850000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -206,3 +226,10 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^wikidata-p6]: [Wikidata: Belize, head of government](https://www.wikidata.org/wiki/Q242#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Belize](https://en.wikipedia.org/wiki/Politics_of_Belize) "the prime minister is the head of government ... Executive power is exercised by the government." (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Belize](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ951969%20wd%3AQ542559%20wd%3AQ335215%20wd%3AQ57701%20wd%3AQ6266369%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, Belize](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Belize](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Belize](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Belize](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Belize](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Belize](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Belize](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BZ) (checked 2026-12-23 by feed:worldbank)

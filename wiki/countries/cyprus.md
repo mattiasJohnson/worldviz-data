@@ -18,6 +18,13 @@ government_office: Q841760
 
 A republic led by a president who is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Nicosia |  |  | [^factbook] | feed:factbook |
+| Area | 9251 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -100,6 +107,19 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Alma - Citizens for Cyprus | 4 | 2026-05-24 |  | [^ipu-2026-05-24] | feed:ipu |
 | Parliament | Direct Democracy Cyprus | 4 | 2026-05-24 |  | [^ipu-2026-05-24] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| European Union |  | 2004-05-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.7 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 12000-15000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -135,6 +155,8 @@ A republic led by a president who is both head of state and head of government.[
 | Aged under 15 | 16.08 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.38 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 81.82 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 66.7 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 7749 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -144,6 +166,10 @@ A republic led by a president who is both head of state and head of government.[
 | GDP per person | 43880 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 43010909748 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 39941785149 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.79 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.13 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.92 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.01 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -207,6 +233,7 @@ A republic led by a president who is both head of state and head of government.[
 | Energy use per person | 1720 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 85.56 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 109.88 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 5.4 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -259,3 +286,11 @@ A republic led by a president who is both head of state and head of government.[
 [^wikidata-parties]: [Wikidata: party membership of leaders, Cyprus](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153509%20wd%3AQ552389%20wd%3AQ317648%20wd%3AQ200776%20wd%3AQ57334%20wd%3AQ2112764%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-nikos-christodoulides]: [Wikipedia: Nikos Christodoulides](https://en.wikipedia.org/wiki/Nikos_Christodoulides) "Independent (2023–present)" (checked 2026-12-23 by agent)
 [^since-1960]: [Wikipedia: President of Cyprus](https://en.wikipedia.org/wiki/President_of_Cyprus) "The office was established by the Constitution of 1960 , after Cyprus gained its independence from the United Kingdom" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Cyprus](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Cyprus](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Cyprus](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Cyprus](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Cyprus](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Cyprus](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Cyprus](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Cyprus CY 1 May 2004" (checked 2026-12-23 by agent)

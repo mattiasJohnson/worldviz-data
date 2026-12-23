@@ -18,6 +18,13 @@ government_office: Q19161825
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Monrovia |  |  | [^factbook] | feed:factbook |
+| Area | 111369 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -141,6 +148,19 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | All Liberian Party (ALP) | 1 | 2023-10-10 |  | [^ipu-2023-10-10] | feed:ipu |
 | Parliament | Vision for Liberia Transformation (VOLT) | 1 | 2023-10-10 |  | [^ipu-2023-10-10] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.7 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 2000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -182,6 +202,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 39.08 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.86 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 62.32 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 56.08 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -9870 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -189,6 +211,12 @@ A republic where the president is both head of state and head of government.[^po
 |---|---|---|---|---|---|
 | GDP | 5216000000 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 910.11 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | 5.05 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 8.32 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.88 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 21.92 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Exports of goods and services | 1220000000 | US dollars | 2022 | [^factbook] | feed:factbook |
+| Imports of goods and services | 1961000000 | US dollars | 2022 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -249,6 +277,7 @@ A republic where the president is both head of state and head of government.[^po
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 45.6 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 0.15 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -288,3 +317,11 @@ A republic where the president is both head of state and head of government.[^po
 [^wikidata-elections]: [Wikidata: presidential elections, Liberia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ1014%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Liberia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ880702%20wd%3AQ765733%20wd%3AQ880711%20wd%3AQ888979%20wd%3AQ708561%20wd%3AQ683749%20wd%3AQ730622%20wd%3AQ735400%20wd%3AQ301707%20wd%3AQ336212%20wd%3AQ294618%20wd%3AQ474312%20wd%3AQ888828%20wd%3AQ461668%20wd%3AQ49090%20wd%3AQ561542%20wd%3AQ442511%20wd%3AQ43179%20wd%3AQ173139%20wd%3AQ2630483%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-unity-party]: [Wikipedia: Unity Party (Liberia)](https://en.wikipedia.org/wiki/Unity_Party_%28Liberia%29) "Political position Center" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Liberia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Liberia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Liberia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Liberia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=LR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Liberia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=LR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Liberia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Liberia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=LR) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Liberia 1963-05-25" (checked 2026-12-23 by agent)

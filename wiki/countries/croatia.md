@@ -17,6 +17,13 @@ government_office: Q1195270
 
 A republic where the prime minister and cabinet govern. Voters elect the president directly.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Zagreb |  |  | [^factbook] | feed:factbook |
+| Area | 56594 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -121,6 +128,20 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 | Parliament | Law and Justice (Pravo i pravda) | 1 | 2024-04-17 |  | [^ipu-2024-04-17] | feed:ipu |
 | Parliament | The Independents (stranka Nezavisni) | 1 | 2024-04-17 |  | [^ipu-2024-04-17] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO |  | 2009-04-01 |  | [^in-nato] | agent |
+| European Union |  | 2013-07-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 15000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -151,6 +172,8 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 | Aged under 15 | 13.7 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.46 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.93 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 57.81 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -3481 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -160,6 +183,10 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 | GDP per person | 27419 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 50950172852 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 56824557881 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.54 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.69 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.68 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -223,6 +250,7 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 | Energy use per person | 2233 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 68.65 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 62.67 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 4.83 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -281,3 +309,12 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 [^stands-croatian-democratic-union]: [Wikipedia: Croatian Democratic Union](https://en.wikipedia.org/wiki/Croatian_Democratic_Union) "is a major conservative, centre-right to right-wing political party in Croatia" (checked 2026-12-23 by agent)
 [^president-until-2000]: [Wikipedia: Prime Minister of Croatia](https://en.wikipedia.org/wiki/Prime_Minister_of_Croatia) "From 1990 to 2000 – during the semi-presidential period – the president of Croatia held de facto executive authority." (checked 2026-12-23 by agent)
 [^since-2000]: [Wikipedia: Prime Minister of Croatia](https://en.wikipedia.org/wiki/Prime_Minister_of_Croatia) "Since 2000, the prime minister has had a variety of constitutional powers expanded." (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Croatia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=HR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Croatia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=HR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Croatia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=HR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Croatia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=HR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Croatia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=HR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Croatia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=HR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Croatia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=HR) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Croatia Zagreb 1 April 2009" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Croatia HR 1 July 2013" (checked 2026-12-23 by agent)

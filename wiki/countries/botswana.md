@@ -18,6 +18,13 @@ government_office: Q866725
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Gaborone |  |  | [^factbook] | feed:factbook |
+| Area | 581730 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -80,6 +87,19 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Botswana Democratic Party (BDP) | 4 | 2024-10-30 |  | [^ipu-2024-10-30] | feed:ipu |
 | Parliament | Independents | 1 | 2024-10-30 |  | [^ipu-2024-10-30] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1966-10-31 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 10000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -113,6 +133,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 31.96 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.7 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 69.29 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 67.96 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -5665 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -122,6 +144,10 @@ A republic where the president is both head of state and head of government.[^po
 | GDP per person | 7777 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 6334644492 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 7405917618 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | -0.73 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.66 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 24.48 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.04 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -185,6 +211,7 @@ A republic where the president is both head of state and head of government.[^po
 | Energy use per person | 1347 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 72.87 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 25.31 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.74 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -227,3 +254,11 @@ A republic where the president is both head of state and head of government.[^po
 [^power]: [Wikipedia: Politics of Botswana](https://en.wikipedia.org/wiki/Politics_of_Botswana) "the president of Botswana is both head of state and head of government" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Botswana](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ219962%20wd%3AQ310574%20wd%3AQ193238%20wd%3AQ57449%20wd%3AQ18618891%20wd%3AQ18618881%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-umbrella-for-democratic-change]: [Wikipedia: Umbrella for Democratic Change](https://en.wikipedia.org/wiki/Umbrella_for_Democratic_Change) "Political position Centre-left to left-wing" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Botswana](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Botswana](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Botswana](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Botswana](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Botswana](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Botswana](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Botswana](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BW) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Botswana 1966-10-31" (checked 2026-12-23 by agent)

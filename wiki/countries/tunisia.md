@@ -17,6 +17,13 @@ government_office: Q1064106
 
 A republic where President Kais Saied suspended parliament and dismissed the prime minister in 2021 to gather power in his own hands.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Tunis |  |  | [^factbook] | feed:factbook |
+| Area | 163610 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -130,6 +137,20 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 | Parliament | Democratic and Social Union | 1 | 2019-10-06 | 2022-12-17 | [^ipu-2019-10-06] | feed:ipu |
 | Parliament | Popular Front | 1 | 2019-10-06 | 2022-12-17 | [^ipu-2019-10-06] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League |  | 1958-10-01 |  | [^in-arab-league] | agent |
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 35000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -152,6 +173,8 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 | Aged under 15 | 23.56 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.82 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.71 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 70.7 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -14523 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -161,6 +184,10 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 | GDP per person | 4639 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 27204364947 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 31572749116 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.49 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 5.15 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 15.11 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 2.25 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -224,6 +251,7 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 | Energy use per person | 840.78 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 91.18 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 65.97 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.62 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -267,3 +295,12 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Tunisia 5 17 Dec 2022 Dec 2027 5 6 Oct 2024 Oct 2029" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Tunisia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ643348%20wd%3AQ204487%20wd%3AQ431515%20wd%3AQ152369%20wd%3AQ4715%20wd%3AQ313539%20wd%3AQ495676%20wd%3AQ800238%20wd%3AQ1642894%20wd%3AQ377921%20wd%3AQ653162%20wd%3AQ1381809%20wd%3AQ57699%20wd%3AQ281184%20wd%3AQ3125311%20wd%3AQ25391268%20wd%3AQ3051875%20wd%3AQ108741355%20wd%3AQ121088468%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-kais-saied]: [Wikipedia: Kais Saied](https://en.wikipedia.org/wiki/Kais_Saied) "Party Independent" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Tunisia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Tunisia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Tunisia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Tunisia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=TN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Tunisia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Tunisia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Tunisia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TN) (checked 2026-12-23 by feed:worldbank)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Tunisia ( 1958-10-01 ) 1 October 1958" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Tunisia 1963-05-25" (checked 2026-12-23 by agent)

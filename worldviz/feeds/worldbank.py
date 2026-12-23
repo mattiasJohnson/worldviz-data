@@ -11,14 +11,21 @@ WANTED = [
     ("gdp-per-person", "NY.GDP.PCAP.CD", "Economy", "GDP per person", "US dollars"),
     ("exports", "NE.EXP.GNFS.CD", "Economy", "Exports of goods and services", "US dollars"),
     ("imports", "NE.IMP.GNFS.CD", "Economy", "Imports of goods and services", "US dollars"),
+    ("growth", "NY.GDP.MKTP.KD.ZG", "Economy", "GDP growth", "percent in a year"),
+    ("inflation", "FP.CPI.TOTL.ZG", "Economy", "Inflation", "percent in a year"),
+    ("unemployment", "SL.UEM.TOTL.ZS", "Economy", "Unemployment", "percent of the labour force"),
+    ("resource-income", "NY.GDP.TOTL.RT.ZS", "Economy", "Income from natural resources", "percent of GDP"),
     ("population", "SP.POP.TOTL", "Demographics", "Population", "people"),
     ("over-65", "SP.POP.65UP.TO.ZS", "Demographics", "Aged 65 and over", "percent"),
     ("under-15", "SP.POP.0014.TO.ZS", "Demographics", "Aged under 15", "percent"),
     ("fertility", "SP.DYN.TFRT.IN", "Demographics", "Births per woman", "children"),
     ("life-expectancy", "SP.DYN.LE00.IN", "Demographics", "Life expectancy at birth", "years"),
+    ("urban", "SP.URB.TOTL.IN.ZS", "Demographics", "Living in towns and cities", "percent"),
+    ("migration", "SM.POP.NETM", "Demographics", "Net migration", "people in a year"),
     ("energy-use", "EG.USE.PCAP.KG.OE", "Energy", "Energy use per person", "kg of oil equivalent"),
     ("energy-fossil", "EG.USE.COMM.FO.ZS", "Energy", "Energy from fossil fuels", "percent of energy use"),
     ("energy-imported", "EG.IMP.CONS.ZS", "Energy", "Energy imported, net", "percent of energy use"),
+    ("energy-co2", "EN.GHG.CO2.PC.CE.AR5", "Energy", "Carbon dioxide per person", "tonnes in a year"),
 ]
 
 

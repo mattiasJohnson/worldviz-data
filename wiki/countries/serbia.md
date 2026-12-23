@@ -17,6 +17,13 @@ government_office: Q835586
 
 A republic whose constitution gives most power to the government. Aleksandar Vučić, president from 2017 until he resigned in September 2026, was widely seen as its real ruler until his list lost the election of October 2026.[^power][^power-real][^resigned][^list-lost] An early presidential election is due on 27 December 2026.[^election-called]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Belgrade |  |  | [^factbook] | feed:factbook |
+| Area | 77474 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -119,6 +126,13 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 | Parliament | Rasim Ljajić – Humane | 1 | 2026-10-25 |  | [^ipu-2026-10-25] | feed:ipu |
 | Parliament | Usame Zukorlić (SPP) – Movement for Unification | 1 | 2026-10-25 |  | [^ipu-2026-10-25] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 25000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -154,6 +168,8 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 | Aged under 15 | 14.26 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.64 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 75.97 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 62.64 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -13086 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -163,6 +179,10 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 | GDP per person | 15504 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 54381888408 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 58691742470 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.15 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.89 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 7.12 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.75 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -292,3 +312,9 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 [^chief-executive]: [Wikipedia: President of Serbia](https://en.wikipedia.org/wiki/President_of_Serbia) "The Constitution sets up a parliamentary system , with the president being part of the executive branch, although with limited executive powers since the Government acts as the chief executive body." (checked 2026-12-23 by agent)
 [^constitution-2006]: [Wikipedia: Constitution of Serbia](https://en.wikipedia.org/wiki/Constitution_of_Serbia) "it was officially adopted on 8 November 2006" (checked 2026-12-23 by agent)
 [^vucic-pm-dates]: [Wikipedia: Aleksandar Vučić](https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87) "27 April 2014 – 31 May 2017" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Serbia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Serbia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Serbia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=RS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Serbia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=RS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Serbia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=RS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Serbia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=RS) (checked 2026-12-23 by feed:worldbank)

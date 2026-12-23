@@ -18,6 +18,13 @@ government_office: Q3736673
 
 A republic where parliament elects the president, who is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Majuro |  |  | [^factbook] | feed:factbook |
+| Area | 181 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -98,6 +105,8 @@ A republic where parliament elects the president, who is both head of state and 
 | Aged under 15 | 33.89 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.86 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 67.08 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 79.11 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -1698 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -107,6 +116,9 @@ A republic where parliament elects the president, who is both head of state and 
 | GDP per person | 8356 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 127850100 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 249968300 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.81 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Inflation | 6.2 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -159,6 +171,7 @@ A republic where parliament elects the president, who is both head of state and 
 |---|---|---|---|---|---|
 | Energy use per person | 614.97 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 0 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Upcoming elections
 
@@ -186,3 +199,8 @@ A republic where parliament elects the president, who is both head of state and 
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3736673%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Marshall Islands](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ12915%20wd%3AQ954205%20wd%3AQ12917%20wd%3AQ12914%20wd%3AQ12913%20wd%3AQ1131432%20wd%3AQ12912%20wd%3AQ21968142%20wd%3AQ20090884%20wd%3AQ20658229%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^power]: [Wikipedia: Politics of the Marshall Islands](https://en.wikipedia.org/wiki/Politics_of_the_Marshall_Islands) "who is head of state as well as head of government, is elected by the 33 senators of the Nitijela" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Marshall Islands](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Marshall Islands](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Marshall Islands](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Marshall Islands](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Marshall Islands](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MH) (checked 2026-12-23 by feed:worldbank)

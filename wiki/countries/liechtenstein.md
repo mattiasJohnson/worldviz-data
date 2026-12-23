@@ -18,6 +18,13 @@ skip: trade
 
 A principality where the prince and an elected parliament share power, and the prince keeps considerable political powers.[^prince-powers] Prince Hans-Adam II is head of state, but his son Alois has been regent since 2004.[^regent]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Vaduz |  |  | [^factbook] | feed:factbook |
+| Area | 160 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -144,6 +151,8 @@ A principality where the prince and an elected parliament share power, and the p
 | Aged under 15 | 14.23 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.37 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 84.2 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 14.63 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 194 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -151,6 +160,9 @@ A principality where the prince and an elected parliament share power, and the p
 |---|---|---|---|---|---|
 | GDP | 8905764270 | US dollars | 2024 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 220162 | US dollars | 2024 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | -1.16 | percent in a year | 2009 | [^worldbank-growth] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2020 | [^worldbank-resource-income] | feed:worldbank |
+| Inflation | 2.8 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Upcoming elections
 
@@ -178,3 +190,7 @@ A principality where the prince and an elected parliament share power, and the p
 [^prince-powers]: [Wikipedia: Politics of Liechtenstein](https://en.wikipedia.org/wiki/Politics_of_Liechtenstein) "political power is shared by the monarch and a democratically elected parliament ... the Prince of Liechtenstein is head of state and exercises considerable political powers" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Liechtenstein](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ345148%20wd%3AQ12362570%20wd%3AQ345161%20wd%3AQ345112%20wd%3AQ689754%20wd%3AQ268968%20wd%3AQ1368902%20wd%3AQ717704%20wd%3AQ696665%20wd%3AQ1901454%20wd%3AQ543453%20wd%3AQ238670%20wd%3AQ57778%20wd%3AQ373092%20wd%3AQ30882650%20wd%3AQ129676165%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-patriotic-union]: [Wikipedia: Patriotic Union (Liechtenstein)](https://en.wikipedia.org/wiki/Patriotic_Union_%28Liechtenstein%29) "Political position Centre to centre-right" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Liechtenstein](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Liechtenstein](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=LI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Liechtenstein](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=LI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Liechtenstein](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LI) (checked 2026-12-23 by feed:worldbank)

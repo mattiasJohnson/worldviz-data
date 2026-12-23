@@ -10,6 +10,13 @@ factbook: europe/gi.json
 
 # Gibraltar
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Gibraltar |  |  | [^factbook] | feed:factbook |
+| Area | 7 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -49,6 +56,8 @@ factbook: europe/gi.json
 | Aged under 15 | 17.59 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.89 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.63 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 100 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 549 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Energy
 
@@ -56,6 +65,7 @@ factbook: europe/gi.json
 |---|---|---|---|---|---|
 | Energy use per person | 3234 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 99.98 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 16.15 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 220000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 220000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -77,3 +87,6 @@ factbook: europe/gi.json
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Gibraltar](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=GI) (checked 2026-12-23 by feed:worldbank)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Gibraltar](https://github.com/factbook/factbook.json/blob/master/europe/gi.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Gibraltar](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Gibraltar](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Gibraltar](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GI) (checked 2026-12-23 by feed:worldbank)

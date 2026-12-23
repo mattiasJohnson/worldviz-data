@@ -16,6 +16,13 @@ one_office: yes
 
 A federal republic where the president is both head of state and head of government.[^power-president]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Washington D.C. |  |  | [^factbook] | feed:factbook |
+| Area | 9833517 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -137,6 +144,22 @@ A federal republic where the president is both head of state and head of governm
 | House of Representatives | Democratic Party | 260 | 2026-11-03 |  | [^ipu-2026-11-03] | feed:ipu |
 | House of Representatives | Republican Party | 175 | 2026-11-03 |  | [^ipu-2026-11-03] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO | founding member | 1949-08-24 |  | [^in-nato] | agent |
+| G7 | founding member | 1975-11-15 |  | [^in-g7] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3.2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 1280000 | people | 2025 | [^factbook] | feed:factbook |
+| Nuclear warheads | 3700 | warheads ready for use or in store | 2026 | [^nuclear-warheads] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -174,6 +197,8 @@ A federal republic where the president is both head of state and head of governm
 | Aged under 15 | 17.1 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.63 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.89 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 80.19 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 1230663 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -183,6 +208,10 @@ A federal republic where the president is both head of state and head of governm
 | GDP per person | 90027 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 3215368000000 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 4113828000000 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.16 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.95 | percent in a year | 2024 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.2 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.28 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -236,6 +265,7 @@ A federal republic where the president is both head of state and head of governm
 | Energy use per person | 6454 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 80.93 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -9.78 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 13.62 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 4519790000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 4535810000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 17.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -371,3 +401,14 @@ A federal republic where the president is both head of state and head of governm
 [^wikidata-elections]: [Wikidata: presidential elections, United States](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ30%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, United States](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ35171%20wd%3AQ35678%20wd%3AQ35041%20wd%3AQ33866%20wd%3AQ35648%20wd%3AQ34296%20wd%3AQ35286%20wd%3AQ36023%20wd%3AQ35236%20wd%3AQ8007%20wd%3AQ11613%20wd%3AQ9916%20wd%3AQ9696%20wd%3AQ9640%20wd%3AQ9588%20wd%3AQ9582%20wd%3AQ23685%20wd%3AQ9960%20wd%3AQ23505%20wd%3AQ1124%20wd%3AQ207%20wd%3AQ76%20wd%3AQ22686%20wd%3AQ6279%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-republican-party]: [Wikipedia: Republican Party (United States)](https://en.wikipedia.org/wiki/Republican_Party_%28United_States%29) "sitting on the right-wing to far-right of the political spectrum" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, United States](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, United States](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, United States](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, United States](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, United States](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, United States](https://data.worldbank.org/indicator/SM.POP.NETM?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, United States](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... United Kingdom London 24 August 1949 0 67,281,039 243,610 km (94,058 sq mi) 2.33 3,839,180 English United States" (checked 2026-12-23 by agent)
+[^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "The informal gathering of senior financial officials from the United States, United Kingdom, West Germany , Japan, and France became known as the 'Group of Five' ... France hosted a three-day summit in November 1975 , inviting the Group of Five plus Italy ... 1st 15–17 November 1975 France" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... United States 3,700" (checked 2026-12-23 by agent)

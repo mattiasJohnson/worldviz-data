@@ -15,6 +15,13 @@ flag: cz
 
 A parliamentary republic where the government, led by the prime minister, has most executive power.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Prague |  |  | [^factbook] | feed:factbook |
+| Area | 78867 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -97,6 +104,20 @@ A parliamentary republic where the government, led by the prime minister, has mo
 | Parliament | Freedom and Direct Democracy (SPD) | 15 | 2025-10-03 |  | [^ipu-2025-10-03] | feed:ipu |
 | Parliament | Motoristé sobě (AUTO) | 13 | 2025-10-03 |  | [^ipu-2025-10-03] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO |  | 1999-03-12 |  | [^in-nato] | agent |
+| European Union |  | 2004-05-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 28000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -124,6 +145,8 @@ A parliamentary republic where the government, led by the prime minister, has mo
 | Aged under 15 | 15.09 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.36 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 79.98 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 72.88 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -112188 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -133,6 +156,10 @@ A parliamentary republic where the government, led by the prime minister, has mo
 | GDP per person | 35832 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 261773375377 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 238895347774 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.58 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.46 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.83 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.39 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -186,6 +213,7 @@ A parliamentary republic where the government, led by the prime minister, has mo
 | Energy use per person | 3417 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 66.47 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 39.97 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 7.13 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 75500000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 68040000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 42.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -254,3 +282,12 @@ A parliamentary republic where the government, led by the prime minister, has mo
 [^wikidata-parties]: [Wikidata: party membership of leaders, Czechia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57434%20wd%3AQ29032%20wd%3AQ2080040%20wd%3AQ32777%20wd%3AQ348896%20wd%3AQ161671%20wd%3AQ155880%20wd%3AQ35786%20wd%3AQ12025475%20wd%3AQ890971%20wd%3AQ10819807%20wd%3AQ3377548%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-ano-2011]: [Wikipedia: ANO 2011](https://en.wikipedia.org/wiki/ANO_2011) "Political position Right-wing" (checked 2026-12-23 by agent)
 [^since-1993]: [Wikipedia: Prime Minister of the Czech Republic](https://en.wikipedia.org/wiki/Prime_Minister_of_the_Czech_Republic) "Formation 1 January 1993 ... the de facto leader and most powerful member of the executive branch" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Czechia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Czechia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Czechia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Czechia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Czechia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Czechia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Czechia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CZ) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Czech Republic Prague 12 March 1999" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Czech Republic CZ 1 May 2004" (checked 2026-12-23 by agent)

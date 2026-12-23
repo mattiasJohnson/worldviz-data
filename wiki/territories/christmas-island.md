@@ -11,6 +11,13 @@ skip: worldbank
 
 # Christmas Island
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | The Settlement |  |  | [^factbook] | feed:factbook |
+| Area | 135 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -40,6 +47,13 @@ skip: worldbank
 | Ethnic group | Chinese | 70 | 2001 | [^factbook] | feed:factbook |
 | Ethnic group | European | 20 | 2001 | [^factbook] | feed:factbook |
 | Ethnic group | Malay | 10 | 2001 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 1692 | people | 2021 | [^factbook] | feed:factbook |
+| Aged 65 and over | 13 | percent | 2021 | [^factbook] | feed:factbook |
 
 [^governed]: [Wikipedia: Christmas Island](https://en.wikipedia.org/wiki/Christmas_Island) "is an Australian external territory ... officially placed under the authority of the Commonwealth of Australia on 1 October 1958" (checked 2026-12-23 by agent)
 [^factbook]: [CIA World Factbook, final edition: Christmas Island](https://github.com/factbook/factbook.json/blob/master/australia-oceania/kt.json) (checked 2026-12-23 by feed:factbook)

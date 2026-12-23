@@ -17,6 +17,13 @@ government_office: Q4377230
 
 A parliamentary republic where the prime minister and cabinet play the central role.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Athens |  |  | [^factbook] | feed:factbook |
+| Area | 131957 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -284,6 +291,20 @@ A parliamentary republic where the prime minister and cabinet play the central r
 | Parliament | Democratic Patriotic Movement “ΝΙΚΕ” | 10 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
 | Parliament | PLEFSI-ELEFTHERIAS | 8 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO |  | 1952-02-18 |  | [^in-nato] | agent |
+| European Union | then the European Communities | 1981-01-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.9 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 112000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -308,6 +329,8 @@ A parliamentary republic where the prime minister and cabinet play the central r
 | Aged under 15 | 12.85 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.24 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 81.84 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 79.22 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 16636 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -317,6 +340,10 @@ A parliamentary republic where the prime minister and cabinet play the central r
 | GDP per person | 27064 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 110743741990 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 123451154938 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.07 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.48 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 8.54 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.09 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -370,6 +397,7 @@ A parliamentary republic where the prime minister and cabinet play the central r
 | Energy use per person | 1962 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 81.14 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 93.54 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 5.06 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 58270000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 55560000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -465,3 +493,12 @@ A parliamentary republic where the prime minister and cabinet play the central r
 [^plastiras]: [Wikipedia: Nikolaos Plastiras](https://en.wikipedia.org/wiki/Nikolaos_Plastiras) "The military-led government ruled until January 1924, when power was handed over to an elected National Assembly" (checked 2026-12-23 by agent)
 [^revolution-1922]: [Wikipedia: Nikolaos Plastiras](https://en.wikipedia.org/wiki/Nikolaos_Plastiras) "he launched the 11 September 1922 Revolution that deposed King Constantine I of Greece and his government" (checked 2026-12-23 by agent)
 [^zaimis-1901]: [Wikipedia: Alexandros Zaimis](https://en.wikipedia.org/wiki/Alexandros_Zaimis) "In office 12 November 1901 – 18 November 1902" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Greece](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Greece](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Greece](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Greece](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Greece](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Greece](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Greece](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Greece Athens 18 February 1952" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Greece GR 1 January 1981" (checked 2026-12-23 by agent)

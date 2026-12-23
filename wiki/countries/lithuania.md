@@ -17,6 +17,13 @@ government_office: Q845439
 
 A republic where the president and the government share executive power. The prime minister leads the government, and the president oversees foreign and security policy.[^power] Real power is left empty, because it is shared.
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Vilnius |  |  | [^factbook] | feed:factbook |
+| Area | 65300 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -158,6 +165,20 @@ A republic where the president and the government share executive power. The pri
 | Parliament | National Alliance (NS) | 1 | 2024-10-13 |  | [^ipu-2024-10-13] | feed:ipu |
 | Parliament | Freedom and Justice Party (PLT) | 1 | 2024-10-13 |  | [^ipu-2024-10-13] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO |  | 2004-03-29 |  | [^in-nato] | agent |
+| European Union |  | 2004-05-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 4 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 20000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -191,6 +212,8 @@ A republic where the president and the government share executive power. The pri
 | Aged under 15 | 14.51 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.11 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.2 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 69.08 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -24618 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -200,6 +223,10 @@ A republic where the president and the government share executive power. The pri
 | GDP per person | 33289 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 68545624593 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 65847993250 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.79 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 6.73 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.29 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -263,6 +290,7 @@ A republic where the president and the government share executive power. The pri
 | Energy use per person | 2552 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 61.61 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 68.83 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 4.49 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -323,3 +351,12 @@ A republic where the president and the government share executive power. The pri
 [^interwar]: [Wikipedia: Constitution of Lithuania](https://en.wikipedia.org/wiki/Constitution_of_Lithuania) "the Constituent Assembly adopted another temporary constitutional act on 10 June 1920, confirming Lithuania as a parliamentary republic" (checked 2026-12-23 by agent)
 [^smetona]: [Wikipedia: 1926 Lithuanian coup d'état](https://en.wikipedia.org/wiki/1926_Lithuanian_coup_d%27%C3%A9tat) "The 1926 Lithuanian coup d'état ... replaced the democratically elected government with an authoritarian regime led by Antanas Smetona" (checked 2026-12-23 by agent)
 [^smetona-dates]: [Wikipedia: Antanas Smetona](https://en.wikipedia.org/wiki/Antanas_Smetona) "In office 19 December 1926 – 15 June 1940" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Lithuania](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Lithuania](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Lithuania](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Lithuania](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=LT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Lithuania](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=LT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Lithuania](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Lithuania](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=LT) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Bulgaria , Estonia , Latvia , Lithuania , Romania , Slovakia , and Slovenia (2004) ... Latvia Riga 29 March 2004 00 1,873,919 64,589 km (24,938 sq mi) 3.15 43,598 Latvian Lithuania" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Lithuania LT 1 May 2004" (checked 2026-12-23 by agent)

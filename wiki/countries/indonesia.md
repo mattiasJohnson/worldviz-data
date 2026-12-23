@@ -16,10 +16,19 @@ one_office: yes
 
 A republic led by its president.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Jakarta |  |  | [^factbook] | feed:factbook |
+| Area | 1904569 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Sukarno | President | 1959-07-05 | 1966-03-11 | [^leader-sukarno] | agent |
+| Suharto | President from 1967 | 1966-03-11 | 1998-05 | [^leader-suharto] | agent |
 | = Head of state |  | 2024-10-20 |  | [^power] | agent |
 
 ## Head of state
@@ -97,6 +106,23 @@ A republic led by its president.[^power]
 | Parliament | National Mandate Party (PAN) | 48 | 2024-02-14 |  | [^ipu-2024-02-14] | feed:ipu |
 | Parliament | Democratic Party (PD) | 44 | 2024-02-14 |  | [^ipu-2024-02-14] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| OPEC |  | 1962 | 2008 | [^in-opec] | agent |
+| ASEAN | founding member | 1967-08-08 |  | [^in-asean] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+| OPEC |  | 2016-01 | 2016-11 | [^in-opec] | agent |
+| BRICS |  | 2025-01-06 |  | [^in-brics] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.8 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 400000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -136,6 +162,8 @@ A republic led by its president.[^power]
 | Aged under 15 | 24.25 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.12 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.29 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 59.39 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -39509 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -145,6 +173,10 @@ A republic led by its president.[^power]
 | GDP per person | 5060 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 330279431214 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 297002335691 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.11 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.91 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.24 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 5.16 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -198,6 +230,7 @@ A republic led by its president.[^power]
 | Energy use per person | 1020 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 77.94 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -92.85 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.87 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 371540000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 372500000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -274,3 +307,16 @@ A republic led by its president.[^power]
 [^election-2024-02-14]: [Wikipedia: 2024 Indonesian presidential election](https://en.wikipedia.org/wiki/2024_Indonesian_presidential_election) "held in Indonesia on 14 February 2024 ... the General Elections Commission (KPU) announced Prabowo's victory" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Indonesia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ44819%20wd%3AQ76156%20wd%3AQ76167%20wd%3AQ57405%20wd%3AQ3318231%20wd%3AQ2107268%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-gerindra-party]: [Wikipedia: Gerindra Party](https://en.wikipedia.org/wiki/Gerindra_Party) "Its political leaning has been described as right-wing to far-right or right-wing populist" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Indonesia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Indonesia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Indonesia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Indonesia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Indonesia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Indonesia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Indonesia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^in-brics]: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) "On 6 January 2025, Indonesia joined BRICS officially as a full member" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "Indonesia Southeast Asia 1962–2008, Jan–Nov 2016" (checked 2026-12-23 by agent)
+[^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "ASEAN was founded on 8 August 1967 with five member states: Indonesia , Malaysia , the Philippines , Singapore , and Thailand ... Indonesian Prabowo Subianto 8 August 1967" (checked 2026-12-23 by agent)
+[^leader-sukarno]: [Wikipedia: Sukarno](https://en.wikipedia.org/wiki/Sukarno) "introduced an authoritarian system known as Guided Democracy in 1959 ... reading his decree on 5 July 1959 ... On 11 March 1966, Sukarno delegated authority to General Suharto to guarantee security and stability. This effectively ended Sukarno's presidential powers" (checked 2026-12-23 by agent)
+[^leader-suharto]: [Wikipedia: Suharto](https://en.wikipedia.org/wiki/Suharto) "longest-serving president of Indonesia from 1967 to 1998 ... the nation's undisputed dictator ... On 11 March 1966, Sukarno transferred key presidential powers to Suharto ... Suharto resigned in May 1998 after more than three decades in power" (checked 2026-12-23 by agent)

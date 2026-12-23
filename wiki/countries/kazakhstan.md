@@ -17,6 +17,13 @@ government_office: Q2416315
 
 A republic where the president appoints the ministers, and the prime minister serves at the president's pleasure.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Astana |  |  | [^factbook] | feed:factbook |
+| Area | 2724900 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -80,6 +87,21 @@ A republic where the president appoints the ministers, and the prime minister se
 | Parliament | Ak Zhol Democratic Party of Kazakhstan | 8 | 2026-08-23 |  | [^ipu-2026-08-23] | feed:ipu |
 | Parliament | National Social Democratic Party | 8 | 2026-08-23 |  | [^ipu-2026-08-23] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| CSTO | then the Collective Security Treaty; founding member | 1992-05-15 |  | [^in-csto] | agent |
+| Shanghai Cooperation Organisation | founding member | 2001-06-15 |  | [^in-shanghai-cooperation-organisation] | agent |
+| Eurasian Economic Union |  | 2015-01-01 |  | [^in-eurasian-economic-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.9 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 50000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -112,6 +134,8 @@ A republic where the president appoints the ministers, and the prime minister se
 | Aged under 15 | 29.14 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.98 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 74.53 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 62.39 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -8834 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -121,6 +145,10 @@ A republic where the president appoints the ministers, and the prime minister se
 | GDP per person | 14696 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 90383104590 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 80452882628 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 6.5 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 11.38 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.77 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 26.84 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -174,6 +202,7 @@ A republic where the president appoints the ministers, and the prime minister se
 | Energy use per person | 3619 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 97.61 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -112.41 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 12.57 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 123690000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 126100000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -261,3 +290,13 @@ A republic where the president appoints the ministers, and the prime minister se
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Kazakhstan 5 23 Aug 2026 Jun 2031 7 20 Nov 2022 Nov 2029" (checked 2026-12-23 by agent)
 [^party-kassym-jomart-tokayev]: [Wikipedia: Kassym-Jomart Tokayev](https://en.wikipedia.org/wiki/Kassym-Jomart_Tokayev) "Party Independent (1991–1999, 2022–present) Other political affiliations CPSU (before 1991) Amanat (1999–2022)" (checked 2026-12-23 by agent)
 [^party-oljas-bektenov]: [Wikipedia: Oljas Bektenov](https://en.wikipedia.org/wiki/Oljas_Bektenov) "Party Independent" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Kazakhstan](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=KZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Kazakhstan](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=KZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Kazakhstan](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=KZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Kazakhstan](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=KZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Kazakhstan](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Kazakhstan](https://data.worldbank.org/indicator/SM.POP.NETM?locations=KZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Kazakhstan](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KZ) (checked 2026-12-23 by feed:worldbank)
+[^in-shanghai-cooperation-organisation]: [Wikipedia: Shanghai Cooperation Organisation](https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation) "Country Accession started Member since China — 15 June 2001 Kazakhstan Kyrgyzstan Russia Tajikistan Uzbekistan" (checked 2026-12-23 by agent)
+[^in-csto]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "On 15 May 1992, six post-Soviet states belonging to the Commonwealth of Independent States — Russia, Armenia, Kazakhstan, Kyrgyzstan, Tajikistan, and Uzbekistan—signed the Collective Security Treaty" (checked 2026-12-23 by agent)
+[^in-eurasian-economic-union]: [Wikipedia: Eurasian Economic Union](https://en.wikipedia.org/wiki/Eurasian_Economic_Union) "Kazakhstan 1 January 2015" (checked 2026-12-23 by agent)

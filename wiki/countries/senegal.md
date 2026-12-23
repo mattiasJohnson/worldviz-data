@@ -17,6 +17,13 @@ government_office: Q530785
 
 A republic where executive power is concentrated in the president.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Dakar |  |  | [^factbook] | feed:factbook |
+| Area | 196722 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -113,6 +120,19 @@ A republic where executive power is concentrated in the president.[^power]
 | Parliament | Coalition Sopi Sénégal | 1 | 2024-11-17 |  | [^ipu-2024-11-17] | feed:ipu |
 | Parliament | Entité indépendante Les Nationalistes/ Jël liñu Moom | 1 | 2024-11-17 |  | [^ipu-2024-11-17] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.6 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 25000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -143,6 +163,8 @@ A republic where executive power is concentrated in the president.[^power]
 | Aged under 15 | 37.74 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.77 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 68.92 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 55.77 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -12636 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -152,6 +174,10 @@ A republic where executive power is concentrated in the president.[^power]
 | GDP per person | 2244 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 13044236507 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 14237501239 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 6.47 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.46 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.73 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 4.4 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -215,6 +241,7 @@ A republic where executive power is concentrated in the president.[^power]
 | Energy use per person | 323.64 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 68.45 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 76.37 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.77 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -277,3 +304,11 @@ A republic where executive power is concentrated in the president.[^power]
 [^wikidata-parties]: [Wikidata: party membership of leaders, Senegal](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ219728%20wd%3AQ106963%20wd%3AQ124382437%20wd%3AQ739956%20wd%3AQ468055%20wd%3AQ1951094%20wd%3AQ948078%20wd%3AQ468561%20wd%3AQ1656918%20wd%3AQ561533%20wd%3AQ2415495%20wd%3AQ17320405%20wd%3AQ56312650%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-bassirou-diomaye-faye]: [Wikipedia: Bassirou Diomaye Faye](https://en.wikipedia.org/wiki/Bassirou_Diomaye_Faye) "Party Independent (2026–present) Other political affiliations PASTEF (2024–2026)" (checked 2026-12-23 by agent)
 [^party-ahmadou-al-aminou-lo]: [Wikipedia: Ahmadou Al Aminou Lo](https://en.wikipedia.org/wiki/Ahmadou_Al_Aminou_Lo) "Party Independent" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Senegal](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Senegal](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Senegal](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Senegal](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Senegal](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Senegal](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Senegal](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SN) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Senegal 1963-05-25" (checked 2026-12-23 by agent)

@@ -154,6 +154,9 @@ american-samoa,2019,399000000,https://data.worldbank.org/indicator/NE.EXP.GNFS.C
 american-samoa,2020,427000000,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AS,2026-12-23
 american-samoa,2021,332000000,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AS,2026-12-23
 american-samoa,2022,409000000,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AS,2026-12-23
+andorra,2021,2446000000,https://github.com/factbook/factbook.json/blob/master/europe/an.json,2026-12-23
+andorra,2022,2736000000,https://github.com/factbook/factbook.json/blob/master/europe/an.json,2026-12-23
+andorra,2023,3169000000,https://github.com/factbook/factbook.json/blob/master/europe/an.json,2026-12-23
 angola,2002,8568772528,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AO,2026-12-23
 angola,2003,9675623586,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AO,2026-12-23
 angola,2004,13780895593,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AO,2026-12-23
@@ -1260,6 +1263,9 @@ burkina-faso,2022,5813561183,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD
 burkina-faso,2023,5820589717,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=BF,2026-12-23
 burkina-faso,2024,6608822104,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=BF,2026-12-23
 burkina-faso,2025,9666763788,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=BF,2026-12-23
+burundi,2021,302752000,https://github.com/factbook/factbook.json/blob/master/africa/by.json,2026-12-23
+burundi,2022,333637000,https://github.com/factbook/factbook.json/blob/master/africa/by.json,2026-12-23
+burundi,2023,378229000,https://github.com/factbook/factbook.json/blob/master/africa/by.json,2026-12-23
 cambodia,1960,88571429,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=KH,2026-12-23
 cambodia,1961,82857143,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=KH,2026-12-23
 cambodia,1962,91428571,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=KH,2026-12-23
@@ -2175,6 +2181,9 @@ djibouti,2022,5673808948,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?loc
 djibouti,2023,5876570580,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=DJ,2026-12-23
 djibouti,2024,5248946382,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=DJ,2026-12-23
 djibouti,2025,5546948132,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=DJ,2026-12-23
+dominica,2022,173930000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/do.json,2026-12-23
+dominica,2023,188818000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/do.json,2026-12-23
+dominica,2024,212753000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/do.json,2026-12-23
 dominican-republic,1960,172100000,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=DO,2026-12-23
 dominican-republic,1961,152100000,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=DO,2026-12-23
 dominican-republic,1962,196700000,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=DO,2026-12-23
@@ -3196,6 +3205,9 @@ greenland,2020,1111209278,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?lo
 greenland,2021,1121643591,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=GL,2026-12-23
 greenland,2022,1285840101,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=GL,2026-12-23
 greenland,2023,1357184773,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=GL,2026-12-23
+grenada,2022,706195000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/gj.json,2026-12-23
+grenada,2023,828529000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/gj.json,2026-12-23
+grenada,2024,858949000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/gj.json,2026-12-23
 guam,2002,722000000,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=GU,2026-12-23
 guam,2003,631000000,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=GU,2026-12-23
 guam,2004,846000000,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=GU,2026-12-23
@@ -4137,6 +4149,9 @@ ivory-coast,2022,17211097451,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD
 ivory-coast,2023,18123337011,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=CI,2026-12-23
 ivory-coast,2024,22673827946,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=CI,2026-12-23
 ivory-coast,2025,29717948364,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=CI,2026-12-23
+jamaica,2022,6424000000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/jm.json,2026-12-23
+jamaica,2023,7275000000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/jm.json,2026-12-23
+jamaica,2024,7124000000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/jm.json,2026-12-23
 japan,1970,22026785842,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=JP,2026-12-23
 japan,1971,26966713726,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=JP,2026-12-23
 japan,1972,32270972031,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=JP,2026-12-23
@@ -4617,6 +4632,9 @@ lesotho,2022,1095216446,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?loca
 lesotho,2023,910566803,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=LS,2026-12-23
 lesotho,2024,1003817781,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=LS,2026-12-23
 lesotho,2025,1274732884,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=LS,2026-12-23
+liberia,2020,731658000,https://github.com/factbook/factbook.json/blob/master/africa/li.json,2026-12-23
+liberia,2021,1041000000,https://github.com/factbook/factbook.json/blob/master/africa/li.json,2026-12-23
+liberia,2022,1220000000,https://github.com/factbook/factbook.json/blob/master/africa/li.json,2026-12-23
 libya,1990,11468092395,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=LY,2026-12-23
 libya,1991,10823288023,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=LY,2026-12-23
 libya,1992,10365721552,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=LY,2026-12-23
@@ -5492,6 +5510,9 @@ mozambique,2022,9409084986,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?l
 mozambique,2023,9543000054,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=MZ,2026-12-23
 mozambique,2024,9510799599,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=MZ,2026-12-23
 mozambique,2025,8921940000,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=MZ,2026-12-23
+myanmar,2018,15728000000,https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/bm.json,2026-12-23
+myanmar,2019,17523000000,https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/bm.json,2026-12-23
+myanmar,2021,20400000000,https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/bm.json,2026-12-23
 namibia,1990,1215303139,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=NA,2026-12-23
 namibia,1991,1318535806,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=NA,2026-12-23
 namibia,1992,1475205066,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=NA,2026-12-23
@@ -6834,6 +6855,15 @@ rwanda,2022,2996830051,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locat
 rwanda,2023,3509230572,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=RW,2026-12-23
 rwanda,2024,4294750318,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=RW,2026-12-23
 rwanda,2025,3528969298,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=RW,2026-12-23
+saint-kitts-and-nevis,2022,542983000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/sc.json,2026-12-23
+saint-kitts-and-nevis,2023,579568000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/sc.json,2026-12-23
+saint-kitts-and-nevis,2024,504391000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/sc.json,2026-12-23
+saint-lucia,2022,1290000000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/st.json,2026-12-23
+saint-lucia,2023,1419000000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/st.json,2026-12-23
+saint-lucia,2024,1600000000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/st.json,2026-12-23
+saint-vincent-and-the-grenadines,2022,278292000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/vc.json,2026-12-23
+saint-vincent-and-the-grenadines,2023,345098000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/vc.json,2026-12-23
+saint-vincent-and-the-grenadines,2024,425182000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/vc.json,2026-12-23
 samoa,2002,96312519,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=WS,2026-12-23
 samoa,2003,103682810,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=WS,2026-12-23
 samoa,2004,118514326,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=WS,2026-12-23
@@ -7202,6 +7232,9 @@ singapore,2022,951421989501,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?
 singapore,2023,922325317795,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SG,2026-12-23
 singapore,2024,1000563674150,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SG,2026-12-23
 singapore,2025,1073990898314,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SG,2026-12-23
+sint-maarten,2021,790938000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/nn.json,2026-12-23
+sint-maarten,2022,1375000000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/nn.json,2026-12-23
+sint-maarten,2023,1504000000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/nn.json,2026-12-23
 slovakia,1993,7256680163,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SK,2026-12-23
 slovakia,1994,8854869079,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SK,2026-12-23
 slovakia,1995,10826972930,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SK,2026-12-23
@@ -7869,6 +7902,9 @@ syria,2019,2936586419,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locati
 syria,2020,1648856244,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SY,2026-12-23
 syria,2021,2226608573,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SY,2026-12-23
 syria,2022,1608744496,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SY,2026-12-23
+taiwan,2021,446371000000,https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/tw.json,2026-12-23
+taiwan,2022,479415000000,https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/tw.json,2026-12-23
+taiwan,2023,432432000000,https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/tw.json,2026-12-23
 tajikistan,1993,470190964,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=TJ,2026-12-23
 tajikistan,1994,579294756,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=TJ,2026-12-23
 tajikistan,1995,807696379,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=TJ,2026-12-23
@@ -8115,6 +8151,9 @@ tonga,2022,59899919,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?location
 tonga,2023,87157767,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=TO,2026-12-23
 tonga,2024,109419833,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=TO,2026-12-23
 tonga,2025,118054756,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=TO,2026-12-23
+trinidad-and-tobago,2022,17584000000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/td.json,2026-12-23
+trinidad-and-tobago,2023,11545000000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/td.json,2026-12-23
+trinidad-and-tobago,2024,11087000000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/td.json,2026-12-23
 tunisia,1965,188761905,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=TN,2026-12-23
 tunisia,1966,219047619,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=TN,2026-12-23
 tunisia,1967,230285714,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=TN,2026-12-23
@@ -8277,6 +8316,10 @@ turkmenistan,2022,9462080139,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD
 turkmenistan,2023,8457755752,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=TM,2026-12-23
 turkmenistan,2024,7775761414,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=TM,2026-12-23
 turkmenistan,2025,7206143659,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=TM,2026-12-23
+turks-and-caicos-islands,2018,826824000,https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/tk.json,2026-12-23
+tuvalu,2020,3089000,https://github.com/factbook/factbook.json/blob/master/australia-oceania/tv.json,2026-12-23
+tuvalu,2021,2745000,https://github.com/factbook/factbook.json/blob/master/australia-oceania/tv.json,2026-12-23
+tuvalu,2022,2232000,https://github.com/factbook/factbook.json/blob/master/australia-oceania/tv.json,2026-12-23
 uganda,1962,108280397,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=UG,2026-12-23
 uganda,1963,146070429,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=UG,2026-12-23
 uganda,1964,176172434,https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=UG,2026-12-23

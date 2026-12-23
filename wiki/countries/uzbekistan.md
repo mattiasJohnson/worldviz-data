@@ -17,6 +17,13 @@ government_office: Q1348717
 
 A republic where the constitution gives the president supreme executive power. The president appoints the prime minister and the cabinet.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Tashkent |  |  | [^factbook] | feed:factbook |
+| Area | 447400 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -76,6 +83,20 @@ A republic where the constitution gives the president supreme executive power. T
 | Parliament | People's Democratic Party (XDP) | 20 | 2024-10-27 |  | [^ipu-2024-10-27] | feed:ipu |
 | Parliament | Ecological Party (O'EP) | 16 | 2024-10-27 |  | [^ipu-2024-10-27] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| CSTO | then the Collective Security Treaty; founding member | 1992-05-15 | 1999-04-02 | [^in-csto] | agent |
+| Shanghai Cooperation Organisation | founding member | 2001-06-15 |  | [^in-shanghai-cooperation-organisation] | agent |
+| CSTO |  | 2006-08-16 | 2012-12-19 | [^in-csto-again] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Active armed forces | 50000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -104,6 +125,8 @@ A republic where the constitution gives the president supreme executive power. T
 | Aged under 15 | 31.29 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.49 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.53 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 51.02 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -6987 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -113,6 +136,10 @@ A republic where the constitution gives the president supreme executive power. T
 | GDP per person | 4563 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 32401305558 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 52561044014 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 7.83 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 8.8 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.62 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 20.47 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -166,6 +193,7 @@ A republic where the constitution gives the president supreme executive power. T
 | Energy use per person | 1503 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 97.92 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 27.65 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 4.09 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 86700000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 89630000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -243,3 +271,13 @@ A republic where the constitution gives the president supreme executive power. T
 [^party-abdulla-aripov]: [Wikipedia: Abdulla Aripov](https://en.wikipedia.org/wiki/Abdulla_Aripov) "Party Liberal Democratic Party" (checked 2026-12-23 by agent)
 [^party-renamed]: [Wikipedia: New Uzbekistan Party](https://en.wikipedia.org/wiki/New_Uzbekistan_Party) "previously known as the Uzbekistan Liberal Democratic Party , is the ruling political party of Uzbekistan" (checked 2026-12-23 by agent)
 [^stands-new-uzbekistan-party]: [Wikipedia: New Uzbekistan Party](https://en.wikipedia.org/wiki/New_Uzbekistan_Party) "Political position Centre to centre-right" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Uzbekistan](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=UZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Uzbekistan](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=UZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Uzbekistan](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=UZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Uzbekistan](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=UZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Uzbekistan](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=UZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Uzbekistan](https://data.worldbank.org/indicator/SM.POP.NETM?locations=UZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Uzbekistan](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=UZ) (checked 2026-12-23 by feed:worldbank)
+[^in-shanghai-cooperation-organisation]: [Wikipedia: Shanghai Cooperation Organisation](https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation) "Country Accession started Member since China — 15 June 2001 Kazakhstan Kyrgyzstan Russia Tajikistan Uzbekistan" (checked 2026-12-23 by agent)
+[^in-csto]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "On 15 May 1992, six post-Soviet states belonging to the Commonwealth of Independent States — Russia, Armenia, Kazakhstan, Kyrgyzstan, Tajikistan, and Uzbekistan—signed the Collective Security Treaty ... On 2 April 1999, six of the nine—all but Azerbaijan, Georgia, and Uzbekistan—agreed" (checked 2026-12-23 by agent)
+[^in-csto-again]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "Uzbekistan Tashkent 15 May 1992 16 August 2006 19 December 2012 Membership suspended" (checked 2026-12-23 by agent)

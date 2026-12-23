@@ -18,10 +18,18 @@ leave_out: Eddy Kapend
 
 A republic where the elected president commands the armed forces and appoints government and military officials.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Kinshasa |  |  | [^factbook] | feed:factbook |
+| Area | 2344858 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Mobutu Sese Seko | President | 1965 | 1997 | [^leader-mobutu] | agent |
 | = Head of state |  | 2021-02-15 |  | [^power][^coalition] | agent |
 
 ## Head of state
@@ -189,6 +197,19 @@ A republic where the elected president commands the armed forces and appoints go
 | Parliament | Alliance for the Rise and Democracy of the Congo and Allies (AEDC-A) | 1 | 2023-12-20 |  | [^ipu-2023-12-20] | feed:ipu |
 | Parliament | Leadership and Governance for Development (LGD) | 1 | 2023-12-20 |  | [^ipu-2023-12-20] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 100000-150000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -219,6 +240,8 @@ A republic where the elected president commands the armed forces and appoints go
 | Aged under 15 | 45.95 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 5.98 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 62.07 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 45.11 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -27309 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -228,6 +251,10 @@ A republic where the elected president commands the armed forces and appoints go
 | GDP per person | 822.76 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 37471287229 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 41517697998 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.71 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.89 | percent in a year | 2016 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.43 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 38.83 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -291,6 +318,7 @@ A republic where the elected president commands the armed forces and appoints go
 | Energy use per person | 401.53 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 2.63 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 1.07 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.06 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -345,3 +373,12 @@ A republic where the elected president commands the armed forces and appoints go
 [^wikidata-parties]: [Wikidata: party membership of leaders, DR Congo](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ206048%20wd%3AQ164535%20wd%3AQ135547%20wd%3AQ57416%20wd%3AQ29032770%20wd%3AQ161672%20wd%3AQ3190411%20wd%3AQ182309%20wd%3AQ176414%20wd%3AQ316942%20wd%3AQ365790%20wd%3AQ3078546%20wd%3AQ57883%20wd%3AQ17639110%20wd%3AQ29239480%20wd%3AQ63967715%20wd%3AQ105523479%20wd%3AQ117472023%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-union-for-democracy-and-social-progress]: [Wikipedia: Union for Democracy and Social Progress](https://en.wikipedia.org/wiki/Union_for_Democracy_and_Social_Progress) "Political position Centre-left" (checked 2026-12-23 by agent)
 [^coalition]: [Wikipedia: Félix Tshisekedi](https://en.wikipedia.org/wiki/F%C3%A9lix_Tshisekedi) "After a power struggle saw the coalition with allies of Tshisekedi's predecessor break down and many legislators were won over, Ilunga was forced to leave office and Tshisekedi appointed Gécamines leader Jean-Michel Sama Lukonde as successor on 15 February 2021" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, DR Congo](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, DR Congo](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, DR Congo](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, DR Congo](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, DR Congo](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, DR Congo](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, DR Congo](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CD) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Democratic Republic of the Congo 1963-05-25" (checked 2026-12-23 by agent)
+[^leader-mobutu]: [Wikipedia: Mobutu Sese Seko](https://en.wikipedia.org/wiki/Mobutu_Sese_Seko) "president of Zaire from 1971 to 1997. Previously, Mobutu served as the second president of the Democratic Republic of the Congo , from 1965 to 1971 ... until he took power directly in a second coup in 1965" (checked 2026-12-23 by agent)

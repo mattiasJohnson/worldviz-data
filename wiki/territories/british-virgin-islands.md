@@ -10,6 +10,13 @@ factbook: central-america-n-caribbean/vi.json
 
 # British Virgin Islands
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Road Town |  |  | [^factbook] | feed:factbook |
+| Area | 151 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -47,6 +54,15 @@ factbook: central-america-n-caribbean/vi.json
 | Aged under 15 | 14.08 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.05 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.43 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 57.4 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 153 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 1598000000 | US dollars | 2024 | [^factbook] | feed:factbook |
+| Inflation | 8.5 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Energy
 
@@ -62,6 +78,7 @@ factbook: central-america-n-caribbean/vi.json
 | Electricity from gas | 0 | percent | 2023 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2023 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 100 | percent | 2023 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 2.33 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^governed]: [Wikipedia: British Virgin Islands](https://en.wikipedia.org/wiki/British_Virgin_Islands) "is a British Overseas Territory ... In 1672, the English captured Tortola from the Dutch" (checked 2026-12-23 by agent)
 [^worldbank-population]: [World Bank: Population, British Virgin Islands](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=VG) (checked 2026-12-23 by feed:worldbank)
@@ -71,3 +88,6 @@ factbook: central-america-n-caribbean/vi.json
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, British Virgin Islands](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=VG) (checked 2026-12-23 by feed:worldbank)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: British Virgin Islands](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/vi.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-urban]: [World Bank: Living in towns and cities, British Virgin Islands](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=VG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, British Virgin Islands](https://data.worldbank.org/indicator/SM.POP.NETM?locations=VG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, British Virgin Islands](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=VG) (checked 2026-12-23 by feed:worldbank)

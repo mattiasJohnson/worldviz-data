@@ -17,6 +17,13 @@ government_office: Q14565638
 
 A republic where the prime minister is chief executive of the government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Dhaka |  |  | [^factbook] | feed:factbook |
+| Area | 148460 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -125,6 +132,13 @@ A republic where the prime minister is chief executive of the government.[^power
 | Parliament | National Citizen Party (NCP) | 6 | 2026-02-12 |  | [^ipu-2026-02-12] | feed:ipu |
 | Parliament | Not listed by the source | 2 | 2026-02-12 |  | [^ipu-2026-02-12] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.9 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 170000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -146,6 +160,8 @@ A republic where the prime minister is chief executive of the government.[^power
 | Aged under 15 | 27.65 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.14 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 74.93 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 33.24 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -402100 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -155,6 +171,10 @@ A republic where the prime minister is chief executive of the government.[^power
 | GDP per person | 2597 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 50724940945 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 76818948730 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.49 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 8.77 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.78 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.61 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -208,6 +228,7 @@ A republic where the prime minister is chief executive of the government.[^power
 | Energy use per person | 288.33 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 81.21 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 48.48 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.72 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 103400000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 118060000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -267,3 +288,10 @@ A republic where the prime minister is chief executive of the government.[^power
 [^wikidata-parties]: [Wikidata: party membership of leaders, Bangladesh](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ335379%20wd%3AQ2427042%20wd%3AQ2641682%20wd%3AQ198313%20wd%3AQ317969%20wd%3AQ278218%20wd%3AQ461816%20wd%3AQ465481%20wd%3AQ317891%20wd%3AQ278403%20wd%3AQ4159817%20wd%3AQ57485%20wd%3AQ3246667%20wd%3AQ6874839%20wd%3AQ2975772%20wd%3AQ3249683%20wd%3AQ1392112%20wd%3AQ3250277%20wd%3AQ234814%20wd%3AQ52183%20wd%3AQ5439229%20wd%3AQ7686199%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^power]: [Wikipedia: Prime Minister of Bangladesh](https://en.wikipedia.org/wiki/Prime_Minister_of_Bangladesh) "is the head of government of Bangladesh ... the Prime Minister is the chief executive of the government" (checked 2026-12-23 by agent)
 [^stands-bangladesh-nationalist-party]: [Wikipedia: Bangladesh Nationalist Party](https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party) "Political position Centre to centre-right" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Bangladesh](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Bangladesh](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Bangladesh](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Bangladesh](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Bangladesh](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Bangladesh](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Bangladesh](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BD) (checked 2026-12-23 by feed:worldbank)

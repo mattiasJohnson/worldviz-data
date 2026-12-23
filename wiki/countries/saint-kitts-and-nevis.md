@@ -17,6 +17,13 @@ government_office: Q30101336
 
 A federation of two islands and a constitutional monarchy, where the prime minister and cabinet govern.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Basseterre |  |  | [^factbook] | feed:factbook |
+| Area | 261 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -72,6 +79,12 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 | Parliament | Peoples Labour Party (PLP) | 1 | 2022-08-05 |  | [^ipu-2022-08-05] | feed:ipu |
 | Parliament | People's Action Movement (PAM) | 1 | 2022-08-05 |  | [^ipu-2022-08-05] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Active armed forces | 200 | people | 2024 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -93,6 +106,8 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 | Aged under 15 | 18.34 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.53 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.28 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 31.9 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 18 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -100,6 +115,11 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 |---|---|---|---|---|---|
 | GDP | 1173518519 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 25010 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | 2.12 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.56 | percent in a year | 2023 | [^worldbank-inflation] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Exports of goods and services | 504391000 | US dollars | 2024 | [^factbook] | feed:factbook |
+| Imports of goods and services | 642934000 | US dollars | 2024 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -152,6 +172,7 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 |---|---|---|---|---|---|
 | Energy use per person | 1777 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 2.88 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 230000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 230000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -193,3 +214,9 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 [^power]: [Wikipedia: Politics of Saint Kitts and Nevis](https://en.wikipedia.org/wiki/Politics_of_Saint_Kitts_and_Nevis) "acts on the advice of the prime minister, who is the majority party leader in the National Assembly, and who, with a cabinet, conducts affairs of state" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Saint Kitts and Nevis](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ953225%20wd%3AQ57738%20wd%3AQ3529064%20wd%3AQ113443525%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-saint-kitts-and-nevis-labour-party]: [Wikipedia: Saint Kitts and Nevis Labour Party](https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis_Labour_Party) "is a centre-left political party in Saint Kitts and Nevis" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Saint Kitts and Nevis](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=KN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Saint Kitts and Nevis](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=KN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Saint Kitts and Nevis](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=KN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Saint Kitts and Nevis](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Saint Kitts and Nevis](https://data.worldbank.org/indicator/SM.POP.NETM?locations=KN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Saint Kitts and Nevis](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KN) (checked 2026-12-23 by feed:worldbank)

@@ -17,6 +17,13 @@ government_office: Q1469153
 
 A republic where the cabinet holds executive power, led by the prime minister.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Suva |  |  | [^factbook] | feed:factbook |
+| Area | 18274 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -93,6 +100,13 @@ A republic where the cabinet holds executive power, led by the prime minister.[^
 | Parliament | National Federation Party (NFP) | 5 | 2022-12-14 |  | [^ipu-2022-12-14] | feed:ipu |
 | Parliament | Social Democratic Liberal Party (Soldelpa) | 3 | 2022-12-14 |  | [^ipu-2022-12-14] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.4 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 4000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -122,6 +136,8 @@ A republic where the cabinet holds executive power, led by the prime minister.[^
 | Aged under 15 | 26.83 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.27 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 67.46 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 59.54 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -3288 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -131,6 +147,10 @@ A republic where the cabinet holds executive power, led by the prime minister.[^
 | GDP per person | 6617 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 3247013182 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 3852841335 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.52 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | -1.38 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.35 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 2.25 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -183,6 +203,7 @@ A republic where the cabinet holds executive power, led by the prime minister.[^
 |---|---|---|---|---|---|
 | Energy use per person | 583.63 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 1.62 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 1150000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 1150000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -229,3 +250,10 @@ A republic where the cabinet holds executive power, led by the prime minister.[^
 [^party-sitiveni-rabuka]: [Wikipedia: Sitiveni Rabuka](https://en.wikipedia.org/wiki/Sitiveni_Rabuka) "Party People's Alliance (since 2021) Other political affiliations SVT (1991–2006) SODELPA (2014–2015; 2016–2020)" (checked 2026-12-23 by agent)
 [^party-naiqama-lalabalavu]: [Wikipedia: Naiqama Lalabalavu](https://en.wikipedia.org/wiki/Naiqama_Lalabalavu) "Party SVT (1999-2001) CAMV (2001-2006) Soqosoqo Duavata ni Lewenivanua (2006) SODELPA (2014-2024)" (checked 2026-12-23 by agent)
 [^stands-people-s-alliance]: [Wikipedia: People's Alliance (Fiji)](https://en.wikipedia.org/wiki/People's_Alliance_%28Fiji%29) "Political position Centre-right" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Fiji](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=FJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Fiji](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=FJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Fiji](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=FJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Fiji](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=FJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Fiji](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=FJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Fiji](https://data.worldbank.org/indicator/SM.POP.NETM?locations=FJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Fiji](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=FJ) (checked 2026-12-23 by feed:worldbank)

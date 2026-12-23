@@ -17,6 +17,13 @@ government_office: Q2590706
 
 In practice a one-party state, governed by the Rwandan Patriotic Front and its leader, President Paul Kagame.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Kigali |  |  | [^factbook] | feed:factbook |
+| Area | 26338 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -96,6 +103,19 @@ In practice a one-party state, governed by the Rwandan Patriotic Front and its l
 | Parliament | Ideal Democratic Party (PDI) | 2 | 2024-07-15 |  | [^ipu-2024-07-15] | feed:ipu |
 | Parliament | Social Party Imberakuri (PS) | 2 | 2024-07-15 |  | [^ipu-2024-07-15] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.3 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 30000-35000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -131,6 +151,8 @@ In practice a one-party state, governed by the Rwandan Patriotic Front and its l
 | Aged under 15 | 37.02 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.65 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 68.02 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 30.91 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 6282 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -140,6 +162,10 @@ In practice a one-party state, governed by the Rwandan Patriotic Front and its l
 | GDP per person | 1124 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 3528969298 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 5749666890 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 9.38 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 5.91 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 11.36 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 4.02 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -203,6 +229,7 @@ In practice a one-party state, governed by the Rwandan Patriotic Front and its l
 | Energy use per person | 359.47 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 12.03 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 12.01 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.16 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -258,3 +285,11 @@ In practice a one-party state, governed by the Rwandan Patriotic Front and its l
 [^wikidata-parties]: [Wikidata: party membership of leaders, Rwanda](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ557995%20wd%3AQ272580%20wd%3AQ471882%20wd%3AQ1231345%20wd%3AQ1293663%20wd%3AQ1228966%20wd%3AQ243047%20wd%3AQ709692%20wd%3AQ330951%20wd%3AQ319916%20wd%3AQ57853%20wd%3AQ17417622%20wd%3AQ38188115%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-rwandan-patriotic-front]: [Wikipedia: Rwandan Patriotic Front](https://en.wikipedia.org/wiki/Rwandan_Patriotic_Front) "Political position Center-right" (checked 2026-12-23 by agent)
 [^party-justin-nsengiyumva]: [Wikipedia: Politics of Rwanda](https://en.wikipedia.org/wiki/Politics_of_Rwanda) "Prime Minister Justin Nsengiyumva Social Democratic Party 25 July 2025" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Rwanda](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Rwanda](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Rwanda](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=RW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Rwanda](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=RW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Rwanda](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=RW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Rwanda](https://data.worldbank.org/indicator/SM.POP.NETM?locations=RW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Rwanda](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=RW) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Rwanda 1963-05-25" (checked 2026-12-23 by agent)

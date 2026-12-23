@@ -17,6 +17,13 @@ government_office: Q30100661
 
 A republic where most executive power lies with the president of the Council of Ministers. The president of the republic has a largely ceremonial role.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Lome |  |  | [^factbook] | feed:factbook |
+| Area | 56785 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -100,6 +107,19 @@ A republic where most executive power lies with the president of the Council of 
 | Parliament | Dynamic for the Majority of the People (DMP) | 1 | 2024-04-29 |  | [^ipu-2024-04-29] | feed:ipu |
 | Parliament | Democratic Forces for the Republic (FDR) | 1 | 2024-04-29 |  | [^ipu-2024-04-29] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 20000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -133,6 +153,8 @@ A republic where most executive power lies with the president of the Council of 
 | Aged under 15 | 40.43 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.12 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 62.94 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 44.39 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -15010 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -142,6 +164,10 @@ A republic where most executive power lies with the president of the Council of 
 | GDP per person | 1384 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 3016375745 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 4267203916 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 6.31 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.43 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 7.86 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -205,6 +231,7 @@ A republic where most executive power lies with the president of the Council of 
 | Energy use per person | 493.5 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 18.62 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 18.04 | percent of energy use | 2018 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.31 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -257,3 +284,11 @@ A republic where most executive power lies with the president of the Council of 
 [^party-faure-gnassingbe]: [Wikipedia: Faure Gnassingbé](https://en.wikipedia.org/wiki/Faure_Gnassingb%C3%A9) "Party UNIR (since 2012) Other political affiliations RPT (1990–2012)" (checked 2026-12-23 by agent)
 [^stands-union-for-the-republic]: [Wikipedia: Union for the Republic (Togo)](https://en.wikipedia.org/wiki/Union_for_the_Republic_%28Togo%29) "Political position Right-wing" (checked 2026-12-23 by agent)
 [^faure-gnassingbe]: [Wikipedia: Faure Gnassingbé](https://en.wikipedia.org/wiki/Faure_Gnassingb%C3%A9) "President of the Council of Ministers of Togo Incumbent Assumed office 3 May 2025" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Togo](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Togo](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Togo](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Togo](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=TG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Togo](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Togo](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Togo](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TG) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Togo 1963-05-25" (checked 2026-12-23 by agent)

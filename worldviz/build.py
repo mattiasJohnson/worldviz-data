@@ -12,12 +12,13 @@ import unicodedata
 from datetime import date
 from pathlib import Path
 
+from .feeds import worldbank
 from .model import DATA, DELEGATES, LEADER, ROOT, TABLES, Page, cells, key_countries, load_all, refs_in
 
 # The website's own files live in a repository of their own, which normally sits beside this one.
 VIEW = Path(os.environ.get("WORLDVIZ_VIEW") or next((p for n in ("WorldViz", "worldviz") if (p := ROOT.parent / n / "view").is_dir()), ROOT.parent / "WorldViz" / "view"))
 DIST = Path(os.environ.get("WORLDVIZ_DIST") or VIEW.parent / "dist")
-PEOPLE = ("population", "over-65", "under-15", "fertility", "life-expectancy")  # series for the People view; energy-* is Energy, the rest economy
+PEOPLE = ("population", "over-65", "under-15", "fertility", "life-expectancy", "urban", "migration")  # series for the People view; energy-* and electricity-* are Energy, military-* is Defence, the rest economy
 SHOWN = {"Real power": "real", "Head of state": "state", "Head of government": "gov"}
 esc = lambda s: html.escape(str(s), quote=True)
 
@@ -67,8 +68,21 @@ def votes(page: Page) -> list[dict]:
     return [out[d] for d in sorted(out)]
 
 
-def series(wanted) -> dict:
-    """{page: {series: values}} for the files whose name `wanted` accepts."""
+def by_hand(pages: list[Page]) -> dict:
+    """{series: [(page, year, value, source, day checked)]} from rows that an agent or a person wrote, so that a correction on a page also reaches the map."""
+    names = {(section, fact): file for file, _, section, fact, _ in worldbank.WANTED} | {("Defence", "Military spending"): "military-spending", ("Defence", "Nuclear warheads"): "military-nuclear"}
+    out: dict = {}
+    for p in pages:
+        for (section, fact), file in names.items():
+            for r in p.tables.get(section, []):
+                if r["Fact"] == fact and not r["By"].startswith("feed:") and trusted(p, r):
+                    ref = p.refs[refs_in(r["Ref"])[0]]
+                    out.setdefault(file, []).append((p.slug, int(r["Year"][:4]), float(r["Value"]), ref.url, ref.checked))
+    return out
+
+
+def series(wanted, own: dict | None = None) -> dict:
+    """{page: {series: values}} for the files whose name `wanted` accepts, with the values in `own` put in place."""
     out: dict = {}
     for path in sorted((DATA / "series").glob("*.csv")):
         if not wanted(path.stem):
@@ -77,6 +91,10 @@ def series(wanted) -> dict:
             for r in csv.DictReader(f):
                 s = out.setdefault(r["country"], {}).setdefault(path.stem, {"source": r["source"], "retrieved": r["retrieved"], "rows": []})
                 s["rows"].append([int(r["year"]), float(r["value"])])
+    for file, found in (own or {}).items():
+        for slug, year, value, source, checked in found if wanted(file) else ():
+            s = out.setdefault(slug, {}).setdefault(file, {"rows": []})
+            s |= {"source": source, "retrieved": checked, "rows": [r for r in s["rows"] if r[0] != year] + [[year, value]]}
     for c in out.values():
         for s in c.values():
             s["rows"].sort()
@@ -356,11 +374,18 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
     }
     every = states + regions
     write(dist / "data/leaders.json", {p.slug: {**(o := {**office_rows(p), "won": rows(p, "Presidential elections"), "votes": votes(p), "party": rows(p, "Leaders' parties"), "stands": rows(p, "Party positions"), **({"governed": rows(p, "Governed by")} if p.kind == "territory" else {})}), "src": sources(p, [r for rs in o.values() for r in rs])} for p in every})
-    for section, name in (("Parliament", "parties"), ("Resources", "resources"), ("Upcoming elections", "elections"), ("People", "groups"), ("Trade", "trade")):
+    for section, name in (("Parliament", "parties"), ("Resources", "resources"), ("Upcoming elections", "elections"), ("People", "groups"), ("Trade", "trade"), ("Memberships", "alliances"), ("Basics", "basics")):
         write(dist / f"data/{name}.json", {p.slug: {"rows": r, "src": sources(p, r)} for p in every if (r := rows(p, section))})
-    write(dist / "data/economy.json", series(lambda n: n not in PEOPLE and not n.startswith(("energy-", "electricity-"))))
-    write(dist / "data/energy.json", series(lambda n: n.startswith(("energy-", "electricity-"))))
-    write(dist / "data/people.json", series(lambda n: n in PEOPLE))
+    own = by_hand(every)
+    write(dist / "data/economy.json", series(lambda n: n not in PEOPLE and not n.startswith(("energy-", "electricity-", "military-")), own))
+    write(dist / "data/energy.json", series(lambda n: n.startswith(("energy-", "electricity-")), own))
+    write(dist / "data/people.json", series(lambda n: n in PEOPLE, own))
+    defence = series(lambda n: n.startswith("military-"), own)
+    for p in every:  # soldiers have one figure, sometimes a range: the map colours by its lower end
+        for r in rows(p, "Defence"):
+            if r["fact"] == "Active armed forces":
+                defence.setdefault(p.slug, {})["army"] = {"rows": [[int(r["year"][:4]), int(r["value"].split("-")[0])]], "text": r["value"], "ref": r["src"], "src": sources(p, [r])}
+    write(dist / "data/defence.json", defence)
     write(dist / "data/index.json", {**index_data, "files": name_by_content(dist / "data")})
 
     wiki = dist / "wiki"

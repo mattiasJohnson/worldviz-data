@@ -17,6 +17,13 @@ government_office: Q1723031
 
 A republic led in practice by the prime minister.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Lisbon |  |  | [^factbook] | feed:factbook |
+| Area | 92090 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -240,6 +247,20 @@ A republic led in practice by the prime minister.[^power]
 | Parliament | Party for People, Animals and Nature (PAN) | 1 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
 | Parliament | Together for the People (JPP) | 1 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO | founding member | 1949-08-24 |  | [^in-nato] | agent |
+| European Union | then the European Communities | 1986-01-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 25000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -269,6 +290,8 @@ A republic led in practice by the prime minister.[^power]
 | Aged under 15 | 12.71 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.41 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.38 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 61.5 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 16472 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -278,6 +301,10 @@ A republic led in practice by the prime minister.[^power]
 | GDP per person | 30568 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 151306752318 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 148724695650 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.88 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.34 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 6.16 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.29 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -331,6 +358,7 @@ A republic led in practice by the prime minister.[^power]
 | Energy use per person | 1721 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 58.54 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 74.23 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.15 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 51130000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 60440000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -419,3 +447,12 @@ A republic led in practice by the prime minister.[^power]
 [^caetano-dictator]: [Wikipedia: Marcelo Caetano](https://en.wikipedia.org/wiki/Marcelo_Caetano) "He was the second and last dictator of the Estado Novo after succeeding António de Oliveira Salazar" (checked 2026-12-23 by agent)
 [^machado-1914]: [Wikipedia: Bernardino Machado](https://en.wikipedia.org/wiki/Bernardino_Machado) "In office 9 February 1914 – 12 December 1914" (checked 2026-12-23 by agent)
 [^almeida-pm]: [Wikipedia: António José de Almeida](https://en.wikipedia.org/wiki/Ant%C3%B3nio_Jos%C3%A9_de_Almeida) "Prime Minister of Portugal In office 16 March 1916 – 25 April 1917" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Portugal](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Portugal](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Portugal](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Portugal](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Portugal](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Portugal](https://data.worldbank.org/indicator/SM.POP.NETM?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Portugal](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Portugal Lisbon 24 August 1949" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Portugal PT 1 January 1986" (checked 2026-12-23 by agent)

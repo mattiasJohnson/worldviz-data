@@ -18,6 +18,13 @@ government_office: Q1155759
 
 A country where the former president, Gurbanguly Berdimuhamedow, is seen as the real leader. His son Serdar has been president since 2022.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Ashgabat |  |  | [^factbook] | feed:factbook |
+| Area | 488100 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -64,6 +71,12 @@ A country where the former president, Gurbanguly Berdimuhamedow, is seen as the 
 | Parliament | Agrarian Party | 24 | 2023-03-26 |  | [^ipu-2023-03-26] | feed:ipu |
 | Parliament | Party of Industrialists and Entrepreneurs | 8 | 2023-03-26 |  | [^ipu-2023-03-26] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Active armed forces | 35000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -93,6 +106,8 @@ A country where the former president, Gurbanguly Berdimuhamedow, is seen as the 
 | Aged under 15 | 31.22 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.66 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 70.2 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 47.11 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 13268 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -102,6 +117,10 @@ A country where the former president, Gurbanguly Berdimuhamedow, is seen as the 
 | GDP per person | 6540 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 7206143659 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 6812268923 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 6.3 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Unemployment | 4.27 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 13.49 | percent of GDP | 2019 | [^worldbank-resource-income] | feed:worldbank |
+| Inflation | 11.5 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -155,6 +174,7 @@ A country where the former president, Gurbanguly Berdimuhamedow, is seen as the 
 | Energy use per person | 4682 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 100 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -105.32 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 10.86 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 33010000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 24010000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -217,3 +237,9 @@ A country where the former president, Gurbanguly Berdimuhamedow, is seen as the 
 [^wikidata-parties]: [Wikidata: party membership of leaders, Turkmenistan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ82918%20wd%3AQ57530%20wd%3AQ51874548%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^power]: [Wikipedia: Gurbanguly Berdimuhamedow](https://en.wikipedia.org/wiki/Gurbanguly_Berdimuhamedow) "who is the de facto leader of Turkmenistan , formally serving as chairman of the People's Council of Turkmenistan since 2021 ... He previously served as the second president of Turkmenistan from 2006 to 2022, when he entered into a power-sharing arrangement with his son, Serdar , the current president" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Turkmenistan 5 26 Mar 2023 Apr 2028 7 12 Mar 2022 Mar 2029" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Turkmenistan](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Turkmenistan](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Turkmenistan](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=TM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Turkmenistan](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Turkmenistan](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Turkmenistan](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TM) (checked 2026-12-23 by feed:worldbank)

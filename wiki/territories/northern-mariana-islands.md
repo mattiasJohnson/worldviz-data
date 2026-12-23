@@ -10,6 +10,13 @@ factbook: australia-oceania/cq.json
 
 # Northern Mariana Islands
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Saipan |  |  | [^factbook] | feed:factbook |
+| Area | 464 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -39,6 +46,8 @@ factbook: australia-oceania/cq.json
 | Aged under 15 | 21.23 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.32 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.95 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 92.18 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -963 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -48,6 +57,14 @@ factbook: australia-oceania/cq.json
 | GDP per person | 23786 | US dollars | 2022 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 244000000 | US dollars | 2022 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 777000000 | US dollars | 2022 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 16.64 | percent in a year | 2022 | [^worldbank-growth] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2019 | [^worldbank-resource-income] | feed:worldbank |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Carbon dioxide per person | 0 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^governed]: [Wikipedia: Northern Mariana Islands](https://en.wikipedia.org/wiki/Northern_Mariana_Islands) "is an unincorporated territory and commonwealth of the United States ... In 1947, the Northern Mariana Islands became part of the post–World War II United Nations Trust Territory of the Pacific Islands (TTPI). The United States became the TTPI's administering authority" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, Northern Mariana Islands](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=MP) (checked 2026-12-23 by feed:worldbank)
@@ -60,3 +77,8 @@ factbook: australia-oceania/cq.json
 [^worldbank-fertility]: [World Bank: Births per woman, Northern Mariana Islands](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=MP) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Northern Mariana Islands](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=MP) (checked 2026-12-23 by feed:worldbank)
 [^factbook]: [CIA World Factbook, final edition: Northern Mariana Islands](https://github.com/factbook/factbook.json/blob/master/australia-oceania/cq.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, Northern Mariana Islands](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Northern Mariana Islands](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Northern Mariana Islands](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Northern Mariana Islands](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Northern Mariana Islands](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MP) (checked 2026-12-23 by feed:worldbank)

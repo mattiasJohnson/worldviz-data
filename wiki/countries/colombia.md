@@ -18,6 +18,13 @@ government_office: Q853475
 
 A republic led by a president who is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Bogotá |  |  | [^factbook] | feed:factbook |
+| Area | 1138910 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -194,6 +201,13 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Party of Palenque de la Vereda, Las Trescientas and the Galapa municipality | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
 | Parliament | Fernando Ríos Hidalgo Council | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3.4 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 260000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -226,6 +240,8 @@ A republic led by a president who is both head of state and head of government.[
 | Aged under 15 | 19.99 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.63 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.91 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 78.78 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 129139 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -235,6 +251,10 @@ A republic led by a president who is both head of state and head of government.[
 | GDP per person | 8556 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 68616994701 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 93321570151 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.57 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 5.14 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 8.29 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 5.32 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -288,6 +308,7 @@ A republic led by a president who is both head of state and head of government.[
 | Energy use per person | 843.88 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 76.2 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -147.15 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 1.8 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 90360000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 91610000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -371,3 +392,10 @@ A republic led by a president who is both head of state and head of government.[
 [^party-abelardo-de-la-espriella]: [Wikipedia: Abelardo de la Espriella](https://en.wikipedia.org/wiki/Abelardo_de_la_Espriella) "He is the founder and leader of the far-right Defenders of the Homeland party" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Colombia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ683532%20wd%3AQ971339%20wd%3AQ3091549%20wd%3AQ2838418%20wd%3AQ3027388%20wd%3AQ3091554%20wd%3AQ3045986%20wd%3AQ2744236%20wd%3AQ2327452%20wd%3AQ3054701%20wd%3AQ470924%20wd%3AQ727099%20wd%3AQ559034%20wd%3AQ467701%20wd%3AQ455692%20wd%3AQ878285%20wd%3AQ12002%20wd%3AQ540146%20wd%3AQ540230%20wd%3AQ728833%20wd%3AQ356678%20wd%3AQ356957%20wd%3AQ345571%20wd%3AQ540192%20wd%3AQ332020%20wd%3AQ365427%20wd%3AQ4016455%20wd%3AQ315975%20wd%3AQ187413%20wd%3AQ57311%20wd%3AQ17478000%20wd%3AQ704022%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^wikidata-elections]: [Wikidata: presidential elections, Colombia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ739%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^worldbank-growth]: [World Bank: GDP growth, Colombia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Colombia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Colombia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Colombia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Colombia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Colombia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Colombia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CO) (checked 2026-12-23 by feed:worldbank)

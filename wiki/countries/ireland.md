@@ -17,6 +17,13 @@ government_office: Q191827 Q4376681
 
 A republic led by the taoiseach, its head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Dublin |  |  | [^factbook] | feed:factbook |
+| Area | 70273 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -137,6 +144,19 @@ A republic led by the taoiseach, its head of government.[^power]
 | Parliament | Green Party | 1 | 2024-11-29 |  | [^ipu-2024-11-29] | feed:ipu |
 | Parliament | 100% Redress | 1 | 2024-11-29 |  | [^ipu-2024-11-29] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| European Union | then the European Communities | 1973-01-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 7500 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -169,6 +189,8 @@ A republic led by the taoiseach, its head of government.[^power]
 | Aged under 15 | 18.1 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.47 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.01 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 64.59 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 35417 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -178,6 +200,10 @@ A republic led by the taoiseach, its head of government.[^power]
 | GDP per person | 124328 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 999756761624 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 744365317832 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 7.97 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.21 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.63 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.1 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -231,6 +257,7 @@ A republic led by the taoiseach, its head of government.[^power]
 | Energy use per person | 2470 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 80.68 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 87.24 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 6.04 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 30950000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 37640000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -303,3 +330,11 @@ A republic led by the taoiseach, its head of government.[^power]
 [^wikidata-parties]: [Wikidata: party membership of leaders, Ireland](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ237951%20wd%3AQ327203%20wd%3AQ173347%20wd%3AQ356450%20wd%3AQ380894%20wd%3AQ310994%20wd%3AQ5052598%20wd%3AQ381690%20wd%3AQ467680%20wd%3AQ381681%20wd%3AQ381661%20wd%3AQ333735%20wd%3AQ1425313%20wd%3AQ380182%20wd%3AQ333701%20wd%3AQ154550%20wd%3AQ185272%20wd%3AQ57815%20wd%3AQ1728820%20wd%3AQ920403%20wd%3AQ7518922%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-fianna-fail]: [Wikipedia: Fianna Fáil](https://en.wikipedia.org/wiki/Fianna_F%C3%A1il) "is a centre to centre-right and conservative" (checked 2026-12-23 by agent)
 [^free-state]: [Wikipedia: President of the Executive Council of the Irish Free State](https://en.wikipedia.org/wiki/President_of_the_Executive_Council_of_the_Irish_Free_State) "was the head of government or prime minister of the Irish Free State which existed from 1922 to 1937 ... making its President the Free State's de facto political leader" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Ireland](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Ireland](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Ireland](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=IE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Ireland](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=IE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Ireland](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=IE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Ireland](https://data.worldbank.org/indicator/SM.POP.NETM?locations=IE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Ireland](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=IE) (checked 2026-12-23 by feed:worldbank)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Ireland IE 1 January 1973" (checked 2026-12-23 by agent)

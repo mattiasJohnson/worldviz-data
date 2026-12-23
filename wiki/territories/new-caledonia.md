@@ -10,6 +10,13 @@ factbook: australia-oceania/nc.json
 
 # New Caledonia
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Noumea |  |  | [^factbook] | feed:factbook |
+| Area | 18575 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -46,6 +53,8 @@ factbook: australia-oceania/nc.json
 | Aged under 15 | 21.09 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.96 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.92 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 68.17 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 440 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -55,6 +64,10 @@ factbook: australia-oceania/nc.json
 | GDP per person | 29266 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1176102437 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 2492891741 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.7 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.58 | percent in a year | 2016 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 11.17 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 16.79 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Energy
 
@@ -70,6 +83,7 @@ factbook: australia-oceania/nc.json
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 36.5 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 36.5 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 17.08 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^governed]: [Wikipedia: New Caledonia](https://en.wikipedia.org/wiki/New_Caledonia) "Annexed by France 24 September 1853 ... New Caledonia is a territory sui generis to which France has gradually transferred certain powers" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, New Caledonia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=NC) (checked 2026-12-23 by feed:worldbank)
@@ -83,3 +97,10 @@ factbook: australia-oceania/nc.json
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, New Caledonia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=NC) (checked 2026-12-23 by feed:worldbank)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: New Caledonia](https://github.com/factbook/factbook.json/blob/master/australia-oceania/nc.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, New Caledonia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, New Caledonia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, New Caledonia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=NC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, New Caledonia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=NC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, New Caledonia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, New Caledonia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=NC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, New Caledonia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=NC) (checked 2026-12-23 by feed:worldbank)

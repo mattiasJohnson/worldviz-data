@@ -57,6 +57,12 @@ Two territories, the West Bank and the Gaza Strip, both occupied by Israel.[^pow
 |---|---|---|---|
 | Fatah | centre to centre-left | [^stands-fatah] | agent |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League |  | 1976-09-09 |  | [^in-arab-league] | agent |
+
 ## Demographics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -66,6 +72,8 @@ Two territories, the West Bank and the Gaza Strip, both occupied by Israel.[^pow
 | Aged under 15 | 37.59 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.25 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 69.21 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 87.38 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -23156 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -75,6 +83,10 @@ Two territories, the West Bank and the Gaza Strip, both occupied by Israel.[^pow
 | GDP per person | 3171 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 3644200000 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 9190000000 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.34 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 9.81 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 24.42 | percent of the labour force | 2022 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -172,3 +184,10 @@ Two territories, the West Bank and the Gaza Strip, both occupied by Israel.[^pow
 [^wikidata-parties]: [Wikidata: party membership of leaders, Palestine](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ34211%20wd%3AQ127998%20wd%3AQ378833%20wd%3AQ152378%20wd%3AQ57741%20wd%3AQ13415154%20wd%3AQ16192933%20wd%3AQ20423278%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-mohammad-mustafa]: [Wikipedia: Mohammad Mustafa (politician)](https://en.wikipedia.org/wiki/Mohammad_Mustafa_%28politician%29) "Party Independent" (checked 2026-12-23 by agent)
 [^stands-fatah]: [Wikipedia: Fatah](https://en.wikipedia.org/wiki/Fatah) "Political position Centre to centre-left" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Palestine](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Palestine](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Palestine](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Palestine](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Palestine](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Palestine](https://data.worldbank.org/indicator/SM.POP.NETM?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Palestine ( 1976-09-09 ) 9 September 1976" (checked 2026-12-23 by agent)

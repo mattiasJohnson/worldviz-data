@@ -17,6 +17,13 @@ government_office: Q844587 Q16020745
 
 A monarchy governed by the prime minister.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Madrid |  |  | [^factbook] | feed:factbook |
+| Area | 505370 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -203,6 +210,20 @@ A monarchy governed by the prime minister.[^power]
 | Parliament | Canarian Coalition | 1 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
 | Parliament | Navarrese People's Union (UPN) | 1 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO |  | 1982-05-30 |  | [^in-nato] | agent |
+| European Union | then the European Communities | 1986-01-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 120000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -232,6 +253,8 @@ A monarchy governed by the prime minister.[^power]
 | Aged under 15 | 12.62 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.1 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.89 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 80.51 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 96630 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -241,6 +264,10 @@ A monarchy governed by the prime minister.[^power]
 | GDP per person | 38690 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 696621044320 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 623056882118 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.59 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.67 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 10.38 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.12 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -294,6 +321,7 @@ A monarchy governed by the prime minister.[^power]
 | Energy use per person | 2305 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 67.68 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 78.37 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 4.5 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 287890000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 275100000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 18.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -370,3 +398,12 @@ A monarchy governed by the prime minister.[^power]
 [^executive]: [Wikipedia: Spanish Constitution of 1931](https://en.wikipedia.org/wiki/Spanish_Constitution_of_1931) "The executive branch was headed by the President of the Council of Ministers" (checked 2026-12-23 by agent)
 [^divided]: [Wikipedia: Spanish Civil War](https://en.wikipedia.org/wiki/Spanish_Civil_War) "leaving Spain militarily and politically divided" (checked 2026-12-23 by agent)
 [^war-start]: [Wikipedia: Spanish Civil War](https://en.wikipedia.org/wiki/Spanish_Civil_War) "Date 17 July 1936 – 1 April 1939" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Spain](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Spain](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Spain](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Spain](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Spain](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Spain](https://data.worldbank.org/indicator/SM.POP.NETM?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Spain](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Spain Madrid 30 May 1982" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Spain ES 1 January 1986" (checked 2026-12-23 by agent)

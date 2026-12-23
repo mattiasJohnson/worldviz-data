@@ -17,6 +17,13 @@ government_office: Q30100649
 
 A monarchy where the emir holds the most powerful office.[^power] The royal government has often dissolved the elected parliament, most recently in 2024.[^dissolved]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Kuwait City |  |  | [^factbook] | feed:factbook |
+| Area | 17818 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -61,6 +68,21 @@ A monarchy where the emir holds the most powerful office.[^power] The royal gove
 | Sabah Al-Khalid Al-Sabah | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Mohammad Sabah Al-Salem Al-Sabah | Independent |  |  | [^wikidata-parties] | feed:parties |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| OPEC | founding member | 1960 |  | [^in-opec] | agent |
+| Arab League |  | 1961-07-20 |  | [^in-arab-league] | agent |
+| Gulf Cooperation Council | founding member | 1981-05-25 |  | [^in-gulf-cooperation-council] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 4.9 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 17000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -85,6 +107,8 @@ A monarchy where the emir holds the most powerful office.[^power] The royal gove
 | Aged under 15 | 17.97 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.56 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 84.58 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 100 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 42775 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -94,6 +118,10 @@ A monarchy where the emir holds the most powerful office.[^power] The royal gove
 | GDP per person | 32312 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 89713098852 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 61521205383 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.73 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.36 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.18 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 29.28 | percent of GDP | 2020 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -157,6 +185,7 @@ A monarchy where the emir holds the most powerful office.[^power] The royal gove
 | Energy use per person | 9893 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 99.4 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -218.74 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 23.67 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -195,3 +224,13 @@ A monarchy where the emir holds the most powerful office.[^power] The royal gove
 [^power]: [Wikipedia: Emir of Kuwait](https://en.wikipedia.org/wiki/Emir_of_Kuwait) "is the monarch and head of state of Kuwait, and is the country's most powerful office" (checked 2026-12-23 by agent)
 [^dissolved]: [Wikipedia: Politics of Kuwait](https://en.wikipedia.org/wiki/Politics_of_Kuwait) "The parliament has frequently been dissolved by the royal government, most recently in 2024" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Kuwait](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57894%20wd%3AQ12219691%20wd%3AQ3327520%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, Kuwait](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=KW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Kuwait](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=KW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Kuwait](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=KW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Kuwait](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=KW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Kuwait](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Kuwait](https://data.worldbank.org/indicator/SM.POP.NETM?locations=KW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Kuwait](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KW) (checked 2026-12-23 by feed:worldbank)
+[^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "It was founded on 14 September 1960 in Baghdad by the first five members: Iran , Iraq , Kuwait , Saudi Arabia and Venezuela ... Kuwait Middle East Since 1960" (checked 2026-12-23 by agent)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Kuwait ( 1961-07-20 ) 20 July 1961" (checked 2026-12-23 by agent)
+[^in-gulf-cooperation-council]: [Wikipedia: Gulf Cooperation Council](https://en.wikipedia.org/wiki/Gulf_Cooperation_Council) "comprising Bahrain , Kuwait , Oman , Qatar , Saudi Arabia , and the United Arab Emirates ... The Charter of the GCC was signed on 25 May 1981, formally establishing the institution ... The signatory states on the founding document are the only current members of the GCC" (checked 2026-12-23 by agent)

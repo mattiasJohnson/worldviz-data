@@ -11,6 +11,13 @@ skip: worldbank
 
 # Saint Pierre and Miquelon
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Saint-Pierre |  |  | [^factbook] | feed:factbook |
+| Area | 242 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -25,6 +32,16 @@ skip: worldbank
 | Religion | Roman Catholic | 99 |  | [^factbook] | feed:factbook |
 | Religion | Other | 1 |  | [^factbook] | feed:factbook |
 | Ethnic group | Basques and Bretons (French fishermen) |  |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 5070 | people | 2025 | [^factbook] | feed:factbook |
+| Aged 65 and over | 25.3 | percent | 2024 | [^factbook] | feed:factbook |
+| Births per woman | 1.6 | children | 2025 | [^factbook] | feed:factbook |
+| Life expectancy at birth | 81.8 | years | 2024 | [^factbook] | feed:factbook |
+| Living in towns and cities | 90.1 | percent | 2023 | [^factbook] | feed:factbook |
 
 ## Energy
 

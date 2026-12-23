@@ -10,6 +10,13 @@ factbook: europe/fo.json
 
 # Faroe Islands
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Torshavn |  |  | [^factbook] | feed:factbook |
+| Area | 1393 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -42,6 +49,8 @@ factbook: europe/fo.json
 | Aged under 15 | 19.87 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.91 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.08 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 39.64 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 386 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -51,6 +60,8 @@ factbook: europe/fo.json
 | GDP per person | 81150 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 2561771081 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 2360225437 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.94 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Energy
 
@@ -66,6 +77,7 @@ factbook: europe/fo.json
 | Electricity from gas | 0 | percent | 2023 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2023 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 53.1 | percent | 2023 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 0.04 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^governed]: [Wikipedia: Faroe Islands](https://en.wikipedia.org/wiki/Faroe_Islands) "ceded to Denmark in 1814 by the Treaty of Kiel ... the Faroe Islands are a self-governing territory within the Kingdom of Denmark" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, Faroe Islands](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=FO) (checked 2026-12-23 by feed:worldbank)
@@ -79,3 +91,8 @@ factbook: europe/fo.json
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Faroe Islands](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=FO) (checked 2026-12-23 by feed:worldbank)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Faroe Islands](https://github.com/factbook/factbook.json/blob/master/europe/fo.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, Faroe Islands](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=FO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Faroe Islands](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=FO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Faroe Islands](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=FO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Faroe Islands](https://data.worldbank.org/indicator/SM.POP.NETM?locations=FO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Faroe Islands](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=FO) (checked 2026-12-23 by feed:worldbank)

@@ -11,6 +11,13 @@ skip: worldbank
 
 # Cook Islands
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Avarua |  |  | [^factbook] | feed:factbook |
+| Area | 236 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -39,6 +46,24 @@ skip: worldbank
 | Ethnic group | Filipino | 2.9 | 2021 | [^factbook] | feed:factbook |
 | Ethnic group | Other Pacific Islands | 1.8 | 2021 | [^factbook] | feed:factbook |
 | Ethnic group | Other | 2.6 | 2021 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 7592 | people | 2025 | [^factbook] | feed:factbook |
+| Aged 65 and over | 16 | percent | 2024 | [^factbook] | feed:factbook |
+| Births per woman | 1.99 | children | 2025 | [^factbook] | feed:factbook |
+| Life expectancy at birth | 77.6 | years | 2024 | [^factbook] | feed:factbook |
+| Living in towns and cities | 76.2 | percent | 2023 | [^factbook] | feed:factbook |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 409077000 | US dollars | 2024 | [^factbook] | feed:factbook |
+| GDP growth | 10.5 | percent in a year | 2022 | [^factbook] | feed:factbook |
+| Inflation | 10.6 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Energy
 

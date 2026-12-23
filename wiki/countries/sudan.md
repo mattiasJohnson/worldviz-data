@@ -17,6 +17,19 @@ government_office: Q30100623
 
 A country at war since April 2023 between two factions of its military government.[^power] The army, led by Abdel Fattah al-Burhan, holds an estimated 60% of the country.[^army-holds] Real power is left empty, because no one rules the whole country.
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Khartoum |  |  | [^factbook] | feed:factbook |
+| Area | 1861484 | square kilometres |  | [^factbook] | feed:factbook |
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Omar al-Bashir | President from 1993 | 1989 | 2019 | [^leader-bashir] | agent |
+
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
@@ -76,6 +89,19 @@ A country at war since April 2023 between two factions of its military governmen
 | Parliament | Independents | 19 | 2015-04-13 |  | [^ipu-2015-04-13] | feed:ipu |
 | Parliament | DUP | 15 | 2015-04-13 |  | [^ipu-2015-04-13] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League |  | 1956-01-19 |  | [^in-arab-league] | agent |
+| African Union | first the Organisation of African Unity, suspended since 2021-10-25 | 1963-05-25 |  | [^in-african-union][^african-union-suspended] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1 | percent of GDP | 2021 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -110,6 +136,8 @@ A country at war since April 2023 between two factions of its military governmen
 | Aged under 15 | 40.21 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.26 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 66.52 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 34.93 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 291469 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -119,6 +147,10 @@ A country at war since April 2023 between two factions of its military governmen
 | GDP per person | 1165 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 663619144 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 769412869 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.06 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 138.81 | percent in a year | 2022 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 7.53 | percent of the labour force | 2022 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 12.75 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -182,6 +214,7 @@ A country at war since April 2023 between two factions of its military governmen
 | Energy use per person | 358.53 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 21.69 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 15.28 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.43 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -235,3 +268,14 @@ A country at war since April 2023 between two factions of its military governmen
 [^party-abdel-fattah-al-burhan]: [Wikipedia: Abdel Fattah al-Burhan](https://en.wikipedia.org/wiki/Abdel_Fattah_al-Burhan) "Party Independent" (checked 2026-12-23 by agent)
 [^party-kamil-idris]: [Wikipedia: Kamil Idris](https://en.wikipedia.org/wiki/Kamil_Idris) "Party Independent" (checked 2026-12-23 by agent)
 [^abdel-fattah-al-burhan]: [Wikipedia: Abdel Fattah al-Burhan](https://en.wikipedia.org/wiki/Abdel_Fattah_al-Burhan) "Leader of Sudan De facto Assumed office 12 April 2019" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Sudan](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Sudan](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Sudan](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Sudan](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Sudan](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Sudan](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Sudan](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SD) (checked 2026-12-23 by feed:worldbank)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Sudan ( 1956-01-19 ) 19 January 1956" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Sudan 1963-05-25" (checked 2026-12-23 by agent)
+[^african-union-suspended]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "Suspended again on 25 October 2021" (checked 2026-12-23 by agent)
+[^leader-bashir]: [Wikipedia: Omar al-Bashir](https://en.wikipedia.org/wiki/Omar_al-Bashir) "In office 16 October 1993 – 11 April 2019 ... served as head of state of Sudan under various titles from 1989 until 2019 ... has ruled Sudan for a quarter-century" (checked 2026-12-23 by agent)

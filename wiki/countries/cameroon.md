@@ -17,6 +17,13 @@ government_office: Q17051823
 
 A republic led by the president. The prime minister is head of government in name, but in practice assists the president.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Yaounde |  |  | [^factbook] | feed:factbook |
+| Area | 475440 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -85,6 +92,19 @@ A republic led by the president. The prime minister is head of government in nam
 | Parliament | Movement for the Defense of the Republic (MDR) | 2 | 2020-02-09 |  | [^ipu-2020-02-09] | feed:ipu |
 | Parliament | Union of Socialist Movement (UMS) | 2 | 2020-02-09 |  | [^ipu-2020-02-09] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 40000-50000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -119,6 +139,8 @@ A republic led by the president. The prime minister is head of government in nam
 | Aged under 15 | 41.12 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.26 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 63.97 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 55.67 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -15379 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -128,6 +150,10 @@ A republic led by the president. The prime minister is head of government in nam
 | GDP per person | 1983 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 8948350476 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 11115283426 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.46 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.4 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.6 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 5.53 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -191,6 +217,7 @@ A republic led by the president. The prime minister is head of government in nam
 | Energy use per person | 329.79 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 22.57 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -26.45 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.35 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -248,3 +275,11 @@ A republic led by the president. The prime minister is head of government in nam
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Cameroon 5 9 Feb 2020 7 Feb 2027 7 12 Oct 2025 Nov 2032" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Cameroon](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ1009%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Cameroon](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ298718%20wd%3AQ57272%20wd%3AQ769407%20wd%3AQ816014%20wd%3AQ1872916%20wd%3AQ355960%20wd%3AQ324886%20wd%3AQ708023%20wd%3AQ433938%20wd%3AQ57840%20wd%3AQ60441515%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, Cameroon](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Cameroon](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Cameroon](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Cameroon](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Cameroon](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Cameroon](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Cameroon](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CM) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Cameroon 1963-05-25" (checked 2026-12-23 by agent)

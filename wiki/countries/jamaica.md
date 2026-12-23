@@ -17,6 +17,13 @@ government_office: Q1430943
 
 A constitutional monarchy where the prime minister and cabinet govern.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Kingston |  |  | [^factbook] | feed:factbook |
+| Area | 10991 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -78,6 +85,13 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Parliament | Jamaica Labour Party (JLP) | 35 | 2025-09-03 |  | [^ipu-2025-09-03] | feed:ipu |
 | Parliament | People's National Party (PNP) | 28 | 2025-09-03 |  | [^ipu-2025-09-03] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.4 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 4000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -106,6 +120,8 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Aged under 15 | 18.28 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.35 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.61 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 59.43 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -11053 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -113,6 +129,12 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|
 | GDP | 22704903218 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 8003 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | 0.2 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 4 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.29 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.46 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Exports of goods and services | 7124000000 | US dollars | 2024 | [^factbook] | feed:factbook |
+| Imports of goods and services | 9524000000 | US dollars | 2024 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -166,6 +188,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Energy use per person | 837.49 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 90.91 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 112.16 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.84 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 4920000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 4920000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -216,3 +239,10 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^power]: [Wikipedia: Politics of Jamaica](https://en.wikipedia.org/wiki/Politics_of_Jamaica) "The Constitution vests executive power in the Cabinet, led by the prime minister." (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Jamaica](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ265034%20wd%3AQ1240351%20wd%3AQ982324%20wd%3AQ365395%20wd%3AQ470950%20wd%3AQ109130%20wd%3AQ57597%20wd%3AQ315662%20wd%3AQ505200%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-jamaica-labour-party]: [Wikipedia: Jamaica Labour Party](https://en.wikipedia.org/wiki/Jamaica_Labour_Party) "Political position Centre-right" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Jamaica](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=JM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Jamaica](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=JM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Jamaica](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=JM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Jamaica](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=JM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Jamaica](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=JM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Jamaica](https://data.worldbank.org/indicator/SM.POP.NETM?locations=JM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Jamaica](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=JM) (checked 2026-12-23 by feed:worldbank)

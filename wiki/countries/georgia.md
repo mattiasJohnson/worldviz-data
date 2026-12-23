@@ -17,6 +17,13 @@ government_office: Q1975365
 
 The prime minister heads the government.[^prime-minister] But the founder of the ruling party, Bidzina Ivanishvili, is widely seen as the country's real leader.[^ivanishvili-party] The opposition disputes the election of President Mikheil Kavelashvili.[^disputed]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Tbilisi |  |  | [^factbook] | feed:factbook |
+| Area | 69700 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -115,6 +122,18 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 | Parliament | Strong Georgia – Lelo, For people, For Liberty! | 14 | 2024-10-26 |  | [^ipu-2024-10-26] | feed:ipu |
 | Parliament | For Georgia | 12 | 2024-10-26 |  | [^ipu-2024-10-26] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| CSTO | then the Collective Security Treaty | 1993-09-09 | 1999-04-02 | [^in-csto] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.7 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -144,6 +163,8 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 | Aged under 15 | 20.49 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.8 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 74.66 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 61.18 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 1283 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -153,6 +174,10 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 | GDP per person | 10045 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 18166432843 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 20286555278 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 8.44 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.87 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 12.1 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.39 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -216,6 +241,7 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 | Energy use per person | 1511 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 79.49 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 81.12 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.44 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -282,3 +308,11 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 [^ousted]: [Wikipedia: President of Georgia](https://en.wikipedia.org/wiki/President_of_Georgia) "Gamsakhurdia was ousted in a military coup d'état on 6 January 1992" (checked 2026-12-23 by agent)
 [^most-powers]: [Wikipedia: Prime Minister of Georgia](https://en.wikipedia.org/wiki/Prime_Minister_of_Georgia) "throughout the presidency of Mikheil Saakashvili , the prime minister was appointed by the president and served as his chief adviser, while the President exercised most of the executive powers" (checked 2026-12-23 by agent)
 [^presidential]: [Wikipedia: Politics of Georgia (country)](https://en.wikipedia.org/wiki/Politics_of_Georgia_%28country%29) "after amending the original proposal to create a presidential system of governance instead of the previously envisioned semi-presidential republic. The adoption of the Constitution was followed by presidential and parliamentary elections in late 1995 that reelected Eduard Shevardnadze" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Georgia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Georgia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Georgia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Georgia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=GE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Georgia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Georgia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Georgia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GE) (checked 2026-12-23 by feed:worldbank)
+[^in-csto]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "On 2 April 1999, six of the nine—all but Azerbaijan, Georgia, and Uzbekistan—agreed to renew the treaty ... Georgia Tbilisi 9 September 1993" (checked 2026-12-23 by agent)

@@ -17,6 +17,13 @@ government_office: Q2353252
 
 A republic where the prime minister and cabinet govern.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Podgorica |  |  | [^factbook] | feed:factbook |
+| Area | 13812 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -99,6 +106,19 @@ A republic where the prime minister and cabinet govern.[^power]
 | Parliament | Albanian Alliance | 1 | 2023-06-11 |  | [^ipu-2023-06-11] | feed:ipu |
 | Parliament | Croatian Civic Initiative (HGI) – On the right side of the world | 1 | 2023-06-11 |  | [^ipu-2023-06-11] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO |  | 2017-06-05 |  | [^in-nato] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 2000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -135,6 +155,8 @@ A republic where the prime minister and cabinet govern.[^power]
 | Aged under 15 | 17.88 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.8 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.89 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 65.61 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -9279 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -144,6 +166,10 @@ A republic where the prime minister and cabinet govern.[^power]
 | GDP per person | 14995 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 3699970455 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 6131006459 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.33 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.9 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 13.57 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.64 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -258,3 +284,10 @@ A republic where the prime minister and cabinet govern.[^power]
 [^stands-europe-now]: [Wikipedia: Europe Now!](https://en.wikipedia.org/wiki/Europe_Now%21) "is a centre to centre-right pro-European, and economically liberal political party in Montenegro" (checked 2026-12-23 by agent)
 [^dukanovic]: [Wikipedia: Milo Đukanović](https://en.wikipedia.org/wiki/Milo_%C4%90ukanovi%C4%87) "He is the longest-ruling contemporary politician in Europe, having held key positions in the country for over 33 years." (checked 2026-12-23 by agent)
 [^dukanovic-2020]: [Wikipedia: Milo Đukanović](https://en.wikipedia.org/wiki/Milo_%C4%90ukanovi%C4%87) "For the first time in three decades, in the 2020 parliamentary election , the opposition won more votes than Đukanović's ruling party and its partners." (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Montenegro](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ME) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Montenegro](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ME) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Montenegro](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ME) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Montenegro](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=ME) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Montenegro](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=ME) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Montenegro](https://data.worldbank.org/indicator/SM.POP.NETM?locations=ME) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Montenegro Podgorica 5 June 2017" (checked 2026-12-23 by agent)

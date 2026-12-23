@@ -17,6 +17,13 @@ government_office: Q1277355
 
 A parliamentary democracy where the prime minister is head of government. The head of state's office is ceremonial.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Apia |  |  | [^factbook] | feed:factbook |
+| Area | 2831 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -60,6 +67,15 @@ A parliamentary democracy where the prime minister is head of government. The he
 | Laʻauli Leuatea Schmidt | Human Rights Protection Party |  | 2020 | [^party-laauli-leuatea-schmidt] | agent |
 | Laʻauli Leuatea Schmidt | Faʻatuatua i le Atua Samoa ua Tasi | 2020 |  | [^party-laauli-leuatea-schmidt] | agent |
 
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Legislative Assembly | Faʻatuatua i le Atua Samoa ua Tasi (FAST) | 30 | 2025-08-29 |  | [^assembly-2025] | agent |
+| Legislative Assembly | Human Rights Protection Party (HRPP) | 14 | 2025-08-29 |  | [^assembly-2025] | agent |
+| Legislative Assembly | Independents | 4 | 2025-08-29 |  | [^assembly-2025] | agent |
+| Legislative Assembly | Samoa Uniting Party (SUP) | 3 | 2025-08-29 |  | [^assembly-2025] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -89,6 +105,8 @@ A parliamentary democracy where the prime minister is head of government. The he
 | Aged under 15 | 38.06 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.8 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.83 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 17.51 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -2815 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -98,6 +116,10 @@ A parliamentary democracy where the prime minister is head of government. The he
 | GDP per person | 5873 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 355715052 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 553949848 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.2 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.21 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.28 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -150,6 +172,7 @@ A parliamentary democracy where the prime minister is head of government. The he
 |---|---|---|---|---|---|
 | Energy use per person | 307.28 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 1.6 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 160000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 160000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -197,3 +220,11 @@ A parliamentary democracy where the prime minister is head of government. The he
 [^wikidata-parties]: [Wikidata: party membership of leaders, Samoa](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57523%20wd%3AQ32014514%20wd%3AQ1281027%20wd%3AQ57723%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^power]: [Wikipedia: Prime Minister of Samoa](https://en.wikipedia.org/wiki/Prime_Minister_of_Samoa) "is the head of government of Samoa ... was established as a ceremonial office" (checked 2026-12-23 by agent)
 [^party-laauli-leuatea-schmidt]: [Wikipedia: Laʻauli Leuatea Schmidt](https://en.wikipedia.org/wiki/La%CA%BBauli_Leuatea_Schmidt) "Party Faʻatuatua i le Atua Samoa ua Tasi (since 2020) Other political affiliations Human Rights Protection Party (until 2020)" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Samoa](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=WS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Samoa](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=WS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Samoa](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=WS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Samoa](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=WS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Samoa](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=WS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Samoa](https://data.worldbank.org/indicator/SM.POP.NETM?locations=WS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Samoa](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=WS) (checked 2026-12-23 by feed:worldbank)
+[^assembly-2025]: [Wikipedia: 2025 Samoan general election](https://en.wikipedia.org/wiki/2025_Samoan_general_election) "All 51 directly elected seats ... General elections were held in Samoa on 29 August 2025 ... FAST won a majority of seats, securing 30. The HRPP won 14 seats. Three SUP and four independent candidates were also successful" (checked 2026-12-23 by agent)

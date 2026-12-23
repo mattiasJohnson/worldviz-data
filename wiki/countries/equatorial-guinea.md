@@ -17,6 +17,13 @@ government_office: Q2351213
 
 An authoritarian state.[^authoritarian] The constitution gives President Teodoro Obiang sweeping powers, including the right to rule by decree.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Malabo |  |  | [^factbook] | feed:factbook |
+| Area | 28051 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -79,6 +86,20 @@ An authoritarian state.[^authoritarian] The constitution gives President Teodoro
 | Parliament | Citizens' Party for Innovation (CI) | 1 | 2017-11-12 | 2022-11-20 | [^ipu-2017-11-12] | feed:ipu |
 | Parliament | Democratic Party of Equatorial Guinea (PDGE) and its allies | 100 | 2022-11-20 |  | [^ipu-2022-11-20] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1968-10-12 |  | [^in-african-union] | agent |
+| OPEC |  | 2017 |  | [^in-opec] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 2000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -107,6 +128,8 @@ An authoritarian state.[^authoritarian] The constitution gives President Teodoro
 | Aged under 15 | 37.09 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.12 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 63.91 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 71.58 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 3812 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -116,6 +139,10 @@ An authoritarian state.[^authoritarian] The constitution gives President Teodoro
 | GDP per person | 6615 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 5965354779 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 3643355302 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | -5.85 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.37 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 8.34 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 23.5 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -179,6 +206,7 @@ An authoritarian state.[^authoritarian] The constitution gives President Teodoro
 | Energy use per person | 1251 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 93.16 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -319.62 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.55 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -234,3 +262,12 @@ An authoritarian state.[^authoritarian] The constitution gives President Teodoro
 [^stands-democratic-party-of-equatorial-guinea]: [Wikipedia: Democratic Party of Equatorial Guinea](https://en.wikipedia.org/wiki/Democratic_Party_of_Equatorial_Guinea) "Political position Right-wing to far-right" (checked 2026-12-23 by agent)
 [^party-teodoro-obiang-nguema-mbasogo]: [Wikipedia: Teodoro Obiang Nguema Mbasogo](https://en.wikipedia.org/wiki/Teodoro_Obiang_Nguema_Mbasogo) "Party Democratic (since 1987)" (checked 2026-12-23 by agent)
 [^party-manuel-osa-nsue-nsua]: [Wikipedia: Manuel Osa Nsue Nsua](https://en.wikipedia.org/wiki/Manuel_Osa_Nsue_Nsua) "Party PDGE" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Equatorial Guinea](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GQ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Equatorial Guinea](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GQ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Equatorial Guinea](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GQ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Equatorial Guinea](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=GQ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Equatorial Guinea](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GQ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Equatorial Guinea](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GQ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Equatorial Guinea](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GQ) (checked 2026-12-23 by feed:worldbank)
+[^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "Equatorial Guinea Central Africa Since 2017" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Equatorial Guinea 1968-10-12" (checked 2026-12-23 by agent)

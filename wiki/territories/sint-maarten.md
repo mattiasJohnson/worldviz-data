@@ -10,6 +10,13 @@ factbook: central-america-n-caribbean/nn.json
 
 # Sint Maarten
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Philipsburg |  |  | [^factbook] | feed:factbook |
+| Area | 34 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -65,6 +72,8 @@ factbook: central-america-n-caribbean/nn.json
 | Aged under 15 | 14.81 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.44 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.53 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 100 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 530 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -72,6 +81,11 @@ factbook: central-america-n-caribbean/nn.json
 |---|---|---|---|---|---|
 | GDP | 1894919827 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 43142 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | 3.5 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.19 | percent in a year | 2017 | [^worldbank-inflation] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2018 | [^worldbank-resource-income] | feed:worldbank |
+| Exports of goods and services | 1504000000 | US dollars | 2023 | [^factbook] | feed:factbook |
+| Imports of goods and services | 1489000000 | US dollars | 2023 | [^factbook] | feed:factbook |
 
 [^governed]: [Wikipedia: Sint Maarten](https://en.wikipedia.org/wiki/Sint_Maarten) "is a constituent country of the Kingdom of the Netherlands ... Sint Maarten is largely autonomous in internal affairs ... The entire island came under effective French control from 1795 when Netherlands became a puppet state under the French Empire until 1815" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, Sint Maarten](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SX) (checked 2026-12-23 by feed:worldbank)
@@ -82,3 +96,8 @@ factbook: central-america-n-caribbean/nn.json
 [^worldbank-fertility]: [World Bank: Births per woman, Sint Maarten](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=SX) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Sint Maarten](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=SX) (checked 2026-12-23 by feed:worldbank)
 [^factbook]: [CIA World Factbook, final edition: Sint Maarten](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/nn.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, Sint Maarten](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SX) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Sint Maarten](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SX) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Sint Maarten](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SX) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Sint Maarten](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SX) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Sint Maarten](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SX) (checked 2026-12-23 by feed:worldbank)

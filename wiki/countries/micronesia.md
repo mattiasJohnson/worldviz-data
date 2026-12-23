@@ -18,6 +18,13 @@ government_office: Q30133416
 
 A federation where the president and cabinet hold executive power.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Palikir |  |  | [^factbook] | feed:factbook |
+| Area | 702 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -105,6 +112,8 @@ A federation where the president and cabinet hold executive power.[^power]
 | Aged under 15 | 31.49 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.74 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 67.36 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 22.48 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -1125 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -114,6 +123,9 @@ A federation where the president and cabinet hold executive power.[^power]
 | GDP per person | 4526 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 111000000 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 356000000 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.08 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 5.41 | percent in a year | 2022 | [^worldbank-inflation] | feed:worldbank |
+| Income from natural resources | 0.02 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -160,6 +172,12 @@ A federation where the president and cabinet hold executive power.[^power]
 | Imports | product | Plastics | 5457170 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Iron and steel articles | 4461064 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Carbon dioxide per person | 0 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
+
 ## Presidential elections
 
 | Date | Winner | Ref | By |
@@ -185,3 +203,9 @@ A federation where the president and cabinet hold executive power.[^power]
 [^wikidata-elections]: [Wikidata: presidential elections, Micronesia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ702%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Micronesia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ328864%20wd%3AQ448251%20wd%3AQ499593%20wd%3AQ495517%20wd%3AQ57499%20wd%3AQ19921375%20wd%3AQ63872093%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^power]: [Wikipedia: Politics of the Federated States of Micronesia](https://en.wikipedia.org/wiki/Politics_of_the_Federated_States_of_Micronesia) "is both head of state and head of government ... Executive power is exercised by the president and his cabinet" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Micronesia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=FM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Micronesia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=FM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Micronesia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=FM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Micronesia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=FM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Micronesia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=FM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Micronesia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=FM) (checked 2026-12-23 by feed:worldbank)

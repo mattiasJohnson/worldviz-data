@@ -17,6 +17,13 @@ government_office: Q52728003
 
 A republic where the president appoints military commanders, provincial governors and all judges.[^power] The rule of the governing party, CNDD–FDD, has been described as authoritarian.[^ruling-party]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Gitega (political capital); Bujumbura (commercial capital) |  |  | [^factbook] | feed:factbook |
+| Area | 27830 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -112,6 +119,19 @@ A republic where the president appoints military commanders, provincial governor
 | Parliament | National Council for the Defense of Democracy - Front for the Defense of Democracy (CNDD-FDD) | 108 | 2025-06-05 |  | [^ipu-2025-06-05] | feed:ipu |
 | Parliament | Twas | 3 | 2025-06-05 |  | [^ipu-2025-06-05] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 25000-30000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -138,6 +158,8 @@ A republic where the president appoints military commanders, provincial governor
 | Aged under 15 | 43.98 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.79 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 63.82 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 25.69 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -34727 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -145,6 +167,12 @@ A republic where the president appoints military commanders, provincial governor
 |---|---|---|---|---|---|
 | GDP | 3652227649 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 253.8 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | 4.26 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 34.13 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 0.92 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 13.96 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Exports of goods and services | 378229000 | US dollars | 2023 | [^factbook] | feed:factbook |
+| Imports of goods and services | 1433000000 | US dollars | 2023 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -205,6 +233,7 @@ A republic where the president appoints military commanders, provincial governor
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 24.5 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 0.07 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -251,3 +280,11 @@ A republic where the president appoints military commanders, provincial governor
 [^stands-cnddfdd]: [Wikipedia: CNDD–FDD](https://en.wikipedia.org/wiki/CNDD%E2%80%93FDD) "Political position Far-right" (checked 2026-12-23 by agent)
 [^ruling-party]: [Wikipedia: CNDD–FDD](https://en.wikipedia.org/wiki/CNDD%E2%80%93FDD) "is the ruling political party in Burundi ... The party's rule has been described as authoritarian" (checked 2026-12-23 by agent)
 [^power-since]: [Wikipedia: President of Burundi](https://en.wikipedia.org/wiki/President_of_Burundi) "The current president since 18 June 2020 is Évariste Ndayishimiye" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Burundi](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Burundi](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Burundi](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Burundi](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Burundi](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Burundi](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Burundi](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BI) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Burundi 1963-05-25" (checked 2026-12-23 by agent)

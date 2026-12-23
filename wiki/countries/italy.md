@@ -17,6 +17,13 @@ state_office: Q271148
 
 A parliamentary republic led in practice by the prime minister.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Rome |  |  | [^factbook] | feed:factbook |
+| Area | 301340 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -213,6 +220,22 @@ A parliamentary republic led in practice by the prime minister.[^power]
 | Parliament | Aosta Valley (VdA) | 1 | 2022-09-25 |  | [^ipu-2022-09-25] | feed:ipu |
 | Parliament | Associative Movement of Italians Abroad (MAIE) | 1 | 2022-09-25 |  | [^ipu-2022-09-25] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO | founding member | 1949-08-24 |  | [^in-nato] | agent |
+| European Union | founding member, then the European Economic Community | 1958-01-01 |  | [^in-european-union][^in-european-union-start] | agent |
+| G7 | founding member | 1975-11-15 |  | [^in-g7] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 170000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -237,6 +260,8 @@ A parliamentary republic led in practice by the prime minister.[^power]
 | Aged under 15 | 11.66 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.18 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.95 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 69.68 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 75448 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -246,6 +271,10 @@ A parliamentary republic led in practice by the prime minister.[^power]
 | GDP per person | 43422 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 809500596818 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 772931856533 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.62 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.53 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 6.39 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.11 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -299,6 +328,7 @@ A parliamentary republic led in practice by the prime minister.[^power]
 | Energy use per person | 2248 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 75.63 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 79.19 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 5.08 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 264700000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 311600000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -371,7 +401,7 @@ A parliamentary republic led in practice by the prime minister.[^power]
 [^wikidata-p6]: [Wikidata: Italy, head of government](https://www.wikidata.org/wiki/Q38#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Italy](https://en.wikipedia.org/wiki/Prime_Minister_of_Italy) "In practice, the prime minister is the country's political leader and de facto chief executive." (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Italy](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ38%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
-[^election-2022-01-29]: [Wikipedia: 2022 Italian presidential election](https://en.wikipedia.org/wiki/2022_Italian_presidential_election) "held in Rome between 24 and 29 January 2022 ... culminating in incumbent president Sergio Mattarella being confirmed for a second term"
+[^election-2022-01-29]: [Wikipedia: 2022 Italian presidential election](https://en.wikipedia.org/wiki/2022_Italian_presidential_election) "held in Rome between 24 and 29 January 2022 ... culminating in incumbent president Sergio Mattarella being confirmed for a second term" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Italy](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153832%20wd%3AQ1245%20wd%3AQ1242%20wd%3AQ1241%20wd%3AQ1240%20wd%3AQ1238%20wd%3AQ1235%20wd%3AQ1233%20wd%3AQ1230%20wd%3AQ1220%20wd%3AQ3956186%20wd%3AQ320963%20wd%3AQ273228%20wd%3AQ367342%20wd%3AQ366104%20wd%3AQ314004%20wd%3AQ171834%20wd%3AQ316288%20wd%3AQ312058%20wd%3AQ434786%20wd%3AQ332709%20wd%3AQ192818%20wd%3AQ336259%20wd%3AQ316226%20wd%3AQ202209%20wd%3AQ11860%20wd%3AQ208100%20wd%3AQ47602%20wd%3AQ47904%20wd%3AQ674957%20wd%3AQ47563%20wd%3AQ1071031%20wd%3AQ53844829%20wd%3AQ294460%20wd%3AQ451791%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-brothers-of-italy]: [Wikipedia: Brothers of Italy](https://en.wikipedia.org/wiki/Brothers_of_Italy) "have variously described FdI's political position as right-wing, radical right, as well as far-right" (checked 2026-12-23 by agent)
 [^kingdom]: [Wikipedia: Kingdom of Italy](https://en.wikipedia.org/wiki/Kingdom_of_Italy) "The King of Italy was formally the holder of state power, but he could only exercise the right of legislation in conjunction with the national parliament, and the government was de facto responsible to parliament." (checked 2026-12-23 by agent)
@@ -380,3 +410,15 @@ A parliamentary republic led in practice by the prime minister.[^power]
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ271148%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ796897%20wd%3AQ25160174%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^allied-control]: [Wikipedia: Italian Civil War](https://en.wikipedia.org/wiki/Italian_Civil_War) "The Italian Republic remained under the control of Allied Military Government of Occupied Territories until the Treaty of Peace with Italy in 1947" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Italy](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Italy](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Italy](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=IT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Italy](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=IT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Italy](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=IT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Italy](https://data.worldbank.org/indicator/SM.POP.NETM?locations=IT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Italy](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=IT) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Iceland Reykjavík 24 August 1949 000, 370,335 103,000 km (39,769 sq mi) 0.0 35,309 Icelandic Italy" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Italy IT March 25, 1957 Founder" (checked 2026-12-23 by agent)
+[^in-european-union-start]: [Wikipedia: European Economic Community](https://en.wikipedia.org/wiki/European_Economic_Community) "Treaty signed 25 March 1957 • Established 1 January 1958 ... among its six founding members : Belgium , France , Italy , Luxembourg , the Netherlands and West Germany" (checked 2026-12-23 by agent)
+[^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "The informal gathering of senior financial officials from the United States, United Kingdom, West Germany , Japan, and France became known as the 'Group of Five' ... France hosted a three-day summit in November 1975 , inviting the Group of Five plus Italy ... 1st 15–17 November 1975 France" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)

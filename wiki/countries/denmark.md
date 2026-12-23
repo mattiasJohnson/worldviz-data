@@ -15,6 +15,13 @@ flag: dk
 
 A monarchy governed by the prime minister and the cabinet.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Copenhagen |  |  | [^factbook] | feed:factbook |
+| Area | 43094 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -167,6 +174,20 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | Parliament | Citizens' Party (BP) | 4 | 2026-03-24 |  | [^ipu-2026-03-24] | feed:ipu |
 | Parliament | Not listed by the source | 4 | 2026-03-24 |  | [^ipu-2026-03-24] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO | founding member | 1949-08-24 |  | [^in-nato] | agent |
+| European Union | then the European Communities | 1973-01-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3.2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 17000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -191,6 +212,8 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | Aged under 15 | 15.56 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.47 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.25 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 88.85 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 22103 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -200,6 +223,10 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | GDP per person | 78372 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 325919715462 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 274898397812 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.45 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.89 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.53 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.34 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -253,6 +280,7 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | Energy use per person | 2493 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 47.27 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 44.53 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 4.28 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 33300000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 40670000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -305,3 +333,12 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 [^since-1901]: [Wikipedia: Monarchy of Denmark](https://en.wikipedia.org/wiki/Monarchy_of_Denmark) "Denmark had been operating as a parliamentary democracy since the Cabinet of Deuntzer in 1901" (checked 2026-12-23 by agent)
 [^military-rule]: [Wikipedia: Denmark in World War II](https://en.wikipedia.org/wiki/Denmark_in_World_War_II) "on 29 August 1943, Germany declared martial law and placed Denmark under direct military occupation" (checked 2026-12-23 by agent)
 [^deuntzer]: [Wikipedia: Cabinet of Deuntzer](https://en.wikipedia.org/wiki/Cabinet_of_Deuntzer) "The new cabinet was officially announced after about a week on 24 July 1901" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Denmark](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=DK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Denmark](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=DK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Denmark](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=DK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Denmark](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=DK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Denmark](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=DK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Denmark](https://data.worldbank.org/indicator/SM.POP.NETM?locations=DK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Denmark](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=DK) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Denmark Copenhagen 24 August 1949" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Denmark DK 1 January 1973" (checked 2026-12-23 by agent)

@@ -17,10 +17,20 @@ government_title: Head of government
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Pretoria (administrative capital); Cape Town (legislative capital); Bloemfontein (judicial capital) |  |  | [^factbook] | feed:factbook |
+| Area | 1219090 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| = Head of government |  | 1910-05-31 | 1984-09-14 | [^power-pm] | agent |
+| = Head of state |  | 1984-09-14 | 1994-05-10 | [^power-state-president] | agent |
+| = Head of state |  | 1994-05-10 | 2018-02-15 | [^power-1994] | agent |
 | = Head of state |  | 2018-02-15 |  | [^power] | agent |
 
 ## Head of state
@@ -124,6 +134,21 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Pan Africanist Congress (PAC) | 1 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
 | Parliament | Al Jama'ah | 1 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1994-06-06 |  | [^in-african-union] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+| BRICS |  | 2010-12-24 |  | [^in-brics] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.7 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 65000-70000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -162,6 +187,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 25.72 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.21 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 66.31 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 63.82 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 146370 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -171,6 +198,10 @@ A republic where the president is both head of state and head of government.[^po
 | GDP per person | 6945 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 134239869870 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 124765670478 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.95 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.21 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 32.39 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 7.33 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -224,6 +255,7 @@ A republic where the president is both head of state and head of government.[^po
 | Energy use per person | 1907 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 93.27 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -13.64 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 6.88 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 242760000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 236840000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 4.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -301,3 +333,16 @@ A republic where the president is both head of state and head of government.[^po
 [^wikidata-elections]: [Wikidata: presidential elections, South Africa](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ258%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2014-05-21]: [Wikipedia: 2014 South African presidential election](https://en.wikipedia.org/wiki/2014_South_African_presidential_election) "occurred in South Africa on 21 May 2014 ... The ANC used their majority to re-elect Jacob Zuma" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, South Africa](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ380398%20wd%3AQ726156%20wd%3AQ886942%20wd%3AQ726202%20wd%3AQ726161%20wd%3AQ359566%20wd%3AQ313903%20wd%3AQ212286%20wd%3AQ1077326%20wd%3AQ151813%20wd%3AQ8023%20wd%3AQ101547%20wd%3AQ467838%20wd%3AQ152327%20wd%3AQ57282%20wd%3AQ1148669%20wd%3AQ214321%20wd%3AQ317449%20wd%3AQ359536%20wd%3AQ297000%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, South Africa](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, South Africa](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, South Africa](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, South Africa](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, South Africa](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, South Africa](https://data.worldbank.org/indicator/SM.POP.NETM?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, South Africa](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^in-brics]: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) "South Africa officially became a member nation on 24 December 2010" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... South Africa 1994-06-06" (checked 2026-12-23 by agent)
+[^power-pm]: [Wikipedia: Prime Minister of South Africa](https://en.wikipedia.org/wiki/Prime_Minister_of_South_Africa) "Formation 31 May 1910 ... Abolished 14 September 1984 ... was the head of government in South Africa between 1910 and 1984 ... the prime minister was the country's leading political figure and de facto chief executive" (checked 2026-12-23 by agent)
+[^power-state-president]: [Wikipedia: State President of South Africa](https://en.wikipedia.org/wiki/State_President_of_South_Africa) "Formation 31 May 1961 (ceremonial) 3 September 1984 (executive) ... Abolished 10 May 1994 ... was the head of state of South Africa from 1961 to 1994, and also head of government from 1984 to 1994 ... 6 14 September 1984 19 January 1989" (checked 2026-12-23 by agent)
+[^power-1994]: [Wikipedia: State President of South Africa](https://en.wikipedia.org/wiki/State_President_of_South_Africa) "the position of South African head of state and head of government from 1994 onwards ... Abolished 10 May 1994 ... Nelson Mandela , was sworn in as President of South Africa on 10 May 1994" (checked 2026-12-23 by agent)

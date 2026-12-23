@@ -13,7 +13,12 @@ BY = re.compile(r"^(feed:[a-z0-9-]+|agent|human)$")
 LEVELS = ("national", "regional", "local")
 POSITIONS = ("far left", "left", "centre-left", "centre", "centre-right", "right", "far right")
 CERTAINTY = ("confirmed", "expected", "deadline")  # deadline: the latest day the law allows
-OPTIONAL = ("To", "Office", "Share", "World share")
+OPTIONAL = ("To", "Office", "Share", "World share", "Note")
+MAY_BE_EMPTY = {("People", "Year"), ("Leaders' parties", "From"), ("Basics", "Unit"), ("Basics", "Year")}
+# The groups of countries the map can show. A new one also needs its name in the website's app.js.
+GROUPS = ("NATO", "Warsaw Pact", "European Union", "G7", "G20", "BRICS", "Shanghai Cooperation Organisation", "CSTO", "Eurasian Economic Union",
+          "OPEC", "Arab League", "Gulf Cooperation Council", "African Union", "ASEAN", "Mercosur")
+NUMBER = re.compile(r"^-?\d+(\.\d+)?$")
 
 
 def real_date(s: str) -> bool:
@@ -54,7 +59,7 @@ def check_page(page: Page) -> tuple[list[str], list[str]]:
         for row in rows:
             at = f"{section}, {row.get('Name') or row.get('Election') or row.get('Party') or row.get('Group') or row.get('Fact') or row.get('Resource') or row.get('Place') or row.get('Date') or row.get('Country')}"
             for col in TABLES[section]:
-                if not row[col] and col not in OPTIONAL and (section, col) not in (("People", "Year"), ("Leaders' parties", "From")):
+                if not row[col] and col not in OPTIONAL and (section, col) not in MAY_BE_EMPTY:
                     err.append(f"{at}: '{col}' is empty")
             ids = refs_in(row["Ref"])
             used.update(ids)
@@ -75,6 +80,8 @@ def check_page(page: Page) -> tuple[list[str], list[str]]:
                 err.append(f"{at}: ends before it starts")
             if section == "Party positions" and not set(row["Position"].split(" to ")) <= set(POSITIONS):
                 err.append(f"{at}: 'Position' must be one of {', '.join(POSITIONS)}, or a span such as 'centre to centre-right'")
+            if section == "Memberships" and row["Group"] not in GROUPS:
+                err.append(f"{at}: 'Group' must be one of {', '.join(GROUPS)}")
             if section == "Presidential elections" and (not real_date(row["Date"]) or row["Date"] > today):
                 err.append(f"{at}: 'Date' must be a day that has passed: {row['Date']}")
             if section == "Upcoming elections":
@@ -87,7 +94,10 @@ def check_page(page: Page) -> tuple[list[str], list[str]]:
                 if row["Certainty"] not in CERTAINTY:
                     err.append(f"{at}: 'Certainty' must be one of {', '.join(CERTAINTY)}")
             for col in ("Seats", "Value", "Share", "World share"):
-                if row.get(col) and not re.match(r"^-?\d+(\.\d+)?$", row[col]):
+                if not row.get(col) or section == "Basics" and row["Fact"] == "Capital":
+                    continue
+                # sources on armies often give only a range, such as 40000-50000
+                if not all(NUMBER.match(v) for v in (row[col].split("-") if section == "Defence" else [row[col]])):
                     err.append(f"{at}: '{col}' must be a plain number")
             if row.get("Name", "").startswith("=") and (section != "Real power" or row["Name"] not in DELEGATES):
                 err.append(f"{at}: unknown reference to another table")

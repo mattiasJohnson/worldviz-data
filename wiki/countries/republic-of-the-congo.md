@@ -17,6 +17,13 @@ government_office: Q30101451
 
 A republic where President Denis Sassou Nguesso dominates politics.[^power] He has been president since 1997.[^since-1997]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Brazzaville |  |  | [^factbook] | feed:factbook |
+| Area | 342000 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -123,6 +130,20 @@ A republic where President Denis Sassou Nguesso dominates politics.[^power] He h
 | Parliament | Congolese Movement for Democracy and Integrated Development (MCDDI) | 1 | 2022-07-10 |  | [^ipu-2022-07-10] | feed:ipu |
 | Parliament | Patriotic Union for Democracy and Progress (UPDP) | 1 | 2022-07-10 |  | [^ipu-2022-07-10] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+| OPEC |  | 2018 |  | [^in-opec] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 12000-14000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -160,6 +181,8 @@ A republic where President Denis Sassou Nguesso dominates politics.[^power] He h
 | Aged under 15 | 39.94 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.11 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 66 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 64.12 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -2999 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -169,6 +192,10 @@ A republic where President Denis Sassou Nguesso dominates politics.[^power] He h
 | GDP per person | 2515 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 7830871682 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 7117259247 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.08 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.4 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 19.88 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 37.71 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -232,6 +259,7 @@ A republic where President Denis Sassou Nguesso dominates politics.[^power] He h
 | Energy use per person | 530.07 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 44.14 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -370.83 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 1.34 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -286,3 +314,12 @@ A republic where President Denis Sassou Nguesso dominates politics.[^power] He h
 [^wikidata-parties]: [Wikidata: party membership of leaders, Republic of the Congo](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ559442%20wd%3AQ454025%20wd%3AQ740411%20wd%3AQ3169789%20wd%3AQ57418%20wd%3AQ324321%20wd%3AQ2849324%20wd%3AQ2839968%20wd%3AQ1953445%20wd%3AQ767085%20wd%3AQ57890%20wd%3AQ23928873%20wd%3AQ4752077%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-congolese-party-of-labour]: [Wikipedia: Congolese Party of Labour](https://en.wikipedia.org/wiki/Congolese_Party_of_Labour) "Political position Centre-left" (checked 2026-12-23 by agent)
 [^power-since]: [Wikipedia: Denis Sassou Nguesso](https://en.wikipedia.org/wiki/Denis_Sassou_Nguesso) "On 25 October 1997, Sassou Nguesso was sworn in" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Republic of the Congo](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Republic of the Congo](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Republic of the Congo](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Republic of the Congo](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Republic of the Congo](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Republic of the Congo](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Republic of the Congo](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CG) (checked 2026-12-23 by feed:worldbank)
+[^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "Republic of the Congo Central Africa Since 2018" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Republic of the Congo 1963-05-25" (checked 2026-12-23 by agent)

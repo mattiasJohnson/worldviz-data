@@ -17,6 +17,13 @@ government_office: Q45369
 
 A republic where the prime minister and cabinet govern.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Bratislava |  |  | [^factbook] | feed:factbook |
+| Area | 49035 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -101,6 +108,20 @@ A republic where the prime minister and cabinet govern.[^power]
 | Parliament | Freedom and Solidarity (SaS) | 11 | 2023-09-30 |  | [^ipu-2023-09-30] | feed:ipu |
 | Parliament | Slovak National Party (SNS) | 10 | 2023-09-30 |  | [^ipu-2023-09-30] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO |  | 2004-03-29 |  | [^in-nato] | agent |
+| European Union |  | 2004-05-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 17000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -132,6 +153,8 @@ A republic where the prime minister and cabinet govern.[^power]
 | Aged under 15 | 15.57 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.46 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.37 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 53.19 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -31377 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -141,6 +164,10 @@ A republic where the prime minister and cabinet govern.[^power]
 | GDP per person | 28540 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 131496787423 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 131733585559 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.81 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 4 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.36 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.23 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -204,6 +231,7 @@ A republic where the prime minister and cabinet govern.[^power]
 | Energy use per person | 2925 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 58.13 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 53.05 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 5.51 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -262,3 +290,12 @@ A republic where the prime minister and cabinet govern.[^power]
 [^party-peter-pellegrini]: [Wikipedia: Peter Pellegrini](https://en.wikipedia.org/wiki/Peter_Pellegrini) "Party Independent Other political affiliations Direction – Social Democracy (2000–2020) Voice – Social Democracy (2020–2024)" (checked 2026-12-23 by agent)
 [^stands-direction-social-democracy]: [Wikipedia: Direction – Social Democracy](https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy) "Political position Centre-left to left-wing" (checked 2026-12-23 by agent)
 [^since-1993]: [Wikipedia: Prime Minister of Slovakia](https://en.wikipedia.org/wiki/Prime_Minister_of_Slovakia) "in practice, the appointee is the country's political leader ... Since 1993, when Slovakia gained independence" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Slovakia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Slovakia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Slovakia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Slovakia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Slovakia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Slovakia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Slovakia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Bulgaria , Estonia , Latvia , Lithuania , Romania , Slovakia , and Slovenia (2004) ... Romania Bucharest 29 March 2004 0 19,328,560 238,391 km (92,043 sq mi) 2.25 403,395 Romanian Slovakia" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Slovakia SK 1 May 2004" (checked 2026-12-23 by agent)

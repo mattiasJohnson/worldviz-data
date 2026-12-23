@@ -48,6 +48,12 @@ A former state that joined West Germany on 3 October 1990. The leader of the Soc
 | Lothar de Maizière | Chairman of the Council of Ministers | 1990 | 1990 | [^wikidata-p6] | feed:wikidata |
 | Lothar de Maizière | Chairman of the Council of Ministers | 1990-04-12 | 1990-10-02 | [^wikidata-p6-earlier] | feed:wikidata |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Warsaw Pact | founding member | 1955-05-14 | 1990-09-24 | [^in-warsaw-pact] | agent |
+
 [^ulbricht]: [Wikipedia: Walter Ulbricht](https://en.wikipedia.org/wiki/Walter_Ulbricht) "As the First Secretary of the Communist Socialist Unity Party from 1950 to 1971, he was the chief decision-maker in the country." (checked 2026-12-23 by agent)
 [^ulbricht-dates]: [Wikipedia: Walter Ulbricht](https://en.wikipedia.org/wiki/Walter_Ulbricht) "First Secretary of the Socialist Unity Party In office 25 July 1950 – 3 May 1971" (checked 2026-12-23 by agent)
 [^honecker]: [Wikipedia: Erich Honecker](https://en.wikipedia.org/wiki/Erich_Honecker) "As the leader of East Germany, Honecker was viewed as a dictator." (checked 2026-12-23 by agent)
@@ -61,3 +67,4 @@ A former state that joined West Germany on 3 October 1990. The leader of the Soc
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ889294%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: East Germany, head of government](https://www.wikidata.org/wiki/Q16957#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Chairman of the Council of Ministers)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2335229%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of ... German Democratic Republic (officially withdrew on 24 September 1990" (checked 2026-12-23 by agent)

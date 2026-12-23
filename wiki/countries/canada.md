@@ -15,6 +15,13 @@ flag: ca
 
 A federal monarchy where the prime minister governs.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Ottawa |  |  | [^factbook] | feed:factbook |
+| Area | 9984670 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -115,6 +122,21 @@ A federal monarchy where the prime minister governs.[^power]
 | Parliament | NDP-New Democratic Party (NDP) | 7 | 2025-04-28 |  | [^ipu-2025-04-28] | feed:ipu |
 | Parliament | Green Party | 1 | 2025-04-28 |  | [^ipu-2025-04-28] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO | founding member | 1949-08-24 |  | [^in-nato] | agent |
+| G7 |  | 1976-06-27 |  | [^in-g7] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 75000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -158,6 +180,8 @@ A federal monarchy where the prime minister governs.[^power]
 | Aged under 15 | 14.98 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.25 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.11 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 82.88 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 326204 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -167,6 +191,10 @@ A federal monarchy where the prime minister governs.[^power]
 | GDP per person | 55728 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 726884977185 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 747481417673 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.85 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.07 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 6.91 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 4.95 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -220,6 +248,7 @@ A federal monarchy where the prime minister governs.[^power]
 | Energy use per person | 7119 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 76.63 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -95.02 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 14.01 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 652440000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 645640000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 13.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -297,3 +326,13 @@ A federal monarchy where the prime minister governs.[^power]
 [^power]: [Wikipedia: Prime Minister of Canada](https://en.wikipedia.org/wiki/Prime_Minister_of_Canada) "meaning the prime minister effectively carries out those duties ascribed to the sovereign or governor general, leaving the latter to act in predominantly ceremonial fashions" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Canada](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ128702%20wd%3AQ128686%20wd%3AQ128664%20wd%3AQ128655%20wd%3AQ128633%20wd%3AQ128626%20wd%3AQ128614%20wd%3AQ128604%20wd%3AQ8619%20wd%3AQ128574%20wd%3AQ128568%20wd%3AQ128553%20wd%3AQ128543%20wd%3AQ128529%20wd%3AQ206%20wd%3AQ3099714%20wd%3AQ192533%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-liberal-party-of-canada]: [Wikipedia: Liberal Party of Canada](https://en.wikipedia.org/wiki/Liberal_Party_of_Canada) "generally sits at the centre to centre-left of the Canadian political spectrum" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Canada](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Canada](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Canada](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Canada](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Canada](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Canada](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Canada](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Canada Ottawa Toronto 24 August 1949" (checked 2026-12-23 by agent)
+[^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "As the G7 2nd 27–28 June 1976 ... Canada joined the group, forming the G7" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)

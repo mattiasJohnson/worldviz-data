@@ -18,6 +18,13 @@ government_office: Q878151
 
 A republic led by a president who is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | San Salvador |  |  | [^factbook] | feed:factbook |
+| Area | 21041 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -145,6 +152,13 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Christian Democratic Party (PDC) | 1 | 2024-02-04 |  | [^ipu-2024-02-04] | feed:ipu |
 | Parliament | Vamos | 1 | 2024-02-04 |  | [^ipu-2024-02-04] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 25000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -170,6 +184,8 @@ A republic led by a president who is both head of state and head of government.[
 | Aged under 15 | 24.38 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.77 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.3 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 75.52 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -23934 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -179,6 +195,10 @@ A republic led by a president who is both head of state and head of government.[
 | GDP per person | 5767 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 11763690000 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 20597470000 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.91 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.26 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.3 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.54 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -232,6 +252,7 @@ A republic led by a president who is both head of state and head of government.[
 | Energy use per person | 786.9 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 58.01 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 62.14 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 1.51 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 6460000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 6270000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from hydropower | 30.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -295,3 +316,10 @@ A republic led by a president who is both head of state and head of government.[
 [^party-nayib-bukele]: [Wikipedia: Nayib Bukele](https://en.wikipedia.org/wiki/Nayib_Bukele) "Party Nuevas Ideas (since 2017)" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, El Salvador](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ887693%20wd%3AQ715119%20wd%3AQ250808%20wd%3AQ360283%20wd%3AQ365374%20wd%3AQ381018%20wd%3AQ381002%20wd%3AQ211000%20wd%3AQ57342%20wd%3AQ936831%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^wikidata-elections]: [Wikidata: presidential elections, El Salvador](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ792%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^worldbank-growth]: [World Bank: GDP growth, El Salvador](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, El Salvador](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, El Salvador](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, El Salvador](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, El Salvador](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, El Salvador](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, El Salvador](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SV) (checked 2026-12-23 by feed:worldbank)

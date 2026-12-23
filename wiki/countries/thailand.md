@@ -17,6 +17,13 @@ government_office: Q12376089
 
 A constitutional monarchy with a prime minister as head of government.[^power] Under the 2017 constitution, the junta appointed a senate that helped choose the prime minister.[^senate-2017] Real power is left empty, because no current source was found on how much the army still decides.
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Bangkok |  |  | [^factbook] | feed:factbook |
+| Area | 513120 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -183,6 +190,19 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 | Parliament | Palang Pracharath Party | 5 | 2026-02-08 |  | [^ipu-2026-02-08] | feed:ipu |
 | Parliament | Prachachat Party | 5 | 2026-02-08 |  | [^ipu-2026-02-08] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| ASEAN | founding member | 1967-08-08 |  | [^in-asean] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.1 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 350000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -209,6 +229,8 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 | Aged under 15 | 14.41 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.2 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.56 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 62.8 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 27509 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -218,6 +240,10 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 | GDP per person | 8056 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 410818522225 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 388562941810 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.44 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | -0.13 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 0.78 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.82 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -271,6 +297,7 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 | Energy use per person | 1835 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 79.11 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 57.27 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.96 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 188240000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 225100000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -334,3 +361,11 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 [^power]: [Wikipedia: Politics of Thailand](https://en.wikipedia.org/wiki/Politics_of_Thailand) "the prime minister is the head of government and a hereditary monarch is head of state" (checked 2026-12-23 by agent)
 [^stands-bhumjaithai-party]: [Wikipedia: Bhumjaithai Party](https://en.wikipedia.org/wiki/Bhumjaithai_Party) "Political position Centre-right to right-wing" (checked 2026-12-23 by agent)
 [^senate-2017]: [Wikipedia: Politics of Thailand](https://en.wikipedia.org/wiki/Politics_of_Thailand) "Under the 2017 constitution , the senate was appointed by the NCPO and would select the prime minister alongside the House of Representatives" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Thailand](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Thailand](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Thailand](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Thailand](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=TH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Thailand](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Thailand](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Thailand](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TH) (checked 2026-12-23 by feed:worldbank)
+[^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "ASEAN was founded on 8 August 1967 with five member states: Indonesia , Malaysia , the Philippines , Singapore , and Thailand ... Thailand Bangkok 513,115 65,339,612 126 1,329,324 0.798 Thai baht (THB; ฿) Thai Vajiralongkorn Anutin Charnvirakul 8 August 1967" (checked 2026-12-23 by agent)

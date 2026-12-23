@@ -16,10 +16,20 @@ appointed: yes
 
 A monarchy ruled in the king's name. The crown prince is considered its real ruler.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Riyadh |  |  | [^factbook] | feed:factbook |
+| Area | 2149690 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Ibn Saud | King | 1932-09-23 | 1953-11-09 | [^leader-ibn-saud] | agent |
+| Fahd bin Abdulaziz | Crown Prince under King Khalid | 1975 | 1982 | [^leader-fahd] | agent |
+| Abdullah bin Abdulaziz | Crown Prince under King Fahd | 1995 | 2005-08-01 | [^leader-abdullah] | agent |
 | Mohammed bin Salman | Crown Prince, and Prime Minister from 2022 | 2017-06-21 |  | [^power][^pm-2022] | agent |
 
 ## Head of state
@@ -46,6 +56,22 @@ A monarchy ruled in the king's name. The crown prince is considered its real rul
 | Abdullah | Prime Minister | 2005-08-01 | 2015-01-23 | [^wikidata-p6] | feed:wikidata |
 | Salman | Prime Minister | 2015-01-23 |  | [^wikidata-p6] | feed:wikidata |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League | founding member | 1945-03-22 |  | [^in-arab-league] | agent |
+| OPEC | founding member | 1960 |  | [^in-opec] | agent |
+| Gulf Cooperation Council | founding member | 1981-05-25 |  | [^in-gulf-cooperation-council] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 7.1 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 250000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -65,6 +91,8 @@ A monarchy ruled in the king's name. The crown prince is considered its real rul
 | Aged under 15 | 23.62 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.31 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.98 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 84.61 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 119738 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -74,6 +102,10 @@ A monarchy ruled in the king's name. The crown prince is considered its real rul
 | GDP per person | 34445 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 380369866667 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 358207200000 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.59 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.04 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.04 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 25.57 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -127,6 +159,7 @@ A monarchy ruled in the king's name. The crown prince is considered its real rul
 | Energy use per person | 6676 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 99.74 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -151.44 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 18.48 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 454640000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 454590000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -180,3 +213,17 @@ A monarchy ruled in the king's name. The crown prince is considered its real rul
 [^wikidata-p6]: [Wikidata: Saudi Arabia, head of government](https://www.wikidata.org/wiki/Q851#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Salman of Saudi Arabia](https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia) "Crown Prince Mohammed bin Salman, is considered the de facto ruler of Saudi Arabia due to the King's poor health ... on 21 June 2017 and designated his son Mohammed bin Salman as the new crown prince" (checked 2026-12-23 by agent)
 [^pm-2022]: [Wikipedia: Salman of Saudi Arabia](https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia) "Mohammed replaced his father as prime minister in 2022" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Saudi Arabia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Saudi Arabia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Saudi Arabia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Saudi Arabia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Saudi Arabia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Saudi Arabia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Saudi Arabia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SA) (checked 2026-12-23 by feed:worldbank)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "It was founded on 14 September 1960 in Baghdad by the first five members: Iran , Iraq , Kuwait , Saudi Arabia and Venezuela ... Saudi Arabia Middle East Since 1960" (checked 2026-12-23 by agent)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Saudi Arabia ( 1945-03-22 ) 22 March 1945 ... The founding members were Egypt , Iraq , Lebanon , Syria , Saudi Arabia , Jordan (entering under the name of Transjordan ), and Yemen (which from 1967 was generally known under the name North Yemen )" (checked 2026-12-23 by agent)
+[^in-gulf-cooperation-council]: [Wikipedia: Gulf Cooperation Council](https://en.wikipedia.org/wiki/Gulf_Cooperation_Council) "comprising Bahrain , Kuwait , Oman , Qatar , Saudi Arabia , and the United Arab Emirates ... The Charter of the GCC was signed on 25 May 1981, formally establishing the institution ... The signatory states on the founding document are the only current members of the GCC" (checked 2026-12-23 by agent)
+[^leader-ibn-saud]: [Wikipedia: Ibn Saud](https://en.wikipedia.org/wiki/Ibn_Saud) "he ruled and expanded the state under various titles as its territory grew , until the proclamation of the Kingdom of Saudi Arabia on 23 September 1932 , reigning as its king until his death on 9 November 1953" (checked 2026-12-23 by agent)
+[^leader-fahd]: [Wikipedia: Fahd of Saudi Arabia](https://en.wikipedia.org/wiki/Fahd_of_Saudi_Arabia) "Crown Prince of Saudi Arabia from 1975 to 1982 ... the de facto leader of the country during King Khalid's reign" (checked 2026-12-23 by agent)
+[^leader-abdullah]: [Wikipedia: Abdullah of Saudi Arabia](https://en.wikipedia.org/wiki/Abdullah_of_Saudi_Arabia) "was King and Prime Minister of Saudi Arabia from 1 August 2005 ... After King Fahd suffered a serious stroke in 1995, Abdullah became the de facto ruler of Saudi Arabia until ascending the throne a decade later ... Crown Prince Abdullah acted as de facto regent of Saudi Arabia" (checked 2026-12-23 by agent)

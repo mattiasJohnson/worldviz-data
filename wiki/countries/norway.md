@@ -16,6 +16,13 @@ government_office: Q2334076
 
 A monarchy led by the prime minister.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Oslo |  |  | [^factbook] | feed:factbook |
+| Area | 323802 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -153,6 +160,19 @@ A monarchy led by the prime minister.[^power]
 | Parliament | Christian Democratic Party | 7 | 2025-09-08 |  | [^ipu-2025-09-08] | feed:ipu |
 | Parliament | Liberal Party | 3 | 2025-09-08 |  | [^ipu-2025-09-08] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO | founding member | 1949-08-24 |  | [^in-nato] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3.4 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 27000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -179,6 +199,8 @@ A monarchy led by the prime minister.[^power]
 | Aged under 15 | 15.92 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.45 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.16 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 83.57 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 29798 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -188,6 +210,10 @@ A monarchy led by the prime minister.[^power]
 | GDP per person | 94594 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 240819559118 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 178757867735 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.09 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.04 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.64 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 10.05 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -241,6 +267,7 @@ A monarchy led by the prime minister.[^power]
 | Energy use per person | 4877 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 48.24 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -729.01 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 7.18 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 160810000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 137710000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -300,3 +327,11 @@ A monarchy led by the prime minister.[^power]
 [^since-1884]: [Wikipedia: Monarchy of Norway](https://en.wikipedia.org/wiki/Monarchy_of_Norway) "Formally, the king appoints the government according to his own judgment, but parliamentary practice has been in place since 1884." (checked 2026-12-23 by agent)
 [^terboven]: [Wikipedia: Reichskommissariat Norwegen](https://en.wikipedia.org/wiki/Reichskommissariat_Norwegen) "Reichskommissar Terboven held control over Norway as a governor ... Quisling became Minister President of Norway in 1942 but lacked any real power" (checked 2026-12-23 by agent)
 [^terboven-dates]: [Wikipedia: Josef Terboven](https://en.wikipedia.org/wiki/Josef_Terboven) "Reichskommissar for the Occupied Norwegian Territories In office 24 April 1940 – 7 May 1945" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Norway](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Norway](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Norway](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=NO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Norway](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=NO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Norway](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Norway](https://data.worldbank.org/indicator/SM.POP.NETM?locations=NO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Norway](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=NO) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Norway Oslo 24 August 1949" (checked 2026-12-23 by agent)

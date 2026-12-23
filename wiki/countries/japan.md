@@ -17,6 +17,13 @@ government_office: Q274948
 
 A monarchy where the prime minister holds executive power under the constitution of 1947. The Allies occupied the country until 1952.[^power][^occupation]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Tokyo |  |  | [^factbook] | feed:factbook |
+| Area | 377915 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -245,6 +252,20 @@ A monarchy where the prime minister holds executive power under the constitution
 | Parliament | Reiwa Shinsengumi | 1 | 2026-02-08 |  | [^ipu-2026-02-08] | feed:ipu |
 | Parliament | Genzei Nippon Yukoku Rengo | 1 | 2026-02-08 |  | [^ipu-2026-02-08] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| G7 | founding member | 1975-11-15 |  | [^in-g7] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.4 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 230000-240000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -269,6 +290,8 @@ A monarchy where the prime minister holds executive power under the constitution
 | Aged under 15 | 11.24 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.15 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 84.04 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 92.3 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 140579 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -278,6 +301,10 @@ A monarchy where the prime minister holds executive power under the constitution
 | GDP per person | 35951 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 920960002390 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 958381808469 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.19 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.17 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.45 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.05 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -331,6 +358,7 @@ A monarchy where the prime minister holds executive power under the constitution
 | Energy use per person | 3004 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 83.44 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 87.28 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 7.84 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 1029860000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 1029860000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 9.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -400,3 +428,12 @@ A monarchy where the prime minister holds executive power under the constitution
 [^occupation]: [Wikipedia: Occupation of Japan](https://en.wikipedia.org/wiki/Occupation_of_Japan) "It came into effect on April 28, 1952, formally ending all occupation powers of the Allied forces and restoring full sovereignty to Japan" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Japan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ174971%20wd%3AQ714039%20wd%3AQ243141%20wd%3AQ159048%20wd%3AQ297628%20wd%3AQ315553%20wd%3AQ315842%20wd%3AQ315563%20wd%3AQ335177%20wd%3AQ145416%20wd%3AQ351661%20wd%3AQ354687%20wd%3AQ351652%20wd%3AQ351665%20wd%3AQ315594%20wd%3AQ315574%20wd%3AQ715231%20wd%3AQ160847%20wd%3AQ315549%20wd%3AQ335198%20wd%3AQ315725%20wd%3AQ333589%20wd%3AQ351656%20wd%3AQ315572%20wd%3AQ299142%20wd%3AQ179871%20wd%3AQ297644%20wd%3AQ317675%20wd%3AQ315584%20wd%3AQ315568%20wd%3AQ744989%20wd%3AQ315551%20wd%3AQ250828%20wd%3AQ315561%20wd%3AQ315591%20wd%3AQ315565%20wd%3AQ315555%20wd%3AQ310126%20wd%3AQ309374%20wd%3AQ313339%20wd%3AQ233499%20wd%3AQ130852%20wd%3AQ132345%20wd%3AQ101137%20wd%3AQ132596%20wd%3AQ122465%20wd%3AQ359480%20wd%3AQ1335527%20wd%3AQ1705028%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-liberal-democratic-party]: [Wikipedia: Liberal Democratic Party (Japan)](https://en.wikipedia.org/wiki/Liberal_Democratic_Party_%28Japan%29) "being on the right-wing of the political spectrum" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Japan](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=JP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Japan](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=JP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Japan](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=JP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Japan](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=JP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Japan](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=JP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Japan](https://data.worldbank.org/indicator/SM.POP.NETM?locations=JP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Japan](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=JP) (checked 2026-12-23 by feed:worldbank)
+[^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "The informal gathering of senior financial officials from the United States, United Kingdom, West Germany , Japan, and France became known as the 'Group of Five' ... France hosted a three-day summit in November 1975 , inviting the Group of Five plus Italy ... 1st 15–17 November 1975 France" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)

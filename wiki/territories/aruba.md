@@ -10,6 +10,13 @@ factbook: central-america-n-caribbean/aa.json
 
 # Aruba
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Oranjestad |  |  | [^factbook] | feed:factbook |
+| Area | 180 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -49,6 +56,8 @@ factbook: central-america-n-caribbean/aa.json
 | Aged under 15 | 16.52 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.61 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.5 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 61.75 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 111 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -58,6 +67,9 @@ factbook: central-america-n-caribbean/aa.json
 | GDP per person | 39785 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 3500616410 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 3245047994 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.37 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 4.26 | percent in a year | 2019 | [^worldbank-inflation] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Energy
 
@@ -73,6 +85,7 @@ factbook: central-america-n-caribbean/aa.json
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 83 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 5.15 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^governed]: [Wikipedia: Aruba](https://en.wikipedia.org/wiki/Aruba) "Aruba is a constituent country of the Kingdom of the Netherlands , with internal autonomy ... from 1806 to 1816, after which it was returned to Dutch authority" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, Aruba](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AW) (checked 2026-12-23 by feed:worldbank)
@@ -86,3 +99,9 @@ factbook: central-america-n-caribbean/aa.json
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Aruba](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AW) (checked 2026-12-23 by feed:worldbank)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Aruba](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/aa.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, Aruba](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Aruba](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Aruba](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=AW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Aruba](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Aruba](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Aruba](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AW) (checked 2026-12-23 by feed:worldbank)

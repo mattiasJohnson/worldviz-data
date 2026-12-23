@@ -15,10 +15,18 @@ flag: in
 
 A federal republic where the prime minister governs and the president is the nominal head.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | New Delhi |  |  | [^factbook] | feed:factbook |
+| Area | 3287263 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| = Head of government |  | 1947-08-15 | 2014-05-26 | [^power-pm] | agent |
 | = Head of government |  | 2014-05-26 |  | [^power] | agent |
 
 ## Head of state
@@ -226,6 +234,22 @@ A federal republic where the prime minister governs and the president is the nom
 | Parliament | AJSU Party (AJSU) | 1 | 2024-04-19 |  | [^ipu-2024-04-19] | feed:ipu |
 | Parliament | All India Majlis-E-Ittehadul Muslimeen  (AIMIM) | 1 | 2024-04-19 |  | [^ipu-2024-04-19] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+| BRICS | founding member | 2009-06-16 |  | [^in-brics] | agent |
+| Shanghai Cooperation Organisation |  | 2017-06-09 |  | [^in-shanghai-cooperation-organisation] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 1500000 | people | 2025 | [^factbook] | feed:factbook |
+| Nuclear warheads | 190 | warheads ready for use or in store | 2026 | [^nuclear-warheads] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -265,6 +289,8 @@ A federal republic where the prime minister governs and the president is the nom
 | Aged under 15 | 24.2 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.96 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.23 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 35.69 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -495753 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -274,6 +300,10 @@ A federal republic where the prime minister governs and the president is the nom
 | GDP per person | 2670 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 868031851784 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 956169020548 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 7.82 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.4 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.22 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 3.16 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -327,6 +357,7 @@ A federal republic where the prime minister governs and the president is the nom
 | Energy use per person | 776.54 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 76.16 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 36.03 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.17 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 2081600000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 2082820000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 2.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -427,3 +458,15 @@ A federal republic where the prime minister governs and the president is the nom
 [^election-2022-07-18]: [Wikipedia: 2022 Indian presidential election](https://en.wikipedia.org/wiki/2022_Indian_presidential_election) "held on 18 July 2022 to elect the president of India ... Droupadi Murmu won the election" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, India](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ197736%20wd%3AQ156349%20wd%3AQ312557%20wd%3AQ317778%20wd%3AQ555247%20wd%3AQ336913%20wd%3AQ334851%20wd%3AQ297950%20wd%3AQ332157%20wd%3AQ235454%20wd%3AQ47854%20wd%3AQ57446%20wd%3AQ16845347%20wd%3AQ19901232%20wd%3AQ1047%20wd%3AQ317769%20wd%3AQ244689%20wd%3AQ1149%20wd%3AQ218661%20wd%3AQ4593%20wd%3AQ315338%20wd%3AQ334279%20wd%3AQ275146%20wd%3AQ233289%20wd%3AQ248484%20wd%3AQ41914%20wd%3AQ1058%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-bharatiya-janata-party]: [Wikipedia: Bharatiya Janata Party](https://en.wikipedia.org/wiki/Bharatiya_Janata_Party) "sitting on the right-wing to far-right of the political spectrum" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, India](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, India](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, India](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=IN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, India](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=IN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, India](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=IN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, India](https://data.worldbank.org/indicator/SM.POP.NETM?locations=IN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, India](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=IN) (checked 2026-12-23 by feed:worldbank)
+[^in-brics]: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) "The BRIC group's first formal summit , also held in Yekaterinburg, commenced on 16 June 2009, with Luiz Inácio Lula da Silva , Dmitry Medvedev , Manmohan Singh , and Hu Jintao , the respective leaders of Brazil, Russia, India, and China" (checked 2026-12-23 by agent)
+[^in-shanghai-cooperation-organisation]: [Wikipedia: Shanghai Cooperation Organisation](https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation) "Country Accession started Member since ... India 10 June 2015 9 June 2017 Pakistan" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... India 190" (checked 2026-12-23 by agent)
+[^power-pm]: [Wikipedia: Prime Minister of India](https://en.wikipedia.org/wiki/Prime_Minister_of_India) "Formation 15 August 1947 ... India follows a parliamentary system in which the prime minister is the presiding head of the government and chief of the executive of the government ... the head of state's official representative (i.e., the monarch, president, or governor-general ) usually holds a purely ceremonial position" (checked 2026-12-23 by agent)

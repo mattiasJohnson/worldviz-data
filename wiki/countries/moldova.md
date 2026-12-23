@@ -17,6 +17,13 @@ government_office: Q1769526
 
 A republic where the government holds executive power. The president has an important say in foreign affairs.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Chisinau |  |  | [^factbook] | feed:factbook |
+| Area | 33851 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -118,6 +125,12 @@ A republic where the government holds executive power. The president has an impo
 | Parliament | Our Party | 6 | 2025-09-28 |  | [^ipu-2025-09-28] | feed:ipu |
 | Parliament | Democracy at Home Party | 6 | 2025-09-28 |  | [^ipu-2025-09-28] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.6 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -152,6 +165,8 @@ A republic where the government holds executive power. The president has an impo
 | Aged under 15 | 19.53 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.73 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.33 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 43.73 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -29766 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -161,6 +176,10 @@ A republic where the government holds executive power. The president has an impo
 | GDP per person | 8562 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 6462088524 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 12397142178 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.42 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 7.76 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 1.5 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.24 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -224,6 +243,7 @@ A republic where the government holds executive power. The president has an impo
 | Energy use per person | 1432 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 82.37 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 85.12 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.42 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -281,3 +301,10 @@ A republic where the government holds executive power. The president has an impo
 [^party-maia-sandu]: [Wikipedia: Maia Sandu](https://en.wikipedia.org/wiki/Maia_Sandu) "Party Independent (2020–present) Other political affiliations Liberal Democratic Party (2014–2015) Party of Action and Solidarity (2016–2020)" (checked 2026-12-23 by agent)
 [^plahotniuc]: [Wikipedia: Vladimir Plahotniuc](https://en.wikipedia.org/wiki/Vladimir_Plahotniuc) "Until leaving the territory of the Republic of Moldova in 2019, he was considered to be the powerhouse of Moldovan politics in matters of influence, controlling Moldova's government and parliamentary majority." (checked 2026-12-23 by agent)
 [^plahotniuc-dates]: [Wikipedia: Vladimir Plahotniuc](https://en.wikipedia.org/wiki/Vladimir_Plahotniuc) "He was the chairman of the Democratic Party of Moldova (24 December 2016 – 24 June 2019) ... From his flight from Moldova in June 2019" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Moldova](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Moldova](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Moldova](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Moldova](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Moldova](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Moldova](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Moldova](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MD) (checked 2026-12-23 by feed:worldbank)

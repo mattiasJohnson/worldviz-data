@@ -17,10 +17,18 @@ government_office: Q866756
 
 A republic where the cabinet, led by the prime minister, holds most executive power.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Singapore |  |  | [^factbook] | feed:factbook |
+| Area | 719 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Lee Kuan Yew | Prime Minister | 1959 | 1990 | [^leader-lee] | agent |
 | = Head of government |  | 2024-05-15 |  | [^power] | agent |
 
 ## Head of state
@@ -84,6 +92,19 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 | Parliament | People's Action Party (PAP) | 87 | 2025-05-03 |  | [^ipu-2025-05-03] | feed:ipu |
 | Parliament | Workers' Party (WPS) | 12 | 2025-05-03 |  | [^ipu-2025-05-03] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| ASEAN | founding member | 1967-08-08 |  | [^in-asean] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 55000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -115,6 +136,8 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 | Aged under 15 | 11.69 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 0.97 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.35 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 100 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 16892 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -124,6 +147,10 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 | GDP per person | 98814 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1073990898314 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 860239550270 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.03 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.9 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.82 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -177,6 +204,7 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 | Energy use per person | 5246 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 97.25 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 293.87 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 9.75 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 60150000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 60440000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -230,3 +258,12 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Singapore 5 3 May 2025 5 Dec 2030 6 1 Sep 2023 Sep 2029" (checked 2026-12-23 by agent)
 [^party-tharman-shanmugaratnam]: [Wikipedia: Tharman Shanmugaratnam](https://en.wikipedia.org/wiki/Tharman_Shanmugaratnam) "Party Independent (2023–present) Other political affiliations People's Action Party (2001–2023)" (checked 2026-12-23 by agent)
 [^stands-people-s-action-party]: [Wikipedia: People's Action Party](https://en.wikipedia.org/wiki/People's_Action_Party) "Political position Centre-right" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Singapore](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Singapore](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Singapore](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Singapore](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Singapore](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Singapore](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Singapore](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SG) (checked 2026-12-23 by feed:worldbank)
+[^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "ASEAN was founded on 8 August 1967 with five member states: Indonesia , Malaysia , the Philippines , Singapore , and Thailand ... Singapore dollar (SGD; S$) English , Malay , Mandarin , and Tamil Tharman Shanmugaratnam Lawrence Wong 8 August 1967" (checked 2026-12-23 by agent)
+[^leader-lee]: [Wikipedia: Lee Kuan Yew](https://en.wikipedia.org/wiki/Lee_Kuan_Yew) "first prime minister of Singapore from 1959 to 1990. A member of the People's Action Party (PAP), his authoritarian governance oversaw the transformation of post-independence Singapore" (checked 2026-12-23 by agent)

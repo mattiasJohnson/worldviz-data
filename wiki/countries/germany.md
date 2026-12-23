@@ -17,6 +17,13 @@ A federal republic of 16 states.[^states] The chancellor leads the government.[^
 
 This page covers the Federal Republic, founded in 1949.
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Berlin |  |  | [^factbook] | feed:factbook |
+| Area | 357022 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -122,6 +129,22 @@ This page covers the Federal Republic, founded in 1949.
 | Bundestag | Christian Social Union of Bavaria (CSU) | 44 | 2025-02-23 |  | [^ipu-2025-02-23] | feed:ipu |
 | Bundestag | The South-Schleswigian Voters’ Association | 1 | 2025-02-23 |  | [^ipu-2025-02-23] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO |  | 1955-05-06 |  | [^in-nato] | agent |
+| European Union | founding member, then the European Economic Community | 1958-01-01 |  | [^in-european-union][^in-european-union-start] | agent |
+| G7 | founding member | 1975-11-15 |  | [^in-g7] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.4 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 185000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -149,6 +172,8 @@ This page covers the Federal Republic, founded in 1949.
 | Aged under 15 | 13.89 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.36 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 80.79 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 82.14 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -334072 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -158,6 +183,10 @@ This page covers the Federal Republic, founded in 1949.
 | GDP per person | 61283 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 2052030167542 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 1938669129229 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.23 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.17 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.71 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.08 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -211,6 +240,7 @@ This page covers the Federal Republic, founded in 1949.
 | Energy use per person | 2874 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 77.28 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 70.26 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 6.94 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 500470000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 520270000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -300,3 +330,15 @@ This page covers the Federal Republic, founded in 1949.
 [^wikidata-parties]: [Wikidata: party membership of leaders, Germany](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ75808%20wd%3AQ2594%20wd%3AQ2582%20wd%3AQ2573%20wd%3AQ2571%20wd%3AQ2569%20wd%3AQ2567%20wd%3AQ2563%20wd%3AQ2551%20wd%3AQ2542%20wd%3AQ61604%20wd%3AQ2540%20wd%3AQ44612%20wd%3AQ76658%20wd%3AQ2492%20wd%3AQ2496%20wd%3AQ2512%20wd%3AQ2514%20wd%3AQ2516%20wd%3AQ2518%20wd%3AQ2530%20wd%3AQ567%20wd%3AQ61053%20wd%3AQ566257%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-christian-democratic-union-of-germany]: [Wikipedia: Christian Democratic Union of Germany](https://en.wikipedia.org/wiki/Christian_Democratic_Union_of_Germany) "It is the major party of the centre-right in German politics" (checked 2026-12-23 by agent)
 [^stands-social-democratic-party-of-germany]: [Wikipedia: Social Democratic Party of Germany](https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Germany) "The SPD is regarded as a centre-left party" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Germany](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Germany](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Germany](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Germany](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Germany](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Germany](https://data.worldbank.org/indicator/SM.POP.NETM?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Germany](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Germany Berlin 6 May 1955" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Germany DE March 25, 1957 Founder" (checked 2026-12-23 by agent)
+[^in-european-union-start]: [Wikipedia: European Economic Community](https://en.wikipedia.org/wiki/European_Economic_Community) "Treaty signed 25 March 1957 • Established 1 January 1958 ... among its six founding members : Belgium , France , Italy , Luxembourg , the Netherlands and West Germany" (checked 2026-12-23 by agent)
+[^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "The informal gathering of senior financial officials from the United States, United Kingdom, West Germany , Japan, and France became known as the 'Group of Five' ... France hosted a three-day summit in November 1975 , inviting the Group of Five plus Italy ... 1st 15–17 November 1975 France" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)

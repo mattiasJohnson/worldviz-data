@@ -17,6 +17,13 @@ government_office: Q1344632
 
 A grand duchy where the prime minister leads the government.[^power] The grand duke is head of state.[^grand-duke]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Luxembourg |  |  | [^factbook] | feed:factbook |
+| Area | 2586 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -110,6 +117,20 @@ A grand duchy where the prime minister leads the government.[^power] The grand d
 | Parliament | Pirate Party (PIRATEN) | 3 | 2023-10-08 |  | [^ipu-2023-10-08] | feed:ipu |
 | Parliament | The Left (DÉI LÉNK) | 2 | 2023-10-08 |  | [^ipu-2023-10-08] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO | founding member | 1949-08-24 |  | [^in-nato] | agent |
+| European Union | founding member, then the European Economic Community | 1958-01-01 |  | [^in-european-union][^in-european-union-start] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 900 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -144,6 +165,8 @@ A grand duchy where the prime minister leads the government.[^power] The grand d
 | Aged under 15 | 15.75 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.25 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.2 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 94.88 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 5237 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -153,6 +176,10 @@ A grand duchy where the prime minister leads the government.[^power] The grand d
 | GDP per person | 147360 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 192728057158 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 161209915493 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.64 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.26 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 6.34 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -216,6 +243,7 @@ A grand duchy where the prime minister leads the government.[^power] The grand d
 | Energy use per person | 4522 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 69.31 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 109.84 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 10.56 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Upcoming elections
 
@@ -262,3 +290,13 @@ A grand duchy where the prime minister leads the government.[^power] The grand d
 [^monarch-limited]: [Wikipedia: Charlotte, Grand Duchess of Luxembourg](https://en.wikipedia.org/wiki/Charlotte,_Grand_Duchess_of_Luxembourg) "the powers of the monarch were severely restricted, thus codifying actual practices" (checked 2026-12-23 by agent)
 [^codified]: [Wikipedia: Constitution of Luxembourg](https://en.wikipedia.org/wiki/Constitution_of_Luxembourg) "15 May 1919 – National sovereignty was transferred from the monarch to the nation" (checked 2026-12-23 by agent)
 [^charlotte]: [Wikipedia: Charlotte, Grand Duchess of Luxembourg](https://en.wikipedia.org/wiki/Charlotte,_Grand_Duchess_of_Luxembourg) "Grand Duchess of Luxembourg Reign 14 January 1919 – 12 November 1964" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Luxembourg](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Luxembourg](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Luxembourg](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Luxembourg](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=LU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Luxembourg](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=LU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Luxembourg](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Luxembourg](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=LU) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Luxembourg 24 August 1949" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Luxembourg LU March 25, 1957 Founder" (checked 2026-12-23 by agent)
+[^in-european-union-start]: [Wikipedia: European Economic Community](https://en.wikipedia.org/wiki/European_Economic_Community) "Treaty signed 25 March 1957 • Established 1 January 1958 ... among its six founding members : Belgium , France , Italy , Luxembourg , the Netherlands and West Germany" (checked 2026-12-23 by agent)

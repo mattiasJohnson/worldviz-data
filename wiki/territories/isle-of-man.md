@@ -10,6 +10,13 @@ factbook: europe/im.json
 
 # Isle of Man
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Douglas |  |  | [^factbook] | feed:factbook |
+| Area | 572 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -43,6 +50,8 @@ factbook: europe/im.json
 | Aged under 15 | 13.91 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.54 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 81.09 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 52.14 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 166 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -50,6 +59,8 @@ factbook: europe/im.json
 |---|---|---|---|---|---|
 | GDP | 7576129933 | US dollars | 2023 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 90015 | US dollars | 2023 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | -2.04 | percent in a year | 2023 | [^worldbank-growth] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2019 | [^worldbank-resource-income] | feed:worldbank |
 
 [^governed]: [Wikipedia: Isle of Man](https://en.wikipedia.org/wiki/Isle_of_Man) "Revested into British Crown 10 May 1765 ... is a self-governing British Crown Dependency ... The government of the United Kingdom is responsible for the Isle of Man's military defence" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, Isle of Man](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IM) (checked 2026-12-23 by feed:worldbank)
@@ -60,3 +71,7 @@ factbook: europe/im.json
 [^worldbank-fertility]: [World Bank: Births per woman, Isle of Man](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=IM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Isle of Man](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=IM) (checked 2026-12-23 by feed:worldbank)
 [^factbook]: [CIA World Factbook, final edition: Isle of Man](https://github.com/factbook/factbook.json/blob/master/europe/im.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, Isle of Man](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Isle of Man](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=IM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Isle of Man](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=IM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Isle of Man](https://data.worldbank.org/indicator/SM.POP.NETM?locations=IM) (checked 2026-12-23 by feed:worldbank)

@@ -18,6 +18,12 @@ government_office: Q628102
 
 A republic where parliament elects the president, who is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Area | 21 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -132,6 +138,8 @@ A republic where parliament elects the president, who is both head of state and 
 | Aged under 15 | 37.15 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.29 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 62.28 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 100 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -122 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -141,6 +149,9 @@ A republic where parliament elects the president, who is both head of state and 
 | GDP per person | 14640 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 108730615 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 182512104 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.14 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | -0.12 | percent in a year | 2012 | [^worldbank-inflation] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -201,6 +212,7 @@ A republic where parliament elects the president, who is both head of state and 
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 80 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 0 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -251,3 +263,9 @@ A republic where parliament elects the president, who is both head of state and 
 [^wikidata-parties]: [Wikidata: party membership of leaders, Nauru](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ715836%20wd%3AQ888040%20wd%3AQ888025%20wd%3AQ917601%20wd%3AQ57543%20wd%3AQ66765492%20wd%3AQ58096%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^power]: [Wikipedia: Politics of Nauru](https://en.wikipedia.org/wiki/Politics_of_Nauru) "is elected by Parliament from among its members, and is both the head of state and the head of government of Nauru" (checked 2026-12-23 by agent)
 [^party-david-adeang]: [Wikipedia: David Adeang](https://en.wikipedia.org/wiki/David_Adeang) "Party Independent Other political affiliations Nauru First (2000s)" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Nauru](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Nauru](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Nauru](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=NR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Nauru](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Nauru](https://data.worldbank.org/indicator/SM.POP.NETM?locations=NR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Nauru](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=NR) (checked 2026-12-23 by feed:worldbank)

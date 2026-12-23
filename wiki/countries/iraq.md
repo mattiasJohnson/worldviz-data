@@ -17,10 +17,18 @@ government_office: Q1476165
 
 A republic where the prime minister holds executive power and heads the cabinet.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Baghdad |  |  | [^factbook] | feed:factbook |
+| Area | 438317 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Saddam Hussein | President | 1979-07-16 | 2003-04-09 | [^leader-saddam] | agent |
 | = Head of government |  | 2026-05-14 |  | [^power] | agent |
 
 ## Head of state
@@ -229,6 +237,20 @@ A republic where the prime minister holds executive power and heads the cabinet.
 | Parliament | Patriotic Union of Kurdistan (PUK) | 15 | 2025-11-11 |  | [^ipu-2025-11-11] | feed:ipu |
 | Parliament | Seats reserved for minority groups | 9 | 2025-11-11 |  | [^ipu-2025-11-11] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League | founding member | 1945-03-22 |  | [^in-arab-league] | agent |
+| OPEC | founding member | 1960 |  | [^in-opec] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 200000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -252,6 +274,8 @@ A republic where the prime minister holds executive power and heads the cabinet.
 | Aged under 15 | 36.03 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.22 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.42 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 69.94 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -1064 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -261,6 +285,10 @@ A republic where the prime minister holds executive power and heads the cabinet.
 | GDP per person | 4875 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 97159166156 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 99255828672 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | -2.16 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.3 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 15.48 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 43.45 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -324,6 +352,7 @@ A republic where the prime minister holds executive power and heads the cabinet.
 | Energy use per person | 1540 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 97.71 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -223.33 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 5.18 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -381,3 +410,13 @@ A republic where the prime minister holds executive power and heads the cabinet.
 [^wikidata-parties]: [Wikidata: party membership of leaders, Iraq](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1193377%20wd%3AQ307494%20wd%3AQ307459%20wd%3AQ307393%20wd%3AQ238046%20wd%3AQ1316%20wd%3AQ57306%20wd%3AQ17410819%20wd%3AQ808173%20wd%3AQ6496078%20wd%3AQ115579547%20wd%3AQ381150%20wd%3AQ369936%20wd%3AQ2462315%20wd%3AQ2004396%20wd%3AQ2005899%20wd%3AQ2915050%20wd%3AQ2891334%20wd%3AQ299732%20wd%3AQ1799369%20wd%3AQ660466%20wd%3AQ1388998%20wd%3AQ711468%20wd%3AQ715989%20wd%3AQ316495%20wd%3AQ400837%20wd%3AQ313816%20wd%3AQ307168%20wd%3AQ359766%20wd%3AQ4120445%20wd%3AQ315927%20wd%3AQ983370%20wd%3AQ57673%20wd%3AQ5639013%20wd%3AQ85317569%20wd%3AQ3700793%20wd%3AQ139573306%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-ali-al-zaidi]: [Wikipedia: Ali al-Zaidi](https://en.wikipedia.org/wiki/Ali_al-Zaidi) "Party Independent" (checked 2026-12-23 by agent)
 [^stands-patriotic-union-of-kurdistan]: [Wikipedia: Patriotic Union of Kurdistan](https://en.wikipedia.org/wiki/Patriotic_Union_of_Kurdistan) "Political position Centre-left to left-wing" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Iraq](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IQ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Iraq](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IQ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Iraq](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=IQ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Iraq](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=IQ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Iraq](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=IQ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Iraq](https://data.worldbank.org/indicator/SM.POP.NETM?locations=IQ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Iraq](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=IQ) (checked 2026-12-23 by feed:worldbank)
+[^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "It was founded on 14 September 1960 in Baghdad by the first five members: Iran , Iraq , Kuwait , Saudi Arabia and Venezuela ... Iraq Middle East Since 1960" (checked 2026-12-23 by agent)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Iraq ( 1945-03-22 ) 22 March 1945 ... The founding members were Egypt , Iraq , Lebanon , Syria , Saudi Arabia , Jordan (entering under the name of Transjordan ), and Yemen (which from 1967 was generally known under the name North Yemen )" (checked 2026-12-23 by agent)
+[^leader-saddam]: [Wikipedia: Saddam Hussein](https://en.wikipedia.org/wiki/Saddam_Hussein) "In office 16 July 1979 – 9 April 2003 ... Saddam formally took power, although he had already been the de facto head of Iraq for several years" (checked 2026-12-23 by agent)

@@ -17,6 +17,13 @@ government_office: Q152814
 
 A republic where the prime minister directs the government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Valletta |  |  | [^factbook] | feed:factbook |
+| Area | 316 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -92,6 +99,19 @@ A republic where the prime minister directs the government.[^power]
 | Parliament | Labour Party (LP) | 42 | 2026-05-30 |  | [^ipu-2026-05-30] | feed:ipu |
 | Parliament | Nationalist Party (PN) | 37 | 2026-05-30 |  | [^ipu-2026-05-30] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| European Union |  | 2004-05-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 2000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -112,6 +132,8 @@ A republic where the prime minister directs the government.[^power]
 | Aged under 15 | 12.9 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.01 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.96 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 95.68 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 5161 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -121,6 +143,10 @@ A republic where the prime minister directs the government.[^power]
 | GDP per person | 47998 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 36320256303 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 31065167618 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.72 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.36 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.9 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -184,6 +210,7 @@ A republic where the prime minister directs the government.[^power]
 | Energy use per person | 1370 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 82.99 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 387.23 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.18 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -227,3 +254,11 @@ A republic where the prime minister directs the government.[^power]
 [^wikidata-parties]: [Wikidata: party membership of leaders, Malta](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ250177%20wd%3AQ168387%20wd%3AQ167796%20wd%3AQ167937%20wd%3AQ167699%20wd%3AQ167724%20wd%3AQ152511%20wd%3AQ57502%20wd%3AQ6762928%20wd%3AQ1508402%20wd%3AQ1647394%20wd%3AQ983140%20wd%3AQ167307%20wd%3AQ1043593%20wd%3AQ559545%20wd%3AQ57620%20wd%3AQ938224%20wd%3AQ37860840%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-labour-party]: [Wikipedia: Labour Party (Malta)](https://en.wikipedia.org/wiki/Labour_Party_%28Malta%29) "It sits on the centre-left of the political spectrum" (checked 2026-12-23 by agent)
 [^since-1964]: [Wikipedia: Prime Minister of Malta](https://en.wikipedia.org/wiki/Prime_Minister_of_Malta) "was retained largely unchanged in the 1964 independence constitution" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Malta](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Malta](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Malta](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Malta](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Malta](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Malta](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Malta](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Malta MT 1 May 2004" (checked 2026-12-23 by agent)

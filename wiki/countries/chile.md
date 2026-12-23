@@ -18,10 +18,18 @@ government_office: Q466956
 
 A republic led by a president who is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Santiago |  |  | [^factbook] | feed:factbook |
+| Area | 756102 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Augusto Pinochet | Head of the junta, and President from 1974 | 1973-09-11 | 1990 | [^leader-pinochet] | agent |
 | = Head of state |  | 2026-03-11 |  | [^power] | agent |
 
 ## Head of state
@@ -179,6 +187,13 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Greens, Regionalists and Humanists | 3 | 2025-11-16 |  | [^ipu-2025-11-16] | feed:ipu |
 | Parliament | Independents | 1 | 2025-11-16 |  | [^ipu-2025-11-16] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 70000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -214,6 +229,8 @@ A republic led by a president who is both head of state and head of government.[
 | Aged under 15 | 16.55 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.14 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 81.36 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 89.18 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 51712 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -223,6 +240,10 @@ A republic led by a president who is both head of state and head of government.[
 | GDP per person | 17995 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 123520198503 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 108715223275 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.46 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 4.21 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 8.97 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 16.9 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -276,6 +297,7 @@ A republic led by a president who is both head of state and head of government.[
 | Energy use per person | 2067 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 65.09 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 61.51 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.94 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 88500000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 88500000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -370,3 +392,11 @@ A republic led by a president who is both head of state and head of government.[
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Chile 4 16 Nov 2025 Nov 2029 4 16 Nov 2025 Nov 2029" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Chile](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1323%20wd%3AQ1322%20wd%3AQ1320%20wd%3AQ1319%20wd%3AQ1318%20wd%3AQ1300%20wd%3AQ1298%20wd%3AQ557128%20wd%3AQ887497%20wd%3AQ1294%20wd%3AQ857%20wd%3AQ848%20wd%3AQ520217%20wd%3AQ3724339%20wd%3AQ561586%20wd%3AQ879243%20wd%3AQ11970%20wd%3AQ845%20wd%3AQ820%20wd%3AQ815%20wd%3AQ576%20wd%3AQ475%20wd%3AQ440%20wd%3AQ335%20wd%3AQ326%20wd%3AQ331%20wd%3AQ320%20wd%3AQ306%20wd%3AQ16297876%20wd%3AQ5937916%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^wikidata-elections]: [Wikidata: presidential elections, Chile](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ298%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^worldbank-growth]: [World Bank: GDP growth, Chile](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Chile](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Chile](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Chile](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Chile](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Chile](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Chile](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CL) (checked 2026-12-23 by feed:worldbank)
+[^leader-pinochet]: [Wikipedia: Augusto Pinochet](https://en.wikipedia.org/wiki/Augusto_Pinochet) "who ruled Chile from 1973 to 1990 ... On 11 September 1973, Pinochet seized power in Chile in a military coup" (checked 2026-12-23 by agent)

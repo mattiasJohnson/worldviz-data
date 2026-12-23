@@ -18,6 +18,13 @@ government_office: Q878329
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Ngerulmud |  |  | [^factbook] | feed:factbook |
+| Area | 459 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -79,6 +86,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 17.94 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.88 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 69.38 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 79.28 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -16 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -88,6 +97,9 @@ A republic where the president is both head of state and head of government.[^po
 | GDP per person | 19910 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 122387398 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 257987396 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.96 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | -0.42 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -134,6 +146,12 @@ A republic where the president is both head of state and head of government.[^po
 | Imports | product | Plastics | 3479262 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Drinks | 3316352 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Carbon dioxide per person | 82.84 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
+
 ## Presidential elections
 
 | Date | Winner | Ref | By |
@@ -169,3 +187,9 @@ A republic where the president is both head of state and head of government.[^po
 [^wikidata-parties]: [Wikidata: party membership of leaders, Palau](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ26703072%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^power]: [Wikipedia: Politics of Palau](https://en.wikipedia.org/wiki/Politics_of_Palau) "who is the head of state and head of government" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Palau 4 5 Nov 2024 7 Nov 2028 4 5 Nov 2024 7 Nov 2028" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Palau](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Palau](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Palau](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=PW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Palau](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Palau](https://data.worldbank.org/indicator/SM.POP.NETM?locations=PW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Palau](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=PW) (checked 2026-12-23 by feed:worldbank)

@@ -17,6 +17,13 @@ government_office: Q3401763
 
 A republic with strong executive power in the hands of its president.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Yamoussoukro (legislative capital); Abidjan (administrative and economic capital) |  |  | [^factbook] | feed:factbook |
+| Area | 322463 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -105,6 +112,19 @@ A republic with strong executive power in the hands of its president.[^power]
 | Parliament | The Buffalo – Victory for Development | 1 | 2025-12-27 |  | [^ipu-2025-12-27] | feed:ipu |
 | Parliament | Union for the Republic (UNPR) | 1 | 2025-12-27 |  | [^ipu-2025-12-27] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.8 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 25000-30000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -135,6 +155,8 @@ A republic with strong executive power in the hands of its president.[^power]
 | Aged under 15 | 40.46 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.23 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 62.11 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 54.55 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 11305 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -144,6 +166,10 @@ A republic with strong executive power in the hands of its president.[^power]
 | GDP per person | 3050 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 29717948364 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 24716415281 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 6.5 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.13 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.32 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 4.74 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -207,6 +233,7 @@ A republic with strong executive power in the hands of its president.[^power]
 | Energy use per person | 477.31 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 40.31 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 12.1 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.59 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -269,3 +296,11 @@ A republic with strong executive power in the hands of its president.[^power]
 [^party-alassane-ouattara-rhdp]: [Wikipedia: Rally of Houphouëtists for Democracy and Peace](https://en.wikipedia.org/wiki/Rally_of_Houphou%C3%ABtists_for_Democracy_and_Peace) "Abbreviation RHDP Leader Alassane Ouattara Founded 18 May 2005 (2005-05-18) (coalition) 16 July 2018 (2018-07-16) (party)" (checked 2026-12-23 by agent)
 [^ouattara-office]: [Wikipedia: Alassane Ouattara](https://en.wikipedia.org/wiki/Alassane_Ouattara) "Assumed office 11 April 2011" (checked 2026-12-23 by agent)
 [^party-merger]: [Wikipedia: Rally of Houphouëtists for Democracy and Peace](https://en.wikipedia.org/wiki/Rally_of_Houphou%C3%ABtists_for_Democracy_and_Peace) "On 16 July 2018 the alliance was transformed into a unitary party, including members of the Rally of the Republicans" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Côte d'Ivoire](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Côte d'Ivoire](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Côte d'Ivoire](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Côte d'Ivoire](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Côte d'Ivoire](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Côte d'Ivoire](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Côte d'Ivoire](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CI) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Côte d'Ivoire 1963-05-25" (checked 2026-12-23 by agent)

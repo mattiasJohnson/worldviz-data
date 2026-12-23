@@ -18,6 +18,13 @@ government_office: Q3657870
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Accra |  |  | [^factbook] | feed:factbook |
+| Area | 238533 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -100,6 +107,19 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Independents | 4 | 2024-12-07 |  | [^ipu-2024-12-07] | feed:ipu |
 | Parliament | Not listed by the source | 1 | 2024-12-07 |  | [^ipu-2024-12-07] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.4 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 15000-20000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -139,6 +159,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 35.43 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.34 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 65.69 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 58.92 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -17079 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -148,6 +170,10 @@ A republic where the president is both head of state and head of government.[^po
 | GDP per person | 3257 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 40758267235 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 31770796824 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.95 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 14.2 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.98 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 13.35 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -211,6 +237,7 @@ A republic where the president is both head of state and head of government.[^po
 | Energy use per person | 394.92 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 65.32 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -5.13 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.7 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -266,3 +293,11 @@ A republic where the president is both head of state and head of government.[^po
 [^wikidata-parties]: [Wikidata: party membership of leaders, Ghana](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ8620%20wd%3AQ424377%20wd%3AQ338928%20wd%3AQ718234%20wd%3AQ51002%20wd%3AQ50997%20wd%3AQ51005%20wd%3AQ51008%20wd%3AQ50678%20wd%3AQ718601%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-national-democratic-congress]: [Wikipedia: National Democratic Congress (Ghana)](https://en.wikipedia.org/wiki/National_Democratic_Congress_%28Ghana%29) "Political position Centre-left" (checked 2026-12-23 by agent)
 [^election-last]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Ghana 4 7 Dec 2024 7 Jan 2029 4 7 Dec 2024 7 Jan 2029" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Ghana](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Ghana](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Ghana](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Ghana](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=GH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Ghana](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Ghana](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Ghana](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GH) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Ghana 1963-05-25" (checked 2026-12-23 by agent)

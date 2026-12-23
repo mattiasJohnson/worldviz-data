@@ -17,6 +17,13 @@ government_office: Q7240364
 
 A state ruled by a single party and led by three generations of the Kim family.[^party][^kim-jong-un]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Pyongyang |  |  | [^factbook] | feed:factbook |
+| Area | 120538 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -77,6 +84,13 @@ A state ruled by a single party and led by three generations of the Kim family.[
 | Parliament | Chondoist Chongu Party | 22 | 2014-03-09 | 2019-03-10 | [^ipu-2014-03-09] | feed:ipu |
 | Parliament | Independents | 8 | 2014-03-09 | 2019-03-10 | [^ipu-2014-03-09] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Active armed forces | 1300000 | people | 2025 | [^factbook] | feed:factbook |
+| Nuclear warheads | 60 | warheads ready for use or in store | 2026 | [^nuclear-warheads] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -96,6 +110,15 @@ A state ruled by a single party and led by three generations of the Kim family.[
 | Aged under 15 | 18.93 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.78 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 73.74 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 64.19 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -2787 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Unemployment | 3.54 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| GDP | 16447000000 | US dollars | 2023 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -149,6 +172,7 @@ A state ruled by a single party and led by three generations of the Kim family.[
 | Energy use per person | 713.53 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 87.03 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 5.04 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.5 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 27100000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 27100000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -195,3 +219,8 @@ A state ruled by a single party and led by three generations of the Kim family.[
 [^kim-jong-un]: [Wikipedia: Kim Jong Un](https://en.wikipedia.org/wiki/Kim_Jong_Un) "has been serving as the supreme leader of North Korea since 2011 ... On 17 December 2011, Kim Jong Il died." (checked 2026-12-23 by agent)
 [^party]: [Wikipedia: North Korea](https://en.wikipedia.org/wiki/North_Korea) "The Workers' Party of Korea (WPK) is the sole ruling party of North Korea" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, North Korea](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ41117%20wd%3AQ10665%20wd%3AQ56226%20wd%3AQ482645%20wd%3AQ494597%20wd%3AQ485424%20wd%3AQ335164%20wd%3AQ494800%20wd%3AQ310875%20wd%3AQ310889%20wd%3AQ56818689%20wd%3AQ25035961%20wd%3AQ16905281%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-unemployment]: [World Bank: Unemployment, North Korea](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=KP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, North Korea](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, North Korea](https://data.worldbank.org/indicator/SM.POP.NETM?locations=KP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, North Korea](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KP) (checked 2026-12-23 by feed:worldbank)
+[^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... North Korea 60" (checked 2026-12-23 by agent)

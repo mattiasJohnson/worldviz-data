@@ -16,6 +16,13 @@ government_office: Q15304810
 
 A republic where the prime minister runs the government and the president has a role in foreign affairs and defence.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Bucharest |  |  | [^factbook] | feed:factbook |
+| Area | 238391 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -217,6 +224,21 @@ A republic where the prime minister runs the government and the president has a 
 | Parliament | Democratic Union of Hungarians in Romania (UDMR) | 22 | 2024-12-01 |  | [^ipu-2024-12-01] | feed:ipu |
 | Parliament | Not listed by the source | 19 | 2024-12-01 |  | [^ipu-2024-12-01] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Warsaw Pact | founding member | 1955-05-14 | 1991-07-01 | [^in-warsaw-pact] | agent |
+| NATO |  | 2004-03-29 |  | [^in-nato] | agent |
+| European Union |  | 2007-01-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.3 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 70000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -246,6 +268,8 @@ A republic where the prime minister runs the government and the president has a 
 | Aged under 15 | 15.56 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.39 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.46 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 52.17 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -29041 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -255,6 +279,10 @@ A republic where the prime minister runs the government and the president has a 
 | GDP per person | 22671 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 151963837276 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 173781815743 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.76 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 7.19 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.99 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.14 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -308,6 +336,7 @@ A republic where the prime minister runs the government and the president has a 
 | Energy use per person | 1591 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 69.48 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 30.42 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.72 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 49810000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 54390000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 20.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -387,3 +416,13 @@ A republic where the prime minister runs the government and the president has a 
 [^king-names]: [Wikipedia: 1866 Constitution of Romania](https://en.wikipedia.org/wiki/1866_Constitution_of_Romania) "the Prince/King appointed the prime minister, who then organized elections" (checked 2026-12-23 by agent)
 [^carol-coup]: [Wikipedia: Carol II of Romania](https://en.wikipedia.org/wiki/Carol_II_of_Romania) "On 10 February 1938, Carol suspended the Constitution and seized emergency powers" (checked 2026-12-23 by agent)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15304810%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^worldbank-growth]: [World Bank: GDP growth, Romania](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Romania](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Romania](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=RO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Romania](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=RO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Romania](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=RO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Romania](https://data.worldbank.org/indicator/SM.POP.NETM?locations=RO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Romania](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=RO) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Romania Bucharest 29 March 2004" (checked 2026-12-23 by agent)
+[^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "Treaty disestablished 1 July 1991 ... the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of ... Romanian People's Republic" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Romania RO 1 January 2007" (checked 2026-12-23 by agent)

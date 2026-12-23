@@ -17,6 +17,13 @@ government_office: Q1826694
 
 A republic where the prime minister has full executive power.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Port Louis |  |  | [^factbook] | feed:factbook |
+| Area | 2040 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -89,6 +96,12 @@ A republic where the prime minister has full executive power.[^power]
 | Parliament | Alliance Du Changement (Alliance for Change, AdC) | 60 | 2024-11-10 |  | [^ipu-2024-11-10] | feed:ipu |
 | Parliament | Organization of the People of Rodrigues (OPR) | 2 | 2024-11-10 |  | [^ipu-2024-11-10] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1968-08-01 |  | [^in-african-union] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -120,6 +133,8 @@ A republic where the prime minister has full executive power.[^power]
 | Aged under 15 | 14.54 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.44 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 73.79 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 39.04 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -2784 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -129,6 +144,10 @@ A republic where the prime minister has full executive power.[^power]
 | GDP per person | 14164 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 11435667052 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 12240024435 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.51 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.67 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.63 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -191,6 +210,7 @@ A republic where the prime minister has full executive power.[^power]
 | Electricity from oil and other fossil fuels | 42.8 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Energy use per person | 1229 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 90.26 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 3.54 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Upcoming elections
 
@@ -223,3 +243,11 @@ A republic where the prime minister has full executive power.[^power]
 [^power]: [Wikipedia: Politics of Mauritius](https://en.wikipedia.org/wiki/Politics_of_Mauritius) "the prime minister has full executive power and is the Head of Government" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Mauritius](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ290061%20wd%3AQ323628%20wd%3AQ4515105%20wd%3AQ204598%20wd%3AQ16628312%20wd%3AQ692241%20wd%3AQ57545%20wd%3AQ20022984%20wd%3AQ27662367%20wd%3AQ131403499%20wd%3AQ2166580%20wd%3AQ57836%20wd%3AQ138970%20wd%3AQ3401447%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-labour-party]: [Wikipedia: Labour Party (Mauritius)](https://en.wikipedia.org/wiki/Labour_Party_%28Mauritius%29) "is a centre-left social democratic political party in Mauritius" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Mauritius](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Mauritius](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Mauritius](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Mauritius](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Mauritius](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Mauritius](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Mauritius](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MU) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Mauritius 1968-08-01" (checked 2026-12-23 by agent)

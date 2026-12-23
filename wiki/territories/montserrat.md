@@ -11,6 +11,13 @@ skip: worldbank
 
 # Montserrat
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Plymouth |  |  | [^factbook] | feed:factbook |
+| Area | 102 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -36,6 +43,24 @@ skip: worldbank
 | Ethnic group | Caucasian/White | 2.7 | 2018 | [^factbook] | feed:factbook |
 | Ethnic group | East Indian/Indian | 1.6 | 2018 | [^factbook] | feed:factbook |
 | Ethnic group | Other | 1.8 | 2018 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 5468 | people | 2024 | [^factbook] | feed:factbook |
+| Aged 65 and over | 8 | percent | 2024 | [^factbook] | feed:factbook |
+| Births per woman | 1.34 | children | 2025 | [^factbook] | feed:factbook |
+| Life expectancy at birth | 76.1 | years | 2024 | [^factbook] | feed:factbook |
+| Living in towns and cities | 9.3 | percent | 2023 | [^factbook] | feed:factbook |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 84537000 | US dollars | 2024 | [^factbook] | feed:factbook |
+| Imports of goods and services | 15300000 | US dollars | 2021 | [^factbook] | feed:factbook |
+| Inflation | 4 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Energy
 

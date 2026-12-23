@@ -10,6 +10,13 @@ factbook: central-america-n-caribbean/uc.json
 
 # Curaçao
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Willemstad |  |  | [^factbook] | feed:factbook |
+| Area | 444 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -58,6 +65,8 @@ factbook: central-america-n-caribbean/uc.json
 | Aged under 15 | 14.6 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.4 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.99 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 91.47 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 470 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -67,6 +76,9 @@ factbook: central-america-n-caribbean/uc.json
 | GDP per person | 24325 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1926703911 | US dollars | 2018 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 2803351955 | US dollars | 2018 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.13 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.62 | percent in a year | 2019 | [^worldbank-inflation] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Energy
 
@@ -90,3 +102,8 @@ factbook: central-america-n-caribbean/uc.json
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Curaçao](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=CW) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Curaçao](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=CW) (checked 2026-12-23 by feed:worldbank)
 [^factbook]: [CIA World Factbook, final edition: Curaçao](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/uc.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, Curaçao](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Curaçao](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Curaçao](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Curaçao](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Curaçao](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CW) (checked 2026-12-23 by feed:worldbank)

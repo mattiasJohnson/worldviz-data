@@ -17,6 +17,13 @@ government_office: Q915636
 
 A monarchy where the cabinet holds executive power.[^power] The king is said to exercise that power through the cabinet,[^king] so real power is left empty.
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Nuku'alofa |  |  | [^factbook] | feed:factbook |
+| Area | 747 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
@@ -53,6 +60,13 @@ A monarchy where the cabinet holds executive power.[^power] The king is said to 
 | Siaosi Sovaleni | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Fatafehi Fakafānua | Independent |  |  | [^wikidata-parties] | feed:parties |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.8 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 600 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -78,6 +92,8 @@ A monarchy where the cabinet holds executive power.[^power] The king is said to 
 | Aged under 15 | 34.92 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.1 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 73.07 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 21.16 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -2150 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -87,6 +103,10 @@ A monarchy where the cabinet holds executive power.[^power] The king is said to 
 | GDP per person | 6593 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 118054756 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 434999727 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.41 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 5.59 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.01 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.04 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -139,6 +159,7 @@ A monarchy where the cabinet holds executive power.[^power] The king is said to 
 |---|---|---|---|---|---|
 | Energy use per person | 543.45 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 1.63 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 70000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 70000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -178,3 +199,10 @@ A monarchy where the cabinet holds executive power.[^power] The king is said to 
 [^wikidata-parties]: [Wikidata: party membership of leaders, Tonga](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ808685%20wd%3AQ319953%20wd%3AQ3594634%20wd%3AQ7449656%20wd%3AQ48778102%20wd%3AQ19631293%20wd%3AQ5437258%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^power]: [Wikipedia: Politics of Tonga](https://en.wikipedia.org/wiki/Politics_of_Tonga) "Executive power is vested in the Cabinet of Ministers" (checked 2026-12-23 by agent)
 [^king]: [Wikipedia: Constitution of Tonga](https://en.wikipedia.org/wiki/Constitution_of_Tonga) "Tonga is a semi-constitutional monarchy in which the King exercises executive power through his Cabinet" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Tonga](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Tonga](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Tonga](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Tonga](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=TO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Tonga](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Tonga](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Tonga](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TO) (checked 2026-12-23 by feed:worldbank)

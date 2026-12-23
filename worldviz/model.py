@@ -18,6 +18,7 @@ DATA = ROOT
 
 LEADER = ["Name", "Office", "From", "To", "Ref", "By"]
 TABLES = {
+    "Basics": ["Fact", "Value", "Unit", "Year", "Ref", "By"],
     "Governed by": ["Country", "Status", "From", "To", "Ref", "By"],
     "Real power": LEADER,
     "Head of state": LEADER,
@@ -25,6 +26,8 @@ TABLES = {
     "Leaders' parties": ["Name", "Party", "From", "To", "Ref", "By"],
     "Party positions": ["Party", "Position", "Ref", "By"],
     "Parliament": ["Chamber", "Party", "Seats", "From", "To", "Ref", "By"],
+    "Memberships": ["Group", "Note", "From", "To", "Ref", "By"],
+    "Defence": ["Fact", "Value", "Unit", "Year", "Ref", "By"],
     "People": ["Topic", "Group", "Share", "Year", "Ref", "By"],
     "Demographics": ["Fact", "Value", "Unit", "Year", "Ref", "By"],
     "Economy": ["Fact", "Value", "Unit", "Year", "Ref", "By"],
@@ -39,11 +42,14 @@ TABLES = {
 SERIES = ["country", "year", "value", "source", "retrieved"]  # columns of the files in series/
 # What makes a row "the same row" when a feed updates it.
 KEYS = {
+    "Basics": ("Fact",),
     "Governed by": ("From",),
     "Real power": ("From",),
     "Head of state": ("Name", "From"),
     "Head of government": ("Name", "From"),
     "Parliament": ("Chamber", "Party", "From"),
+    "Memberships": ("Group", "From"),
+    "Defence": ("Fact",),
     "People": ("Topic", "Group"),
     "Demographics": ("Fact",),
     "Economy": ("Fact",),

@@ -17,6 +17,13 @@ government_office: Q30101454
 
 A monarchy where the prime minister leads the government, which holds executive power.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Maseru |  |  | [^factbook] | feed:factbook |
+| Area | 30355 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -95,6 +102,19 @@ A monarchy where the prime minister leads the government, which holds executive 
 | Parliament | Popular Front For Democracy (PFD) | 1 | 2022-10-07 |  | [^ipu-2022-10-07] | feed:ipu |
 | Parliament | Not listed by the source | 1 | 2022-10-07 |  | [^ipu-2022-10-07] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1966-10-31 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 2000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -121,6 +141,8 @@ A monarchy where the prime minister leads the government, which holds executive 
 | Aged under 15 | 34.1 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.66 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 57.8 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 44.67 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -5192 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -130,6 +152,10 @@ A monarchy where the prime minister leads the government, which holds executive 
 | GDP per person | 1066 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1274732884 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 2688125782 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.87 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 4.27 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 16.32 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 4.32 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -192,6 +218,7 @@ A monarchy where the prime minister leads the government, which holds executive 
 | Electricity from oil and other fossil fuels | 0 | percent | 2022 | [^ember-electricity] | feed:electricity |
 | Energy use per person | 9.73 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 0.43 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -235,3 +262,11 @@ A monarchy where the prime minister leads the government, which holds executive 
 [^ntsu-mokhehle-2]: [Wikipedia: Ntsu Mokhehle](https://en.wikipedia.org/wiki/Ntsu_Mokhehle) "Prime Minister of Lesotho In office 14 September 1994 – 29 May 1998" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Lesotho](https://en.wikipedia.org/wiki/Politics_of_Lesotho) "the Prime Minister of Lesotho is the head of government ... Executive power is exercised by the government" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Lesotho](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1567660%20wd%3AQ57732%20wd%3AQ983971%20wd%3AQ114588964%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, Lesotho](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Lesotho](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Lesotho](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Lesotho](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=LS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Lesotho](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=LS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Lesotho](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Lesotho](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=LS) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Lesotho 1966-10-31" (checked 2026-12-23 by agent)

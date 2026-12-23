@@ -18,10 +18,18 @@ government_office: Q5176750
 
 A federal republic led by its president.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Brasília |  |  | [^factbook] | feed:factbook |
+| Area | 8515770 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Getúlio Vargas | President | 1930-11-03 | 1945 | [^leader-vargas] | agent |
 | = Head of state |  | 2023-01-01 |  | [^power] | agent |
 
 ## Head of state
@@ -264,6 +272,21 @@ A federal republic led by its president.[^power]
 | Parliament | Missão | 1 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
 | Parliament | Sustainability Network (REDE) | 1 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mercosur | founding member | 1991-03-26 |  | [^in-mercosur] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+| BRICS | founding member | 2009-06-16 |  | [^in-brics] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.1 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 360000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -299,6 +322,8 @@ A federal republic led by its president.[^power]
 | Aged under 15 | 19.39 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.61 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.02 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 88.18 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -217283 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -308,6 +333,10 @@ A federal republic led by its president.[^power]
 | GDP per person | 10713 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 406298241937 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 398319353081 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.29 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 5.02 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.97 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 7.94 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -361,6 +390,7 @@ A federal republic led by its president.[^power]
 | Energy use per person | 1528 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 49.16 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -10.84 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.32 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 750530000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 762120000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 2.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -477,3 +507,14 @@ A federal republic led by its president.[^power]
 [^election-2002-10-27]: [Wikipedia: 2002 Brazilian general election](https://en.wikipedia.org/wiki/2002_Brazilian_general_election) "General elections were held in Brazil on 6 October 2002, with a second round of the presidential election on 27 October ... In the runoff, Lula defeated Serra by a landslide" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Brazil](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ200812%20wd%3AQ238688%20wd%3AQ382919%20wd%3AQ314698%20wd%3AQ311185%20wd%3AQ314696%20wd%3AQ312874%20wd%3AQ314702%20wd%3AQ382830%20wd%3AQ311119%20wd%3AQ311121%20wd%3AQ311225%20wd%3AQ156844%20wd%3AQ316200%20wd%3AQ296679%20wd%3AQ310209%20wd%3AQ269572%20wd%3AQ319427%20wd%3AQ155824%20wd%3AQ310123%20wd%3AQ192361%20wd%3AQ34982%20wd%3AQ294430%20wd%3AQ312361%20wd%3AQ299165%20wd%3AQ294241%20wd%3AQ192377%20wd%3AQ244997%20wd%3AQ230578%20wd%3AQ37181%20wd%3AQ463533%20wd%3AQ10304982%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-workers-party]: [Wikipedia: Workers' Party (Brazil)](https://en.wikipedia.org/wiki/Workers'_Party_%28Brazil%29) "is a centre-left political party in Brazil that is currently the country's ruling party" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Brazil](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Brazil](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Brazil](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Brazil](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Brazil](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Brazil](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Brazil](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^in-brics]: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) "The BRIC group's first formal summit , also held in Yekaterinburg, commenced on 16 June 2009, with Luiz Inácio Lula da Silva , Dmitry Medvedev , Manmohan Singh , and Hu Jintao , the respective leaders of Brazil, Russia, India, and China" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^in-mercosur]: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) "Paraguay and Uruguay joined the process and the four countries signed the Treaty of Asunción (1991) ... Brazil Brasília 8,514,877 km (3,287,612 sq mi) 214,326,223 24.6/km (64/sq mi) 0.786 26 March 1991" (checked 2026-12-23 by agent)
+[^leader-vargas]: [Wikipedia: Getúlio Vargas](https://en.wikipedia.org/wiki/Getúlio_Vargas) "Ousted in 1945 after fifteen years in power ... The junta withdrew from power and installed Vargas as 'interim president' on 3 November 1930" (checked 2026-12-23 by agent)

@@ -18,10 +18,18 @@ government_office: Q34071
 
 A republic led by a president who is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Asunción |  |  | [^factbook] | feed:factbook |
+| Area | 406752 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Alfredo Stroessner | President from August 1954 | 1954-05 | 1989 | [^leader-stroessner] | agent |
 | = Head of state |  | 2026-11-06 |  | [^power] | agent |
 
 ## Head of state
@@ -203,6 +211,19 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | National Democratic Conscience (CDN) | 2 | 2023-04-30 |  | [^ipu-2023-04-30] | feed:ipu |
 | Parliament | Beloved Fatherland Movement (Patria Querida", PPQ) | 1 | 2023-04-30 |  | [^ipu-2023-04-30] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mercosur | founding member | 1991-03-26 |  | [^in-mercosur] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.8 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 15000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -231,6 +252,8 @@ A republic led by a president who is both head of state and head of government.[
 | Aged under 15 | 28.37 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.42 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 73.98 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 70.39 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -12423 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -240,6 +263,10 @@ A republic led by a president who is both head of state and head of government.[
 | GDP per person | 7027 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 18320665710 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 19366371817 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 6.64 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 4.04 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.8 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.35 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -293,6 +320,7 @@ A republic led by a president who is both head of state and head of government.[
 | Energy use per person | 1056 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 37.15 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 16.65 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 1.16 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 45350000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 29650000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -357,3 +385,12 @@ A republic led by a president who is both head of state and head of government.[
 [^stands-colorado-party]: [Wikipedia: Colorado Party (Paraguay)](https://en.wikipedia.org/wiki/Colorado_Party_%28Paraguay%29) "Political position Right-wing" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Paraguay](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ738679%20wd%3AQ860968%20wd%3AQ860983%20wd%3AQ1653461%20wd%3AQ861014%20wd%3AQ561554%20wd%3AQ861590%20wd%3AQ861373%20wd%3AQ861579%20wd%3AQ860978%20wd%3AQ150829%20wd%3AQ150816%20wd%3AQ860963%20wd%3AQ861599%20wd%3AQ861582%20wd%3AQ387044%20wd%3AQ861003%20wd%3AQ860987%20wd%3AQ860997%20wd%3AQ559950%20wd%3AQ1654225%20wd%3AQ2357083%20wd%3AQ1654212%20wd%3AQ861008%20wd%3AQ628530%20wd%3AQ861023%20wd%3AQ888249%20wd%3AQ888255%20wd%3AQ888098%20wd%3AQ601657%20wd%3AQ152534%20wd%3AQ438594%20wd%3AQ222652%20wd%3AQ151879%20wd%3AQ57496%20wd%3AQ5901842%20wd%3AQ48136013%20wd%3AQ22695687%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^wikidata-elections]: [Wikidata: presidential elections, Paraguay](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ733%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^worldbank-growth]: [World Bank: GDP growth, Paraguay](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Paraguay](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Paraguay](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Paraguay](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=PY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Paraguay](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Paraguay](https://data.worldbank.org/indicator/SM.POP.NETM?locations=PY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Paraguay](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=PY) (checked 2026-12-23 by feed:worldbank)
+[^in-mercosur]: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) "Paraguay and Uruguay joined the process and the four countries signed the Treaty of Asunción (1991) ... Paraguay Asunción 406,750 km (157,050 sq mi) 6,703,799 17.1/km (44/sq mi) 0.756 26 March 1991" (checked 2026-12-23 by agent)
+[^leader-stroessner]: [Wikipedia: Alfredo Stroessner](https://en.wikipedia.org/wiki/Alfredo_Stroessner) "dictator who ruled as the 42nd president of Paraguay from 15 August 1954 until his overthrow in 1989 ... he was the country's de facto leader from May to August 1954" (checked 2026-12-23 by agent)

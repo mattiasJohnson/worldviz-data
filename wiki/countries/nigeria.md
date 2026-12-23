@@ -17,6 +17,13 @@ state_office: Q500282
 
 A federal republic where the president directs the executive branch.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Abuja |  |  | [^factbook] | feed:factbook |
+| Area | 923768 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -116,6 +123,20 @@ A federal republic where the president directs the executive branch.[^power]
 | Parliament | African Democratic Congress (ADC) | 2 | 2023-02-25 |  | [^ipu-2023-02-25] | feed:ipu |
 | Parliament | Young Progressives Party (YPP) | 1 | 2023-02-25 |  | [^ipu-2023-02-25] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+| OPEC |  | 1971 |  | [^in-opec] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.6 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 140000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -149,6 +170,8 @@ A federal republic where the president directs the executive branch.[^power]
 | Aged under 15 | 40.52 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.38 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 54.63 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 63.78 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -15258 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -158,6 +181,10 @@ A federal republic where the president directs the executive branch.[^power]
 | GDP per person | 1224 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 387790745 | US dollars | 1960 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 710201796 | US dollars | 1960 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.01 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 23.01 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.06 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 8.55 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -221,6 +248,7 @@ A federal republic where the president directs the executive branch.[^power]
 | Energy use per person | 317.32 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 53.63 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -83.08 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.57 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -282,3 +310,12 @@ A federal republic where the president directs the executive branch.[^power]
 [^wikidata-elections]: [Wikidata: presidential elections, Nigeria](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ1033%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Nigeria](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ181782%20wd%3AQ379888%20wd%3AQ354695%20wd%3AQ202006%20wd%3AQ380668%20wd%3AQ361567%20wd%3AQ333415%20wd%3AQ207942%20wd%3AQ104705%20wd%3AQ57380%20wd%3AQ3510872%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-all-progressives-congress]: [Wikipedia: All Progressives Congress](https://en.wikipedia.org/wiki/All_Progressives_Congress) "Political position Centre to centre-left" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Nigeria](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Nigeria](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Nigeria](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=NG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Nigeria](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=NG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Nigeria](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Nigeria](https://data.worldbank.org/indicator/SM.POP.NETM?locations=NG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Nigeria](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=NG) (checked 2026-12-23 by feed:worldbank)
+[^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "Nigeria West Africa Since 1971" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Nigeria 1963-05-25" (checked 2026-12-23 by agent)

@@ -17,10 +17,19 @@ state_office: Q648464
 
 A republic where the president is both head of state and head of government.[^power] Ahmed al-Sharaa holds the post for a transitional period.[^transitional]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Damascus |  |  | [^factbook] | feed:factbook |
+| Area | 187437 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Hafez al-Assad | President from 1971 | 1970 | 2000 | [^leader-hafez] | agent |
+| Bashar al-Assad | President | 2000 | 2024 | [^leader-bashar] | agent |
 | = Head of state |  | 2025-01-29 |  | [^power][^transitional] | agent |
 
 ## Head of state
@@ -96,6 +105,18 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Arab Democratic Union | 1 | 2020-07-19 | 2024-07-15 | [^ipu-2020-07-19] | feed:ipu |
 | Parliament | Democratic Socialist Unionist Party | 1 | 2020-07-19 | 2024-07-15 | [^ipu-2020-07-19] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League | founding member | 1945-03-22 |  | [^in-arab-league] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 6.5 | percent of GDP | 2019 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -125,6 +146,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 28.44 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.7 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.56 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 72.08 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 421693 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -134,6 +157,10 @@ A republic where the president is both head of state and head of government.[^po
 | GDP per person | 1057 | US dollars | 2022 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1608744496 | US dollars | 2022 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 6803218572 | US dollars | 2022 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | -0.2 | percent in a year | 2022 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 13.42 | percent in a year | 2019 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 13.57 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 6.37 | percent of GDP | 2020 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -197,6 +224,7 @@ A republic where the president is both head of state and head of government.[^po
 | Energy use per person | 333.26 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 95.12 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 42.33 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 1.28 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -252,3 +280,13 @@ A republic where the president is both head of state and head of government.[^po
 [^wikidata-parties]: [Wikidata: party membership of leaders, Syria](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ59981%20wd%3AQ167543%20wd%3AQ423228%20wd%3AQ59471%20wd%3AQ888030%20wd%3AQ59434%20wd%3AQ471449%20wd%3AQ59691%20wd%3AQ118725%20wd%3AQ307237%20wd%3AQ44329%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-ahmed-al-sharaa]: [Wikipedia: Ahmed al-Sharaa](https://en.wikipedia.org/wiki/Ahmed_al-Sharaa) "Party Independent (since 2025) Other political affiliations Hay'at Tahrir al-Sham (2017–2025)" (checked 2026-12-23 by agent)
 [^transitional]: [Wikipedia: President of Syria](https://en.wikipedia.org/wiki/President_of_Syria) "The position is currently held by Ahmed al-Sharaa in a transitional capacity since 29 January 2025" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Syria](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Syria](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Syria](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Syria](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Syria](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Syria](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Syria](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SY) (checked 2026-12-23 by feed:worldbank)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Syria ( 1945-03-22 ) 22 March 1945 ... The founding members were Egypt , Iraq , Lebanon , Syria , Saudi Arabia , Jordan (entering under the name of Transjordan ), and Yemen (which from 1967 was generally known under the name North Yemen )" (checked 2026-12-23 by agent)
+[^leader-hafez]: [Wikipedia: Bashar al-Assad](https://en.wikipedia.org/wiki/Bashar_al-Assad) "Hafez al-Assad , who ruled Syria from 1970 to 2000 ... H. al-Assad ( 1971–2000 )" (checked 2026-12-23 by agent)
+[^leader-bashar]: [Wikipedia: Bashar al-Assad](https://en.wikipedia.org/wiki/Bashar_al-Assad) "dictator who served as the president of Syria from 2000 until his overthrow in 2024" (checked 2026-12-23 by agent)

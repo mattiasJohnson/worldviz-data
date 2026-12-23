@@ -34,7 +34,7 @@ def clash(section: str, a: dict, b: dict) -> bool:
     """True when the rows claim the same slot: same key, or for offices, overlapping terms."""
     if all(a[k] == b[k] for k in KEYS[section]):
         return True
-    if TABLES[section] is LEADER:
+    if TABLES[section] is LEADER or section == "Parliament":   # who sits in parliament is written down as a whole, never half by a feed
         return before(a["From"], b["To"] or "9999") and before(b["From"], a["To"] or "9999")
     return False
 

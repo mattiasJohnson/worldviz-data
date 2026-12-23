@@ -11,6 +11,13 @@ skip: worldbank
 
 # Niue
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Alofi |  |  | [^factbook] | feed:factbook |
+| Area | 260 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -38,6 +45,13 @@ skip: worldbank
 | Ethnic group | Niuean | 65.4 | 2017 | [^factbook] | feed:factbook |
 | Ethnic group | Part-Niuean | 14 | 2017 | [^factbook] | feed:factbook |
 | Ethnic group | Non-Niuean | 20.6 | 2017 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 1815 | people | 2024 | [^factbook] | feed:factbook |
+| Living in towns and cities | 48.2 | percent | 2023 | [^factbook] | feed:factbook |
 
 ## Energy
 

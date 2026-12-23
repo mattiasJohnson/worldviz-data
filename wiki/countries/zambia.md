@@ -18,6 +18,13 @@ government_office: Q18985034
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Lusaka |  |  | [^factbook] | feed:factbook |
+| Area | 752618 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -81,6 +88,19 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Independents | 13 | 2021-08-12 | 2026-08-13 | [^ipu-2021-08-12] | feed:ipu |
 | Parliament | Party of National Unity & Progress (PNUP) | 1 | 2021-08-12 | 2026-08-13 | [^ipu-2021-08-12] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1964-12-16 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.3 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 16000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -138,6 +158,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 40.97 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.04 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 66.53 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 45.92 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 6562 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -147,6 +169,10 @@ A republic where the president is both head of state and head of government.[^po
 | GDP per person | 1427 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 13789446110 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 12908796707 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.39 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 13.91 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.92 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 35.26 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -210,6 +236,7 @@ A republic where the president is both head of state and head of government.[^po
 | Energy use per person | 812.49 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 20.03 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 12.66 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.54 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -262,3 +289,11 @@ A republic where the president is both head of state and head of government.[^po
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Zambia 5 13 Aug 2026 Aug 2031 5 13 Aug 2026 Aug 2031" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Zambia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ953%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Zambia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ105480%20wd%3AQ297057%20wd%3AQ212058%20wd%3AQ217500%20wd%3AQ18352991%20wd%3AQ717185%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, Zambia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ZM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Zambia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ZM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Zambia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ZM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Zambia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=ZM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Zambia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=ZM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Zambia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=ZM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Zambia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=ZM) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Zambia 1964-12-16" (checked 2026-12-23 by agent)

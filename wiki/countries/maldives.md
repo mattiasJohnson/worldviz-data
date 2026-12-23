@@ -17,6 +17,13 @@ state_office: Q1064606
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Malé |  |  | [^factbook] | feed:factbook |
+| Area | 298 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -90,6 +97,12 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Jumhooree Party (Republican Party, JP) | 1 | 2024-04-21 |  | [^ipu-2024-04-21] | feed:ipu |
 | Parliament | Maldives National Party (MNP) | 1 | 2024-04-21 |  | [^ipu-2024-04-21] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Active armed forces | 3000-4000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -112,6 +125,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 19.04 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.56 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 81.28 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 42.51 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -2283 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -121,6 +136,10 @@ A republic where the president is both head of state and head of government.[^po
 | GDP per person | 14617 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 6243791312 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 5293777165 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 6.32 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 4.01 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.51 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -173,6 +192,7 @@ A republic where the president is both head of state and head of government.[^po
 |---|---|---|---|---|---|
 | Energy use per person | 921.48 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 3.57 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 850000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 850000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -229,3 +249,10 @@ A republic where the president is both head of state and head of government.[^po
 [^power]: [Wikipedia: President of the Maldives](https://en.wikipedia.org/wiki/President_of_the_Maldives) "is the head of state and head of government of the Maldives" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Maldives 5 21 Apr 2024 May 2029 5 9 Sep 2023 Sep 2028" (checked 2026-12-23 by agent)
 [^stands-people-s-national-congress]: [Wikipedia: People's National Congress (Maldives)](https://en.wikipedia.org/wiki/People's_National_Congress_%28Maldives%29) "Political position Centre-right to right-wing" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Maldives](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Maldives](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Maldives](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Maldives](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Maldives](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Maldives](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Maldives](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MV) (checked 2026-12-23 by feed:worldbank)

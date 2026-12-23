@@ -11,6 +11,13 @@ skip: worldbank
 
 # Wallis and Futuna
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Mata-Utu |  |  | [^factbook] | feed:factbook |
+| Area | 142 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -28,6 +35,16 @@ skip: worldbank
 | Religion | Roman Catholic | 99 |  | [^factbook] | feed:factbook |
 | Religion | Other | 1 |  | [^factbook] | feed:factbook |
 | Ethnic group | Polynesian |  |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 15998 | people | 2025 | [^factbook] | feed:factbook |
+| Aged 65 and over | 12.7 | percent | 2024 | [^factbook] | feed:factbook |
+| Births per woman | 1.71 | children | 2025 | [^factbook] | feed:factbook |
+| Life expectancy at birth | 81.1 | years | 2024 | [^factbook] | feed:factbook |
+| Living in towns and cities | 0 | percent | 2023 | [^factbook] | feed:factbook |
 
 [^governed]: [Wikipedia: Wallis and Futuna](https://en.wikipedia.org/wiki/Wallis_and_Futuna) "Protectorate over Wallis 5 April 1887 Protectorate over Alo and Sigave 16 February 1888 ... Wallis and Futuna has been a French overseas collectivity" (checked 2026-12-23 by agent)
 [^factbook]: [CIA World Factbook, final edition: Wallis and Futuna](https://github.com/factbook/factbook.json/blob/master/australia-oceania/wf.json) (checked 2026-12-23 by feed:factbook)

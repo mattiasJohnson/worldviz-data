@@ -17,6 +17,13 @@ government_office: Q58150
 
 An absolute monarchy headed by the ruling Khalifa family.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Manama |  |  | [^factbook] | feed:factbook |
+| Area | 760 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -52,6 +59,20 @@ An absolute monarchy headed by the ruling Khalifa family.[^power]
 | Parliament | Taqadom | 2 | 2018-11-24 | 2022-11-12 | [^ipu-2018-11-24] | feed:ipu |
 | Parliament | Unity Gathering Assembly | 1 | 2018-11-24 | 2022-11-12 | [^ipu-2018-11-24] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League |  | 1971-09-11 |  | [^in-arab-league] | agent |
+| Gulf Cooperation Council | founding member | 1981-05-25 |  | [^in-gulf-cooperation-council] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 10000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -80,6 +101,8 @@ An absolute monarchy headed by the ruling Khalifa family.[^power]
 | Aged under 15 | 18.42 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.8 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 81.42 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 100 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 18128 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -89,6 +112,10 @@ An absolute monarchy headed by the ruling Khalifa family.[^power]
 | GDP per person | 30541 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 41303457447 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 33044414894 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.48 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | -0.14 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 1.1 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 16.64 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -152,6 +179,7 @@ An absolute monarchy headed by the ruling Khalifa family.[^power]
 | Energy use per person | 9511 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 99.94 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -48.45 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 23.9 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -190,3 +218,12 @@ An absolute monarchy headed by the ruling Khalifa family.[^power]
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (King)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ42719346%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Bahrain, head of government](https://www.wikidata.org/wiki/Q398#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Bahrain](https://en.wikipedia.org/wiki/Politics_of_Bahrain) "the ruling House of Khalifa heads an absolute monarchy" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Bahrain](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Bahrain](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Bahrain](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Bahrain](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Bahrain](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Bahrain](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Bahrain](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BH) (checked 2026-12-23 by feed:worldbank)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Bahrain ( 1971-09-11 ) 11 September 1971" (checked 2026-12-23 by agent)
+[^in-gulf-cooperation-council]: [Wikipedia: Gulf Cooperation Council](https://en.wikipedia.org/wiki/Gulf_Cooperation_Council) "comprising Bahrain , Kuwait , Oman , Qatar , Saudi Arabia , and the United Arab Emirates ... The Charter of the GCC was signed on 25 May 1981, formally establishing the institution ... The signatory states on the founding document are the only current members of the GCC" (checked 2026-12-23 by agent)

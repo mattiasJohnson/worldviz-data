@@ -17,6 +17,13 @@ government_office: Q369500
 
 A republic where the prime minister and cabinet govern, while the president's role is mostly formal.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Riga |  |  | [^factbook] | feed:factbook |
+| Area | 64589 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -133,6 +140,20 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Parliament | Progressives | 10 | 2026-10-03 |  | [^ipu-2026-10-03] | feed:ipu |
 | Parliament | New Unity (VIENOTIBA) | 7 | 2026-10-03 |  | [^ipu-2026-10-03] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO |  | 2004-03-29 |  | [^in-nato] | agent |
+| European Union |  | 2004-05-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3.7 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 9000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -165,6 +186,8 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Aged under 15 | 15.19 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.24 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.43 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 68.63 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -7330 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -174,6 +197,10 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | GDP per person | 26623 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 29926491487 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 32685847029 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.44 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.75 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 6.57 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.17 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -237,6 +264,7 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Energy use per person | 2259 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 49.66 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 30.56 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.64 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -295,3 +323,12 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^ulmanis-dates]: [Wikipedia: Kārlis Ulmanis](https://en.wikipedia.org/wiki/K%C4%81rlis_Ulmanis) "In office 17 March 1934 – 17 June 1940 ... The Ulmanis regime was unique among other European dictatorships of the interwar period." (checked 2026-12-23 by agent)
 [^constitution-1922]: [Wikipedia: Constitution of Latvia](https://en.wikipedia.org/wiki/Constitution_of_Latvia) "Date effective 7 November 1922 System Constitutional parliamentary republic" (checked 2026-12-23 by agent)
 [^restored]: [Wikipedia: Constitution of Latvia](https://en.wikipedia.org/wiki/Constitution_of_Latvia) "the constitution was fully reinforced by 5th Saeima on 6 July 1993" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Latvia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Latvia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Latvia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Latvia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=LV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Latvia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=LV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Latvia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Latvia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=LV) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Latvia Riga 29 March 2004" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Latvia LV 1 May 2004" (checked 2026-12-23 by agent)

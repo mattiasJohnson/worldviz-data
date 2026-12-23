@@ -10,6 +10,12 @@ factbook: east-n-southeast-asia/hk.json
 
 # Hong Kong
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Area | 1108 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -48,6 +54,8 @@ factbook: east-n-southeast-asia/hk.json
 | Aged under 15 | 10.31 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 0.84 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 85.39 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 100 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 17863 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -57,6 +65,10 @@ factbook: east-n-southeast-asia/hk.json
 | GDP per person | 56950 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 853805455194 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 841372087485 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.61 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.44 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.8 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Energy
 
@@ -65,6 +77,7 @@ factbook: east-n-southeast-asia/hk.json
 | Energy use per person | 1443 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 89.46 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 215.62 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 4.6 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 37440000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 48810000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -98,3 +111,10 @@ factbook: east-n-southeast-asia/hk.json
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Hong Kong](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=HK) (checked 2026-12-23 by feed:worldbank)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Hong Kong](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/hk.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, Hong Kong](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=HK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Hong Kong](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=HK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Hong Kong](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=HK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Hong Kong](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=HK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Hong Kong](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=HK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Hong Kong](https://data.worldbank.org/indicator/SM.POP.NETM?locations=HK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Hong Kong](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=HK) (checked 2026-12-23 by feed:worldbank)
