@@ -89,11 +89,13 @@ LONG = 12  # rows a table shows before "Show all"
 # The map numbers follow the Gleditsch and Ward list of states, which counts through the world part by part.
 AREAS = ((21, "North America"), (66, "Caribbean"), (95, "Mexico and Central America"), (199, "South America"), (399, "Europe"), (626, "Africa"), (899, "Asia"), (999, "Oceania"))
 MOVED = {371: "Asia", 372: "Asia", 373: "Asia", 651: "Africa"}
-ORDER = ("Europe", "Asia", "Africa", "North America", "Mexico and Central America", "Caribbean", "South America", "Oceania", "Former states", "Elsewhere")
+ORDER = ("Europe", "Asia", "Africa", "North America", "Mexico and Central America", "Caribbean", "South America", "Oceania", "Territories", "Former states", "Elsewhere")
 MARK = re.compile(r"(?:\[\^[a-z0-9-]+\])+")
 
 
 def area(page: Page) -> str:
+    if page.kind == "territory":
+        return "Territories"
     if page.meta.get("to"):
         return "Former states"
     n = str(page.meta.get("map", ""))
@@ -137,11 +139,11 @@ def table(page: Page, section: str, head: list[str], found: list[list[str]]) -> 
     facts = [dict(zip(head, vals)) for vals in found]
     if when := next((h for h in ("From", "Date") if h in head and section != "Upcoming elections"), ""):
         facts.sort(key=lambda r: r[when], reverse=True)
-    ongoing = TABLES[section] is LEADER
+    ongoing = TABLES[section] is LEADER or section == "Governed by"
     shown = [h for h in head if h not in ("Ref", "By", "Unit") and (any(r[h] for r in facts) or h == "To" and ongoing)]
 
     caption = ""
-    if ongoing and len(offices := {r["Office"] for r in facts}) == 1 and "Office" in shown:
+    if "Office" in shown and len(offices := {r["Office"] for r in facts}) == 1:
         caption = f"<caption>{esc(offices.pop())}</caption>"
         shown.remove("Office")
 
@@ -237,11 +239,11 @@ def article(page: Page, cfg: dict, states: list[Page], regions: list[Page]) -> s
     inside = [r for r in regions if r.meta.get("country") == page.slug]
     home = next((p for p in states if p.slug == page.meta.get("country")), None)
     wiki = esc(cfg["wiki_url"])
-    crumbs = f'<a href="{wiki}">Wiki</a>' + (f' › <a href="{wiki}{home.slug}/">{esc(home.name)}</a>' if home else f' › <a href="{wiki}#{anchor(area(page))}">{area(page)}</a>' if page.kind == "country" else "")
+    crumbs = f'<a href="{wiki}">Wiki</a>' + (f' › <a href="{wiki}{home.slug}/">{esc(home.name)}</a>' if home else f' › <a href="{wiki}#{anchor(area(page))}">{area(page)}</a>' if page.kind in ("country", "territory") else "")
     if inside:
         parts.append(("regions", "Regions"))
         rest += '<h2 id="regions">Regions</h2>' + listing(inside, cfg)
-    on_map = f'<a class="go" href="{esc(cfg["map_url"])}#{page.slug}">See it on the map</a>' if page.kind == "country" else ""
+    on_map = f'<a class="go" href="{esc(cfg["map_url"])}#{page.slug}">See it on the map</a>' if page.kind in ("country", "territory") else ""
     jump = '<div class="jump">' + "".join(f'<a href="#{i}">{t}</a>' for i, t in parts) + "</div>" if len(parts) > 2 else ""
     return f'<p class="crumbs">{crumbs}</p><header>{picture(page, cfg)}{title}</h1>{on_map}</header>{jump}{rest}{footnotes(page)}{history(page, cfg)}'
 
@@ -262,7 +264,7 @@ def front(states: list[Page], regions: list[Page], pairs: list[Page], other: lis
 
 def index(pages: list[Page], cfg: dict) -> dict:
     """What the search looks through. `facts` holds [page, words, what it is, where on the page]."""
-    kinds = {"country": "Country", "region": "Region", "relation": "Relations"}
+    kinds = {"country": "Country", "territory": "Territory", "region": "Region", "relation": "Relations"}
     names = {p.slug: p.name for p in pages}
     facts = []
     for n, p in enumerate(pages):
@@ -342,9 +344,9 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
     shutil.copytree(view, dist, ignore=shutil.ignore_patterns("wiki.css", "wiki.js", "flag.js", "config.json"))
     shutil.copytree(DATA / "borders", dist / "data", ignore=shutil.ignore_patterns("*.md"))
 
-    states, regions, pairs = ([p for p in pages if p.kind == k] for k in ("country", "region", "relation"))
+    states, regions, pairs = ([p for p in pages if p.kind in k] for k in (("country", "territory"), ("region",), ("relation",)))
     shown = ("name", "map", "from", "to", "country", "flag", "state_title", "government_title")
-    places = lambda ps: {p.slug: {k: p.meta[k] for k in shown if p.meta.get(k)} for p in ps}
+    places = lambda ps: {p.slug: {k: p.meta[k] for k in shown if p.meta.get(k)} | ({"territory": 1} if p.kind == "territory" else {}) for p in ps}
     disputed = next(p for p in pages if p.slug == "disputed")
     index_data = {
         "built": date.today().isoformat(), "updated": last_run(), "version": os.environ.get("WORLDVIZ_VERSION", ""), "wiki": cfg["wiki_url"], "title": cfg["title"], "inbox": cfg["inbox_url"],
@@ -353,7 +355,7 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
         "disputed": (d := rows(disputed, "Disputed places")), "disputedSources": sources(disputed, d),
     }
     every = states + regions
-    write(dist / "data/leaders.json", {p.slug: {**(o := {**office_rows(p), "won": rows(p, "Presidential elections"), "votes": votes(p), "party": rows(p, "Leaders' parties"), "stands": rows(p, "Party positions")}), "src": sources(p, [r for rs in o.values() for r in rs])} for p in every})
+    write(dist / "data/leaders.json", {p.slug: {**(o := {**office_rows(p), "won": rows(p, "Presidential elections"), "votes": votes(p), "party": rows(p, "Leaders' parties"), "stands": rows(p, "Party positions"), **({"governed": rows(p, "Governed by")} if p.kind == "territory" else {})}), "src": sources(p, [r for rs in o.values() for r in rs])} for p in every})
     for section, name in (("Parliament", "parties"), ("Resources", "resources"), ("Upcoming elections", "elections"), ("People", "groups"), ("Trade", "trade")):
         write(dist / f"data/{name}.json", {p.slug: {"rows": r, "src": sources(p, r)} for p in every if (r := rows(p, section))})
     write(dist / "data/economy.json", series(lambda n: n not in PEOPLE and not n.startswith(("energy-", "electricity-"))))

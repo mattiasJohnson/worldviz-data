@@ -59,6 +59,15 @@ The `Real power` table says who really rules, which can differ from the formal o
 
 Say who controls a place and who claims it, and source both. Do not say who is right.
 
+## Territories
+
+A place that another country governs, such as Greenland, has a small page in `wiki/territories/`. It needs one table, `Governed by` (Country, Status, From, To, Ref, By).
+
+- `From` is when the country's present rule began, not when the status last changed. After a handover, use the year the source gives, whether that is the treaty or the day itself. Short wartime occupations are left out.
+- `Itself` as the country means that the place governs itself, in free association with another.
+- Add `skip: worldbank` when the World Bank does not list the place.
+- When another country claims it, add a row to `Disputed places` as well.
+
 ## A new country
 
 Add `wiki/countries/<name>.md` with only the front matter and a `# Name` heading, copying the fields from another page. `map` is its number in `borders/names.json`. Then run `update`. Regions go in `wiki/regions/<country>/`, with shapes in `borders/regions/<country>.json`.

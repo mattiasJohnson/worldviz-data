@@ -1,0 +1,89 @@
+---
+name: Macau
+map: 10037
+from: 1887-12-01
+iso2: MO
+iso3: MAC
+flag: mo
+factbook: east-n-southeast-asia/mc.json
+---
+
+# Macau
+
+## Governed by
+
+| Country | Status | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Portugal | Portuguese colony | 1887-12-01 | 1999-12-20 | [^governed-before] | agent |
+| China | Special administrative region | 1999-12-20 |  | [^governed] | agent |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Cantonese | 81 | 2021 | [^factbook] | feed:factbook |
+| Language | Mandarin | 4.7 | 2021 | [^factbook] | feed:factbook |
+| Language | Other Chinese dialects | 5.4 | 2021 | [^factbook] | feed:factbook |
+| Language | English | 3.6 | 2021 | [^factbook] | feed:factbook |
+| Language | Tagalog | 2.9 | 2021 | [^factbook] | feed:factbook |
+| Language | Portuguese | 0.6 | 2021 | [^factbook] | feed:factbook |
+| Language | Other | 1.8 | 2021 | [^factbook] | feed:factbook |
+| Religion | Folk religion | 58.9 | 2020 | [^factbook] | feed:factbook |
+| Religion | Buddhist | 17.3 | 2020 | [^factbook] | feed:factbook |
+| Religion | Christian | 7.2 | 2020 | [^factbook] | feed:factbook |
+| Religion | Other | 1.2 | 2020 | [^factbook] | feed:factbook |
+| Religion | None | 15.4 | 2020 | [^factbook] | feed:factbook |
+| Ethnic group | Chinese | 89.4 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Chinese and Portuguese | 1 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Portuguese | 0.8 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Chinese and non-Portuguese | 0.2 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Portuguese and others | 0.2 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 8.5 | 2021 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 685900 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 15.09 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 13.71 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 0.58 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 83.33 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 51640823382 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 75289 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 47862402722 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 24440055244 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 780000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 6280000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 30.8 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 62.8 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 6.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+
+[^governed-before]: [Wikipedia: Macau](https://en.wikipedia.org/wiki/Macau) "Treaty of Peking 1 December 1887 ... Handover of Macau 20 December 1999 ... Portugal gained perpetual colonial rights" (checked 2026-12-23 by agent)
+[^governed]: [Wikipedia: Macau](https://en.wikipedia.org/wiki/Macau) "Handover of Macau 20 December 1999 ... is a special administrative region of China" (checked 2026-12-23 by agent)
+[^worldbank-gdp]: [World Bank: GDP, Macau](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=MO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Macau](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=MO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Macau](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=MO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Macau](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=MO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Macau](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=MO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Macau](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=MO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Macau](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=MO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Macau](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=MO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Macau](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=MO) (checked 2026-12-23 by feed:worldbank)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Macau](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/mc.json) (checked 2026-12-23 by feed:factbook)

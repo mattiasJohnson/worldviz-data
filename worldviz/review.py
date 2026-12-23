@@ -57,7 +57,7 @@ def by_file(base: str, today: str) -> dict[str, list[str]]:
         if f.startswith("borders/"):
             if f not in then or f not in now or before != (ROOT / f).read_text(encoding="utf-8"):
                 out[f] = [f"{f}: border data changes"]
-        elif f.startswith(("wiki/countries/", "wiki/regions/", "wiki/relations/")) or f == "wiki/disputed.md":
+        elif f.startswith(("wiki/countries/", "wiki/territories/", "wiki/regions/", "wiki/relations/")) or f == "wiki/disputed.md":
             if why := reasons(parse(before, Path(f)) if before is not None else None, load(ROOT / f) if f in now else None, today):
                 out[f] = why
     return out
