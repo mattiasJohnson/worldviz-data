@@ -19,7 +19,7 @@ A federal republic governed by seven people together. The yearly president is on
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| Federal Council | Seven members who govern together | 1959 |  | [^power] | agent |
+| Federal Council | Seven members who govern together | 1848 |  | [^power][^council-1848] | agent |
 
 ## Parliament
 
@@ -203,3 +203,4 @@ A federal republic governed by seven people together. The yearly president is on
 [^ipu-next]: [IPU Parline: Switzerland, next expected election](https://data.ipu.org/parliament/CH/CH-LC01/election/CH-LC01-E20231022) (checked 2026-12-23 by feed:ipu)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^power]: [Wikipedia: Politics of Switzerland](https://en.wikipedia.org/wiki/Politics_of_Switzerland) "The executive branch is the Federal Council, which has seven members ... The largely ceremonial President and Vice President of the Confederation ... From 1959 to 2003 the Federal Council was composed of" (checked 2026-12-23 by agent)
+[^council-1848]: [Wikipedia: Federal Council (Switzerland)](https://en.wikipedia.org/wiki/Federal_Council_%28Switzerland%29) "The Federal Council was instituted by the 1848 Federal Constitution" (checked 2026-12-23 by agent)

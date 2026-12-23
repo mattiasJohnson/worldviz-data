@@ -20,7 +20,7 @@ A monarchy ruled in the king's name. The crown prince is considered its real rul
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| Mohammed bin Salman | Crown Prince and Prime Minister | 2017-06-21 |  | [^power] | agent |
+| Mohammed bin Salman | Crown Prince, and Prime Minister from 2022 | 2017-06-21 |  | [^power][^pm-2022] | agent |
 
 ## Head of state
 
@@ -179,3 +179,4 @@ A monarchy ruled in the king's name. The crown prince is considered its real rul
 [^wikidata-p35]: [Wikidata: Saudi Arabia, head of state](https://www.wikidata.org/wiki/Q851#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Saudi Arabia, head of government](https://www.wikidata.org/wiki/Q851#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Salman of Saudi Arabia](https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia) "Crown Prince Mohammed bin Salman, is considered the de facto ruler of Saudi Arabia due to the King's poor health ... on 21 June 2017 and designated his son Mohammed bin Salman as the new crown prince" (checked 2026-12-23 by agent)
+[^pm-2022]: [Wikipedia: Salman of Saudi Arabia](https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia) "Mohammed replaced his father as prime minister in 2022" (checked 2026-12-23 by agent)

@@ -15,7 +15,7 @@ government_office: Q7240364
 
 # North Korea
 
-A one-party state led by three generations of the Kim family.[^kim-jong-un]
+A state ruled by a single party and led by three generations of the Kim family.[^party][^kim-jong-un]
 
 ## Real power
 
@@ -175,3 +175,4 @@ A one-party state led by three generations of the Kim family.[^kim-jong-un]
 [^kim-il-sung]: [Wikipedia: Kim Il Sung](https://en.wikipedia.org/wiki/Kim_Il_Sung) "Leadership (1948–1994) ... Kim was designated by the Soviet Union as the premier on 9 September" (checked 2026-12-23 by agent)
 [^kim-jong-il]: [Wikipedia: Kim Jong Il](https://en.wikipedia.org/wiki/Kim_Jong_Il) "Leader of North Korea from 1994 to 2011 ... On 8 July 1994, Kim Il Sung died" (checked 2026-12-23 by agent)
 [^kim-jong-un]: [Wikipedia: Kim Jong Un](https://en.wikipedia.org/wiki/Kim_Jong_Un) "has been serving as the supreme leader of North Korea since 2011 ... On 17 December 2011, Kim Jong Il died." (checked 2026-12-23 by agent)
+[^party]: [Wikipedia: North Korea](https://en.wikipedia.org/wiki/North_Korea) "The Workers' Party of Korea (WPK) is the sole ruling party of North Korea" (checked 2026-12-23 by agent)

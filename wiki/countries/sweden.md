@@ -20,7 +20,6 @@ A monarchy where the elected prime minister governs. The king lost his say over 
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of state |  | 1886 | 1917 | [^power-king] | agent |
 | = Head of government |  | 1917 |  | [^power-pm] | agent |
 
 ## Head of state
@@ -71,7 +70,7 @@ A monarchy where the elected prime minister governs. The king lost his say over 
 | Ola Ullsten | Prime Minister | 1978-10-18 | 1979-10-12 | [^wikidata-p6-earlier] | feed:wikidata |
 | Thorbjörn Fälldin | Prime Minister | 1979-10-12 | 1982-10-08 | [^wikidata-p6-earlier] | feed:wikidata |
 | Olof Palme | Prime Minister | 1982-10-08 | 1986-02-28 | [^wikidata-p6-earlier] | feed:wikidata |
-| Ingvar Carlsson | Prime Minister | 1990-02-27 | 1991-10-04 | [^wikidata-p6] | feed:wikidata |
+| Ingvar Carlsson | Prime Minister | 1986-03-12 | 1991-10-04 | [^carlsson][^carlsson-ii] | agent |
 | Carl Bildt | Prime Minister | 1991-10-04 | 1994-10-07 | [^bildt] | agent |
 | Ingvar Carlsson | Prime Minister | 1994-10-07 | 1996-03-22 | [^wikidata-p6] | feed:wikidata |
 | Göran Persson | Prime Minister | 1996-03-22 | 2006-10-06 | [^wikidata-p6] | feed:wikidata |
@@ -258,3 +257,5 @@ A monarchy where the elected prime minister governs. The king lost his say over 
 [^bildt]: [Wikipedia: Carl Bildt](https://en.wikipedia.org/wiki/Carl_Bildt) "On 4 October 1991, Bildt became the first conservative prime minister in Sweden in 61 years" (checked 2026-12-23 by agent)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ687075%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^carlsson]: [Wikipedia: Carlsson I cabinet](https://en.wikipedia.org/wiki/Carlsson_I_cabinet) "was the government of Sweden from 12 March 1986 to 27 February 1990" (checked 2026-12-23 by agent)
+[^carlsson-ii]: [Wikipedia: Ingvar Carlsson](https://en.wikipedia.org/wiki/Ingvar_Carlsson) "In office 13 March 1986 – 4 October 1991" (checked 2026-12-23 by agent)

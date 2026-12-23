@@ -15,7 +15,7 @@ state_title: President
 
 # South Korea
 
-A republic led by its president, who appoints a prime minister.[^power]
+A republic led by its president, who appoints a prime minister.[^pm][^power]
 
 ## Real power
 
@@ -233,3 +233,4 @@ A republic led by its president, who appoints a prime minister.[^power]
 [^wikidata-p6]: [Wikidata: South Korea, head of government](https://www.wikidata.org/wiki/Q884#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of South Korea](https://en.wikipedia.org/wiki/President_of_South_Korea) "The President of South Korea wields significant power with limited checks and balances" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2030 South Korean presidential election](https://en.wikipedia.org/wiki/2030_South_Korean_presidential_election) "Presidential elections are scheduled to be held in South Korea on 27 March 2030" (checked 2026-12-23 by agent)
+[^pm]: [Wikipedia: Prime Minister of South Korea](https://en.wikipedia.org/wiki/Prime_Minister_of_South_Korea) "The prime minister is appointed by the president of the Republic of Korea, with the National Assembly's approval." (checked 2026-12-23 by agent)

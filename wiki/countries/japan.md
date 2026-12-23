@@ -15,13 +15,13 @@ government_office: Q274948
 
 # Japan
 
-A monarchy where the prime minister has held executive power since 1947.[^power]
+A monarchy where the prime minister holds executive power under the constitution of 1947. The Allies occupied the country until 1952.[^power][^occupation]
 
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 1947 |  | [^power] | agent |
+| = Head of government |  | 1952-04-28 |  | [^power][^occupation] | agent |
 
 ## Head of state
 
@@ -336,3 +336,4 @@ A monarchy where the prime minister has held executive power since 1947.[^power]
 [^wikidata-p6]: [Wikidata: Japan, head of government](https://www.wikidata.org/wiki/Q17#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ274948%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Japan](https://en.wikipedia.org/wiki/Prime_Minister_of_Japan) "The modern constitution, adopted in 1947, transferred formal executive powers from the emperor to the prime minister" (checked 2026-12-23 by agent)
+[^occupation]: [Wikipedia: Occupation of Japan](https://en.wikipedia.org/wiki/Occupation_of_Japan) "It came into effect on April 28, 1952, formally ending all occupation powers of the Allied forces and restoring full sovereignty to Japan" (checked 2026-12-23 by agent)

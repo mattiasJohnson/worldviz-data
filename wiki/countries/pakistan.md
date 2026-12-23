@@ -15,7 +15,7 @@ government_office: Q735575
 
 # Pakistan
 
-A federal republic with an elected government, where the head of the army is seen as the most powerful person.[^power]
+A federal republic with a parliamentary government,[^republic] where the head of the army is seen as the most powerful person.[^power]
 
 ## Real power
 
@@ -280,3 +280,4 @@ A federal republic with an elected government, where the head of the army is see
 [^wikidata-p6]: [Wikidata: Pakistan, head of government](https://www.wikidata.org/wiki/Q843#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ735575%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Chief of the Army Staff (Pakistan)](https://en.wikipedia.org/wiki/Chief_of_the_Army_Staff_%28Pakistan%29) "the position is seen as the most powerful office in the country. ... The incumbent COAS is Asim Munir, serving in this capacity since 29 November 2022." (checked 2026-12-23 by agent)
+[^republic]: [Wikipedia: Pakistan](https://en.wikipedia.org/wiki/Pakistan) "Pakistan operates as a democratic parliamentary federal republic" (checked 2026-12-23 by agent)

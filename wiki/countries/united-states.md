@@ -20,7 +20,7 @@ A federal republic where the president is both head of state and head of governm
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of state |  | 1886 |  | [^power-president] | agent |
+| = Head of state |  | 1901-09-14 |  | [^power-president][^roosevelt][^roosevelt-start] | agent |
 
 ## Head of state
 
@@ -291,3 +291,5 @@ A federal republic where the president is both head of state and head of governm
 [^power-president]: [Wikipedia: President of the United States](https://en.wikipedia.org/wiki/President_of_the_United_States) "Article II of the Constitution establishes the executive branch of the federal government and vests executive power in the president." (checked 2026-12-23 by agent)
 [^election-2028]: [Wikipedia: 2028 United States presidential election](https://en.wikipedia.org/wiki/2028_United_States_presidential_election) "to elect members of the Electoral College will be held on November 7, 2028" (checked 2026-12-23 by agent)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^roosevelt]: [Wikipedia: President of the United States](https://en.wikipedia.org/wiki/President_of_the_United_States) "Historians believe Roosevelt permanently changed the political system by strengthening the presidency" (checked 2026-12-23 by agent)
+[^roosevelt-start]: [Wikipedia: Theodore Roosevelt](https://en.wikipedia.org/wiki/Theodore_Roosevelt) "In office September 14, 1901 – March 4, 1909" (checked 2026-12-23 by agent)

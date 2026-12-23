@@ -13,13 +13,13 @@ flag: ir
 
 # Iran
 
-An Islamic republic with an elected president. The last word belongs to the supreme leader.[^power-leader]
+An Islamic republic with an elected president. Its constitution gives the last word to the supreme leader.[^power-leader] Since the war of 2026, the Revolutionary Guards are described as the main power.[^war-2026]
 
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of state |  | 1979 |  | [^power-leader] | agent |
+| = Head of state |  | 1979 | 2026-02-28 | [^power-leader] | agent |
 
 ## Head of state
 
@@ -202,3 +202,4 @@ An Islamic republic with an elected president. The last word belongs to the supr
 [^power-leader]: [Wikipedia: Iran](https://en.wikipedia.org/wiki/Iran) "Iran's government is a theocratic Islamic republic governed by elected and unelected institutions, with ultimate authority vested in the supreme leader." (checked 2026-12-23 by agent)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^election-president]: [Wikipedia: 2028 Iranian presidential election](https://en.wikipedia.org/wiki/2028_Iranian_presidential_election) "Presidential elections are scheduled to be held in the Islamic Republic of Iran in 2028" (checked 2026-12-23 by agent)
+[^war-2026]: [Wikipedia: Politics of Iran](https://en.wikipedia.org/wiki/Politics_of_Iran) "During the 2026 Iran war and following the elimination Iran's leadership, the IRGC rose as the main power in the country." (checked 2026-12-23 by agent)

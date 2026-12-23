@@ -20,7 +20,7 @@ The People's Republic of China. Real power lies with the leader of the Communist
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
 | Mao Zedong | Chairman of the Communist Party | 1949-10-01 | 1976-09-09 | [^leader-mao] | agent |
-| Hua Guofeng | Chairman of the Communist Party | 1976-09-09 | 1978-12-18 | [^leader-hua] | agent |
+| Hua Guofeng | Chairman of the Communist Party from October 1976 | 1976-09-09 | 1978-12-18 | [^leader-hua][^hua-chairman] | agent |
 | Deng Xiaoping | Chairman of the Central Military Commission from 1981 | 1978-12-18 | 1989-06-24 | [^leader-deng] | agent |
 | Jiang Zemin | General Secretary of the Communist Party | 1989-06-24 | 2002-11-15 | [^leader-jiang] | agent |
 | Hu Jintao | General Secretary of the Communist Party | 2002-11-15 | 2012-11-15 | [^leader-hu] | agent |
@@ -261,3 +261,4 @@ The People's Republic of China. Real power lies with the leader of the Communist
 [^leader-hu]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "Hu Jintao ... 15 November 2002 ... 15 November 2012" (checked 2026-12-23 by agent)
 [^leader-xi]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "The current paramount leader is Xi Jinping ... the most powerful position in the Chinese political system is the CCP general secretary" (checked 2026-12-23 by agent)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^hua-chairman]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "Chairman of the CCP Central Committee 7 October 1976 – 28 June 1981" (checked 2026-12-23 by agent)

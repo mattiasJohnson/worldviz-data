@@ -22,7 +22,7 @@ A republic where the prime minister leads the government and the president also 
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2023-12-13 |  | [^power] | agent |
+| = Head of government |  | 2023-12-13 |  | [^power][^strongest] | agent |
 
 ## Head of state
 
@@ -298,3 +298,4 @@ A republic where the prime minister leads the government and the president also 
 [^wikidata-p6]: [Wikidata: Poland, head of government](https://www.wikidata.org/wiki/Q36#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3259469%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Poland](https://en.wikipedia.org/wiki/Politics_of_Poland) "Executive power is exercised, within the framework of a multi-party system, by the president and the Government, which consists of the Council of Ministers led by the prime minister." (checked 2026-12-23 by agent)
+[^strongest]: [Wikipedia: Prime Minister of Poland](https://en.wikipedia.org/wiki/Prime_Minister_of_Poland) "eliminating the ability of the president to fully disrupt the government, and further strengthening the prime minister's position" (checked 2026-12-23 by agent)

@@ -22,7 +22,7 @@ A federal republic led by its president.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of state |  | 1917 |  | [^power] | agent |
+| = Head of state |  | 1934-12-01 |  | [^power][^cardenas][^maximato] | agent |
 
 ## Head of state
 
@@ -282,3 +282,5 @@ A federal republic led by its president.[^power]
 [^wikidata-p6]: [Wikidata: Mexico, head of government](https://www.wikidata.org/wiki/Q96#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ628004%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Mexico](https://en.wikipedia.org/wiki/President_of_Mexico) "The president is vested with the "Supreme Executive Power of the Union". ... For the first 71 years after the enactment of the 1917 Constitution, the president exercised nearly absolute control over the country." (checked 2026-12-23 by agent)
+[^maximato]: [Wikipedia: Maximato](https://en.wikipedia.org/wiki/Maximato) "the Maximato was the period in which Calles continued to exercise power and exert influence without holding the presidency" (checked 2026-12-23 by agent)
+[^cardenas]: [Wikipedia: President of Mexico](https://en.wikipedia.org/wiki/President_of_Mexico) "had hoped to control things from behind the scenes as he had for the previous five years. When Cárdenas showed he would rule in name and fact" (checked 2026-12-23 by agent)

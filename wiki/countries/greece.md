@@ -21,7 +21,7 @@ A parliamentary republic where the prime minister and cabinet play the central r
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2019-06-08 |  | [^power] | agent |
+| = Head of government |  | 2019-07-08 |  | [^power][^mitsotakis] | agent |
 
 ## Head of state
 
@@ -166,8 +166,10 @@ A parliamentary republic where the prime minister and cabinet play the central r
 | Antonis Samaras | Prime Minister | 2012-06-20 | 2015-01-26 | [^wikidata-p6-earlier] | feed:wikidata |
 | Alexis Tsipras | Prime Minister | 2015-01-26 | 2015-08-27 | [^wikidata-p6-earlier] | feed:wikidata |
 | Vassiliki Thanou-Christophilou | Prime Minister | 2015-08-27 | 2015-09-21 | [^wikidata-p6-earlier] | feed:wikidata |
-| Alexis Tsipras | Prime Minister | 2015-09-21 | 2019-06-08 | [^wikidata-p6-earlier] | feed:wikidata |
-| Kyriakos Mitsotakis | Prime Minister | 2019-06-08 |  | [^wikidata-p6] | feed:wikidata |
+| Alexis Tsipras | Prime Minister | 2015-09-21 | 2019-07-08 | [^tsipras] | agent |
+| Kyriakos Mitsotakis | Prime Minister | 2019-07-08 | 2023-05-25 | [^mitsotakis][^sarmas] | agent |
+| Ioannis Sarmas | Prime Minister | 2023-05-25 | 2023-06-26 | [^sarmas] | agent |
+| Kyriakos Mitsotakis | Prime Minister | 2023-06-26 |  | [^mitsotakis][^sarmas] | agent |
 
 ## Parliament
 
@@ -338,7 +340,9 @@ A parliamentary republic where the prime minister and cabinet play the central r
 [^ipu-next]: [IPU Parline: Greece, next expected election](https://data.ipu.org/parliament/GR/GR-LC01/election/GR-LC01-E20230625) (checked 2026-12-23 by feed:ipu)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Greece, head of state](https://www.wikidata.org/wiki/Q41#P35) (checked 2026-12-23 by feed:wikidata)
-[^wikidata-p6]: [Wikidata: Greece, head of government](https://www.wikidata.org/wiki/Q41#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ4377230%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3409203%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Greece](https://en.wikipedia.org/wiki/Politics_of_Greece) "The prime minister and cabinet play the central role in the political process" (checked 2026-12-23 by agent)
+[^mitsotakis]: [Wikipedia: Kyriakos Mitsotakis](https://en.wikipedia.org/wiki/Kyriakos_Mitsotakis) "On 8 July 2019, Greek President Prokopis Pavlopoulos accepted Tsipras's resignation and tasked Mitsotakis with forming a new government. Mitsotakis was sworn in as prime minister the same day as well." (checked 2026-12-23 by agent)
+[^tsipras]: [Wikipedia: Alexis Tsipras](https://en.wikipedia.org/wiki/Alexis_Tsipras) "In office 21 September 2015 – 8 July 2019" (checked 2026-12-23 by agent)
+[^sarmas]: [Wikipedia: Ioannis Sarmas](https://en.wikipedia.org/wiki/Ioannis_Sarmas) "Caretaker 25 May 2023 – 26 June 2023" (checked 2026-12-23 by agent)

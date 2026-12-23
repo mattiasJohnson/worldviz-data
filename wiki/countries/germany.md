@@ -13,7 +13,7 @@ flag: de
 
 # Germany
 
-A federal republic of 16 states. The chancellor leads the government.[^power-chancellor]
+A federal republic of 16 states.[^states] The chancellor leads the government.[^power-chancellor]
 
 This page covers the Federal Republic, founded in 1949.
 
@@ -237,3 +237,4 @@ This page covers the Federal Republic, founded in 1949.
 [^power-chancellor]: [Wikipedia: Chancellor of Germany](https://en.wikipedia.org/wiki/Chancellor_of_Germany) "Germany has often been referred to as a "chancellor democracy", reflecting the role of the chancellor as Germany's chief executive." (checked 2026-12-23 by agent)
 [^power-first]: [Wikipedia: Konrad Adenauer](https://en.wikipedia.org/wiki/Konrad_Adenauer) "Adenauer was elected Chancellor (head of government) on 15 September 1949" (checked 2026-12-23 by agent)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^states]: [Wikipedia: States of Germany](https://en.wikipedia.org/wiki/States_of_Germany) "The Federal Republic of Germany is a federation consisting of sixteen states" (checked 2026-12-23 by agent)

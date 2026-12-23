@@ -15,13 +15,13 @@ government_office: Q835586
 
 # Serbia
 
-A republic whose constitution gives most power to the government. As president, Aleksandar Vučić was widely seen as its real ruler until his list lost the election of October 2026. An early presidential election is due on 27 December 2026.[^power]
+A republic whose constitution gives most power to the government. Aleksandar Vučić, president from 2017 until he resigned in September 2026, was widely seen as its real ruler until his list lost the election of October 2026.[^power][^power-real][^resigned][^list-lost] An early presidential election is due on 27 December 2026.[^election-called]
 
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| Aleksandar Vučić | President | 2017-05-31 | 2026-10-25 | [^power][^power-real] | agent |
+| Aleksandar Vučić | President until 27 September 2026 | 2017-05-31 | 2026-10-25 | [^power][^power-real][^resigned][^list-lost] | agent |
 
 ## Head of state
 
@@ -254,3 +254,6 @@ A republic whose constitution gives most power to the government. As president, 
 [^power]: [Wikipedia: Aleksandar Vučić](https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87) "His rule ended when his list lost to the Student List in the 2026 parliamentary election ... Vučić was sworn in as president before the National Assembly on 31 May 2017" (checked 2026-12-23 by agent)
 [^power-real]: [Wikipedia: Politics of Serbia](https://en.wikipedia.org/wiki/Politics_of_Serbia) "Vučić was widely seen as exercising de facto executive power" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2026 Serbian presidential election](https://en.wikipedia.org/wiki/2026_Serbian_presidential_election) "He called it on 26 November for 27 December" (checked 2026-12-23 by agent)
+[^resigned]: [Wikipedia: Aleksandar Vučić](https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87) "He resigned on 27 September 2026, during the campaign for the parliamentary election" (checked 2026-12-23 by agent)
+[^election-called]: [Wikipedia: 2026 Serbian presidential election](https://en.wikipedia.org/wiki/2026_Serbian_presidential_election) "A presidential election will be held in Serbia on 27 December 2026" (checked 2026-12-23 by agent)
+[^list-lost]: [Wikipedia: 2026 Serbian parliamentary election](https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election) "Early parliamentary elections were held in Serbia on 25 October 2026" (checked 2026-12-23 by agent)

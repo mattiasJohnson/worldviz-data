@@ -15,13 +15,21 @@ government_office: Q3409212 Q1587677
 
 # France
 
-A republic where the president holds the leading role and appoints the prime minister.[^power]
+A republic where the president holds the leading role and appoints the prime minister. When parliament belonged to the other side, as in 1986–1988, 1993–1995 and 1997–2002, much of the power lay with the prime minister.[^cohabitation][^power]
 
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of state |  | 1959-01-08 |  | [^power] | agent |
+| = Head of state |  | 1959-01-08 | 1969-04-28 | [^power] | agent |
+| = Head of state |  | 1969-06-20 | 1974-04-02 | [^power] | agent |
+| = Head of state |  | 1974-05-27 | 1986-03-20 | [^power] | agent |
+| Jacques Chirac | Prime Minister, facing a president from the other side | 1986-03-20 | 1988-05-10 | [^cohabitation][^chirac] | agent |
+| = Head of state |  | 1988-05-10 | 1993-03-29 | [^power] | agent |
+| Édouard Balladur | Prime Minister, facing a president from the other side | 1993-03-29 | 1995-05-17 | [^cohabitation][^balladur] | agent |
+| = Head of state |  | 1995-05-17 | 1997-06-02 | [^power] | agent |
+| Lionel Jospin | Prime Minister, facing a president from the other side | 1997-06-02 | 2002-05-06 | [^cohabitation][^jospin] | agent |
+| = Head of state |  | 2002-05-06 |  | [^power] | agent |
 
 ## Head of state
 
@@ -382,3 +390,7 @@ A republic where the president holds the leading role and appoints the prime min
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3409212%20wd%3AQ1587677%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of France](https://en.wikipedia.org/wiki/President_of_France) "The Constitution of the Fifth Republic, adopted in 1958, greatly increased the president's powers." (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2027 French presidential election](https://en.wikipedia.org/wiki/2027_French_presidential_election) "Presidential elections are scheduled to be held in France on 18 April 2027, with a second round on 2 May if no candidate secures a majority vote" (checked 2026-12-23 by agent)
+[^cohabitation]: [Wikipedia: Cohabitation (government)](https://en.wikipedia.org/wiki/Cohabitation_%28government%29) "Cohabitation took place in France in 1986–1988, 1993–1995, and 1997–2002." (checked 2026-12-23 by agent)
+[^chirac]: [Wikipedia: Jacques Chirac](https://en.wikipedia.org/wiki/Jacques_Chirac) "Prime Minister of France In office 20 March 1986 – 10 May 1988" (checked 2026-12-23 by agent)
+[^balladur]: [Wikipedia: Édouard Balladur](https://en.wikipedia.org/wiki/%C3%89douard_Balladur) "Prime Minister of France In office 29 March 1993 – 17 May 1995" (checked 2026-12-23 by agent)
+[^jospin]: [Wikipedia: Lionel Jospin](https://en.wikipedia.org/wiki/Lionel_Jospin) "Prime Minister of France In office 2 June 1997 – 6 May 2002" (checked 2026-12-23 by agent)

@@ -21,7 +21,7 @@ A republic led by its president since the office of prime minister was abolished
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of state |  | 2018-07-09 |  | [^power] | agent |
+| = Head of state |  | 2018-07-09 |  | [^power][^abolished] | agent |
 
 ## Head of state
 
@@ -292,3 +292,4 @@ A republic led by its president since the office of prime minister was abolished
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Head of government)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2430415%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Turkey](https://en.wikipedia.org/wiki/President_of_Turkey) "abolished the office of prime minister, and vested the presidency with full executive powers, effective upon the 2018 general election" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: Next Turkish presidential election](https://en.wikipedia.org/wiki/Next_Turkish_presidential_election) "The next Turkish presidential election is scheduled to be held no later than 14 May 2028, as part of the general election for that year" (checked 2026-12-23 by agent)
+[^abolished]: [Wikipedia: Prime Minister of Turkey](https://en.wikipedia.org/wiki/Prime_Minister_of_Turkey) "Abolished 9 July 2018" (checked 2026-12-23 by agent)

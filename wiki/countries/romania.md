@@ -19,7 +19,7 @@ A republic where the prime minister runs the government and the president has a 
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2026-10-20 |  | [^power] | agent |
+| = Head of government |  | 2026-10-20 |  | [^power][^symbolic] | agent |
 
 ## Head of state
 
@@ -265,3 +265,4 @@ A republic where the prime minister runs the government and the president has a 
 [^wikidata-p35]: [Wikidata: Romania, head of state](https://www.wikidata.org/wiki/Q218#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Romania, head of government](https://www.wikidata.org/wiki/Q218#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Romania](https://en.wikipedia.org/wiki/Prime_Minister_of_Romania) "As head of the government, the prime minister is charged with directing the internal policy of the country and leads the public administration." (checked 2026-12-23 by agent)
+[^symbolic]: [Wikipedia: Politics of Romania](https://en.wikipedia.org/wiki/Politics_of_Romania) "the President , according to the Constitution, holds a more symbolic role" (checked 2026-12-23 by agent)
