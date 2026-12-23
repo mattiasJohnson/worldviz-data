@@ -27,6 +27,13 @@ These places are marked on the map with stripes. For each one the table says who
 | Somaliland | Somaliland, recognised by Israel; North Eastern State of Somalia, part of the east | Somaliland; Somalia | 1991-05 |  | [^somaliland][^somaliland-control][^khatumo][^north-eastern-state] | agent |
 | Abyei | Sudan and South Sudan, shared on paper; UN peacekeepers present | Sudan; South Sudan | 2011-07-09 |  | [^abyei][^abyei-claims][^south-sudan-independence] | agent |
 | Ilemi Triangle | Kenya | Kenya; South Sudan | 2011-07-09 |  | [^ilemi][^south-sudan-independence] | agent |
+| Aksai Chin | China | China; India | 1959 |  | [^aksai-chin] | agent |
+| Gilgit-Baltistan | Pakistan | Pakistan; India | 1947 |  | [^gilgit-baltistan] | agent |
+| Arunachal Pradesh | India | India; China, most of it | 1951-02 |  | [^arunachal-pradesh] | agent |
+| Kuril Islands | Russia | Russia; Japan, the southern islands | 1945 |  | [^kuril-islands][^kuril-1945] | agent |
+| Paracel Islands | China | China; Taiwan; Vietnam | 1974-01 |  | [^paracel-islands] | agent |
+| Senkaku Islands | Japan | Japan; China; Taiwan | 1972 |  | [^senkaku-islands][^senkaku-claims] | agent |
+| Liancourt Rocks | South Korea | South Korea; Japan | 1952 |  | [^liancourt-rocks][^liancourt-since] | agent |
 
 [^crimea-control]: [Wikipedia: Annexation of Crimea by the Russian Federation](https://en.wikipedia.org/wiki/Annexation_of_Crimea_by_the_Russian_Federation) "Russia controlled Crimea from 27 February 2014" (checked 2026-12-23 by agent)
 [^crimea-claim]: [Wikipedia: Crimea](https://en.wikipedia.org/wiki/Crimea) "In 2014, the peninsula was occupied by Russian forces and annexed by Russia, but most countries recognise Crimea as Ukrainian territory." (checked 2026-12-23 by agent)
@@ -60,3 +67,13 @@ These places are marked on the map with stripes. For each one the table says who
 [^gaza-share]: [Wikipedia: Yellow Line (Gaza)](https://en.wikipedia.org/wiki/Yellow_Line_%28Gaza%29) "In May 2026, Israel said that it had increased its control to 60% of the Gaza Strip" (checked 2026-12-23 by agent)
 [^khatumo]: [Wikipedia: Somaliland](https://en.wikipedia.org/wiki/Somaliland) "Somaliland lost control of a significant portion of its eastern territory to pro-unionist forces who established the SSC-Khatumo administration" (checked 2026-12-23 by agent)
 [^north-eastern-state]: [Wikipedia: Northeastern State of Somalia](https://en.wikipedia.org/wiki/Northeastern_State_of_Somalia) "previously known as Khatumo State until July 2025, is a federal member state in northern Somalia" (checked 2026-12-23 by agent)
+[^aksai-chin]: [Wikipedia: Aksai Chin](https://en.wikipedia.org/wiki/Aksai_Chin) "is a region administered by China and constituting the easternmost portion of the larger Kashmir region that has been the subject of a border dispute between China and India since 1959" (checked 2026-12-23 by agent)
+[^gilgit-baltistan]: [Wikipedia: Gilgit-Baltistan](https://en.wikipedia.org/wiki/Gilgit-Baltistan) "is a region administered by Pakistan as an administrative territory and consists of the northern portion of the larger Kashmir region, which has been the subject of a dispute between India and Pakistan since 1947" (checked 2026-12-23 by agent)
+[^arunachal-pradesh]: [Wikipedia: Arunachal Pradesh](https://en.wikipedia.org/wiki/Arunachal_Pradesh) "Nearly four-fifths of Arunachal Pradesh is claimed by China as Southern Tibet ... In February 1951, India sent Ralengnao Khathing of Manipur with a small escort and several hundred porters to Tawang and took control of the remainder of the Tawang tract from the Tibetans" (checked 2026-12-23 by agent)
+[^kuril-islands]: [Wikipedia: Kuril Islands dispute](https://en.wikipedia.org/wiki/Kuril_Islands_dispute) "The disputed islands are under Russian administration ... They are claimed by Japan, which refers to them as its Northern Territories" (checked 2026-12-23 by agent)
+[^kuril-1945]: [Wikipedia: Kuril Islands dispute](https://en.wikipedia.org/wiki/Kuril_Islands_dispute) "were unilaterally annexed by the Soviet Union following the Invasion of the Kuril Islands at the end of World War II ... the Soviet Union declared war on Japan on 8 August 1945" (checked 2026-12-23 by agent)
+[^paracel-islands]: [Wikipedia: Paracel Islands](https://en.wikipedia.org/wiki/Paracel_Islands) "It is under the control of the People's Republic of China , but its sovereignty in whole or in part is disputed by Taiwan and Vietnam ... The PRC has controlled the entire archipelago since the Battle of the Paracel Islands in January 1974" (checked 2026-12-23 by agent)
+[^senkaku-islands]: [Wikipedia: Senkaku Islands](https://en.wikipedia.org/wiki/Senkaku_Islands) "administered by Japan" (checked 2026-12-23 by agent)
+[^senkaku-claims]: [Wikipedia: Senkaku Islands dispute](https://en.wikipedia.org/wiki/Senkaku_Islands_dispute) "Both China and Taiwan claim sovereignty over the islands ... In 1972, the United States ended its occupation of Okinawa and the Ryukyu Island chain, which included the Senkaku Islands" (checked 2026-12-23 by agent)
+[^liancourt-rocks]: [Wikipedia: Liancourt Rocks](https://en.wikipedia.org/wiki/Liancourt_Rocks) "South Korea exercises sovereignty over the islets, while Japan claims sovereignty over them" (checked 2026-12-23 by agent)
+[^liancourt-since]: [Wikipedia: Liancourt Rocks dispute](https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute) "The Liancourt Rocks have been administered by South Korea since 1952" (checked 2026-12-23 by agent)

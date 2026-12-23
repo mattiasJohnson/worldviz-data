@@ -1,0 +1,164 @@
+---
+name: Tuvalu
+map: 973
+from: 1978-10-01
+iso2: TV
+iso3: TUV
+wikidata: Q672
+factbook: australia-oceania/tv.json
+state_title: Monarch
+government_title: Prime Minister
+flag: tv
+state_office: Q34517851
+government_office: Q592866
+---
+
+# Tuvalu
+
+A country where the prime minister heads the government, which holds executive power.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2024-02-26 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Elizabeth II | Monarch | 1978 | 2022-09-08 | [^wikidata-p35] | feed:wikidata |
+| Charles III | Monarch | 2022-09-08 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Toaripi Lauti | Prime Minister | 1978-10-01 | 1981-09-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tomasi Puapua | Prime Minister | 1981-09-08 | 1989-10-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Bikenibeu Paeniu | Prime Minister | 1989-10-16 | 1993-12-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kamuta Latasi | Prime Minister | 1993-12-10 | 1996-12-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Bikenibeu Paeniu | Prime Minister | 1996-12-24 | 1999-04-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ionatana Ionatana | Prime Minister | 1999-04-27 | 2000-12-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Lagitupu Tuilimu | Prime Minister | 2000-12-08 | 2001-02-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Faimalaga Luka | Prime Minister | 2001-02-24 | 2001-12-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Koloa Talake | Prime Minister | 2001-12-14 | 2002-08-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Saufatu Sopoanga | Prime Minister | 2002-08-24 | 2004-08-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Maatia Toafa | Prime Minister | 2004-08-27 | 2006-08-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Apisai Ielemia | Prime Minister | 2006-08-14 | 2010-09-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Maatia Toafa | Prime Minister | 2010-09-29 | 2010-12-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Willy Telavi | Prime Minister | 2010-12-24 | 2013-08-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Enele Sopoaga | Prime Minister | 2013-08-01 | 2019-09-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kausea Natano | Prime Minister | 2019-09-19 | 2024-02-26 | [^wikidata-p6] | feed:wikidata |
+| Feleti Teo | Prime Minister | 2024-02-26 |  | [^wikidata-p6] | feed:wikidata |
+
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Toaripi Lauti | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Willy Telavi | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Feleti Teo | Independent |  |  | [^party-feleti-teo] | agent |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Tuvaluan (official) |  |  | [^factbook] | feed:factbook |
+| Language | English (official) |  |  | [^factbook] | feed:factbook |
+| Language | Samoan |  |  | [^factbook] | feed:factbook |
+| Language | Kiribati (on the island of Nui) |  |  | [^factbook] | feed:factbook |
+| Religion | Protestant | 92.7 | 2017 | [^factbook] | feed:factbook |
+| Religion | Baha'i | 1.5 | 2017 | [^factbook] | feed:factbook |
+| Religion | Jehovah's Witness | 1.5 | 2017 | [^factbook] | feed:factbook |
+| Religion | Other | 3.9 | 2017 | [^factbook] | feed:factbook |
+| Religion | None or refused | 0.4 | 2017 | [^factbook] | feed:factbook |
+| Ethnic group | Tuvaluan | 97 | 2017 | [^factbook] | feed:factbook |
+| Ethnic group | Tuvaluan/I-Kiribati | 1.6 | 2017 | [^factbook] | feed:factbook |
+| Ethnic group | Tuvaluan/other | 0.8 | 2017 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 0.6 | 2017 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 9492 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 7.04 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 33.02 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 3.17 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 67.26 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 70232049 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 7399 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Thailand | 73397166 | US dollars | 91.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Philippines | 3193014 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Rep. of Korea | 1430587 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Ecuador | 669400 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 333253 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Czechia | 189436 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Portugal | 166802 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Chile | 152983 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | USA | 150553 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Fiji | 97411 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fish and seafood | 59429694 | US dollars | 74.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ships | 19300000 | US dollars | 24.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 504672 | US dollars | 0.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel articles | 359254 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 136479 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Other animal products | 114594 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 76814 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Furniture and lamps | 72634 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 56469 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 46490 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Fiji | 27018531 | US dollars | 35.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 19679187 | US dollars | 26.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Australia | 8578281 | US dollars | 11.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | New Zealand | 7443747 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Rep. of Korea | 5083417 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Switzerland | 2133301 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Other Asia, nes | 1684262 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Singapore | 836768 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Thailand | 640036 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 546798 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 16527701 | US dollars | 21.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 15738848 | US dollars | 20.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 8870139 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 4362271 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 3411749 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Felt, rope and twine | 3066975 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Gold, gems and jewellery | 2134363 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Other prepared food | 1502718 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 1190017 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Salt, stone and cement | 1188791 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2028-01 | expected | [^ipu-next] | feed:ipu |
+
+[^worldbank-gdp]: [World Bank: GDP, Tuvalu](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=TV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Tuvalu](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=TV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Tuvalu](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=TV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Tuvalu](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=TV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Tuvalu](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=TV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Tuvalu](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=TV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Tuvalu](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=TV) (checked 2026-12-23 by feed:worldbank)
+[^ipu-next]: [IPU Parline: Tuvalu, next expected election](https://data.ipu.org/parliament/TV/TV-LC01/election/TV-LC01-E20240126) (checked 2026-12-23 by feed:ipu)
+[^factbook]: [CIA World Factbook, final edition: Tuvalu](https://github.com/factbook/factbook.json/blob/master/australia-oceania/tv.json) (checked 2026-12-23 by feed:factbook)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Tuvalu, head of state](https://www.wikidata.org/wiki/Q672#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Tuvalu, head of government](https://www.wikidata.org/wiki/Q672#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ592866%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Tuvalu](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ965247%20wd%3AQ561559%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^power]: [Wikipedia: Prime Minister of Tuvalu](https://en.wikipedia.org/wiki/Prime_Minister_of_Tuvalu) "is the country's head of government ... executive power is exercised by ministerial government" (checked 2026-12-23 by agent)
+[^party-feleti-teo]: [Wikipedia: Feleti Teo](https://en.wikipedia.org/wiki/Feleti_Teo) "Party Independent" (checked 2026-12-23 by agent)
