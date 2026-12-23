@@ -6,8 +6,24 @@ existing row stays and the disagreement is reported.
 """
 from __future__ import annotations
 
+from datetime import date
+
 from .check import before
 from .model import KEYS, LEADER, TABLES, Page, Ref
+
+
+STILL_FRESH = 30  # days before an unchanged source gets a new date
+
+
+def recent(ref: Ref, was: Ref | None) -> Ref:
+    """The source as it was, when only its date would change and that date is recent. So a night without news changes no page."""
+    if was and was.checked and (was.title, was.url, was.quote, was.by) == (ref.title, ref.url, ref.quote, ref.by):
+        try:
+            if 0 <= (date.fromisoformat(ref.checked) - date.fromisoformat(was.checked)).days < STILL_FRESH:
+                return was
+        except ValueError:
+            pass
+    return ref
 
 
 def same(a: dict, b: dict) -> bool:
@@ -46,5 +62,6 @@ def merge(page: Page, section: str, feed: str, rows: list[dict], refs: list[Ref]
             merged.sort(key=lambda r: (r["From"], r.get("Chamber", ""), -int(r["Seats"]) if r.get("Seats", "").isdigit() else 0))
         page.tables[section] = merged
         for ref in refs:
-            page.refs[ref.id] = ref
+            uses = lambda table: [r for r in table if f"[^{ref.id}]" in r["Ref"]]
+            page.refs[ref.id] = recent(ref, page.refs.get(ref.id)) if uses(old) == uses(merged) else ref
     return conflicts

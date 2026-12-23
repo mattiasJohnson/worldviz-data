@@ -11,7 +11,7 @@ import re
 import urllib.parse
 from datetime import date
 
-from ..merge import merge
+from ..merge import STILL_FRESH, merge
 from ..model import ROOT, Ref
 from ..net import get_json
 
@@ -88,6 +88,8 @@ def held(offices: list[str], today: str) -> tuple[dict[str, list[dict]], str]:
         out[v["o"].rsplit("/", 1)[1]].append(row)
     for found in out.values():
         found.sort(key=lambda r: (r["start"], r["who"]))
+    if out == kept["offices"] and kept["asked"] and (date.fromisoformat(today) - date.fromisoformat(kept["asked"])).days < STILL_FRESH:
+        return out, kept["asked"]  # no news, so nothing to write down
     write(LISTS, {"asked": today, "offices": out})
     return out, today
 

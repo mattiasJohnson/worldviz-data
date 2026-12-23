@@ -1,4 +1,8 @@
+import contextlib
+import io
 import json
+import os
+import shutil
 import tempfile
 import threading
 import unittest
@@ -6,10 +10,11 @@ import urllib.error
 import urllib.request
 from http.server import ThreadingHTTPServer
 from pathlib import Path
+from unittest import mock
 
-from worldviz import build, check, htmltext, inbox, merge, review, verify
+from worldviz import build, check, htmltext, inbox, merge, model, nightly, review, verify
 from worldviz.feeds import factbook, german_states, minerals, trade, wikidata
-from worldviz.model import Page, Ref, holder, load_all, parse, render
+from worldviz.model import Page, Ref, holder, load, load_all, parse, render
 
 PAGE = """---
 name: Testland
@@ -217,6 +222,17 @@ class Inbox(unittest.TestCase):
             e.close()
             return e.code, e.headers
 
+    def test_with_a_shared_key_only_the_website_is_answered(self):
+        self.server.RequestHandlerClass = inbox.handler(self.box, self.token, False, "a-long-shared-key")
+        flag = {"page": "aland", "what": "x", "why": "this is wrong"}
+        self.assertEqual(self.post("flag", flag)[0], 404)
+        self.assertEqual(self.post("flag", flag, **{"X-Worldviz-Key": "wrong"})[0], 404)
+        key = {"X-Worldviz-Key": "a-long-shared-key"}
+        for n in range(inbox.PER_HOUR):
+            self.assertEqual(self.post("flag", {**flag, "why": f"wrong number {n}"}, **key, **{"X-Worldviz-Visitor": "192.0.2.1"})[0], 200)
+        self.assertEqual(self.post("flag", flag, **key, **{"X-Worldviz-Visitor": "192.0.2.1"})[0], 429)
+        self.assertEqual(self.post("flag", flag, **key, **{"X-Worldviz-Visitor": "192.0.2.2"})[0], 200)
+
     def test_flag_is_kept(self):
         self.assertEqual(self.post("flag", {"page": "aland", "what": "GDP", "why": "wrong year"})[0], 200)
         self.assertEqual([(i["page"], i["state"]) for i in self.box.items()], [("aland", "new")])
@@ -293,6 +309,78 @@ class FactbookGroups(unittest.TestCase):
         from worldviz.feeds.factbook import groups
         self.assertEqual(groups("Muslim 95-98% (Shia 61-64%), folk .06%, Jewish <1%")[1], [("Muslim (Shia 61-64%) (95-98%)", ""), ("Folk", "0.06"), ("Jewish (less than 1%)", "")])
         self.assertEqual(groups("Muslim (official; 90% Sunni)")[1], [("Muslim (official; 90% Sunni)", "")])
+
+
+class Nightly(unittest.TestCase):
+    """The real pages in a throwaway repository, with a made-up update."""
+
+    def setUp(self):
+        self.dir = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.dir)
+        for d in ("wiki", "review"):
+            shutil.copytree(model.ROOT / d, self.dir / d)
+        for target, value in (("worldviz.review.ROOT", self.dir), ("worldviz.nightly.ROOT", self.dir), ("worldviz.nightly.LAST", self.dir / "review" / "last-run.json")):
+            p = mock.patch(target, value)
+            p.start()
+            self.addCleanup(p.stop)
+        self.report = self.dir.parent / f"{self.dir.name}.json"
+        self.addCleanup(self.report.unlink, missing_ok=True)
+        p = mock.patch.dict(os.environ, {"WORLDVIZ_REPORT": str(self.report), **{f"GIT_{w}_{k}": "t@example.org" for w in ("AUTHOR", "COMMITTER") for k in ("NAME", "EMAIL")}})
+        p.start()
+        self.addCleanup(p.stop)
+        nightly.do("init", "-q", "-b", "main")
+        nightly.commit("start")
+        self.sweden, self.norway = (self.dir / f"wiki/countries/{c}.md" for c in ("sweden", "norway"))
+        self.leader = next(r["Name"] for r in load(self.sweden).tables["Head of government"] if not r["To"])
+        self.was = self.sweden.read_text(encoding="utf-8")
+
+    def update(self):
+        self.sweden.write_text(self.was.replace(self.leader, "Someone New"), encoding="utf-8")
+        self.norway.write_text(self.norway.read_text(encoding="utf-8") + "\n", encoding="utf-8")
+        return 0
+
+    def test_a_new_leader_waits_and_the_rest_is_published(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(nightly.run(self.update, lambda: 0), 0)
+        self.assertEqual(self.sweden.read_text(encoding="utf-8"), self.was)
+        self.assertIn("norway", nightly.do("show", "--stat", "main"))
+        self.assertIn("Someone New", nightly.do("show", "waiting:wiki/countries/sweden.md"))
+        self.assertIn("Someone New", json.loads(self.report.read_text())["why"])
+
+    def test_only_the_changes_that_were_approved_are_merged(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            nightly.run(self.update, lambda: 0)
+            id = json.loads(self.report.read_text())["id"]
+            self.assertEqual(nightly.approve("0123456789"), 1)
+            self.assertEqual(nightly.approve("--help"), 1)
+            self.assertEqual(self.sweden.read_text(encoding="utf-8"), self.was)
+            self.assertEqual(nightly.approve(id), 0)
+        self.assertIn("Someone New", self.sweden.read_text(encoding="utf-8"))
+
+    def test_the_same_changes_keep_their_id_on_another_day(self):
+        a = "+| Someone | 2026 |\n+[^a]: [T](https://x.org) (checked 2026-12-23 by feed:wikidata)"
+        self.assertEqual(nightly.identity(a), nightly.identity(a.replace("12-23", "12-24")))
+        self.assertNotEqual(nightly.identity(a), nightly.identity(a.replace("Someone", "Another")))
+
+    def test_nothing_is_committed_when_a_rule_is_broken(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(nightly.run(self.update, lambda: 1), 1)
+        self.assertEqual(nightly.do("rev-list", "--count", "HEAD").strip(), "1")
+
+    def test_a_database_that_stays_silent_is_reported(self):
+        nightly.note(["one", "two"], [], "2026-01-01")
+        nightly.note(["one", "two"], ["two"], "2026-01-20")
+        self.assertEqual(nightly.silent("2026-01-20"), ["two has not answered since 2026-01-01"])
+
+
+class Dates(unittest.TestCase):
+    def test_an_unchanged_source_keeps_its_date_for_a_month(self):
+        p = page()
+        row = lambda v: {"Resource": "Iron", "Value": v, "Unit": "t", "World share": "", "Year": "2025", "Ref": "[^x]"}
+        ref = lambda day: Ref("x", "X", "https://example.org/", "", day, "feed:x")
+        for day, value, shown in (("2026-01-01", "1", "2026-01-01"), ("2026-01-20", "1", "2026-01-01"), ("2026-01-31", "1", "2026-01-31"), ("2026-02-02", "2", "2026-02-02")):
+            merge.merge(p, "Resources", "x", [row(value)], [ref(day)])
+            self.assertEqual(p.refs["x"].checked, shown)
 
 
 if __name__ == "__main__":

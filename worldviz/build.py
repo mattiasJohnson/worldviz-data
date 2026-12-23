@@ -154,11 +154,16 @@ def shell(title: str, inner: str, cfg: dict, slug: str = "") -> str:
     script = f'<script src="{esc(cfg["wiki_url"])}wiki.js" data-page="{esc(slug)}" data-inbox="{esc(cfg["inbox_url"])}" defer></script>' if slug and cfg["inbox_url"] else ""
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>{esc(title)} · {esc(cfg['title'])}</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="{esc(cfg['wiki_url'])}wiki.css">{script}</head>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="{esc(cfg['map_url'])}favicon.svg"><link rel="stylesheet" href="{esc(cfg['wiki_url'])}wiki.css">{script}</head>
 <body><nav><a href="{esc(cfg['map_url'])}"><b>{esc(cfg['title'])}</b> map</a><a href="{esc(cfg['wiki_url'])}">All pages</a></nav><main>{inner}</main>
 <footer>Facts carry their own sources. Borders come from CShapes 2.0 and party seats from the Inter-Parliamentary Union, both under
 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. This site is free and carries no ads.</footer></body></html>
 """
+
+
+def last_run() -> str:
+    path = ROOT / "review" / "last-run.json"
+    return json.loads(path.read_text(encoding="utf-8"))["date"] if path.exists() else ""
 
 
 def write(path: Path, data) -> None:
@@ -169,6 +174,8 @@ def write(path: Path, data) -> None:
 
 def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW) -> None:
     cfg = json.loads((view / "config.json").read_text())
+    # the place that hosts the site may know better than config.json whether there is an inbox, and whether the source is public
+    cfg |= {k: os.environ[e] for k, e in (("inbox_url", "WORLDVIZ_INBOX_URL"), ("source_url", "WORLDVIZ_SOURCE_URL")) if e in os.environ}
     pages = pages or load_all()
     shutil.rmtree(dist, ignore_errors=True)
     shutil.copytree(view, dist, ignore=shutil.ignore_patterns("wiki.css", "wiki.js", "config.json"))
@@ -179,7 +186,7 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
     places = lambda ps: {p.slug: {k: p.meta[k] for k in shown if p.meta.get(k)} for p in ps}
     disputed = next(p for p in pages if p.slug == "disputed")
     write(dist / "data/index.json", {
-        "built": date.today().isoformat(), "wiki": cfg["wiki_url"], "title": cfg["title"], "inbox": cfg["inbox_url"],
+        "built": date.today().isoformat(), "updated": last_run(), "wiki": cfg["wiki_url"], "title": cfg["title"], "inbox": cfg["inbox_url"],
         "key": [k["map"] for k in key_countries()], "countries": places(states), "regions": places(regions),
         "relations": {p.slug: p.name for p in pairs},
         "disputed": (d := rows(disputed, "Disputed places")), "disputedSources": sources(disputed, d),
@@ -200,6 +207,7 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
           + group("Countries", states) + group("Regions", regions) + group("Relations between countries", pairs) + group("Other", [disputed]), cfg))
     for f in ("wiki.css", "wiki.js"):
         shutil.copy(view / f, wiki / f)
+    write(dist / "404.html", shell("Not found", "<h1>There is no such page</h1><p>Try the map, or the list of all pages.</p>", cfg))
 
 
 def picture(page: Page, cfg: dict) -> str:

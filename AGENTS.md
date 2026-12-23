@@ -17,6 +17,8 @@ These instructions are the same for a scheduled agent, for Claude in a session a
    - "may publish by itself": merge it.
    - "must wait for a person": leave the branch open and tell the owner what is waiting. Never merge it yourself.
 
+The nightly job does steps 2, 6 and 8 without an agent. What it could not publish is on the branch `waiting`, with an open issue. Only the owner answers that issue. Never comment there yourself: a comment from the owner's account can count as approval. Check the sources and tell the owner what you found.
+
 ## Rules for facts
 
 - **No source, no fact.** An empty table is better than a guess.

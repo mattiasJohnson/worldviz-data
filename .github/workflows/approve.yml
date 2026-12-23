@@ -1,0 +1,46 @@
+# The owner answers "publish" under a question from the nightly update, and the waiting changes go live.
+name: Approve
+on:
+  issue_comment:
+    types: [created]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: data
+jobs:
+  approve:
+    # only the owner's own reply, only under a question this repository's own job asked
+    if: >-
+      github.event.comment.user.login == github.repository_owner
+      && github.event.issue.user.login == 'github-actions[bot]'
+      && github.event.issue.state == 'open'
+      && startsWith(github.event.issue.title, 'Approve changes ')
+      && (startsWith(github.event.comment.body, 'publish') || startsWith(github.event.comment.body, 'Publish'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TITLE: ${{ github.event.issue.title }}
+      NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: |
+          say() { gh api "repos/$GITHUB_REPOSITORY/issues/$NUMBER/comments" -f body="$1" > /dev/null; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! why=$(python3 -m worldviz nightly approve "${TITLE##* }"); then say "Not published. $why"; exit 1; fi
+          if ! python3 -m worldviz check; then say "Not published: the pages do not pass the checks together."; exit 1; fi
+          git push origin HEAD:main
+          git push origin --delete waiting || true
+          say "Approved. The site updates in a few minutes."
+          gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$NUMBER" -f state=closed > /dev/null
+  deploy:
+    needs: approve
+    permissions:
+      contents: read
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit

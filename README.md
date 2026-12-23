@@ -13,6 +13,7 @@ The facts behind [WorldViz](https://github.com/mattiasJohnson/WorldViz): who lea
 | `series/` | Yearly figures, such as GDP and population |
 | `borders/` | Shapes from 1886 onwards, and the list of key countries |
 | `review/` | Where the sources disagree with the wiki |
+| `backend/` | How to add the inbox, where visitors' flags and requests wait for the owner |
 | `worldviz/` | The tools that update, check and build |
 
 ## Use it
@@ -33,5 +34,13 @@ python3 -m worldviz serve     # http://localhost:8000
 ```
 
 How to update the data, by hand or with an agent: [AGENTS.md](AGENTS.md). What each source allows: [LICENCES.md](LICENCES.md).
+
+## Every night
+
+The job [Nightly update](https://github.com/mattiasJohnson/worldviz-data/actions/workflows/update.yml) runs `python3 -m worldviz nightly`: it fetches the databases, checks everything and publishes what may publish by itself. A change of leader, a border change and other sensitive news waits instead. Then an [issue](https://github.com/mattiasJohnson/worldviz-data/issues) asks the owner, who answers `publish` to let it through.
+
+`review/last-run.json` says when each database last answered. If one is silent for more than a week, the job fails, so GitHub sends a mail.
+
+The same command works on a server or in a session: it only makes commits, on `main` and on the branch `waiting`, and leaves the pushing to you.
 
 If the two repositories are not side by side, set `WORLDVIZ_VIEW` to the `view` folder and `WORLDVIZ_DIST` to where the site should go.

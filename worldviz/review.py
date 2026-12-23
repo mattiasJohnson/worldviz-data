@@ -39,9 +39,14 @@ def git(*args: str) -> subprocess.CompletedProcess:
 
 
 def against(base: str, today: str) -> list[str]:
+    return [w for why in by_file(base, today).values() for w in why]
+
+
+def by_file(base: str, today: str) -> dict[str, list[str]]:
+    """The files that must wait for a person, each with the reasons."""
     if git("rev-parse", "--verify", "--quiet", base + "^{commit}").returncode:
         raise SystemExit(f"Cannot compare with '{base}': git does not know it here. Fetch it first.")
-    out = []
+    out: dict[str, list[str]] = {}
     # paths are read from this folder, which may be the top of the repository or a folder in it
     then = set(git("ls-tree", "-r", "--name-only", base, "wiki/", "borders/").stdout.split("\n")) - {""}
     now = {str(p.relative_to(ROOT)) for d in ("wiki", "borders") for p in (ROOT / d).rglob("*") if p.is_file()}
@@ -49,7 +54,8 @@ def against(base: str, today: str) -> list[str]:
         before = git("show", f"{base}:./{f}").stdout if f in then else None
         if f.startswith("borders/"):
             if f not in then or f not in now or before != (ROOT / f).read_text(encoding="utf-8"):
-                out.append(f"{f}: border data changes")
+                out[f] = [f"{f}: border data changes"]
         elif f.startswith(("wiki/countries/", "wiki/regions/", "wiki/relations/")) or f == "wiki/disputed.md":
-            out += reasons(parse(before, Path(f)) if before is not None else None, load(ROOT / f) if f in now else None, today)
+            if why := reasons(parse(before, Path(f)) if before is not None else None, load(ROOT / f) if f in now else None, today):
+                out[f] = why
     return out

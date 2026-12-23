@@ -5,7 +5,9 @@ the owner accepts or dismisses it, on the /inbox/ page or with `python3 -m world
 
     WORLDVIZ_INBOX        file for the items, outside any public folder (default: inbox/items.json)
     WORLDVIZ_INBOX_TOKEN  the owner's password for the /inbox/ page; without it that page is off
-    WORLDVIZ_PROXY=1      set behind a reverse proxy that sets X-Forwarded-For, so limits count real visitors
+    WORLDVIZ_INBOX_KEY    shared with the website's Cloudflare worker: only requests that carry it are answered, and
+                          the visitor's address that comes with them is believed
+    WORLDVIZ_PROXY=1      without that worker: set behind a reverse proxy that sets X-Forwarded-For, so limits count real visitors
 """
 from __future__ import annotations
 
@@ -156,7 +158,7 @@ def owner_page(items: list[dict], key: str) -> str:
 LOGIN = PAGE % '<form method="post" action="login"><label>Password<br><input type="password" name="token" autocomplete="current-password" required></label><button>Open</button></form>'
 
 
-def handler(box: Box, token: str, proxied: bool):
+def handler(box: Box, token: str, proxied: bool, shared: str = ""):
     sends, logins = Limit(PER_HOUR), Limit(LOGINS_PER_HOUR)
     sign = lambda what: hmac.new(token.encode(), what.encode(), hashlib.sha256).hexdigest()
 
@@ -166,7 +168,12 @@ def handler(box: Box, token: str, proxied: bool):
         def log_message(self, *_):  # visitors' addresses are not written down
             pass
 
+        def ours(self) -> bool:
+            return not shared or hmac.compare_digest(self.headers.get("X-Worldviz-Key", "").encode(), shared.encode())
+
         def visitor(self) -> str:
+            if shared:
+                return self.headers.get("X-Worldviz-Visitor", "")
             # the last address is the one our own proxy added; earlier ones can be made up
             return (self.headers.get("X-Forwarded-For", "").split(",")[-1].strip() if proxied else "") or self.client_address[0]
 
@@ -197,12 +204,14 @@ def handler(box: Box, token: str, proxied: bool):
                 raise Refused(400, "That could not be read.") from None
 
         def do_GET(self):
-            if self.path != "/inbox/" or not token:
+            if self.path != "/inbox/" or not token or not self.ours():
                 return self.reply(404, {"error": "Not found."})
             self.reply(200, owner_page(box.items(), sign("form")) if self.owner() else LOGIN)
 
         def do_POST(self):
             try:
+                if not self.ours():
+                    raise Refused(404, "Not found.")
                 self.route()
             except Refused as e:
                 self.reply(e.status, {"error": str(e)})
@@ -233,7 +242,7 @@ def handler(box: Box, token: str, proxied: bool):
                     raise Refused(429, "Too many tries. Wait an hour.")
                 if not hmac.compare_digest(f.get("token", "").encode(), token.encode()):
                     return self.reply(403, LOGIN)
-                secure = "; Secure" if proxied else ""
+                secure = "; Secure" if proxied or shared else ""
                 return self.reply(303, "", Location="/inbox/", Set_Cookie=f"inbox={sign('cookie')}; Path=/inbox/; Max-Age=2592000; HttpOnly; SameSite=Strict{secure}")
             if not self.owner() or not hmac.compare_digest(f.get("key", "").encode(), sign("form").encode()):
                 raise Refused(403, "Log in first.")
@@ -247,5 +256,8 @@ def serve(box: Box, port: int) -> None:
     token = os.environ.get("WORLDVIZ_INBOX_TOKEN", "")
     if token and len(token) < 16:
         raise SystemExit("WORLDVIZ_INBOX_TOKEN must be at least 16 characters.")
+    shared = os.environ.get("WORLDVIZ_INBOX_KEY", "")
+    if shared and len(shared) < 16:
+        raise SystemExit("WORLDVIZ_INBOX_KEY must be at least 16 characters.")
     print(f"Inbox on 127.0.0.1:{port}. The owner's page is {'on' if token else 'off, because WORLDVIZ_INBOX_TOKEN is not set'}.")
-    ThreadingHTTPServer(("127.0.0.1", port), handler(box, token, os.environ.get("WORLDVIZ_PROXY") == "1")).serve_forever()
+    ThreadingHTTPServer(("127.0.0.1", port), handler(box, token, os.environ.get("WORLDVIZ_PROXY") == "1", shared)).serve_forever()

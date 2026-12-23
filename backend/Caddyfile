@@ -1,0 +1,4 @@
+# Add this to the server's Caddyfile. The name needs an A record in Cloudflare that points to the server.
+worldviz-api.mattias.tech {
+	reverse_proxy /inbox/* 127.0.0.1:8001
+}

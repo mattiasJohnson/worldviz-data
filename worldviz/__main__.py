@@ -1,4 +1,4 @@
-"""Commands: python3 -m worldviz <check|update|verify|review|build|serve>"""
+"""Commands: python3 -m worldviz <check|update|verify|review|nightly|build|serve|inbox>"""
 from __future__ import annotations
 
 import argparse
@@ -8,7 +8,7 @@ import importlib
 import sys
 from datetime import date
 
-from . import check, verify
+from . import check, nightly, verify
 from .model import ROOT, load_all, save
 
 FEEDS = ["wikidata", "worldbank", "ipu", "electricity", "minerals", "eurostat", "german_states", "factbook", "trade"]
@@ -39,6 +39,8 @@ def cmd_update(a) -> int:
             print(f"{name}: failed, so its facts stay as they were. {type(e).__name__}: {e}")
             continue
         print(f"{name}: {sum(save(p) for p in pages)} pages changed")
+    if not a.country:
+        nightly.note(a.feeds or FEEDS, failed, date.today().isoformat())
     path = ROOT / "review" / "conflicts.md"
     if not a.country and not a.feeds and not failed:
         path.parent.mkdir(exist_ok=True)
@@ -65,6 +67,12 @@ def cmd_review(a) -> int:
         print("needs approval:", w)
     print("This change must wait for a person." if why else "This change may publish by itself.")
     return 3 if why else 0
+
+
+def cmd_nightly(a) -> int:
+    if a.action == "approve":
+        return nightly.approve(a.id or "")
+    return nightly.run(lambda: cmd_update(argparse.Namespace(feeds=[], country=None)), lambda: cmd_check(None))
 
 
 def cmd_build(_) -> int:
@@ -113,6 +121,9 @@ def main() -> int:
     v.add_argument("country", nargs="?")
     r = s.add_parser("review", help="say whether a change may publish without a person")
     r.add_argument("base", nargs="?", default="origin/main")
+    n = s.add_parser("nightly", help="update, commit what may publish by itself, and put the rest on the branch 'waiting'")
+    n.add_argument("action", nargs="?", choices=["run", "approve"], default="run")
+    n.add_argument("id", nargs="?", help="the id of the waiting changes that a person approved")
     s.add_parser("build", help="check, then write the website to dist/")
     w = s.add_parser("serve", help="show dist/ on this computer")
     w.add_argument("--port", type=int, default=8000)

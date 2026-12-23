@@ -1,0 +1,19 @@
+[Unit]
+Description=WorldViz inbox (visitors' flags and relation requests)
+After=network.target
+
+[Service]
+User=worldviz
+WorkingDirectory=/srv/worldviz/worldviz-data
+EnvironmentFile=/etc/worldviz.env
+Environment=WORLDVIZ_INBOX=/var/lib/worldviz/items.json
+ExecStart=/usr/bin/python3 -m worldviz inbox serve
+Restart=on-failure
+StateDirectory=worldviz
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

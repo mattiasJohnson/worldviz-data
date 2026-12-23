@@ -1,0 +1,74 @@
+# Builds the site and puts it on Cloudflare: after every push to main, after an update, and by hand.
+name: Deploy
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["*.md", "review/**", "tests/**"]
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+concurrency:
+  group: deploy
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      ZONE: mattias.tech
+      SITE: https://worldviz.mattias.tech
+    steps:
+      - id: ready
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ]; then echo "yes=true" >> "$GITHUB_OUTPUT"
+          else echo "::warning::Not deployed: the secret CLOUDFLARE_API_TOKEN is not set."; fi
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          path: worldviz-data
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: ${{ github.repository_owner }}/WorldViz
+          ref: main
+          path: WorldViz
+          token: ${{ secrets.VIEW_TOKEN || github.token }} # VIEW_TOKEN is only needed while WorldViz is private
+          persist-credentials: false
+      - name: Build
+        working-directory: worldviz-data
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INBOX_ORIGIN: ${{ vars.INBOX_ORIGIN }}
+        run: |
+          # no links to files that visitors cannot open, and no buttons that nobody answers
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" = true ]; then export WORLDVIZ_SOURCE_URL=""; fi
+          if [ -n "$INBOX_ORIGIN" ]; then export WORLDVIZ_INBOX_URL=/inbox/; fi
+          python3 -m worldviz build
+      - name: Deploy
+        if: steps.ready.outputs.yes
+        working-directory: WorldViz/host
+        env:
+          INBOX_ORIGIN: ${{ vars.INBOX_ORIGIN }}
+          INBOX_KEY: ${{ secrets.INBOX_KEY }}
+          WRANGLER_SEND_METRICS: "false"
+        run: |
+          CLOUDFLARE_ACCOUNT_ID=$(curl -sS "https://api.cloudflare.com/client/v4/zones?name=$ZONE" -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" | jq -r '.result[0].account.id // empty')
+          if [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then echo "::error::The Cloudflare token cannot see $ZONE. Make a new one with the link in the README."; exit 1; fi
+          export CLOUDFLARE_ACCOUNT_ID
+          set -- --var "INBOX_ORIGIN:$INBOX_ORIGIN"
+          if [ -n "$INBOX_ORIGIN" ]; then
+            if [ -z "$INBOX_KEY" ]; then echo "::error::INBOX_ORIGIN is set, but the secret INBOX_KEY is not."; exit 1; fi
+            jq -n '{INBOX_KEY: env.INBOX_KEY}' > "$RUNNER_TEMP/secrets.json"
+            set -- "$@" --secrets-file "$RUNNER_TEMP/secrets.json"
+          fi
+          npx --yes wrangler@4.177.0 deploy "$@"
+      - name: Is it up?
+        if: steps.ready.outputs.yes
+        run: |
+          want=$(jq -r .built WorldViz/dist/data/index.json)
+          for wait in 5 10 20 40 60 60; do
+            if [ "$(curl -sS -m 20 "$SITE/data/index.json" | jq -r .built)" = "$want" ]; then echo "$SITE shows the new build."; exit 0; fi
+            sleep "$wait"
+          done
+          echo "::warning::$SITE does not show the new build yet. A new address can take a while."
