@@ -1,0 +1,335 @@
+---
+name: Bolivia
+map: 145
+from: 1886
+iso2: BO
+iso3: BOL
+wikidata: Q750
+factbook: south-america/bl.json
+state_title: President
+government_title: President
+flag: bo
+one_office: yes
+state_office: Q373548
+government_office: Q373548
+---
+
+# Bolivia
+
+A republic led by a president who is both head of state and head of government.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 2025-11-08 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Gregorio Pacheco | President | 1884-09-04 | 1888-08-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Aniceto Arce | President | 1888-08-15 | 1892-08-11 | [^wikidata-p35-earlier] | feed:wikidata |
+| Mariano Baptista | President | 1892-08-11 | 1896-08-19 | [^wikidata-p35-earlier] | feed:wikidata |
+| Severo Fernández | President | 1896-08-19 | 1899-04-12 | [^wikidata-p35-earlier] | feed:wikidata |
+| José Manuel Pando | President | 1899-10-25 | 1904-08-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ismael Montes | President | 1904-08-14 | 1909-08-12 | [^wikidata-p35-earlier] | feed:wikidata |
+| Eliodoro Villazón | President | 1909-08-12 | 1913-08-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ismael Montes | President | 1913-08-14 | 1917-08-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| José Gutiérrez Guerra | President | 1917-08-15 | 1920-07-12 | [^wikidata-p35-earlier] | feed:wikidata |
+| Bautista Saavedra | President | 1921-01-28 | 1925-09-03 | [^wikidata-p35-earlier] | feed:wikidata |
+| Felipe Segundo Guzmán | President | 1925-09-03 | 1926-01-10 | [^wikidata-p35-earlier] | feed:wikidata |
+| Hernando Siles | President | 1926-01-10 | 1930-05-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| Carlos Blanco Galindo | President | 1930-06-28 | 1931-03-05 | [^wikidata-p35-earlier] | feed:wikidata |
+| Daniel Salamanca | President | 1931-03-05 | 1934-11-27 | [^wikidata-p35-earlier] | feed:wikidata |
+| José Luis Tejada Sorzano | President | 1934-12-01 | 1936-05-16 | [^wikidata-p35-earlier] | feed:wikidata |
+| Germán Busch | President | 1936-05-17 | 1936-05-22 | [^wikidata-p35-earlier] | feed:wikidata |
+| David Toro | President | 1936-05-20 | 1937-07-13 | [^wikidata-p35-earlier] | feed:wikidata |
+| Germán Busch | President | 1937-07-13 | 1939-08-23 | [^wikidata-p35-earlier] | feed:wikidata |
+| Carlos Quintanilla | President | 1939-08-23 | 1940-04-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Enrique Peñaranda | President | 1940-04-15 | 1943-12-20 | [^wikidata-p35-earlier] | feed:wikidata |
+| Gualberto Villarroel | President | 1943-12-20 | 1946-07-22 | [^wikidata-p35-earlier] | feed:wikidata |
+| Néstor Guillén | President | 1946-07-21 | 1946-08-17 | [^wikidata-p35-earlier] | feed:wikidata |
+| Tomás Monje | President | 1946-08-17 | 1947-03-10 | [^wikidata-p35-earlier] | feed:wikidata |
+| Enrique Hertzog | President | 1947-03-10 | 1949-10-22 | [^wikidata-p35-earlier] | feed:wikidata |
+| Mamerto Urriolagoitía | President | 1949-10-24 | 1951-05-16 | [^wikidata-p35-earlier] | feed:wikidata |
+| Hugo Ballivián | President | 1951-05-16 | 1952-04-11 | [^wikidata-p35-earlier] | feed:wikidata |
+| Víctor Paz Estenssoro | President | 1952-04-16 | 1956-08-06 | [^wikidata-p35-earlier] | feed:wikidata |
+| Hernán Siles Zuazo | President | 1956-08-06 | 1960-08-06 | [^wikidata-p35-earlier] | feed:wikidata |
+| Víctor Paz Estenssoro | President | 1960-08-06 | 1964-08-06 | [^wikidata-p35-earlier] | feed:wikidata |
+| Víctor Paz Estenssoro | President | 1964-08-06 | 1964-11-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Alfredo Ovando | President | 1965-05-26 | 1966-01-02 | [^wikidata-p35-earlier] | feed:wikidata |
+| Alfredo Ovando | President | 1966-01-02 | 1966-08-06 | [^wikidata-p35-earlier] | feed:wikidata |
+| René Barrientos | President | 1966-08-06 | 1969-04-27 | [^wikidata-p35-earlier] | feed:wikidata |
+| Luis Adolfo Siles Salinas | President | 1969-04-27 | 1969-09-26 | [^wikidata-p35-earlier] | feed:wikidata |
+| Alfredo Ovando | President | 1969-09-26 | 1970-10-06 | [^wikidata-p35-earlier] | feed:wikidata |
+| Juan José Torres | President | 1970-10-07 | 1971-08-21 | [^wikidata-p35-earlier] | feed:wikidata |
+| Hugo Banzer | President | 1971-08-21 | 1978-07-21 | [^wikidata-p35-earlier] | feed:wikidata |
+| Víctor González Fuentes | President | 1978-07-21 | 1978-07-21 | [^wikidata-p35-earlier] | feed:wikidata |
+| Juan Pereda | President | 1978-07-21 | 1978-11-24 | [^wikidata-p35-earlier] | feed:wikidata |
+| David Padilla | President | 1978-11-24 | 1979-08-08 | [^wikidata-p35-earlier] | feed:wikidata |
+| Wálter Guevara | President | 1979-08-08 | 1979-11-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Alberto Natusch | President | 1979-11-01 | 1979-11-16 | [^wikidata-p35-earlier] | feed:wikidata |
+| Lidia Gueiler | President | 1979-11-16 | 1980-07-17 | [^wikidata-p35-earlier] | feed:wikidata |
+| Luis García Meza | President | 1980-07-17 | 1981-08-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Waldo Bernal Pereira | President | 1981-08-04 | 1981-09-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Óscar Pammo Rodríguez | President | 1981-08-04 | 1981-09-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Celso Torrelio | President | 1981-09-04 | 1982-07-21 | [^wikidata-p35-earlier] | feed:wikidata |
+| Guido Vildoso | President | 1982-07-21 | 1982-10-10 | [^wikidata-p35-earlier] | feed:wikidata |
+| Hernán Siles Zuazo | President | 1982-10-10 | 1985-08-06 | [^wikidata-p35-earlier] | feed:wikidata |
+| Víctor Paz Estenssoro | President | 1985-08-06 | 1989-08-06 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jaime Paz Zamora | President | 1989-08-06 | 1993-08-06 | [^wikidata-p35-earlier] | feed:wikidata |
+| Gonzalo Sánchez de Lozada | President | 1993-08-06 | 1997-08-06 | [^wikidata-p35-earlier] | feed:wikidata |
+| Hugo Banzer | President | 1997-08-06 | 2001-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jorge Quiroga | President | 2001-08-07 | 2002-08-06 | [^wikidata-p35-earlier] | feed:wikidata |
+| Gonzalo Sánchez de Lozada | President | 2002-08-06 | 2003-10-17 | [^wikidata-p35-earlier] | feed:wikidata |
+| Carlos Mesa | President | 2003-10-17 | 2005-06-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| Eduardo Rodríguez Veltzé | President | 2005-06-09 | 2005-09-22 | [^wikidata-p35-earlier] | feed:wikidata |
+| Evo Morales | President | 2006-01-22 | 2019-11-10 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jeanine Áñez | President | 2019-11-12 | 2020-11-08 | [^wikidata-p35-earlier] | feed:wikidata |
+| Luis Arce | President | 2020-11-08 | 2025-11-08 | [^wikidata-p35] | feed:wikidata |
+| Rodrigo Paz | President | 2025-11-08 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Gregorio Pacheco | President | 1884-09-04 | 1888-08-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Aniceto Arce | President | 1888-08-15 | 1892-08-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mariano Baptista | President | 1892-08-11 | 1896-08-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Severo Fernández | President | 1896-08-19 | 1899-04-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Manuel Pando | President | 1899-10-25 | 1904-08-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ismael Montes | President | 1904-08-14 | 1909-08-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eliodoro Villazón | President | 1909-08-12 | 1913-08-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ismael Montes | President | 1913-08-14 | 1917-08-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Gutiérrez Guerra | President | 1917-08-15 | 1920-07-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Bautista Saavedra | President | 1921-01-28 | 1925-09-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Felipe Segundo Guzmán | President | 1925-09-03 | 1926-01-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hernando Siles | President | 1926-01-10 | 1930-05-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Blanco Galindo | President | 1930-06-28 | 1931-03-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Daniel Salamanca | President | 1931-03-05 | 1934-11-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Luis Tejada Sorzano | President | 1934-12-01 | 1936-05-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Germán Busch | President | 1936-05-17 | 1936-05-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| David Toro | President | 1936-05-20 | 1937-07-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Germán Busch | President | 1937-07-13 | 1939-08-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Quintanilla | President | 1939-08-23 | 1940-04-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Enrique Peñaranda | President | 1940-04-15 | 1943-12-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gualberto Villarroel | President | 1943-12-20 | 1946-07-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| Néstor Guillén | President | 1946-07-21 | 1946-08-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tomás Monje | President | 1946-08-17 | 1947-03-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Enrique Hertzog | President | 1947-03-10 | 1949-10-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mamerto Urriolagoitía | President | 1949-10-24 | 1951-05-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hugo Ballivián | President | 1951-05-16 | 1952-04-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Víctor Paz Estenssoro | President | 1952-04-16 | 1956-08-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hernán Siles Zuazo | President | 1956-08-06 | 1960-08-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Víctor Paz Estenssoro | President | 1960-08-06 | 1964-08-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Víctor Paz Estenssoro | President | 1964-08-06 | 1964-11-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alfredo Ovando | President | 1965-05-26 | 1966-01-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alfredo Ovando | President | 1966-01-02 | 1966-08-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| René Barrientos | President | 1966-08-06 | 1969-04-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Luis Adolfo Siles Salinas | President | 1969-04-27 | 1969-09-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alfredo Ovando | President | 1969-09-26 | 1970-10-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juan José Torres | President | 1970-10-07 | 1971-08-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hugo Banzer | President | 1971-08-21 | 1978-07-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Víctor González Fuentes | President | 1978-07-21 | 1978-07-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juan Pereda | President | 1978-07-21 | 1978-11-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| David Padilla | President | 1978-11-24 | 1979-08-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Wálter Guevara | President | 1979-08-08 | 1979-11-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alberto Natusch | President | 1979-11-01 | 1979-11-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Lidia Gueiler | President | 1979-11-16 | 1980-07-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Luis García Meza | President | 1980-07-17 | 1981-08-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Waldo Bernal Pereira | President | 1981-08-04 | 1981-09-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Óscar Pammo Rodríguez | President | 1981-08-04 | 1981-09-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Celso Torrelio | President | 1981-09-04 | 1982-07-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Guido Vildoso | President | 1982-07-21 | 1982-10-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hernán Siles Zuazo | President | 1982-10-10 | 1985-08-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Víctor Paz Estenssoro | President | 1985-08-06 | 1989-08-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jaime Paz Zamora | President | 1989-08-06 | 1993-08-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gonzalo Sánchez de Lozada | President | 1993-08-06 | 1997-08-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hugo Banzer | President | 1997-08-06 | 2001-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jorge Quiroga | President | 2001-08-07 | 2002-08-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gonzalo Sánchez de Lozada | President | 2002-08-06 | 2003-10-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Mesa | President | 2003-10-17 | 2005-06-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eduardo Rodríguez Veltzé | President | 2005-06-09 | 2005-09-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| Evo Morales | President | 2006-01-22 | 2019-11-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jeanine Áñez | President | 2019-11-12 | 2020-11-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Luis Arce | President | 2020-11-08 | 2025-11-08 | [^wikidata-p6] | feed:wikidata |
+| Rodrigo Paz | President | 2025-11-08 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Movement for Socialism (MAS-IPSP) | 88 | 2014-10-12 | 2019-10-20 | [^ipu-2014-10-12] | feed:ipu |
+| Parliament | National Unity Front (UNF) | 32 | 2014-10-12 | 2019-10-20 | [^ipu-2014-10-12] | feed:ipu |
+| Parliament | Christian Democrats Party (PDC) | 10 | 2014-10-12 | 2019-10-20 | [^ipu-2014-10-12] | feed:ipu |
+| Parliament | Movement for Socialism (MAS-IPSP) | 67 | 2019-10-20 | 2020-10-18 | [^ipu-2019-10-20] | feed:ipu |
+| Parliament | Civic Community (C.C) | 50 | 2019-10-20 | 2020-10-18 | [^ipu-2019-10-20] | feed:ipu |
+| Parliament | Christian Democratic Party (PDC) | 9 | 2019-10-20 | 2020-10-18 | [^ipu-2019-10-20] | feed:ipu |
+| Parliament | 21 F | 4 | 2019-10-20 | 2020-10-18 | [^ipu-2019-10-20] | feed:ipu |
+| Parliament | Movement for Socialism (MAS-IPSP) | 75 | 2020-10-18 | 2025-08-17 | [^ipu-2020-10-18] | feed:ipu |
+| Parliament | Civic Community (C.C) | 39 | 2020-10-18 | 2025-08-17 | [^ipu-2020-10-18] | feed:ipu |
+| Parliament | Creemos | 16 | 2020-10-18 | 2025-08-17 | [^ipu-2020-10-18] | feed:ipu |
+| Parliament | Christian Democratic Party (PDC) | 49 | 2025-08-17 |  | [^ipu-2025-08-17] | feed:ipu |
+| Parliament | LIBRE | 39 | 2025-08-17 |  | [^ipu-2025-08-17] | feed:ipu |
+| Parliament | Unity | 26 | 2025-08-17 |  | [^ipu-2025-08-17] | feed:ipu |
+| Parliament | Popular Alliance | 8 | 2025-08-17 |  | [^ipu-2025-08-17] | feed:ipu |
+| Parliament | Autonomy for Bolivia – Súmate (APB-Súmate) | 5 | 2025-08-17 |  | [^ipu-2025-08-17] | feed:ipu |
+| Parliament | Movement for Socialism (MAS-IPSP) | 2 | 2025-08-17 |  | [^ipu-2025-08-17] | feed:ipu |
+| Parliament | Yuqui Bia Recuate Indigenous Council (BIA-YUQUI) | 1 | 2025-08-17 |  | [^ipu-2025-08-17] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Spanish (official) | 68.1 |  | [^factbook] | feed:factbook |
+| Language | Quechua (official) | 17.2 |  | [^factbook] | feed:factbook |
+| Language | Aymara (official) | 10.5 |  | [^factbook] | feed:factbook |
+| Language | Guarani (official) | 0.6 |  | [^factbook] | feed:factbook |
+| Language | Other | 1.5 |  | [^factbook] | feed:factbook |
+| Language | Unspecified | 2.1 |  | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 65 | 2023 | [^factbook] | feed:factbook |
+| Religion | Protestant | 19.6 | 2023 | [^factbook] | feed:factbook |
+| Religion | Believer (not belonging to the church) | 0.9 | 2023 | [^factbook] | feed:factbook |
+| Religion | Other | 4.8 | 2023 | [^factbook] | feed:factbook |
+| Religion | Atheist | 1.7 | 2023 | [^factbook] | feed:factbook |
+| Religion | Agnostic | 0.6 | 2023 | [^factbook] | feed:factbook |
+| Religion | None | 6.1 | 2023 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 1.3 | 2023 | [^factbook] | feed:factbook |
+| Ethnic group | Mestizo (mixed White and Indigenous ancestry) | 68 | 2009 | [^factbook] | feed:factbook |
+| Ethnic group | Indigenous | 20 | 2009 | [^factbook] | feed:factbook |
+| Ethnic group | White | 5 | 2009 | [^factbook] | feed:factbook |
+| Ethnic group | Cholo/Chola | 2 | 2009 | [^factbook] | feed:factbook |
+| Ethnic group | African descent | 1 | 2009 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 1 | 2009 | [^factbook] | feed:factbook |
+| Ethnic group | Unspecified | 3 | 2009 | [^factbook] | feed:factbook |
+| Ethnic group | Other Indigenous group | 44 | 2009 | [^factbook] | feed:factbook |
+| Ethnic group | Predominantly Quechua or Aymara |  | 2009 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 12581843 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 5.74 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 29.44 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 2.52 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 68.74 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 64768947525 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 5148 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 11763846802 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 14018232750 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Brazil | 1533821088 | US dollars | 17.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 1407249442 | US dollars | 15.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Peru | 639748631 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Argentina | 533937396 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Colombia | 520212675 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Arab Emirates | 483681478 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Belgium | 376440249 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 375662013 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Japan | 355222318 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Rep. of Korea | 328627135 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ores | 2483045176 | US dollars | 27.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 1711565492 | US dollars | 18.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 1186389466 | US dollars | 13.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Tin | 695803142 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Animal feed | 617540019 | US dollars | 6.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fats and oils | 516017265 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Meat | 238857025 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil seeds and grains | 202558129 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fruit and nuts | 183287018 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fertilisers | 155137189 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 2201620116 | US dollars | 22.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 1349086485 | US dollars | 13.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Argentina | 1039177730 | US dollars | 10.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Chile | 1024385070 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 833398733 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Peru | 679592874 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Belgium | 277084192 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 194729186 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Mexico | 184179153 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | TÃ¼rkiye | 174729860 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 2353028676 | US dollars | 23.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 1254913600 | US dollars | 12.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 841211403 | US dollars | 8.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 574885829 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 511076989 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Other chemicals | 340958703 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 322835760 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 241751920 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 218841885 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Rubber | 198093820 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 833.27 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 84.73 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | -25.57 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 13630000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 13630000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 27.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 2.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 2.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 3.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 62.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 1.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Silver, mine production | 1500 | tonnes | 5.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tin, mine production | 15000 | tonnes | 5.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Antimony, mine production | 5000 | tonnes | 4.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zinc, mine production | 500000 | tonnes | 3.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lead, mine production | 100000 | tonnes | 2.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tungsten, mine production | 1700 | tonnes | 2.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 58000 | barrels a day | 0.1 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 12302000000 | cubic metres a year | 0.3 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2030-08 | expected | [^ipu-next] | feed:ipu |
+
+[^worldbank-gdp]: [World Bank: GDP, Bolivia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Bolivia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Bolivia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Bolivia](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Bolivia](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Bolivia](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Bolivia](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Bolivia](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Bolivia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Bolivia](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Bolivia](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Bolivia](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^factbook]: [CIA World Factbook, final edition: Bolivia](https://github.com/factbook/factbook.json/blob/master/south-america/bl.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2014-10-12]: [IPU Parline: Bolivia, election of 2014-10-12](https://data.ipu.org/parliament/BO/BO-LC01/election/BO-LC01-E20141012) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-10-20]: [IPU Parline: Bolivia, election of 2019-10-20](https://data.ipu.org/parliament/BO/BO-LC01/election/BO-LC01-E20191020) (checked 2026-12-23 by feed:ipu)
+[^ipu-2020-10-18]: [IPU Parline: Bolivia, election of 2020-10-18](https://data.ipu.org/parliament/BO/BO-LC01/election/BO-LC01-E20201018) (checked 2026-12-23 by feed:ipu)
+[^ipu-2025-08-17]: [IPU Parline: Bolivia, election of 2025-08-17](https://data.ipu.org/parliament/BO/BO-LC01/election/BO-LC01-E20250817) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Bolivia, next expected election](https://data.ipu.org/parliament/BO/BO-LC01/election/BO-LC01-E20250817) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Bolivia, head of state](https://www.wikidata.org/wiki/Q750#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ373548%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Bolivia, head of government](https://www.wikidata.org/wiki/Q750#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ373548%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Politics of Bolivia](https://en.wikipedia.org/wiki/Politics_of_Bolivia) "the president is head of state, head of government" (checked 2026-12-23 by agent)

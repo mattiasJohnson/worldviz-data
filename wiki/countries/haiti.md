@@ -1,0 +1,266 @@
+---
+name: Haiti
+map: 41
+from: 1886
+iso2: HT
+iso3: HTI
+wikidata: Q790
+factbook: central-america-n-caribbean/ha.json
+state_title: President
+government_title: Prime Minister
+flag: ht
+state_office: Q3290543
+government_office: Q1064589
+---
+
+# Haiti
+
+A republic without a president since February 2026, when the transitional council that acted as one was dissolved.[^council] The acting prime minister leads the country alone.[^sole-leader]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2026-02-07 |  | [^sole-leader] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Lysius Salomon | President | 1879-10-02 | 1888-08-10 | [^wikidata-p35-earlier] | feed:wikidata |
+| Pierre Théoma Boisrond-Canal | President | 1888-08-10 | 1888-10-16 | [^wikidata-p35-earlier] | feed:wikidata |
+| François Denys Légitime | President | 1888-10-16 | 1889-08-23 | [^wikidata-p35-earlier] | feed:wikidata |
+| Monpoint Jeune | President | 1889-08-23 | 1889-10-17 | [^wikidata-p35-earlier] | feed:wikidata |
+| Florvil Hyppolite | President | 1889-10-17 | 1896-03-24 | [^wikidata-p35-earlier] | feed:wikidata |
+| Tirésias Simon Sam | President | 1896-03-31 | 1902-05-12 | [^wikidata-p35-earlier] | feed:wikidata |
+| Pierre Théoma Boisrond-Canal | President | 1902-05-26 | 1902-12-17 | [^wikidata-p35-earlier] | feed:wikidata |
+| Pierre Nord Alexis | President | 1902-12-21 | 1908-12-02 | [^wikidata-p35-earlier] | feed:wikidata |
+| François C. Antoine Simon | President | 1908-12-06 | 1911-08-03 | [^wikidata-p35-earlier] | feed:wikidata |
+| Cincinnatus Leconte | President | 1911-08-15 | 1912-08-08 | [^wikidata-p35-earlier] | feed:wikidata |
+| Tancrède Auguste | President | 1912-08-08 | 1913-05-02 | [^wikidata-p35-earlier] | feed:wikidata |
+| Michel Oreste | President | 1913-05-12 | 1914-01-27 | [^wikidata-p35-earlier] | feed:wikidata |
+| Oreste Zamor | President | 1914-02-08 | 1914-10-29 | [^wikidata-p35-earlier] | feed:wikidata |
+| Joseph Davilmar Théodore | President | 1914-11-07 | 1915-02-22 | [^wikidata-p35-earlier] | feed:wikidata |
+| Vilbrun Guillaume Sam | President | 1915-02-25 | 1915-07-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| Philippe Sudré Dartiguenave | President | 1915-08-12 | 1922-05-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Louis Borno | President | 1922-05-15 | 1930-05-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Louis Eugène Roy | President | 1930-05-15 | 1930-11-18 | [^wikidata-p35-earlier] | feed:wikidata |
+| Sténio Vincent | President | 1930-11-18 | 1941-05-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Élie Lescot | President | 1941-05-15 | 1946-01-11 | [^wikidata-p35-earlier] | feed:wikidata |
+| Franck Lavaud | President | 1946-01-11 | 1946-08-16 | [^wikidata-p35-earlier] | feed:wikidata |
+| Dumarsais Estimé | President | 1946-08-16 | 1950-05-10 | [^wikidata-p35-earlier] | feed:wikidata |
+| Franck Lavaud | President | 1950-05-10 | 1950-12-06 | [^wikidata-p35-earlier] | feed:wikidata |
+| Paul Magloire | President | 1950-12-06 | 1956-12-12 | [^wikidata-p35-earlier] | feed:wikidata |
+| Joseph Nemours Pierre-Louis | President | 1956-12-12 | 1957-02-03 | [^wikidata-p35-earlier] | feed:wikidata |
+| Franck Sylvain | President | 1957-02-07 | 1957-04-02 | [^wikidata-p35-earlier] | feed:wikidata |
+| Daniel Fignolé | President | 1957-05-25 | 1957-06-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| Antonio Thrasybule Kébreau | President | 1957-06-14 | 1957-10-22 | [^wikidata-p35-earlier] | feed:wikidata |
+| François Duvalier | President | 1957-10-22 | 1971-04-21 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jean-Claude Duvalier | President | 1971-04-22 | 1986-02-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Henri Namphy | President | 1986-02-06 | 1988-02-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Leslie Manigat | President | 1988-02-07 | 1988-06-20 | [^wikidata-p35-earlier] | feed:wikidata |
+| Henri Namphy | President | 1988-06-20 | 1988-09-17 | [^wikidata-p35-earlier] | feed:wikidata |
+| Prosper Avril | President | 1988-09 | 1990 | [^wikidata-p35-earlier] | feed:wikidata |
+| Hérard Abraham | President | 1990-03-10 | 1990-03-13 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ertha Pascal-Trouillot | President | 1990-03-13 | 1991-02-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jean-Bertrand Aristide | President | 1991-02-07 | 1991-09-29 | [^wikidata-p35-earlier] | feed:wikidata |
+| Marc Bazin | President | 1992-06-19 | 1993-06-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jean-Bertrand Aristide | President | 1993 | 1994 | [^wikidata-p35-earlier] | feed:wikidata |
+| Émile Jonassaint | President | 1994-05-12 | 1994-10-12 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jean-Bertrand Aristide | President | 1994-10-12 | 1996-02-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| René Préval | President | 1996-02-07 | 2001-02-07 | [^wikidata-p35] | feed:wikidata |
+| Jean-Bertrand Aristide | President | 2001-02-07 | 2004-02-29 | [^wikidata-p35] | feed:wikidata |
+| Boniface Alexandre | President | 2004-02-29 | 2006-05-14 | [^wikidata-p35] | feed:wikidata |
+| René Préval | President | 2006-05-14 | 2011-05-14 | [^wikidata-p35] | feed:wikidata |
+| Michel Martelly | President | 2011-05-14 | 2016-02-07 | [^wikidata-p35] | feed:wikidata |
+| Jocelerme Privert | President | 2016-02-14 | 2017-02-07 | [^wikidata-p35] | feed:wikidata |
+| Jovenel Moïse | President | 2017-02-07 | 2021-07-07 | [^wikidata-p35] | feed:wikidata |
+| Ariel Henry | President | 2021-07-20 | 2024-04-25 | [^wikidata-p35] | feed:wikidata |
+| Transitional Presidential Council | Council acting as president | 2024-04-25 | 2026-02-07 | [^council] | agent |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Martial Célestin | Prime Minister | 1988-02-09 | 1988-06-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| René Préval | Prime Minister | 1991-02-13 | 1991-10-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jean-Jacques Honorat | Prime Minister | 1991-10-11 | 1992-06-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Marc Bazin | Prime Minister | 1992-06-19 | 1993-08-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Robert Malval | Prime Minister | 1993-08-30 | 1994-11-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Smarck Michel | Prime Minister | 1994-11-08 | 1995-11-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Claudette Werleigh | Prime Minister | 1995-11-07 | 1996-02-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Rosny Smarth | Prime Minister | 1996-02-27 | 1997-10-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jacques-Édouard Alexis | Prime Minister | 1999-03-26 | 2001-03-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jean Marie Chérestal | Prime Minister | 2001-03-02 | 2002-03-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Yvon Neptune | Prime Minister | 2002-03-15 | 2004-03-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gérard Latortue | Prime Minister | 2004-03-12 | 2006-06-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jacques-Édouard Alexis | Prime Minister | 2006-06-09 | 2008-09-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Michèle Pierre-Louis | Prime Minister | 2008-09-05 | 2009-11-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jean-Max Bellerive | Prime Minister | 2009-11-11 | 2011-10-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Garry Conille | Prime Minister | 2011-10-18 | 2012-05-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Laurent Lamothe | Prime Minister | 2012-05-16 | 2014-12-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Florence Duperval Guillaume | Prime Minister | 2014-12-20 | 2015-01-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Evans Paul | Prime Minister | 2015-01-16 | 2016-02-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Fritz Jean | Prime Minister | 2016-02-26 | 2016-03-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Enex Jean-Charles | Prime Minister | 2016-03-25 | 2017-03-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jack Guy Lafontant | Prime Minister | 2017-03-21 | 2018-09-17 | [^wikidata-p6] | feed:wikidata |
+| Jean-Henry Céant | Prime Minister | 2018-09-17 | 2019-03-21 | [^wikidata-p6] | feed:wikidata |
+| Jean-Michel Lapin | Prime Minister | 2019-03-21 | 2020-03-04 | [^wikidata-p6] | feed:wikidata |
+| Joseph Jouthe | Prime Minister | 2020-03-04 | 2021-04-14 | [^wikidata-p6] | feed:wikidata |
+| Claude Joseph | Prime Minister | 2021-04-14 | 2021-07-20 | [^wikidata-p6] | feed:wikidata |
+| Ariel Henry | Prime Minister | 2021-07-20 | 2024-04-24 | [^wikidata-p6] | feed:wikidata |
+| Garry Conille | Prime Minister | 2024-06-03 | 2024-11-11 | [^wikidata-p6] | feed:wikidata |
+| Alix Didier Fils-Aimé | Prime Minister | 2024-11-11 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Not listed by the source | 56 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Haitian Tet Kale Party (PHTK) | 9 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Konvansyon Inite Demokratik (KID) | 7 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | People's Struggle Party (OPL) | 7 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Ayiti an aksyon (AAA) | 6 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Fanmi Lavalas | 6 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Patriotic Unity Party (Inite Patriyotik) | 4 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Truth (Vérité) | 3 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Alternative League for the Progress and Emancipation of Haiti (LAPEH) | 3 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Haitian Social-Democratic Fusion Party (Fusion) | 3 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Bouclier | 2 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Mosano | 2 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Renmen Ayiti | 2 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Consortium | 1 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Pou nou tout (PONT) | 1 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Pitit Dessalines | 1 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Kontrapelela  (Kontra pèp la) | 1 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | KP | 1 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Palmis | 1 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Socialist Action Movement (MAS) | 1 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Haitian National Movement (MONHA) | 1 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+| Parliament | Federalist Party (PF) | 1 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | French (official) |  |  | [^factbook] | feed:factbook |
+| Language | Creole (official) |  |  | [^factbook] | feed:factbook |
+| Religion | Catholic | 55 | 2018 | [^factbook] | feed:factbook |
+| Religion | Protestant | 29 | 2018 | [^factbook] | feed:factbook |
+| Religion | Vodou | 2.1 | 2018 | [^factbook] | feed:factbook |
+| Religion | Other | 4.6 | 2018 | [^factbook] | feed:factbook |
+| Religion | None | 10 | 2018 | [^factbook] | feed:factbook |
+| Ethnic group | Black | 95 |  | [^factbook] | feed:factbook |
+| Ethnic group | Mixed and White | 5 |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 11906095 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 4.79 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 30.79 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 2.62 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 65.12 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 32077278491 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 2694 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 500396996 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 4595232453 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | USA | 637429166 | US dollars | 78.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Canada | 37230912 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Mexico | 21172397 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 20755289 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Dominican Republic | 14469361 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Malaysia | 10908628 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 10074401 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Switzerland | 7707821 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Spain | 7090271 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 6103917 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Knitted clothes | 529008499 | US dollars | 64.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Woven clothes | 130620195 | US dollars | 16.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Perfume and cosmetics | 46979871 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Hats | 21960065 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cocoa | 14905783 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 8949862 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Other textiles | 8926070 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Drinks | 8167957 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 8083131 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Copper | 5820055 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 1131212246 | US dollars | 33.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Dominican Republic | 895576841 | US dollars | 26.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 449564177 | US dollars | 13.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Indonesia | 109016922 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 87188711 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 79320255 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Pakistan | 77633348 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Canada | 68592816 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Peru | 53707581 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Colombia | 45690568 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 504812876 | US dollars | 14.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cereals | 449604082 | US dollars | 13.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Fats and oils | 185103725 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 168580611 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Baked goods and cereal foods | 153257644 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Sugar | 147025252 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Knitted clothes | 128873324 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 128452969 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cotton | 123168424 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Meat | 108190663 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 324.94 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 19.09 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Electricity made | 860000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 860000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 18.6 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 81.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2027-07-18 | expected | [^ipu-next] | feed:ipu |
+| President | national | 2027-07-18 | expected | [^election-president] | agent |
+
+[^worldbank-gdp]: [World Bank: GDP, Haiti](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Haiti](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Haiti](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Haiti](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Haiti](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Haiti](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Haiti](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Haiti](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Haiti](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Haiti](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Haiti](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Haiti](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/ha.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2015-08-09]: [IPU Parline: Haiti, election of 2015-08-09](https://data.ipu.org/parliament/HT/HT-LC01/election/HT-LC01-E20150809) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Haiti, next expected election](https://data.ipu.org/parliament/HT/HT-LC01/election/HT-LC01-E20150809) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Haiti, head of state](https://www.wikidata.org/wiki/Q790#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3290543%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Haiti, head of government](https://www.wikidata.org/wiki/Q790#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1064589%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^council]: [Wikipedia: Transitional Presidential Council](https://en.wikipedia.org/wiki/Transitional_Presidential_Council) "following the installation ceremony on 25 April 2024 ... The council dissolved on 7 February 2026, with no successor." (checked 2026-12-23 by agent)
+[^sole-leader]: [Wikipedia: Alix Didier Fils-Aimé](https://en.wikipedia.org/wiki/Alix_Didier_Fils-Aim%C3%A9) "became the country’s sole leader following the dissolution of the Transitional Presidential Council, starting on 7 February 2026" (checked 2026-12-23 by agent)
+[^election-president]: [Wikipedia: Next Haitian general election](https://en.wikipedia.org/wiki/Next_Haitian_general_election) "General elections are scheduled to be held in Haiti on 18 July 2027. The presidency" (checked 2026-12-23 by agent)

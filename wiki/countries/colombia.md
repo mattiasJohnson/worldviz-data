@@ -1,0 +1,296 @@
+---
+name: Colombia
+map: 100
+from: 1886
+iso2: CO
+iso3: COL
+wikidata: Q739
+factbook: south-america/co.json
+state_title: President
+government_title: President
+flag: co
+one_office: yes
+state_office: Q853475
+government_office: Q853475
+---
+
+# Colombia
+
+A republic led by a president who is both head of state and head of government.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 2026-08-07 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Rafael Núñez | President | 1886-04-01 | 1894-09-18 | [^wikidata-p35-earlier] | feed:wikidata |
+| Eliseo Payán | President | 1887-12 | 1888-02-08 | [^wikidata-p35-earlier] | feed:wikidata |
+| Miguel Antonio Caro | President | 1892-08-07 | 1898-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Manuel Antonio Sanclemente | President | 1898-08-07 | 1900-07-31 | [^wikidata-p35-earlier] | feed:wikidata |
+| José Manuel Marroquín | President | 1900-07-31 | 1904-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Euclídes de Angulo | President | 1908-03-09 | 1908-04-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| José Vicente Concha | President | 1914-08-07 | 1918-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Marco Fidel Suárez | President | 1918-08-10 | 1921-11-11 | [^wikidata-p35-earlier] | feed:wikidata |
+| Pedro Nel Ospina Vázquez | President | 1922-08-07 | 1926-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Miguel Abadía Méndez | President | 1926-08-07 | 1930-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Enrique Olaya Herrera | President | 1930-08-07 | 1934-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Eduardo Santos Montejo | President | 1938-08-07 | 1942-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Alfonso López Pumarejo | President | 1942-08-07 | 1946-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Mariano Ospina Pérez | President | 1946-08-07 | 1950-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Laureano Gómez | President | 1950-08-07 | 1951-11-05 | [^wikidata-p35-earlier] | feed:wikidata |
+| Gustavo Rojas Pinilla | President | 1953-06-13 | 1957-05-10 | [^wikidata-p35-earlier] | feed:wikidata |
+| Gabriel París Gordillo | President | 1957-05-10 | 1958-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Alberto Lleras Camargo | President | 1958-08-07 | 1962-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Guillermo León Valencia | President | 1962-08-07 | 1966-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Carlos Lleras Restrepo | President | 1966-08-07 | 1970-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Misael Pastrana Borrero | President | 1970-08-07 | 1974-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Alfonso López Michelsen | President | 1974-08-07 | 1978-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Julio César Turbay Ayala | President | 1978-08-07 | 1982-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Belisario Betancur | President | 1982-08-07 | 1986-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Virgilio Barco Vargas | President | 1986-08-07 | 1990-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| César Gaviria | President | 1990-08-07 | 1994-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ernesto Samper | President | 1994-08-07 | 1998-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Carlos Lemos Simmonds | President | 1998-01-12 | 1998-01-24 | [^wikidata-p35-earlier] | feed:wikidata |
+| Andrés Pastrana Arango | President | 1998-08-07 | 2002-08-07 | [^wikidata-p35] | feed:wikidata |
+| Álvaro Uribe | President | 2002-08-07 | 2010-08-07 | [^wikidata-p35] | feed:wikidata |
+| Juan Manuel Santos | President | 2010-08-07 | 2018-08-07 | [^wikidata-p35] | feed:wikidata |
+| Iván Duque | President | 2018-08-07 | 2022-08-07 | [^wikidata-p35] | feed:wikidata |
+| Gustavo Petro | President | 2022-08-07 | 2026-08-07 | [^wikidata-p35] | feed:wikidata |
+| Abelardo de la Espriella | President | 2026-08-07 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Rafael Núñez | President | 1886-04-01 | 1894-09-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eliseo Payán | President | 1887-12 | 1888-02-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Miguel Antonio Caro | President | 1892-08-07 | 1898-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel Antonio Sanclemente | President | 1898-08-07 | 1900-07-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Manuel Marroquín | President | 1900-07-31 | 1904-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Euclídes de Angulo | President | 1908-03-09 | 1908-04-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Vicente Concha | President | 1914-08-07 | 1918-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Marco Fidel Suárez | President | 1918-08-10 | 1921-11-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Pedro Nel Ospina Vázquez | President | 1922-08-07 | 1926-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Miguel Abadía Méndez | President | 1926-08-07 | 1930-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Enrique Olaya Herrera | President | 1930-08-07 | 1934-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eduardo Santos Montejo | President | 1938-08-07 | 1942-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alfonso López Pumarejo | President | 1942-08-07 | 1946-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mariano Ospina Pérez | President | 1946-08-07 | 1950-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Laureano Gómez | President | 1950-08-07 | 1951-11-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gustavo Rojas Pinilla | President | 1953-06-13 | 1957-05-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gabriel París Gordillo | President | 1957-05-10 | 1958-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alberto Lleras Camargo | President | 1958-08-07 | 1962-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Guillermo León Valencia | President | 1962-08-07 | 1966-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Lleras Restrepo | President | 1966-08-07 | 1970-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Misael Pastrana Borrero | President | 1970-08-07 | 1974-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alfonso López Michelsen | President | 1974-08-07 | 1978-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Julio César Turbay Ayala | President | 1978-08-07 | 1982-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Belisario Betancur | President | 1982-08-07 | 1986-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Virgilio Barco Vargas | President | 1986-08-07 | 1990-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| César Gaviria | President | 1990-08-07 | 1994-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ernesto Samper | President | 1994-08-07 | 1998-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Lemos Simmonds | President | 1998-01-12 | 1998-01-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Andrés Pastrana Arango | President | 1998-08-07 | 2002-08-07 | [^wikidata-p6] | feed:wikidata |
+| Álvaro Uribe | President | 2002-08-07 | 2010-08-07 | [^wikidata-p6] | feed:wikidata |
+| Juan Manuel Santos | President | 2010-08-07 | 2018-08-07 | [^wikidata-p6] | feed:wikidata |
+| Iván Duque | President | 2018-08-07 | 2022-08-07 | [^wikidata-p6] | feed:wikidata |
+| Gustavo Petro | President | 2022-08-07 | 2026-08-07 | [^wikidata-p6] | feed:wikidata |
+| Abelardo de la Espriella | President | 2026-08-07 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Liberal Party (PL) | 35 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Democratic Centre (CD) | 32 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Radical Change (CR) | 30 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Social Party of National Unity (Partido de la U) | 25 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Conservative Party (CP) | 21 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Green Alliance | 9 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Alternative Democratic Pole (POLO) | 2 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Citizens' Option Party (POC) | 2 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Coalition List of Decency (Coalición Lista de la Decencia: ASI, UP, MAIS) | 2 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Indigenous and Social Alternative Movement (MAIS) | 2 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Community Council of the Play Renaciente Ancestral Black Communities | 1 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Community Council of Mamuncia (Consejo Comunitario La Mamuncia) | 1 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | A Just Colombia - A Free People! (G.S.C. Colombia Justa Libres) | 1 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Alternative Santandereana Coalition (Coalición Alternativa Santandereana) | 1 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Independent Absolute Renovation Movement (MIRA) | 1 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Not listed by the source | 1 | 2018-03-11 | 2022-03-13 | [^ipu-2018-03-11] | feed:ipu |
+| Parliament | Liberal Party (PL) | 32 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Historic Pact | 27 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Conservative Party (CP) | 25 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Democratic Centre (CD) | 16 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Radical Change (CR) | 16 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Union Party for the People “Partido de la U” | 15 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Green Alliance - Hope Centre coalition | 11 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Hope Centre coalition | 2 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | League of Anti-Corruption Governors | 2 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Alternatives | 2 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | MIRA - Fair and Free Colombia coalition | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | New Liberalism Party | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Radical Change (CR) - Fair and Free Colombia - MIRA coalition | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Conservative Party (CP) - “Partido de la U” coalition | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Conservative Party (CP) - Democratic Centre (CD) coalition | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Historic Pact - Green Alliance | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Radical Change (CR) and Political Party MIRA coalition | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Liberal Party (PL) - Fair and Free Colombia coalition | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Citizen Force - The Force of Change in Magdelena | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Colombia Reborn Party | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | People on the Move | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Historic Pact and Greens | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Together for Caldas coalition | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Coalition Partido de la U" - Fair and Free Colombia party | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Alternative Indigenous and Social Movement (MAIS) | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Party of Palenque de la Vereda, Las Trescientas and the Galapa municipality | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+| Parliament | Fernando Ríos Hidalgo Council | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Spanish (official) | 98.9 | 2023 | [^factbook] | feed:factbook |
+| Language | Indigenous | 1 | 2023 | [^factbook] | feed:factbook |
+| Language | Portuguese | 0.1 | 2023 | [^factbook] | feed:factbook |
+| Language | 65 indigenous languages exist |  | 2023 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 63.6 | 2023 | [^factbook] | feed:factbook |
+| Religion | Protestant (Evangelical 16.7%, Adventist 0.3%, other Protestant 0.2%) | 17.2 | 2023 | [^factbook] | feed:factbook |
+| Religion | Jehovah's Witness | 0.6 | 2023 | [^factbook] | feed:factbook |
+| Religion | Church of Jesus Christ | 0.1 | 2023 | [^factbook] | feed:factbook |
+| Religion | Other | 0.3 | 2023 | [^factbook] | feed:factbook |
+| Religion | Believer |  | 2023 | [^factbook] | feed:factbook |
+| Religion | . agnostic 1% | 0.2 | 2023 | [^factbook] | feed:factbook |
+| Religion | Atheist | 1 | 2023 | [^factbook] | feed:factbook |
+| Religion | None | 14.2 | 2023 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 1.8 | 2023 | [^factbook] | feed:factbook |
+| Ethnic group | Mestizo and White | 87.6 | 2018 | [^factbook] | feed:factbook |
+| Ethnic group | Afro-Colombian (includes Mulatto, Raizal, and Palenquero) | 6.8 | 2018 | [^factbook] | feed:factbook |
+| Ethnic group | Indigenous | 4.3 | 2018 | [^factbook] | feed:factbook |
+| Ethnic group | Unspecified | 1.4 | 2018 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 53425635 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 10.2 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 19.99 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.63 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 77.91 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 457095462916 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 8556 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 68616994701 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 93321570151 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | USA | 14468803399 | US dollars | 28.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Panama | 4317910441 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 2709909328 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 2423010280 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Ecuador | 2028648436 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Brazil | 1999917977 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Mexico | 1952765606 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 1765965640 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Peru | 1284051030 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Rep. of Korea | 1209055781 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 23600029639 | US dollars | 46.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 4070951460 | US dollars | 8.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Coffee, tea and spices | 3632586104 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fruit and nuts | 2245905677 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 1694969207 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plants and flowers | 1455148130 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 1057452623 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 835969680 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Perfume and cosmetics | 824154711 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Sugar | 726240909 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 17018349073 | US dollars | 27.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 15709855349 | US dollars | 24.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 3288057210 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Mexico | 3220596842 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 2118913511 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 1406406053 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 1397573947 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 1186554709 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Spain | 1134580810 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Viet Nam | 1005668684 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 7130269784 | US dollars | 11.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 6343507772 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 5771295939 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 5104331815 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 3663095311 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 2909705045 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cereals | 2381132493 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 2371541470 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 1958987022 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 1895201661 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 843.88 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 76.2 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | -147.15 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 90360000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 91610000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 69.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 5.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 2.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 13.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 6.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 3.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Oil, production | 800000 | barrels a day | 0.8 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 10927000000 | cubic metres a year | 0.3 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 52376000 | tonnes a year | 0.6 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2030-03 | expected | [^ipu-next] | feed:ipu |
+| President | national | 2030-05 | expected | [^election-president] | agent |
+
+[^worldbank-gdp]: [World Bank: GDP, Colombia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Colombia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Colombia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Colombia](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Colombia](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Colombia](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Colombia](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Colombia](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Colombia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Colombia](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Colombia](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Colombia](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Colombia](https://github.com/factbook/factbook.json/blob/master/south-america/co.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2018-03-11]: [IPU Parline: Colombia, election of 2018-03-11](https://data.ipu.org/parliament/CO/CO-LC01/election/CO-LC01-E20180311) (checked 2026-12-23 by feed:ipu)
+[^ipu-2022-03-13]: [IPU Parline: Colombia, election of 2022-03-13](https://data.ipu.org/parliament/CO/CO-LC01/election/CO-LC01-E20220313) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Colombia, next expected election](https://data.ipu.org/parliament/CO/CO-LC01/election/CO-LC01-E20260308) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Colombia, head of state](https://www.wikidata.org/wiki/Q739#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ853475%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Colombia, head of government](https://www.wikidata.org/wiki/Q739#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ853475%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: President of Colombia](https://en.wikipedia.org/wiki/President_of_Colombia) "is the head of state and head of government of Colombia. The president heads the executive branch" (checked 2026-12-23 by agent)
+[^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Colombia 4 8 Mar 2026 Mar 2030 4 31 May 2026 May 2030" (checked 2026-12-23 by agent)

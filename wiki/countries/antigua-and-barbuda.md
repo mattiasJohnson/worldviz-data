@@ -1,0 +1,183 @@
+---
+name: Antigua and Barbuda
+map: 58
+from: 1981-11-01
+iso2: AG
+iso3: ATG
+wikidata: Q781
+factbook: central-america-n-caribbean/ac.json
+state_title: Monarch
+government_title: Prime Minister
+flag: ag
+state_office: Q26869636
+government_office: Q20682527
+---
+
+# Antigua and Barbuda
+
+A constitutional monarchy where the prime minister and cabinet govern.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2014-06-13 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Elizabeth II | Monarch | 1981-11-01 | 2022-09-08 | [^wikidata-p35-earlier] | feed:wikidata |
+| Charles III | Monarch | 2022-09-08 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Vere Bird | Prime Minister | 1981-11-01 | 1994-03-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Lester Bird | Prime Minister | 1994-03-09 | 2004-03-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Baldwin Spencer | Prime Minister | 2004-03-24 | 2014-06-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gaston Browne | Prime Minister | 2014-06-13 |  | [^wikidata-p6-earlier] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Antigua and Barbuda Labour Party (ABLP) | 15 | 2018-03-21 | 2023-01-18 | [^ipu-2018-03-21] | feed:ipu |
+| Parliament | United Progressive Party (UPP) | 1 | 2018-03-21 | 2023-01-18 | [^ipu-2018-03-21] | feed:ipu |
+| Parliament | Barbuda People's Movement (BPM) | 1 | 2018-03-21 | 2023-01-18 | [^ipu-2018-03-21] | feed:ipu |
+| Parliament | Antigua and Barbuda Labour Party (ABLP) | 9 | 2023-01-18 | 2026-04-30 | [^ipu-2023-01-18] | feed:ipu |
+| Parliament | United Progressive Party (UPP) | 6 | 2023-01-18 | 2026-04-30 | [^ipu-2023-01-18] | feed:ipu |
+| Parliament | Barbuda People's Movement (BPM) | 1 | 2023-01-18 | 2026-04-30 | [^ipu-2023-01-18] | feed:ipu |
+| Parliament | Independents | 1 | 2023-01-18 | 2026-04-30 | [^ipu-2023-01-18] | feed:ipu |
+| Parliament | Antigua and Barbuda Labour Party (ABLP) | 15 | 2026-04-30 |  | [^ipu-2026-04-30] | feed:ipu |
+| Parliament | United Progressive Party (UPP) | 1 | 2026-04-30 |  | [^ipu-2026-04-30] | feed:ipu |
+| Parliament | Barbuda People's Movement (BPM) | 1 | 2026-04-30 |  | [^ipu-2026-04-30] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | English (official) |  |  | [^factbook] | feed:factbook |
+| Language | Antiguan Creole (an English-based creole) |  |  | [^factbook] | feed:factbook |
+| Religion | Protestant | 68.3 | 2011 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 8.2 | 2011 | [^factbook] | feed:factbook |
+| Religion | Other | 12.2 | 2011 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 5.5 | 2011 | [^factbook] | feed:factbook |
+| Religion | None | 5.9 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | African descent | 87.3 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Mixed | 4.7 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Hispanic | 2.7 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | White | 1.6 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 2.7 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Unspecified | 0.9 | 2011 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 94209 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 12.34 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 17.47 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.58 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 77.77 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 2249425926 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 23877 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 1021455556 | US dollars | 2022 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 1175559259 | US dollars | 2022 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Poland | 80739650 | US dollars | 37.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Thailand | 30638614 | US dollars | 14.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 29813474 | US dollars | 13.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | USA | 16847203 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Bahamas | 10161973 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Mauritius | 7763488 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Dominican Republic | 7679958 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Philippines | 6841649 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 5128477 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Spain | 4388103 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ships | 140667641 | US dollars | 64.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 28898023 | US dollars | 13.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Art and antiques | 11650021 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 6530358 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fish and seafood | 5803539 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel articles | 5453657 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 2476316 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cereals | 1862374 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 1820062 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil seeds and grains | 1591964 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 492628418 | US dollars | 49.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 112823679 | US dollars | 11.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Poland | 86140132 | US dollars | 8.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 36348558 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Kingdom | 32563229 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 22969188 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 20757366 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 18577099 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 18111422 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Barbados | 11396916 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 353162501 | US dollars | 35.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Ships | 145711191 | US dollars | 14.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 76970818 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 55181284 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 31246493 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 28258627 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Meat | 27695078 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Furniture and lamps | 25425736 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 23135031 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Wood | 19402851 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 1787 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Electricity made | 370000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 370000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 8.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 91.9 | percent | 2024 | [^ember-electricity] | feed:electricity |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2031-04 | expected | [^ipu-next] | feed:ipu |
+
+[^worldbank-gdp]: [World Bank: GDP, Antigua and Barbuda](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Antigua and Barbuda](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Antigua and Barbuda](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Antigua and Barbuda](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Antigua and Barbuda](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Antigua and Barbuda](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Antigua and Barbuda](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Antigua and Barbuda](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Antigua and Barbuda](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Antigua and Barbuda](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Antigua and Barbuda](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Antigua and Barbuda](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/ac.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2018-03-21]: [IPU Parline: Antigua and Barbuda, election of 2018-03-21](https://data.ipu.org/parliament/AG/AG-LC01/election/AG-LC01-E20180321) (checked 2026-12-23 by feed:ipu)
+[^ipu-2023-01-18]: [IPU Parline: Antigua and Barbuda, election of 2023-01-18](https://data.ipu.org/parliament/AG/AG-LC01/election/AG-LC01-E20230118) (checked 2026-12-23 by feed:ipu)
+[^ipu-2026-04-30]: [IPU Parline: Antigua and Barbuda, election of 2026-04-30](https://data.ipu.org/parliament/AG/AG-LC01/election/AG-LC01-E20260430) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Antigua and Barbuda, next expected election](https://data.ipu.org/parliament/AG/AG-LC01/election/AG-LC01-E20260430) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Antigua and Barbuda, head of state](https://www.wikidata.org/wiki/Q781#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Monarch)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ26869636%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ20682527%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Politics of Antigua and Barbuda](https://en.wikipedia.org/wiki/Politics_of_Antigua_and_Barbuda) "A prime minister is appointed by the governor-general as the head of government ... Executive power is exercised by the government." (checked 2026-12-23 by agent)

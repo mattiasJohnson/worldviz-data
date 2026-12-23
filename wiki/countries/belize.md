@@ -1,0 +1,197 @@
+---
+name: Belize
+map: 80
+from: 1981-09-21
+iso2: BZ
+iso3: BLZ
+wikidata: Q242
+factbook: central-america-n-caribbean/bh.json
+state_title: Monarch
+government_title: Prime Minister
+flag: bz
+state_office: Q34517433
+government_office: Q862638
+---
+
+# Belize
+
+A constitutional monarchy where the prime minister and cabinet govern.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2020-11-12 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Elizabeth II | Monarch | 1952-02-06 | 2022-09-08 | [^wikidata-p35] | feed:wikidata |
+| Charles III | Monarch | 2022-09-08 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Manuel Esquivel | Prime Minister | 1984-12-17 | 1989-11-07 | [^wikidata-p6] | feed:wikidata |
+| George Cadle Price | Prime Minister | 1989-11-07 | 1993-07-03 | [^wikidata-p6] | feed:wikidata |
+| Manuel Esquivel | Prime Minister | 1993-07-03 | 1998-08-28 | [^wikidata-p6] | feed:wikidata |
+| Said Musa | Prime Minister | 1998-08-28 | 2008-02-08 | [^wikidata-p6] | feed:wikidata |
+| Dean Barrow | Prime Minister | 2008-02-08 | 2020-11-12 | [^wikidata-p6] | feed:wikidata |
+| Johnny Briceño | Prime Minister | 2020-11-12 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | United Democratic Party (UDP) | 19 | 2015-11-04 | 2020-11-11 | [^ipu-2015-11-04] | feed:ipu |
+| Parliament | People's United Party (PUP) | 12 | 2015-11-04 | 2020-11-11 | [^ipu-2015-11-04] | feed:ipu |
+| Parliament | People's United Party (PUP) | 26 | 2020-11-11 | 2025-03-12 | [^ipu-2020-11-11] | feed:ipu |
+| Parliament | United Democratic Party (UDP) | 5 | 2020-11-11 | 2025-03-12 | [^ipu-2020-11-11] | feed:ipu |
+| Parliament | People's United Party (PUP) | 26 | 2025-03-12 |  | [^ipu-2025-03-12] | feed:ipu |
+| Parliament | United Democratic Party (UDP) | 5 | 2025-03-12 |  | [^ipu-2025-03-12] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | English (official) | 62.9 | 2010 | [^factbook] | feed:factbook |
+| Language | Spanish | 56.6 | 2010 | [^factbook] | feed:factbook |
+| Language | Creole | 44.6 | 2010 | [^factbook] | feed:factbook |
+| Language | Maya | 10.5 | 2010 | [^factbook] | feed:factbook |
+| Language | German | 3.2 | 2010 | [^factbook] | feed:factbook |
+| Language | Garifuna | 2.9 | 2010 | [^factbook] | feed:factbook |
+| Language | Other | 1.8 | 2010 | [^factbook] | feed:factbook |
+| Language | Unknown | 0.5 | 2010 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 40.1 | 2010 | [^factbook] | feed:factbook |
+| Religion | Protestant | 31.5 | 2010 | [^factbook] | feed:factbook |
+| Religion | Jehovah's Witness | 1.7 | 2010 | [^factbook] | feed:factbook |
+| Religion | Other | 10.5 | 2010 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 0.6 | 2010 | [^factbook] | feed:factbook |
+| Religion | None | 15.5 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Mestizo | 52.9 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Creole | 25.9 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Maya | 11.3 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Garifuna | 6.1 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | East Indian | 3.9 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Mennonite | 3.6 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | White | 1.2 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Asian | 1 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 1.2 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Unknown | 0.3 | 2010 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 422924 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 5.23 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 26.27 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 2.02 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 73.74 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 3334451638 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 7884 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 1751499129 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 1730925246 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | USA | 122122614 | US dollars | 28.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 71523016 | US dollars | 16.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Spain | 39741333 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | CÃ´te d'Ivoire | 24322479 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Trinidad and Tobago | 18524550 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Honduras | 14898528 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Guatemala | 14437091 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Ireland | 13462572 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Jamaica | 9794612 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Mexico | 8066444 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Sugar | 128142235 | US dollars | 29.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fish and seafood | 87041739 | US dollars | 20.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fruit and nuts | 57388195 | US dollars | 13.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Prepared vegetables and fruit | 21079973 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 16412716 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Tobacco | 14835872 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Animal feed | 10664402 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 7455916 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Drinks | 6705432 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Live animals | 6027446 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 678431405 | US dollars | 40.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 287036731 | US dollars | 17.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Guatemala | 152902793 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Mexico | 148996113 | US dollars | 9.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Costa Rica | 25285012 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Trinidad and Tobago | 23787426 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 22221642 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | El Salvador | 20845022 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Panama | 20459481 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Kingdom | 18081191 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 239883623 | US dollars | 14.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 163416977 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 104435351 | US dollars | 6.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 103497330 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Tobacco | 60968245 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 56902486 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Knitted clothes | 46483462 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 45249986 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Other prepared food | 44673675 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Ships | 43896843 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 601.15 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Electricity made | 470000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 850000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 51.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 2.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 34 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 12.8 | percent | 2024 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Oil, production | 800 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2030-03 | expected | [^ipu-next] | feed:ipu |
+
+[^worldbank-gdp]: [World Bank: GDP, Belize](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Belize](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Belize](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Belize](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Belize](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Belize](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Belize](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Belize](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Belize](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Belize](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Belize](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=BZ) (checked 2026-12-23 by feed:worldbank)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Belize](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/bh.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2015-11-04]: [IPU Parline: Belize, election of 2015-11-04](https://data.ipu.org/parliament/BZ/BZ-LC01/election/BZ-LC01-E20151104) (checked 2026-12-23 by feed:ipu)
+[^ipu-2020-11-11]: [IPU Parline: Belize, election of 2020-11-11](https://data.ipu.org/parliament/BZ/BZ-LC01/election/BZ-LC01-E20201111) (checked 2026-12-23 by feed:ipu)
+[^ipu-2025-03-12]: [IPU Parline: Belize, election of 2025-03-12](https://data.ipu.org/parliament/BZ/BZ-LC01/election/BZ-LC01-E20250312) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Belize, next expected election](https://data.ipu.org/parliament/BZ/BZ-LC01/election/BZ-LC01-E20250312) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Belize, head of state](https://www.wikidata.org/wiki/Q242#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Belize, head of government](https://www.wikidata.org/wiki/Q242#P6) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Politics of Belize](https://en.wikipedia.org/wiki/Politics_of_Belize) "the prime minister is the head of government ... Executive power is exercised by the government." (checked 2026-12-23 by agent)

@@ -74,7 +74,7 @@ def run(pages, today: str) -> list[str]:
                 rows.append({"Chamber": CHAMBER.get(chamber, "Parliament"), "Party": label, "Seats": str(count), "From": when, "To": end, "Ref": f"[^{ref.id}]"})
         notes += merge(page, "Parliament", "ipu", rows, refs)
         rows, refs = [], []
-        if found and not page.meta.get("appointed") and (nxt := val(found[-1][2], "expect_date_next_election")) and nxt[:10] >= today:
+        if found and not page.meta.get("appointed") and not page.meta.get("no_elections") and (nxt := val(found[-1][2], "expect_date_next_election")) and nxt[:10] >= today:
             when, code, _ = found[-1]
             refs = [Ref("ipu-next", f"IPU Parline: {page.name}, next expected election", f"https://data.ipu.org/parliament/{iso}/{code.rsplit('-E', 1)[0]}/election/{code}", "", today, "feed:ipu")]
             rows = [{"Election": "Parliament", "Level": "national", "Date": expected(nxt), "Certainty": "expected", "Ref": "[^ipu-next]"}]
