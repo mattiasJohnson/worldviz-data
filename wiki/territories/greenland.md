@@ -10,6 +10,13 @@ factbook: north-america/gl.json
 
 # Greenland
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Nuuk |  |  | [^factbook] | feed:factbook |
+| Area | 2166086 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -40,6 +47,8 @@ factbook: north-america/gl.json
 | Aged under 15 | 20.74 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.71 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 70.27 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 88.57 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -265 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -49,6 +58,9 @@ factbook: north-america/gl.json
 | GDP per person | 58499 | US dollars | 2023 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1357184773 | US dollars | 2023 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 1699579793 | US dollars | 2023 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.87 | percent in a year | 2023 | [^worldbank-growth] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2020 | [^worldbank-resource-income] | feed:worldbank |
+| Inflation | 1.2 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Energy
 
@@ -64,6 +76,7 @@ factbook: north-america/gl.json
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 16.7 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 10.45 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^governed]: [Wikipedia: Greenland](https://en.wikipedia.org/wiki/Greenland) "Unification with Denmark 14 January 1814 ... Greenland is an autonomous territory of the Kingdom of Denmark" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, Greenland](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GL) (checked 2026-12-23 by feed:worldbank)
@@ -77,3 +90,8 @@ factbook: north-america/gl.json
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Greenland](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=GL) (checked 2026-12-23 by feed:worldbank)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Greenland](https://github.com/factbook/factbook.json/blob/master/north-america/gl.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, Greenland](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Greenland](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=GL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Greenland](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Greenland](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Greenland](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GL) (checked 2026-12-23 by feed:worldbank)

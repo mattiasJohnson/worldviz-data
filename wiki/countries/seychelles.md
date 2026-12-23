@@ -17,6 +17,13 @@ state_office: Q18463915
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Victoria |  |  | [^factbook] | feed:factbook |
+| Area | 455 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -72,6 +79,19 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | United Seychelles (US) | 19 | 2025-09-27 |  | [^ipu-2025-09-27] | feed:ipu |
 | Parliament | Seychelles Democratic Alliance (Linyon Demokratik Seselwa, LDS) | 15 | 2025-09-27 |  | [^ipu-2025-09-27] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1976-06-29 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 500 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -104,6 +124,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 19.77 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.85 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.3 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 45.48 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 1590 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -113,6 +135,9 @@ A republic where the president is both head of state and head of government.[^po
 | GDP per person | 19449 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1900518395 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 2212019784 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.8 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.3 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Income from natural resources | 0.12 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -175,6 +200,7 @@ A republic where the president is both head of state and head of government.[^po
 | Electricity from oil and other fossil fuels | 84.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Energy use per person | 2411 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 7.24 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -217,3 +243,10 @@ A republic where the president is both head of state and head of government.[^po
 [^wikidata-elections]: [Wikidata: presidential elections, Seychelles](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ1042%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Seychelles](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ362948%20wd%3AQ224986%20wd%3AQ57476%20wd%3AQ5220343%20wd%3AQ16190544%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-united-seychelles]: [Wikipedia: United Seychelles](https://en.wikipedia.org/wiki/United_Seychelles) "Political position Centre-left to left-wing" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Seychelles](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Seychelles](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Seychelles](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Seychelles](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Seychelles](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Seychelles](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SC) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Seychelles 1976-06-29" (checked 2026-12-23 by agent)

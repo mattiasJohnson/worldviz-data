@@ -17,6 +17,13 @@ government_office: Q738695
 
 A republic where the prime minister is in practice the most powerful office-holder.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Helsinki |  |  | [^factbook] | feed:factbook |
+| Area | 338145 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -209,6 +216,20 @@ A republic where the prime minister is in practice the most powerful office-hold
 | Parliament | Movement Now (Liike Nyt) | 1 | 2023-04-02 |  | [^ipu-2023-04-02] | feed:ipu |
 | Parliament | Others | 1 | 2023-04-02 |  | [^ipu-2023-04-02] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| European Union |  | 1995-01-01 |  | [^in-european-union] | agent |
+| NATO |  | 2023-04-04 |  | [^in-nato] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.8 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 31000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -237,6 +258,8 @@ A republic where the prime minister is in practice the most powerful office-hold
 | Aged under 15 | 14.33 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.25 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.34 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 74.52 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 18246 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -246,6 +269,10 @@ A republic where the prime minister is in practice the most powerful office-hold
 | GDP per person | 56411 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 136434163992 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 131643035490 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.84 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.33 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 9.46 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.45 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -299,6 +326,7 @@ A republic where the prime minister is in practice the most powerful office-hold
 | Energy use per person | 5647 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 30.79 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 33.85 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 5.54 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 82300000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 87780000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 39.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -381,3 +409,12 @@ A republic where the prime minister is in practice the most powerful office-hold
 [^party-alexander-stubb]: [Wikipedia: Alexander Stubb](https://en.wikipedia.org/wiki/Alexander_Stubb) "Party Independent (since 2024)" (checked 2026-12-23 by agent)
 [^strong-president]: [Wikipedia: President of Finland](https://en.wikipedia.org/wiki/President_of_Finland) "The presidential office was established in the Constitution Act of 1919 ... Finland has for most of its independence had a semi-presidential system in which the president had much authority and power over both foreign and domestic policy, but constitutional amendments adopted in 1991, 2000 and 2012 reduced the president's powers" (checked 2026-12-23 by agent)
 [^new-constitution]: [Wikipedia: Politics of Finland](https://en.wikipedia.org/wiki/Politics_of_Finland) "The current version of the constitution of Finland was written on 1 March 2000." (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Finland](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=FI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Finland](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=FI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Finland](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=FI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Finland](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=FI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Finland](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=FI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Finland](https://data.worldbank.org/indicator/SM.POP.NETM?locations=FI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Finland](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=FI) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Finland Helsinki 4 April 2023" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Finland FI 1 January 1995" (checked 2026-12-23 by agent)

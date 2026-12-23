@@ -18,6 +18,13 @@ government_office: Q28478447
 
 An absolute monarchy where all power rests in the end with the sultan.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Muscat |  |  | [^factbook] | feed:factbook |
+| Area | 309500 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -43,6 +50,20 @@ An absolute monarchy where all power rests in the end with the sultan.[^power]
 | Said bin Taimur | Sultan | 1932-02-10 | 1970-07-23 | [^wikidata-p6-earlier] | feed:wikidata |
 | Qaboos bin Said | Sultan | 1970-07-23 | 2020-01-10 | [^wikidata-p6-earlier] | feed:wikidata |
 | Haitham bin Tariq | Sultan | 2020-01-11 |  | [^wikidata-p6] | feed:wikidata |
+
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League |  | 1971-09-29 |  | [^in-arab-league] | agent |
+| Gulf Cooperation Council | founding member | 1981-05-25 |  | [^in-gulf-cooperation-council] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 6 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 40000 | people | 2025 | [^factbook] | feed:factbook |
 
 ## People
 
@@ -72,6 +93,8 @@ An absolute monarchy where all power rests in the end with the sultan.[^power]
 | Aged under 15 | 24.32 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.51 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 80.25 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 79.48 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 113734 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -81,6 +104,10 @@ An absolute monarchy where all power rests in the end with the sultan.[^power]
 | GDP per person | 19970 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 66248168740 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 53205941136 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.32 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.97 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.25 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 29.21 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -144,6 +171,7 @@ An absolute monarchy where all power rests in the end with the sultan.[^power]
 | Energy use per person | 5422 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 99.03 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -202.7 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 18.65 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -182,3 +210,12 @@ An absolute monarchy where all power rests in the end with the sultan.[^power]
 [^wikidata-p6]: [Wikidata: Oman, head of government](https://www.wikidata.org/wiki/Q842#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Sultan)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ28478447%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Oman](https://en.wikipedia.org/wiki/Oman) "an absolute monarchy, in which all legislative, executive and judiciary power ultimately rests in the hands of the hereditary Sultan" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Oman](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=OM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Oman](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=OM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Oman](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=OM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Oman](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=OM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Oman](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=OM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Oman](https://data.worldbank.org/indicator/SM.POP.NETM?locations=OM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Oman](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=OM) (checked 2026-12-23 by feed:worldbank)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Oman ( 1971-09-29 ) 29 September 1971" (checked 2026-12-23 by agent)
+[^in-gulf-cooperation-council]: [Wikipedia: Gulf Cooperation Council](https://en.wikipedia.org/wiki/Gulf_Cooperation_Council) "comprising Bahrain , Kuwait , Oman , Qatar , Saudi Arabia , and the United Arab Emirates ... The Charter of the GCC was signed on 25 May 1981, formally establishing the institution ... The signatory states on the founding document are the only current members of the GCC" (checked 2026-12-23 by agent)

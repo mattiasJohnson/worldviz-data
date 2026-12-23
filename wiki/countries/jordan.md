@@ -17,6 +17,13 @@ government_office: Q7243300
 
 A monarchy where power is centralised in the hands of the king.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Amman |  |  | [^factbook] | feed:factbook |
+| Area | 89342 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -119,6 +126,19 @@ A monarchy where power is centralised in the hands of the king.[^power]
 | Parliament | Jordanian United Front party | 1 | 2020-11-10 | 2024-09-10 | [^ipu-2020-11-10] | feed:ipu |
 | Parliament | National Loyalty Party | 1 | 2020-11-10 | 2024-09-10 | [^ipu-2020-11-10] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League | founding member | 1945-03-22 |  | [^in-arab-league] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 4.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 100000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -149,6 +169,8 @@ A monarchy where power is centralised in the hands of the king.[^power]
 | Aged under 15 | 30.2 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.6 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.98 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 93.21 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -303267 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -158,6 +180,10 @@ A monarchy where power is centralised in the hands of the king.[^power]
 | GDP per person | 5348 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 9279830748 | US dollars | 2007 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 15700423131 | US dollars | 2007 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.83 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.77 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 16.54 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.08 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -221,6 +247,7 @@ A monarchy where power is centralised in the hands of the king.[^power]
 | Energy use per person | 780.33 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 91.23 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 81.72 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.09 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -264,3 +291,11 @@ A monarchy where power is centralised in the hands of the king.[^power]
 [^power]: [Wikipedia: Politics of Jordan](https://en.wikipedia.org/wiki/Politics_of_Jordan) "power is centralized in the hands of King Abdullah II" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Jordan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ4166555%20wd%3AQ307318%20wd%3AQ696952%20wd%3AQ144288%20wd%3AQ512535%20wd%3AQ299743%20wd%3AQ5648173%20wd%3AQ29512679%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-jafar-hassan]: [Wikipedia: Jafar Hassan](https://en.wikipedia.org/wiki/Jafar_Hassan) "Party Independent" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Jordan](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=JO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Jordan](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=JO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Jordan](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=JO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Jordan](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=JO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Jordan](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=JO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Jordan](https://data.worldbank.org/indicator/SM.POP.NETM?locations=JO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Jordan](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=JO) (checked 2026-12-23 by feed:worldbank)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Jordan ( 1945-03-22 ) 22 March 1945 ... The founding members were Egypt , Iraq , Lebanon , Syria , Saudi Arabia , Jordan (entering under the name of Transjordan ), and Yemen (which from 1967 was generally known under the name North Yemen )" (checked 2026-12-23 by agent)

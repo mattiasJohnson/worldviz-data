@@ -17,6 +17,13 @@ government_office: Q1192903
 
 A country in a civil war since 2015. The Presidential Leadership Council leads the internationally recognised government, and the Houthi movement has a rival one.[^power] The Houthis hold the capital, Sanaa.[^sanaa] Real power is left empty, because no one rules the whole country.
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Sanaa |  |  | [^factbook] | feed:factbook |
+| Area | 527968 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
@@ -78,6 +85,12 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 | Parliament | Nasserite Unionist Popular Organization | 3 | 2003-04-27 |  | [^ipu-2003-04-27] | feed:ipu |
 | Parliament | Arab Baath Socialist Party | 2 | 2003-04-27 |  | [^ipu-2003-04-27] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League | founding member, then North Yemen | 1945-03-22 |  | [^in-arab-league] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -99,6 +112,8 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 | Aged under 15 | 41.02 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.5 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 69.44 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 37.03 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -16291 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -108,6 +123,10 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 | GDP per person | 633.89 | US dollars | 2018 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1891857549 | US dollars | 2018 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 10224406925 | US dollars | 2018 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.75 | percent in a year | 2018 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 8.1 | percent in a year | 2014 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 17.32 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 4.88 | percent of GDP | 2018 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -171,6 +190,7 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 | Energy use per person | 149.19 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 96.25 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 71.66 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.26 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -213,3 +233,11 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 [^wikidata-parties]: [Wikidata: party membership of leaders, Yemen](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ483672%20wd%3AQ12213376%20wd%3AQ1322893%20wd%3AQ2622743%20wd%3AQ4119595%20wd%3AQ307338%20wd%3AQ362268%20wd%3AQ57905%20wd%3AQ6399485%20wd%3AQ20385886%20wd%3AQ57373157%20wd%3AQ16119688%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-general-people-s-congress]: [Wikipedia: General People's Congress (Yemen)](https://en.wikipedia.org/wiki/General_People's_Congress_%28Yemen%29) "Political position Centre" (checked 2026-12-23 by agent)
 [^rashad-al-alimi]: [Wikipedia: Rashad al-Alimi](https://en.wikipedia.org/wiki/Rashad_al-Alimi) "President of the Presidential Leadership Council of Yemen Incumbent Assumed office 7 April 2022" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Yemen](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=YE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Yemen](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=YE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Yemen](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=YE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Yemen](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=YE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Yemen](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=YE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Yemen](https://data.worldbank.org/indicator/SM.POP.NETM?locations=YE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Yemen](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=YE) (checked 2026-12-23 by feed:worldbank)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Yemen ( 1945-03-22 ) 22 March 1945 ... The founding members were Egypt , Iraq , Lebanon , Syria , Saudi Arabia , Jordan (entering under the name of Transjordan ), and Yemen (which from 1967 was generally known under the name North Yemen )" (checked 2026-12-23 by agent)

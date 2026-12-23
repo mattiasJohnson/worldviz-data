@@ -18,6 +18,13 @@ by_hand: Head of state
 
 A republic with three presidents, one Bosniak, one Croat and one Serb, who take turns as chair every eight months.[^presidency] An international High Representative can impose laws and remove officials, though these powers are contested.[^high-representative] Real power is left empty, because it is shared.
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Sarajevo |  |  | [^factbook] | feed:factbook |
+| Area | 51197 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
@@ -138,6 +145,13 @@ A republic with three presidents, one Bosniak, one Croat and one Serb, who take 
 | Parliament | Democratic Alliance - DEMOS | 1 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
 | Parliament | United Srpska | 1 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.8 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 10000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -169,6 +183,8 @@ A republic with three presidents, one Bosniak, one Croat and one Serb, who take 
 | Aged under 15 | 12.85 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.49 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.04 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 52.69 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -6994 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -178,6 +194,10 @@ A republic with three presidents, one Bosniak, one Croat and one Serb, who take 
 | GDP per person | 10672 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 13355316951 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 17606652691 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.43 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.98 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 11.04 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.81 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -241,6 +261,7 @@ A republic with three presidents, one Bosniak, one Croat and one Serb, who take 
 | Energy use per person | 2178 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 77.14 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 27.88 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 6.45 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -288,3 +309,10 @@ A republic with three presidents, one Bosniak, one Croat and one Serb, who take 
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Bosnia and Herzegovina 4 4 Oct 2026 6 Oct 2030 4 4 Oct 2026 6 Oct 2030" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Bosnia and Herzegovina](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ16513879%20wd%3AQ57381%20wd%3AQ4808284%20wd%3AQ20640948%20wd%3AQ12636401%20wd%3AQ4953066%20wd%3AQ58124%20wd%3AQ705229%20wd%3AQ359826%20wd%3AQ311882%20wd%3AQ57844%20wd%3AQ19501831%20wd%3AQ12752078%20wd%3AQ387491%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-croatian-democratic-union-of-bosnia-and-herzegovina]: [Wikipedia: Croatian Democratic Union of Bosnia and Herzegovina](https://en.wikipedia.org/wiki/Croatian_Democratic_Union_of_Bosnia_and_Herzegovina) "Political position Centre-right to right-wing" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Bosnia and Herzegovina](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Bosnia and Herzegovina](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Bosnia and Herzegovina](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Bosnia and Herzegovina](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Bosnia and Herzegovina](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Bosnia and Herzegovina](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Bosnia and Herzegovina](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BA) (checked 2026-12-23 by feed:worldbank)

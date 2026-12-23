@@ -17,10 +17,18 @@ government_office: Q1788970
 
 A federal republic where the prime minister heads the government, which holds executive power.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Addis Ababa |  |  | [^factbook] | feed:factbook |
+| Area | 1104300 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Mengistu Haile Mariam | Chairman of the Derg, and President from 1987 | 1977 | 1991 | [^leader-mengistu] | agent |
 | = Head of government |  | 2018-04-02 |  | [^power] | agent |
 
 ## Head of state
@@ -108,6 +116,20 @@ A federal republic where the prime minister heads the government, which holds ex
 | Parliament | Independents | 8 | 2026-06-01 |  | [^ipu-2026-06-01] | feed:ipu |
 | Parliament | National Movement of Amhara (NAMA) | 6 | 2026-06-01 |  | [^ipu-2026-06-01] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+| BRICS |  | 2024-01-01 |  | [^in-brics] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.7 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 150000-300000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -154,6 +176,8 @@ A federal republic where the prime minister heads the government, which holds ex
 | Aged under 15 | 38.78 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.91 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 67.6 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 24.11 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 24054 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -163,6 +187,10 @@ A federal republic where the prime minister heads the government, which holds ex
 | GDP per person | 932.73 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 16785187400 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 25494178625 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 9.77 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 13.23 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.32 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 5.87 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -226,6 +254,7 @@ A federal republic where the prime minister heads the government, which holds ex
 | Energy use per person | 393.24 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 9.06 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 10.26 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.15 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -285,3 +314,13 @@ A federal republic where the prime minister heads the government, which holds ex
 [^wikidata-elections]: [Wikidata: presidential elections, Ethiopia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ115%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Ethiopia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1881666%20wd%3AQ659082%20wd%3AQ161184%20wd%3AQ356741%20wd%3AQ7399685%20wd%3AQ590935%20wd%3AQ318222%20wd%3AQ379893%20wd%3AQ351529%20wd%3AQ205069%20wd%3AQ50365049%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-prosperity-party]: [Wikipedia: Prosperity Party](https://en.wikipedia.org/wiki/Prosperity_Party) "Political position Centre" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Ethiopia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ET) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Ethiopia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ET) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Ethiopia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ET) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Ethiopia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=ET) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Ethiopia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=ET) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Ethiopia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=ET) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Ethiopia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=ET) (checked 2026-12-23 by feed:worldbank)
+[^in-brics]: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) "Full membership was scheduled to take effect on 1 January 2024 ... By January 2024, Egypt, Ethiopia, Iran, and the United Arab Emirates joined the bloc" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Ethiopia 1963-05-25" (checked 2026-12-23 by agent)
+[^leader-mengistu]: [Wikipedia: Mengistu Haile Mariam](https://en.wikipedia.org/wiki/Mengistu_Haile_Mariam) "dictator who was the leader of Ethiopia from 1977 to 1991 ... from 1977 to 1987, and president of the People's Democratic Republic of Ethiopia (PDRE) from 1987 to 1991" (checked 2026-12-23 by agent)

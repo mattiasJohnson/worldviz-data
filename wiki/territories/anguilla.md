@@ -11,6 +11,13 @@ skip: worldbank
 
 # Anguilla
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | The Valley |  |  | [^factbook] | feed:factbook |
+| Area | 91 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -36,6 +43,23 @@ skip: worldbank
 | Ethnic group | East Indian/Indian | 1 | 2011 | [^factbook] | feed:factbook |
 | Ethnic group | Other | 1.6 | 2011 | [^factbook] | feed:factbook |
 | Ethnic group | Unspecified | 0.3 | 2011 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 19416 | people | 2024 | [^factbook] | feed:factbook |
+| Aged 65 and over | 11.7 | percent | 2024 | [^factbook] | feed:factbook |
+| Births per woman | 1.72 | children | 2025 | [^factbook] | feed:factbook |
+| Life expectancy at birth | 82.6 | years | 2024 | [^factbook] | feed:factbook |
+| Living in towns and cities | 100 | percent | 2023 | [^factbook] | feed:factbook |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 452730000 | US dollars | 2024 | [^factbook] | feed:factbook |
+| Inflation | 3 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 [^governed]: [Wikipedia: Anguilla](https://en.wikipedia.org/wiki/Anguilla) "Anguilla is a British Overseas Territory ... first colonised by English settlers from Saint Kitts , beginning in 1650" (checked 2026-12-23 by agent)
 [^factbook]: [CIA World Factbook, final edition: Anguilla](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/av.json) (checked 2026-12-23 by feed:factbook)

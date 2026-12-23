@@ -17,10 +17,22 @@ government_office: Q735575
 
 A federal republic with a parliamentary government,[^republic] where the head of the army is seen as the most powerful person.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Islamabad |  |  | [^factbook] | feed:factbook |
+| Area | 796095 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Ayub Khan | President | 1958-10-27 | 1969-03-25 | [^leader-ayub] | agent |
+| Yahya Khan | President and martial law administrator | 1969-03-25 | 1971-12-20 | [^leader-yahya] | agent |
+| Zulfikar Ali Bhutto | President, and Prime Minister from 1973 | 1971-12-20 | 1977 | [^leader-bhutto] | agent |
+| Muhammad Zia-ul-Haq | Chief of the Army Staff, and President from 1978 | 1977-07-05 | 1988-08-17 | [^leader-zia] | agent |
+| Pervez Musharraf | Chief Executive, and President from 2001 | 1999-10-12 | 2008-08-18 | [^leader-musharraf] | agent |
 | Asim Munir | Chief of the Army Staff | 2022-11-29 |  | [^power] | agent |
 
 ## Head of state
@@ -168,6 +180,20 @@ A federal republic with a parliamentary government,[^republic] where the head of
 | Parliament | National Party | 1 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
 | Parliament | Pashtoonkhwa Milli Awami Party (PMAP) | 1 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Shanghai Cooperation Organisation |  | 2017-06-09 |  | [^in-shanghai-cooperation-organisation] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 650000 | people | 2025 | [^factbook] | feed:factbook |
+| Nuclear warheads | 170 | warheads ready for use or in store | 2026 | [^nuclear-warheads] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -205,6 +231,8 @@ A federal republic with a parliamentary government,[^republic] where the head of
 | Aged under 15 | 36.24 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.55 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 67.8 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 39.53 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -1235336 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -214,6 +242,10 @@ A federal republic with a parliamentary government,[^republic] where the head of
 | GDP per person | 1601 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 40778165381 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 70430628255 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.74 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.55 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.42 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.44 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -267,6 +299,7 @@ A federal republic with a parliamentary government,[^republic] where the head of
 | Energy use per person | 388.74 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 57.43 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 30.4 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.81 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 195030000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 195510000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 12.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -343,3 +376,17 @@ A federal republic with a parliamentary government,[^republic] where the head of
 [^wikidata-parties]: [Wikidata: party membership of leaders, Pakistan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ155111%20wd%3AQ190071%20wd%3AQ131355%20wd%3AQ888063%20wd%3AQ200499%20wd%3AQ660584%20wd%3AQ334059%20wd%3AQ34935%20wd%3AQ40495%20wd%3AQ317624%20wd%3AQ57373%20wd%3AQ14257286%20wd%3AQ4790529%20wd%3AQ295713%20wd%3AQ369988%20wd%3AQ469875%20wd%3AQ284443%20wd%3AQ2046354%20wd%3AQ559952%20wd%3AQ34413%20wd%3AQ134068%20wd%3AQ2265796%20wd%3AQ223555%20wd%3AQ152052%20wd%3AQ57811%20wd%3AQ7461686%20wd%3AQ6967119%20wd%3AQ155164%20wd%3AQ2096387%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-pakistan-muslim-league-nawaz]: [Wikipedia: Pakistan Muslim League – Nawaz](https://en.wikipedia.org/wiki/Pakistan_Muslim_League_%E2%80%93_Nawaz) "is a centre to centre-right political party in Pakistan" (checked 2026-12-23 by agent)
 [^stands-pakistan-people-s-party]: [Wikipedia: Pakistan People's Party](https://en.wikipedia.org/wiki/Pakistan_People's_Party) "Political position Centre to centre-left" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Pakistan](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Pakistan](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Pakistan](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Pakistan](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Pakistan](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Pakistan](https://data.worldbank.org/indicator/SM.POP.NETM?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Pakistan](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^in-shanghai-cooperation-organisation]: [Wikipedia: Shanghai Cooperation Organisation](https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation) "Country Accession started Member since ... India 10 June 2015 9 June 2017 Pakistan" (checked 2026-12-23 by agent)
+[^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... Pakistan 170" (checked 2026-12-23 by agent)
+[^leader-ayub]: [Wikipedia: Ayub Khan](https://en.wikipedia.org/wiki/Ayub_Khan) "Khan resigned on 25 March 1969 and appointed General Yahya Khan as his successor ... on 27 October 1958, Ayub Khan carried out his own coup d'état against Mirza" (checked 2026-12-23 by agent)
+[^leader-yahya]: [Wikipedia: Yahya Khan](https://en.wikipedia.org/wiki/Yahya_Khan) "In office 25 March 1969 – 20 December 1971 ... on 20 December 1971, he handed over the presidency and government to Zulfikar Ali Bhutto ... who had assumed power in 1969" (checked 2026-12-23 by agent)
+[^leader-bhutto]: [Wikipedia: Zulfikar Ali Bhutto](https://en.wikipedia.org/wiki/Zulfikar_Ali_Bhutto) "In office 20 December 1971 – 14 August 1973 ... fourth president of Pakistan from 1971 to 1973, and as the ninth prime minister of Pakistan from 1973 until his overthrow in 1977 ... resigned on 20 December and transferred power to Bhutto, who became president, commander-in-chief, and the first civilian chief martial law administrator" (checked 2026-12-23 by agent)
+[^leader-zia]: [Wikipedia: Muhammad Zia-ul-Haq](https://en.wikipedia.org/wiki/Muhammad_Zia-ul-Haq) "12 August 1924 – 17 August 1988 ... military dictator who ruled Pakistan from 1977 to 1988 ... Zia deposed Bhutto in a military coup and declared martial law on 5 July 1977" (checked 2026-12-23 by agent)
+[^leader-musharraf]: [Wikipedia: Pervez Musharraf](https://en.wikipedia.org/wiki/Pervez_Musharraf) "Chief Executive of Pakistan In office 12 October 1999 ... On 18 August 2008, Musharraf announced his resignation. On the following day, he defended his nine-year rule" (checked 2026-12-23 by agent)

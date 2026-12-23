@@ -10,6 +10,13 @@ factbook: australia-oceania/gq.json
 
 # Guam
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Hagatna |  |  | [^factbook] | feed:factbook |
+| Area | 544 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -47,6 +54,8 @@ factbook: australia-oceania/gq.json
 | Aged under 15 | 25.87 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.75 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.42 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 94.22 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -493 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -56,6 +65,9 @@ factbook: australia-oceania/gq.json
 | GDP per person | 41833 | US dollars | 2022 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 545000000 | US dollars | 2022 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 4421000000 | US dollars | 2022 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.1 | percent in a year | 2022 | [^worldbank-growth] | feed:worldbank |
+| Unemployment | 5.57 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Energy
 
@@ -71,6 +83,7 @@ factbook: australia-oceania/gq.json
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 91.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 0 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^governed]: [Wikipedia: Guam](https://en.wikipedia.org/wiki/Guam) "unincorporated territory of the United States ... Cession from Spain December 10, 1898" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, Guam](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GU) (checked 2026-12-23 by feed:worldbank)
@@ -84,3 +97,9 @@ factbook: australia-oceania/gq.json
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Guam](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=GU) (checked 2026-12-23 by feed:worldbank)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Guam](https://github.com/factbook/factbook.json/blob/master/australia-oceania/gq.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, Guam](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Guam](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Guam](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=GU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Guam](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Guam](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Guam](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GU) (checked 2026-12-23 by feed:worldbank)

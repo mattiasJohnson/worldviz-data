@@ -10,6 +10,13 @@ factbook: central-america-n-caribbean/rq.json
 
 # Puerto Rico
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | San Juan |  |  | [^factbook] | feed:factbook |
+| Area | 9104 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -41,6 +48,8 @@ factbook: central-america-n-caribbean/rq.json
 | Aged under 15 | 11.24 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 0.92 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 81.9 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 94.34 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 5495 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -50,6 +59,10 @@ factbook: central-america-n-caribbean/rq.json
 | GDP per person | 40620 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 60652000000 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 56372200000 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.32 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Unemployment | 5.99 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Inflation | 4.3 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Energy
 
@@ -65,6 +78,7 @@ factbook: central-america-n-caribbean/rq.json
 | Electricity from gas | 29.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 16.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 47.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 4.82 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^governed]: [Wikipedia: Puerto Rico](https://en.wikipedia.org/wiki/Puerto_Rico) "Cession (December 10, 1898) ... organized as an unincorporated territory of the United States ... allowing residents to elect a governor" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, Puerto Rico](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PR) (checked 2026-12-23 by feed:worldbank)
@@ -78,3 +92,9 @@ factbook: central-america-n-caribbean/rq.json
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Puerto Rico](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=PR) (checked 2026-12-23 by feed:worldbank)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Puerto Rico](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/rq.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, Puerto Rico](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Puerto Rico](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Puerto Rico](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=PR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Puerto Rico](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Puerto Rico](https://data.worldbank.org/indicator/SM.POP.NETM?locations=PR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Puerto Rico](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=PR) (checked 2026-12-23 by feed:worldbank)

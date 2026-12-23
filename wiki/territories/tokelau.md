@@ -11,6 +11,12 @@ skip: worldbank
 
 # Tokelau
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Area | 12 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -42,6 +48,19 @@ skip: worldbank
 | Ethnic group | Other Pacific Islander | 3.4 | 2016 | [^factbook] | feed:factbook |
 | Ethnic group | Other | 5.6 | 2016 | [^factbook] | feed:factbook |
 | Ethnic group | Unspecified | 0.8 | 2016 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 2453 | people | 2024 | [^factbook] | feed:factbook |
+| Living in towns and cities | 0 | percent | 2023 | [^factbook] | feed:factbook |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Inflation | 4 | percent in a year | 2020 | [^factbook] | feed:factbook |
 
 [^governed]: [Wikipedia: Tokelau](https://en.wikipedia.org/wiki/Tokelau) "is a dependent territory of New Zealand ... New Zealand took over administration of Tokelau from the United Kingdom on 11 February 1926" (checked 2026-12-23 by agent)
 [^factbook]: [CIA World Factbook, final edition: Tokelau](https://github.com/factbook/factbook.json/blob/master/australia-oceania/tl.json) (checked 2026-12-23 by feed:factbook)

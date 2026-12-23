@@ -18,10 +18,18 @@ government_office: Q2462330
 
 A republic that President Yoweri Museveni has ruled since 1986. Our source describes his rule as a dictatorship.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Kampala |  |  | [^factbook] | feed:factbook |
+| Area | 241038 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Idi Amin | President | 1971 | 1979 | [^leader-amin] | agent |
 | = Head of state |  | 1986-01-29 |  | [^power][^power-since] | agent |
 
 ## Head of state
@@ -102,6 +110,19 @@ A republic that President Yoweri Museveni has ruled since 1986. Our source descr
 | Parliament | People's Front for Freedom (PFF) | 2 | 2026-01-15 |  | [^ipu-2026-01-15] | feed:ipu |
 | Parliament | Alliance for National Transformation (ANT) | 1 | 2026-01-15 |  | [^ipu-2026-01-15] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2023 | [^factbook] | feed:factbook |
+| Active armed forces | 45000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -137,6 +158,8 @@ A republic that President Yoweri Museveni has ruled since 1986. Our source descr
 | Aged under 15 | 43.11 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.17 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 68.49 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 31.94 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -119059 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -146,6 +169,10 @@ A republic that President Yoweri Museveni has ruled since 1986. Our source descr
 | GDP per person | 1206 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 13289512671 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 17826764689 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 6.33 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.58 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.75 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 7.48 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -209,6 +236,7 @@ A republic that President Yoweri Museveni has ruled since 1986. Our source descr
 | Energy use per person | 503.23 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 9.39 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 9.79 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.17 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -259,3 +287,12 @@ A republic that President Yoweri Museveni has ruled since 1986. Our source descr
 [^wikidata-parties]: [Wikidata: party membership of leaders, Uganda](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ210069%20wd%3AQ48231%20wd%3AQ452024%20wd%3AQ433057%20wd%3AQ497412%20wd%3AQ812677%20wd%3AQ376073%20wd%3AQ57274%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-national-resistance-movement]: [Wikipedia: National Resistance Movement](https://en.wikipedia.org/wiki/National_Resistance_Movement) "Political position Right-wing to far-right" (checked 2026-12-23 by agent)
 [^power-since]: [Wikipedia: Yoweri Museveni](https://en.wikipedia.org/wiki/Yoweri_Museveni) "President of Uganda Incumbent Assumed office 29 January 1986" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Uganda](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=UG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Uganda](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=UG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Uganda](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=UG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Uganda](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=UG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Uganda](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=UG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Uganda](https://data.worldbank.org/indicator/SM.POP.NETM?locations=UG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Uganda](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=UG) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Uganda 1963-05-25" (checked 2026-12-23 by agent)
+[^leader-amin]: [Wikipedia: Idi Amin](https://en.wikipedia.org/wiki/Idi_Amin) "dictator who served as the third president of Uganda from 1971 until his overthrow in 1979" (checked 2026-12-23 by agent)

@@ -17,6 +17,13 @@ government_office: Q1074656
 
 A country where parliament elects the prime minister, who is head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Port Moresby |  |  | [^factbook] | feed:factbook |
+| Area | 462840 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -95,6 +102,13 @@ A country where parliament elects the prime minister, who is head of government.
 | Parliament | Independents | 10 | 2022-07-04 |  | [^ipu-2022-07-04] | feed:ipu |
 | Parliament | Not listed by the source | 3 | 2022-07-04 |  | [^ipu-2022-07-04] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.3 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 4000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -123,6 +137,8 @@ A country where parliament elects the prime minister, who is head of government.
 | Aged under 15 | 33.15 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.07 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 66.26 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 15.78 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -284 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -132,6 +148,10 @@ A country where parliament elects the prime minister, who is head of government.
 | GDP per person | 3076 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 2833996151 | US dollars | 2004 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 2313836701 | US dollars | 2004 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 6.21 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 4.42 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.57 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 27.39 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -192,6 +212,7 @@ A country where parliament elects the prime minister, who is head of government.
 | Electricity from gas | 19.2 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 57.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 0.52 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -232,3 +253,10 @@ A country where parliament elects the prime minister, who is head of government.
 [^paias-wingti-2]: [Wikipedia: Paias Wingti](https://en.wikipedia.org/wiki/Paias_Wingti) "3rd Prime Minister of Papua New Guinea In office 17 July 1992 – 30 August 1994" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Papua New Guinea](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ316264%20wd%3AQ950406%20wd%3AQ590537%20wd%3AQ719336%20wd%3AQ1381425%20wd%3AQ58169%20wd%3AQ57892%20wd%3AQ6138903%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^power]: [Wikipedia: Prime Minister of Papua New Guinea](https://en.wikipedia.org/wiki/Prime_Minister_of_Papua_New_Guinea) "head of government , elected by the National Parliament ... and the chairman of the National Executive Council" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Papua New Guinea](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Papua New Guinea](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Papua New Guinea](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Papua New Guinea](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=PG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Papua New Guinea](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Papua New Guinea](https://data.worldbank.org/indicator/SM.POP.NETM?locations=PG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Papua New Guinea](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=PG) (checked 2026-12-23 by feed:worldbank)

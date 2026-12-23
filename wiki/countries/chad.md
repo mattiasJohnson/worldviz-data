@@ -17,6 +17,13 @@ government_office: Q20849513
 
 A republic with a strong president, who dominates the political system.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | N'Djamena |  |  | [^factbook] | feed:factbook |
+| Area | 1284000 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -112,6 +119,19 @@ A republic with a strong president, who dominates the political system.[^power]
 | Parliament | Party for Freedoms and Development (PLD) | 2 | 2024-12-29 |  | [^ipu-2024-12-29] | feed:ipu |
 | Parliament | Union for Renewal and Democracy (URD) | 2 | 2024-12-29 |  | [^ipu-2024-12-29] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 35000-40000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -158,6 +178,8 @@ A republic with a strong president, who dominates the political system.[^power]
 | Aged under 15 | 45.96 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 6.03 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 55.24 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 27.57 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -123104 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -167,6 +189,10 @@ A republic with a strong president, who dominates the political system.[^power]
 | GDP per person | 1022 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 5533197128 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 3758563245 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.91 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | -3.91 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 1.06 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 21.34 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -230,6 +256,7 @@ A republic with a strong president, who dominates the political system.[^power]
 | Energy use per person | 170.94 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 19.12 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -174.28 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.14 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -285,3 +312,11 @@ A republic with a strong president, who dominates the political system.[^power]
 [^wikidata-parties]: [Wikidata: party membership of leaders, Chad](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ297812%20wd%3AQ548636%20wd%3AQ310886%20wd%3AQ57350%20wd%3AQ449364%20wd%3AQ717952%20wd%3AQ1371488%20wd%3AQ1371523%20wd%3AQ58117%20wd%3AQ344743%20wd%3AQ959485%20wd%3AQ57872%20wd%3AQ3661283%20wd%3AQ15221749%20wd%3AQ4710950%20wd%3AQ7403916%20wd%3AQ106598060%20wd%3AQ126086566%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-mahamat-deby]: [Wikipedia: Mahamat Déby](https://en.wikipedia.org/wiki/Mahamat_D%C3%A9by) "Party MPS (since 2022)" (checked 2026-12-23 by agent)
 [^party-allamaye-halina]: [Wikipedia: Allamaye Halina](https://en.wikipedia.org/wiki/Allamaye_Halina) "Party Independent" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Chad](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Chad](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Chad](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Chad](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=TD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Chad](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Chad](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Chad](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TD) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Chad 1963-05-25" (checked 2026-12-23 by agent)

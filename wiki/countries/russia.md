@@ -15,6 +15,13 @@ flag: ru
 
 A federal republic. Vladimir Putin has led it in practice since 1999, including the years when he was prime minister.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Moscow |  |  | [^factbook] | feed:factbook |
+| Area | 17098242 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -85,6 +92,25 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 | Parliament | New People | 15 | 2021-09-19 | 2026-09-18 | [^ipu-2021-09-19] | feed:ipu |
 | Parliament | Independents | 1 | 2021-09-19 | 2026-09-18 | [^ipu-2021-09-19] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| CSTO | then the Collective Security Treaty; founding member | 1992-05-15 |  | [^in-csto] | agent |
+| G7 | then the G8 | 1997 | 2014-03 | [^in-g7] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+| Shanghai Cooperation Organisation | founding member | 2001-06-15 |  | [^in-shanghai-cooperation-organisation] | agent |
+| BRICS | founding member | 2009-06-16 |  | [^in-brics] | agent |
+| Eurasian Economic Union |  | 2015-01-01 |  | [^in-eurasian-economic-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 7 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 1100000-1200000 | people | 2025 | [^factbook] | feed:factbook |
+| Nuclear warheads | 4400 | warheads ready for use or in store | 2026 | [^nuclear-warheads] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -114,6 +140,8 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 | Aged under 15 | 17.03 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.42 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 73.44 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 75.25 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -251822 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -123,6 +151,10 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 | GDP per person | 17547 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 466237273304 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 397181687664 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 8.72 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.13 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 18.51 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -176,6 +208,7 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 | Energy use per person | 5727 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 89.76 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -70.73 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 13.98 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 1192790000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 1176110000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 18.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -293,3 +326,17 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 [^party-mikhail-mishustin]: [Wikipedia: Mikhail Mishustin](https://en.wikipedia.org/wiki/Mikhail_Mishustin) "Party Independent" (checked 2026-12-23 by agent)
 [^yeltsin]: [Wikipedia: Boris Yeltsin](https://en.wikipedia.org/wiki/Boris_Yeltsin) "he then introduced a new constitution which significantly expanded the powers of the president" (checked 2026-12-23 by agent)
 [^yeltsin-dates]: [Wikipedia: Boris Yeltsin](https://en.wikipedia.org/wiki/Boris_Yeltsin) "10 July 1991 – 31 December 1999" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Russia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Russia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Russia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Russia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Russia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Russia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Russia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^in-brics]: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) "The BRIC group's first formal summit , also held in Yekaterinburg, commenced on 16 June 2009, with Luiz Inácio Lula da Silva , Dmitry Medvedev , Manmohan Singh , and Hu Jintao , the respective leaders of Brazil, Russia, India, and China" (checked 2026-12-23 by agent)
+[^in-shanghai-cooperation-organisation]: [Wikipedia: Shanghai Cooperation Organisation](https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation) "Country Accession started Member since China — 15 June 2001 Kazakhstan Kyrgyzstan Russia Tajikistan Uzbekistan" (checked 2026-12-23 by agent)
+[^in-csto]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "On 15 May 1992, six post-Soviet states belonging to the Commonwealth of Independent States — Russia, Armenia, Kazakhstan, Kyrgyzstan, Tajikistan, and Uzbekistan—signed the Collective Security Treaty" (checked 2026-12-23 by agent)
+[^in-eurasian-economic-union]: [Wikipedia: Eurasian Economic Union](https://en.wikipedia.org/wiki/Eurasian_Economic_Union) "Russia 1 January 2015" (checked 2026-12-23 by agent)
+[^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "Russia having been a formal member (as part of the G8 ) from 1997 until its expulsion in 2014 ... membership was suspended in March 2014 in response to its annexation of Crimea" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... Russian Federation 4,400" (checked 2026-12-23 by agent)

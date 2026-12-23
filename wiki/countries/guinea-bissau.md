@@ -17,6 +17,13 @@ government_office: Q30101458
 
 A country led by a general, Horta Inta-A Na Man, as transitional president since a coup in November 2025.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Bissau |  |  | [^factbook] | feed:factbook |
+| Area | 36125 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -125,6 +132,19 @@ A country led by a general, Horta Inta-A Na Man, as transitional president since
 | Parliament | Bissau-Guinean Workers’ Party | 6 | 2023-06-04 | 2025-11-23 | [^ipu-2023-06-04] | feed:ipu |
 | Parliament | Assembly of the People United - Democratic Party of Guinea-Bissau (APU-PDGB) | 1 | 2023-06-04 | 2025-11-23 | [^ipu-2023-06-04] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity, suspended since 2025-11-29 | 1973-11-19 |  | [^in-african-union][^african-union-suspended] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 4000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -153,6 +173,8 @@ A country led by a general, Horta Inta-A Na Man, as transitional president since
 | Aged under 15 | 38.33 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.76 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 64.25 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 46.65 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -1373 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -162,6 +184,10 @@ A country led by a general, Horta Inta-A Na Man, as transitional president since
 | GDP per person | 1123 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 350538749 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 682862070 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.74 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.87 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.67 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 10.43 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -224,6 +250,7 @@ A country led by a general, Horta Inta-A Na Man, as transitional president since
 | Electricity from oil and other fossil fuels | 100 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Energy use per person | 65.47 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 0.16 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -276,3 +303,12 @@ A country led by a general, Horta Inta-A Na Man, as transitional president since
 [^wikidata-parties]: [Wikidata: party membership of leaders, Guinea-Bissau](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ106164%20wd%3AQ336238%20wd%3AQ1362676%20wd%3AQ1025491%20wd%3AQ142540%20wd%3AQ1304073%20wd%3AQ735887%20wd%3AQ714815%20wd%3AQ551585%20wd%3AQ86715481%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-party-for-social-renewal]: [Wikipedia: Party for Social Renewal](https://en.wikipedia.org/wiki/Party_for_Social_Renewal) "Political position Centre to centre-right" (checked 2026-12-23 by agent)
 [^party-ilidio-vieira-te]: [Wikipedia: Ilídio Vieira Té](https://en.wikipedia.org/wiki/Il%C3%ADdio_Vieira_T%C3%A9) "Party PRS" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Guinea-Bissau](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Guinea-Bissau](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Guinea-Bissau](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Guinea-Bissau](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=GW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Guinea-Bissau](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Guinea-Bissau](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Guinea-Bissau](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GW) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Guinea-Bissau 1973-11-19" (checked 2026-12-23 by agent)
+[^african-union-suspended]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "Suspended again on 29 November 2025" (checked 2026-12-23 by agent)

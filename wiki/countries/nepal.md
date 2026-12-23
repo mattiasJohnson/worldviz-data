@@ -17,6 +17,13 @@ government_office: Q30100626
 
 A republic where the prime minister manages the government. The president's role is largely ceremonial.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Kathmandu |  |  | [^factbook] | feed:factbook |
+| Area | 147181 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -151,6 +158,13 @@ A republic where the prime minister manages the government. The president's role
 | Parliament | Rastriya Prajatantra Party Nepal (RPP) | 5 | 2026-03-05 |  | [^ipu-2026-03-05] | feed:ipu |
 | Parliament | Independents | 1 | 2026-03-05 |  | [^ipu-2026-03-05] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 95000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -207,6 +221,8 @@ A republic where the prime minister manages the government. The president's role
 | Aged under 15 | 28.05 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.96 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 70.64 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 67 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -364699 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -216,6 +232,10 @@ A republic where the prime minister manages the government. The president's role
 | GDP per person | 1536 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 4015673777 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 15341170694 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.43 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 8.79 | percent in a year | 2016 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 10.46 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.5 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -269,6 +289,7 @@ A republic where the prime minister manages the government. The president's role
 | Energy use per person | 450.61 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 27.41 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 27.85 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.54 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 11130000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 11030000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -347,3 +368,10 @@ A republic where the prime minister manages the government. The president's role
 [^tribhuvan-throne]: [Wikipedia: Tribhuvan of Nepal](https://en.wikipedia.org/wiki/Tribhuvan_of_Nepal) "Tribhuvan ascended the throne on 11 December 1911" (checked 2026-12-23 by agent)
 [^gyanendra-2001]: [Wikipedia: Gyanendra of Nepal](https://en.wikipedia.org/wiki/Gyanendra_of_Nepal) "He ascended to the throne on 4 June 2001 following the royal massacre and reigned until 28 May 2008" (checked 2026-12-23 by agent)
 [^dipendra]: [Wikipedia: Dipendra of Nepal](https://en.wikipedia.org/wiki/Dipendra_of_Nepal) "was King of Nepal for three days, from 1 June 2001 to 4 June 2001" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Nepal](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Nepal](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Nepal](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=NP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Nepal](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=NP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Nepal](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Nepal](https://data.worldbank.org/indicator/SM.POP.NETM?locations=NP) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Nepal](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=NP) (checked 2026-12-23 by feed:worldbank)

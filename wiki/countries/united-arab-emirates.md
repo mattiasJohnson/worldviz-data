@@ -17,6 +17,13 @@ government_office: Q30101519
 
 A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin Zayed has been president and ruler of Abu Dhabi since 2022.[^power] He was already the de facto leader from 2014.[^before-president]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Abu Dhabi |  |  | [^factbook] | feed:factbook |
+| Area | 83600 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -41,6 +48,22 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 | Rashid bin Saeed Al Maktoum | Prime Minister | 1979-04-25 | 1990-10-07 | [^wikidata-p6-earlier] | feed:wikidata |
 | Maktoum bin Rashid Al Maktoum | Prime Minister | 1990-10-07 | 2006-01-04 | [^wikidata-p6-earlier] | feed:wikidata |
 | Mohammed bin Rashid Al Maktoum | Prime Minister | 2006-02-11 |  | [^wikidata-p6-earlier] | feed:wikidata |
+
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| OPEC | first Abu Dhabi alone | 1967 | 2026-05-01 | [^in-opec][^left-opec] | agent |
+| Arab League |  | 1971-12-06 |  | [^in-arab-league] | agent |
+| Gulf Cooperation Council | founding member | 1981-05-25 |  | [^in-gulf-cooperation-council] | agent |
+| BRICS |  | 2024-01-01 |  | [^in-brics] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 4 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 65000 | people | 2025 | [^factbook] | feed:factbook |
 
 ## People
 
@@ -75,6 +98,8 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 | Aged under 15 | 15.98 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.21 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.07 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 85.96 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 158634 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -84,6 +109,10 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 | GDP per person | 53365 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 752256255332 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 627046970728 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 6.23 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.25 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.17 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 17.63 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -145,6 +174,7 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 | Energy use per person | 8838 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 87.84 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -139.64 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 18.26 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -186,3 +216,15 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 [^emirates]: [Wikipedia: Politics of the United Arab Emirates](https://en.wikipedia.org/wiki/Politics_of_the_United_Arab_Emirates) "the UAE is a federation of seven emirates, each with its own ruler" (checked 2026-12-23 by agent)
 [^before-president]: [Wikipedia: Mohamed bin Zayed Al Nahyan](https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan) "He was the de facto leader of the United Arab Emirates from 2014 to 2022" (checked 2026-12-23 by agent)
 [^ruler-2022]: [Wikipedia: Mohamed bin Zayed Al Nahyan](https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan) "On 13 May 2022, he became the ruler of Abu Dhabi, following the death of his brother Khalifa. On 14 May 2022, he was elected as president of the United Arab Emirates" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, United Arab Emirates](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, United Arab Emirates](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, United Arab Emirates](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, United Arab Emirates](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, United Arab Emirates](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, United Arab Emirates](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, United Arab Emirates](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^in-brics]: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) "Full membership was scheduled to take effect on 1 January 2024 ... By January 2024, Egypt, Ethiopia, Iran, and the United Arab Emirates joined the bloc" (checked 2026-12-23 by agent)
+[^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "United Arab Emirates Middle East 1967–2026 ... Its OPEC membership from 1967 originated with the Emirate of Abu Dhabi" (checked 2026-12-23 by agent)
+[^left-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "announced it was withdrawing from OPEC and OPEC+ in effective May 1, 2026" (checked 2026-12-23 by agent)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "United Arab Emirates ( 1971-12-06 ) 6 December 1971" (checked 2026-12-23 by agent)
+[^in-gulf-cooperation-council]: [Wikipedia: Gulf Cooperation Council](https://en.wikipedia.org/wiki/Gulf_Cooperation_Council) "comprising Bahrain , Kuwait , Oman , Qatar , Saudi Arabia , and the United Arab Emirates ... The Charter of the GCC was signed on 25 May 1981, formally establishing the institution ... The signatory states on the founding document are the only current members of the GCC" (checked 2026-12-23 by agent)

@@ -17,10 +17,19 @@ government_office: Q1571396
 
 A republic led by its president.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Cairo |  |  | [^factbook] | feed:factbook |
+| Area | 1001450 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Gamal Abdel Nasser | President from 1956 | 1954 | 1970-09-28 | [^leader-nasser] | agent |
+| Hosni Mubarak | President | 1981 | 2011-02 | [^leader-mubarak] | agent |
 | = Head of state |  | 2014-06-08 |  | [^power] | agent |
 
 ## Head of state
@@ -156,6 +165,42 @@ A republic led by its president.[^power]
 | Anwar Sadat | National Democratic Party | 1977 | 1981 | [^wikidata-parties] | feed:parties |
 | Abdel Fattah el-Sisi | Independent | 2014 |  | [^wikidata-parties] | feed:parties |
 
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| House of Representatives | Nation's Future Party | 231 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Independents | 109 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Homeland Defenders Party | 91 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | National Front Party | 70 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Republican People's Party | 28 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | New Wafd Party | 12 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Egyptian Social Democratic Party | 12 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Reform and Development Party | 11 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Justice Party | 11 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Al-Nour Party | 6 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Tagammu | 5 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Congress Party | 4 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Will of a Generation Party | 2 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Freedom Party | 2 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Consciousness Party | 1 | 2025-11-10 |  | [^house-2025] | agent |
+| House of Representatives | Conservative Party | 1 | 2025-11-10 |  | [^house-2025] | agent |
+
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League | founding member | 1945-03-22 |  | [^in-arab-league] | agent |
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+| BRICS |  | 2024-01-01 |  | [^in-brics] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.7 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 450000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -176,6 +221,8 @@ A republic led by its president.[^power]
 | Aged under 15 | 31.56 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.73 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.81 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 42.9 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -57305 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -185,6 +232,10 @@ A republic led by its president.[^power]
 | GDP per person | 3086 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 72399613722 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 108272153142 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.39 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 14.07 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 6.78 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 5.14 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -238,6 +289,7 @@ A republic led by its president.[^power]
 | Energy use per person | 883.23 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 94.27 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 26.37 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.5 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 245710000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 244310000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -304,3 +356,16 @@ A republic led by its president.[^power]
 [^power]: [Wikipedia: President of Egypt](https://en.wikipedia.org/wiki/President_of_Egypt) "the president is also the Supreme Commander of the Armed Forces and head of the executive branch of the Egyptian government" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Egypt](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ79%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Egypt](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ104392%20wd%3AQ39524%20wd%3AQ144615%20wd%3AQ42013%20wd%3AQ733919%20wd%3AQ34105%20wd%3AQ4631%20wd%3AQ307871%20wd%3AQ4115732%20wd%3AQ328734%20wd%3AQ403629%20wd%3AQ3139180%20wd%3AQ2456904%20wd%3AQ1391679%20wd%3AQ4115731%20wd%3AQ4116139%20wd%3AQ3380878%20wd%3AQ446851%20wd%3AQ983586%20wd%3AQ699336%20wd%3AQ793859%20wd%3AQ224359%20wd%3AQ403740%20wd%3AQ400643%20wd%3AQ1722834%20wd%3AQ1391705%20wd%3AQ755840%20wd%3AQ365922%20wd%3AQ559232%20wd%3AQ220296%20wd%3AQ294765%20wd%3AQ57680%20wd%3AQ57728%20wd%3AQ16250142%20wd%3AQ54901515%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, Egypt](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=EG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Egypt](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=EG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Egypt](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=EG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Egypt](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=EG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Egypt](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=EG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Egypt](https://data.worldbank.org/indicator/SM.POP.NETM?locations=EG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Egypt](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=EG) (checked 2026-12-23 by feed:worldbank)
+[^in-brics]: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) "Full membership was scheduled to take effect on 1 January 2024 ... By January 2024, Egypt, Ethiopia, Iran, and the United Arab Emirates joined the bloc" (checked 2026-12-23 by agent)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Egypt ( 1945-03-22 ) 22 March 1945 ... The founding members were Egypt , Iraq , Lebanon , Syria , Saudi Arabia , Jordan (entering under the name of Transjordan ), and Yemen (which from 1967 was generally known under the name North Yemen )" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Egypt 1963-05-25" (checked 2026-12-23 by agent)
+[^house-2025]: [Wikipedia: House of Representatives (Egypt)](https://en.wikipedia.org/wiki/House_of_Representatives_%28Egypt%29) "Seats 596 Political groups Government ( Second Madbouly Cabinet ) (447) Nation's Future (231) Homeland Defenders (91) National Front (70) Republican People’s (28) New Wafd (12) Al-Nour (6) Congress (4) Will of a Generation (2) Freedom (2) Consciousness (1) Opposition (40) Social Democratic (12) Reform and Development (11) Justice (11) Tagammu (5) Conservative (1) Independents (109) Elections Last election 10–11 and 24–25 November 2025" (checked 2026-12-23 by agent)
+[^leader-nasser]: [Wikipedia: Gamal Abdel Nasser](https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser) "15 January 1918 – 28 September 1970 ... second president of Egypt from 1954 until his death in 1970 ... He was formally elected president in June 1956 ... Nasser became the undisputed leader of Egypt" (checked 2026-12-23 by agent)
+[^leader-mubarak]: [Wikipedia: Hosni Mubarak](https://en.wikipedia.org/wiki/Hosni_Mubarak) "fourth President of Egypt from 1981 until his resignation in 2011 ... making him Egypt's longest-serving ruler ... led to Mubarak's resignation in February 2011" (checked 2026-12-23 by agent)

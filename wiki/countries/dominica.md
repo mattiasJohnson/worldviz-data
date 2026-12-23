@@ -17,6 +17,13 @@ government_office: Q1756747
 
 A republic where the prime minister leads the government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Roseau |  |  | [^factbook] | feed:factbook |
+| Area | 751 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -115,6 +122,8 @@ A republic where the prime minister leads the government.[^power]
 | Aged under 15 | 17.61 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.48 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.29 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 73.99 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -242 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -122,6 +131,11 @@ A republic where the prime minister leads the government.[^power]
 |---|---|---|---|---|---|
 | GDP | 738200000 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 11207 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | 3.72 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.53 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Income from natural resources | 0.03 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Exports of goods and services | 212753000 | US dollars | 2024 | [^factbook] | feed:factbook |
+| Imports of goods and services | 387532000 | US dollars | 2024 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -174,6 +188,7 @@ A republic where the prime minister leads the government.[^power]
 |---|---|---|---|---|---|
 | Energy use per person | 624.57 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 1.27 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 150000000 | kWh | 2023 | [^ember-electricity] | feed:electricity |
 | Electricity used | 150000000 | kWh | 2023 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2023 | [^ember-electricity] | feed:electricity |
@@ -225,3 +240,9 @@ A republic where the prime minister leads the government.[^power]
 [^wikidata-parties]: [Wikidata: party membership of leaders, Dominica](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ2975576%20wd%3AQ4429403%20wd%3AQ887688%20wd%3AQ1707507%20wd%3AQ2960197%20wd%3AQ122208779%20wd%3AQ1281003%20wd%3AQ324474%20wd%3AQ258685%20wd%3AQ366200%20wd%3AQ1279447%20wd%3AQ1293269%20wd%3AQ57823%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-dominica-labour-party]: [Wikipedia: Dominica Labour Party](https://en.wikipedia.org/wiki/Dominica_Labour_Party) "is a centre-left and social-democratic political party in Dominica" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Dominica](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ784%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^worldbank-growth]: [World Bank: GDP growth, Dominica](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=DM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Dominica](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=DM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Dominica](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=DM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Dominica](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=DM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Dominica](https://data.worldbank.org/indicator/SM.POP.NETM?locations=DM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Dominica](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=DM) (checked 2026-12-23 by feed:worldbank)

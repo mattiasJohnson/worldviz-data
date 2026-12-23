@@ -17,6 +17,13 @@ government_office: Q20682527
 
 A constitutional monarchy where the prime minister and cabinet govern.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Saint John's |  |  | [^factbook] | feed:factbook |
+| Area | 443 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -69,6 +76,12 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Parliament | United Progressive Party (UPP) | 1 | 2026-04-30 |  | [^ipu-2026-04-30] | feed:ipu |
 | Parliament | Barbuda People's Movement (BPM) | 1 | 2026-04-30 |  | [^ipu-2026-04-30] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Active armed forces | 300 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -96,6 +109,8 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Aged under 15 | 17.47 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.58 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.77 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 24.33 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 12 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -105,6 +120,9 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | GDP per person | 23877 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1021455556 | US dollars | 2022 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 1175559259 | US dollars | 2022 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 2.07 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.37 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -157,6 +175,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|
 | Energy use per person | 1787 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 3.8 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 370000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 370000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -198,3 +217,9 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^power]: [Wikipedia: Politics of Antigua and Barbuda](https://en.wikipedia.org/wiki/Politics_of_Antigua_and_Barbuda) "A prime minister is appointed by the governor-general as the head of government ... Executive power is exercised by the government." (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Antigua and Barbuda](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ561911%20wd%3AQ365451%20wd%3AQ57602%20wd%3AQ17177542%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-antigua-and-barbuda-labour-party]: [Wikipedia: Antigua and Barbuda Labour Party](https://en.wikipedia.org/wiki/Antigua_and_Barbuda_Labour_Party) "the ABLP is actually a centre-right conservative party" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Antigua and Barbuda](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Antigua and Barbuda](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Antigua and Barbuda](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Antigua and Barbuda](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Antigua and Barbuda](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Antigua and Barbuda](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AG) (checked 2026-12-23 by feed:worldbank)

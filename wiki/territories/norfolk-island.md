@@ -11,6 +11,13 @@ skip: worldbank
 
 # Norfolk Island
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Kingston |  |  | [^factbook] | feed:factbook |
+| Area | 36 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -37,6 +44,12 @@ skip: worldbank
 | Ethnic group | Pitcairn Islander | 20 | 2011 | [^factbook] | feed:factbook |
 | Ethnic group | Scottish | 6 | 2011 | [^factbook] | feed:factbook |
 | Ethnic group | Irish | 5.2 | 2011 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 1739 | people | 2021 | [^factbook] | feed:factbook |
 
 [^governed]: [Wikipedia: Norfolk Island](https://en.wikipedia.org/wiki/Norfolk_Island) "Transfer to Australia 1 July 1914 ... is an external territory of Australia" (checked 2026-12-23 by agent)
 [^factbook]: [CIA World Factbook, final edition: Norfolk Island](https://github.com/factbook/factbook.json/blob/master/australia-oceania/nf.json) (checked 2026-12-23 by feed:factbook)

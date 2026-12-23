@@ -17,6 +17,13 @@ government_office: Q903751
 
 A republic where the prime minister heads the government.[^power] The president chairs the National Security Council and can veto laws.[^president]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Ulaanbaatar |  |  | [^factbook] | feed:factbook |
+| Area | 1564116 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -139,6 +146,13 @@ A republic where the prime minister heads the government.[^power] The president 
 | Parliament | National Alliance | 4 | 2024-06-28 |  | [^ipu-2024-06-28] | feed:ipu |
 | Parliament | Civil Will – Green Party | 4 | 2024-06-28 |  | [^ipu-2024-06-28] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.7 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 10000-20000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -170,6 +184,8 @@ A republic where the prime minister heads the government.[^power] The president 
 | Aged under 15 | 31.56 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.5 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.4 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 71.15 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 79 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -179,6 +195,10 @@ A republic where the prime minister heads the government.[^power] The president 
 | GDP per person | 7101 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 17268519884 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 15890791059 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 6.84 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 8.61 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.23 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 33.14 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -232,6 +252,7 @@ A republic where the prime minister heads the government.[^power] The president 
 | Energy use per person | 2389 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 94.3 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -498.28 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 7.83 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 9690000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 12410000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -313,3 +334,10 @@ A republic where the prime minister heads the government.[^power] The president 
 [^party-nyam-osoryn-uchral]: [Wikipedia: Nyam-Osoryn Uchral](https://en.wikipedia.org/wiki/Nyam-Osoryn_Uchral) "Party Mongolian People's Party (since 2009)" (checked 2026-12-23 by agent)
 [^stands-mongolian-people-s-party]: [Wikipedia: Mongolian People's Party](https://en.wikipedia.org/wiki/Mongolian_People's_Party) "Political position Centre-left" (checked 2026-12-23 by agent)
 [^president]: [Wikipedia: President of Mongolia](https://en.wikipedia.org/wiki/President_of_Mongolia) "Vetoing the State Great Khural's legislation (can be overridden with a two-thirds majority) ... Chairing the National Security Council of Mongolia" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Mongolia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Mongolia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Mongolia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Mongolia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Mongolia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Mongolia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Mongolia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MN) (checked 2026-12-23 by feed:worldbank)

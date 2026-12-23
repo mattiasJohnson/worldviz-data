@@ -16,10 +16,19 @@ government_office: Q702650
 
 A democracy led by its president, who appoints the premier. China claims it: see [Disputed places](/wiki/disputed/).[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Taipei |  |  | [^factbook] | feed:factbook |
+| Area | 35980 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Chiang Kai-shek | President | 1950-03-01 | 1975-04-05 | [^leader-chiang] | agent |
+| Chiang Ching-kuo | Premier, and President from 1978 | 1975-04-05 | 1988 | [^leader-ching-kuo] | agent |
 | = Head of state |  | 2024-05-20 |  | [^power] | agent |
 
 ## Head of state
@@ -118,6 +127,22 @@ A democracy led by its president, who appoints the premier. China claims it: see
 |---|---|---|---|
 | Democratic Progressive Party | centre to centre-left | [^stands-democratic-progressive-party] | agent |
 
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Legislative Yuan | Kuomintang (KMT) | 52 | 2024-01-13 |  | [^yuan-2024] | agent |
+| Legislative Yuan | Democratic Progressive Party (DPP) | 51 | 2024-01-13 |  | [^yuan-2024] | agent |
+| Legislative Yuan | Taiwan People's Party (TPP) | 8 | 2024-01-13 |  | [^yuan-2024] | agent |
+| Legislative Yuan | Independents | 2 | 2024-01-13 |  | [^yuan-2024] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.4 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 170000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -133,6 +158,28 @@ A democracy led by its president, who appoints the premier. China claims it: see
 | Religion | None or unspecified | 18.2 | 2005 | [^factbook] | feed:factbook |
 | Ethnic group | Han Chinese more than | 95 |  | [^factbook] | feed:factbook |
 | Ethnic group | Indigenous Malayo-Polynesian peoples | 2.3 |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 23600776 | people | 2025 | [^factbook] | feed:factbook |
+| Aged 65 and over | 18.8 | percent | 2024 | [^factbook] | feed:factbook |
+| Births per woman | 1.12 | children | 2025 | [^factbook] | feed:factbook |
+| Life expectancy at birth | 81.6 | years | 2024 | [^factbook] | feed:factbook |
+| Living in towns and cities | 80.1 | percent | 2023 | [^factbook] | feed:factbook |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Exports of goods and services | 432432000000 | US dollars | 2023 | [^factbook] | feed:factbook |
+| Imports of goods and services | 351441000000 | US dollars | 2023 | [^factbook] | feed:factbook |
+| GDP growth | 1.28 | percent in a year | 2023 | [^factbook] | feed:factbook |
+| Inflation | 2.2 | percent in a year | 2024 | [^factbook] | feed:factbook |
+| Unemployment | 3.4 | percent of the labour force | 2024 | [^factbook] | feed:factbook |
+| GDP | 1020000000000 | US dollars | 2026 | [^gdp-2026] | agent |
+| GDP per person | 43951 | US dollars | 2026 | [^gdp-2026] | agent |
 
 ## Trade
 
@@ -239,3 +286,7 @@ A democracy led by its president, who appoints the premier. China claims it: see
 [^election-2012-01-14]: [Wikipedia: 2012 Taiwanese presidential election](https://en.wikipedia.org/wiki/2012_Taiwanese_presidential_election) "held in Taiwan on 14 January 2012 ... Incumbent Ma Ying-jeou was re-elected as President" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Taiwan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ699698%20wd%3AQ20297%20wd%3AQ16574%20wd%3AQ335219%20wd%3AQ313598%20wd%3AQ315528%20wd%3AQ22368%20wd%3AQ19216%20wd%3AQ233984%20wd%3AQ3847080%20wd%3AQ701313%20wd%3AQ708912%20wd%3AQ759889%20wd%3AQ8277997%20wd%3AQ702680%20wd%3AQ712784%20wd%3AQ259049%20wd%3AQ709142%20wd%3AQ558718%20wd%3AQ700659%20wd%3AQ716768%20wd%3AQ716710%20wd%3AQ707887%20wd%3AQ551904%20wd%3AQ556828%20wd%3AQ57838%20wd%3AQ281540%20wd%3AQ4118817%20wd%3AQ6753581%20wd%3AQ10294207%20wd%3AQ8997373%20wd%3AQ9182314%20wd%3AQ5116472%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-democratic-progressive-party]: [Wikipedia: Democratic Progressive Party](https://en.wikipedia.org/wiki/Democratic_Progressive_Party) "Political position Centre to centre-left" (checked 2026-12-23 by agent)
+[^yuan-2024]: [Wikipedia: 2024 Taiwanese legislative election](https://en.wikipedia.org/wiki/2024_Taiwanese_legislative_election) "2020 13 January 2024 ... All 113 seats in the Legislative Yuan ... Party KMT DPP TPP Last election 38 seats 61 seats 5 seats Seats won 52 51 8 ... Independents 1,069,758 7.91 2 2 –3" (checked 2026-12-23 by agent)
+[^gdp-2026]: [Wikipedia: Economy of Taiwan](https://en.wikipedia.org/wiki/Economy_of_Taiwan) "GDP $1.02 trillion ( nominal ; 2026) ... GDP per capita $43,951 (nominal; 2026)" (checked 2026-12-23 by agent)
+[^leader-chiang]: [Wikipedia: Chiang Kai-shek](https://en.wikipedia.org/wiki/Chiang_Kai-shek) "In office 1 March 1950 – 5 April 1975 ... the head of a de facto one-party state , for 25 years until his death" (checked 2026-12-23 by agent)
+[^leader-ching-kuo]: [Wikipedia: Chiang Ching-kuo](https://en.wikipedia.org/wiki/Chiang_Ching-kuo) "president of the Republic of China from 1978 until his death in 1988, and acted as a de facto leader of the country by serving as Premier from 1972 to 1978" (checked 2026-12-23 by agent)

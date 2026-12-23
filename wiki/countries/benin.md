@@ -18,6 +18,13 @@ government_office: Q2407810
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Porto-Novo (constitutional capital); Cotonou (seat of government) |  |  | [^factbook] | feed:factbook |
+| Area | 112622 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -90,6 +97,19 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Progressive Union for Renewal | 60 | 2026-01-11 |  | [^ipu-2026-01-11] | feed:ipu |
 | Parliament | Republican Bloc (BR) | 49 | 2026-01-11 |  | [^ipu-2026-01-11] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.7 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 10000-12000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -128,6 +148,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 41.26 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.48 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 60.96 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 53.36 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -7847 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -137,6 +159,10 @@ A republic where the president is both head of state and head of government.[^po
 | GDP per person | 1964 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 6405066471 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 8422087659 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 8.07 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.1 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 1.59 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 2.3 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -200,6 +226,7 @@ A republic where the president is both head of state and head of government.[^po
 | Energy use per person | 430.48 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 40.5 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 43.8 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.49 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -251,3 +278,11 @@ A republic where the president is both head of state and head of government.[^po
 [^wikidata-parties]: [Wikidata: party membership of leaders, Benin](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ206719%20wd%3AQ336218%20wd%3AQ29196%20wd%3AQ16669148%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-romuald-wadagni]: [Wikipedia: Romuald Wadagni](https://en.wikipedia.org/wiki/Romuald_Wadagni) "Party Independent" (checked 2026-12-23 by agent)
 [^soglo-prime-minister]: [Wikipedia: Nicéphore Soglo](https://en.wikipedia.org/wiki/Nic%C3%A9phore_Soglo) "Prime Minister of Benin In office 12 March 1990 – 4 April 1991" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Benin](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Benin](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Benin](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Benin](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Benin](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Benin](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Benin](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Benin 1963-05-25" (checked 2026-12-23 by agent)

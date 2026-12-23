@@ -17,6 +17,13 @@ government_office: Q1123764
 
 A republic where the prime minister is the most powerful office.[^power] Parliament elects the president.[^president-elected]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Yerevan |  |  | [^factbook] | feed:factbook |
+| Area | 29743 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -88,6 +95,20 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 | Parliament | "Strong Armenia" Alliance | 29 | 2026-06-07 |  | [^ipu-2026-06-07] | feed:ipu |
 | Parliament | Armenia Alliance | 12 | 2026-06-07 |  | [^ipu-2026-06-07] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| CSTO | then the Collective Security Treaty; has frozen its part since 2024, and the others suspended its vote in 2026 | 1992-05-15 |  | [^in-csto][^csto-frozen] | agent |
+| Eurasian Economic Union |  | 2015-01-02 |  | [^in-eurasian-economic-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 5.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 40000-50000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -126,6 +147,8 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 | Aged under 15 | 18.99 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.7 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.32 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 65.93 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -29013 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -135,6 +158,10 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 | GDP per person | 9495 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 14486354875 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 16548690215 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 7.1 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.31 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 12.87 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 7.05 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -198,6 +225,7 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 | Energy use per person | 1312 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 74.87 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 76.23 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.47 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -258,3 +286,13 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 [^president-until-2018]: [Wikipedia: President of Armenia](https://en.wikipedia.org/wiki/President_of_Armenia) "Armen Sarkissian replaced him as president on 9 April 2018" (checked 2026-12-23 by agent)
 [^president-power]: [Wikipedia: Politics of Armenia](https://en.wikipedia.org/wiki/Politics_of_Armenia) "The controversial constitutional reform to reduce presidential power was implemented, while the authority of the prime minister was strengthened" (checked 2026-12-23 by agent)
 [^presidency-start]: [Wikipedia: President of Armenia](https://en.wikipedia.org/wiki/President_of_Armenia) "Formation 11 November 1991" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Armenia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Armenia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Armenia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Armenia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Armenia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Armenia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Armenia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^in-csto]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "On 15 May 1992, six post-Soviet states belonging to the Commonwealth of Independent States — Russia, Armenia, Kazakhstan, Kyrgyzstan, Tajikistan, and Uzbekistan—signed the Collective Security Treaty" (checked 2026-12-23 by agent)
+[^csto-frozen]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "On 23 February 2024, Armenian Prime Minister Nikol Pashinyan confirmed that Armenia had frozen its participation in the CSTO ... On 11 November 2026, during a CSTO summit in Moscow the other CSTO members agreed to suspend Armenia's voting rights" (checked 2026-12-23 by agent)
+[^in-eurasian-economic-union]: [Wikipedia: Eurasian Economic Union](https://en.wikipedia.org/wiki/Eurasian_Economic_Union) "Armenia 2 January 2015" (checked 2026-12-23 by agent)

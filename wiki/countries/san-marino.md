@@ -16,6 +16,13 @@ by_hand: Head of state; Head of government
 
 A republic with two heads of state, the Captains Regent, who change every six months.[^captains] A cabinet called the Congress of State governs.[^congress] Real power is left empty, because a group holds it and not one person.
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | San Marino |  |  | [^factbook] | feed:factbook |
+| Area | 61 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
@@ -65,6 +72,8 @@ A republic with two heads of state, the Captains Regent, who change every six mo
 | Aged under 15 | 11.85 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.16 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 85.82 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 97.19 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 122 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -74,6 +83,9 @@ A republic with two heads of state, the Captains Regent, who change every six mo
 | GDP per person | 59871 | US dollars | 2023 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 3770526323 | US dollars | 2023 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 3142036447 | US dollars | 2023 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.4 | percent in a year | 2023 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.3 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2020 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -144,3 +156,8 @@ A republic with two heads of state, the Captains Regent, who change every six mo
 [^congress]: [Wikipedia: Politics of San Marino](https://en.wikipedia.org/wiki/Politics_of_San_Marino) "The Congress of State is the government of the country and wields the executive power." (checked 2026-12-23 by agent)
 [^captains]: [Wikipedia: Captains Regent](https://en.wikipedia.org/wiki/Captains_Regent) "They are elected every six months by the Great and General Council ... The practice of two Captains Regent jointly exercising the office of head of state" (checked 2026-12-23 by agent)
 [^captains-since]: [Wikipedia: Captains Regent](https://en.wikipedia.org/wiki/Captains_Regent) "This tradition dates back at least to 1243" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, San Marino](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, San Marino](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, San Marino](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, San Marino](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, San Marino](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SM) (checked 2026-12-23 by feed:worldbank)

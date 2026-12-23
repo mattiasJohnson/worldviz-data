@@ -18,6 +18,13 @@ government_office: Q19108193
 
 A one-party state.[^one-party] The president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Asmara |  |  | [^factbook] | feed:factbook |
+| Area | 117600 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -41,6 +48,18 @@ A one-party state.[^one-party] The president is both head of state and head of g
 | Name | Party | From | To | Ref | By |
 |---|---|---|---|---|---|
 | Isaias Afwerki | People's Front for Democracy and Justice |  |  | [^wikidata-parties] | feed:parties |
+
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1993-05-24 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Active armed forces | 150000-200000 | people | 2025 | [^factbook] | feed:factbook |
 
 ## People
 
@@ -76,6 +95,8 @@ A one-party state.[^one-party] The president is both head of state and head of g
 | Aged under 15 | 37.59 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.68 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 68.89 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 34.54 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -6698 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -85,6 +106,10 @@ A one-party state.[^one-party] The president is both head of state and head of g
 | GDP per person | 688.68 | US dollars | 2011 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 374897685 | US dollars | 2011 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 603784852 | US dollars | 2011 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 8.68 | percent in a year | 2011 | [^worldbank-growth] | feed:worldbank |
+| Unemployment | 5.98 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 26.96 | percent of GDP | 2011 | [^worldbank-resource-income] | feed:worldbank |
+| Inflation | 7.4 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -148,6 +173,7 @@ A one-party state.[^one-party] The president is both head of state and head of g
 | Energy use per person | 294.48 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 23.43 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 34.79 | percent of energy use | 2004 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.22 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Eritrea](https://github.com/factbook/factbook.json/blob/master/africa/er.json) (checked 2026-12-23 by feed:factbook)
@@ -169,3 +195,10 @@ A one-party state.[^one-party] The president is both head of state and head of g
 [^power]: [Wikipedia: Politics of Eritrea](https://en.wikipedia.org/wiki/Politics_of_Eritrea) "The President officially serves as both head of state and head of government ... single-party" (checked 2026-12-23 by agent)
 [^one-party]: [Wikipedia: Politics of Eritrea](https://en.wikipedia.org/wiki/Politics_of_Eritrea) "single-party presidential republic" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Eritrea](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57348%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, Eritrea](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ER) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Eritrea](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ER) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Eritrea](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=ER) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Eritrea](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=ER) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Eritrea](https://data.worldbank.org/indicator/SM.POP.NETM?locations=ER) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Eritrea](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=ER) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Eritrea 1993-05-24" (checked 2026-12-23 by agent)

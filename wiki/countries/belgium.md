@@ -16,6 +16,13 @@ government_office: Q213107
 
 A federal monarchy led by the prime minister.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Brussels |  |  | [^factbook] | feed:factbook |
+| Area | 30528 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -186,6 +193,20 @@ A federal monarchy led by the prime minister.[^power]
 | Parliament | Greens - Walloon (Ecolo) | 3 | 2024-06-09 |  | [^ipu-2024-06-09] | feed:ipu |
 | Parliament | DéFI (Democratic, Federalist, Independent) | 1 | 2024-06-09 |  | [^ipu-2024-06-09] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO | founding member | 1949-08-24 |  | [^in-nato] | agent |
+| European Union | founding member, then the European Economic Community | 1958-01-01 |  | [^in-european-union][^in-european-union-start] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 23000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -217,6 +238,8 @@ A federal monarchy led by the prime minister.[^power]
 | Aged under 15 | 15.7 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.44 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.3 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 87.67 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 31989 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -226,6 +249,10 @@ A federal monarchy led by the prime minister.[^power]
 | GDP per person | 60864 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 547364961669 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 562002311236 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.98 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.47 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.91 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.04 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -279,6 +306,7 @@ A federal monarchy led by the prime minister.[^power]
 | Energy use per person | 4079 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 69.67 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 88.51 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 7.31 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 72890000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 86560000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 33.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -336,3 +364,13 @@ A federal monarchy led by the prime minister.[^power]
 [^occupation]: [Wikipedia: German occupation of Belgium during World War II](https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II) "The Military Government was placed under the control of General Alexander von Falkenhausen" (checked 2026-12-23 by agent)
 [^falkenhausen]: [Wikipedia: Alexander von Falkenhausen](https://en.wikipedia.org/wiki/Alexander_von_Falkenhausen) "he was appointed military governor of Belgium in May 1940 ... After the failure of the 20 July Plot to kill Hitler in 1944, Falkenhausen was relieved of his command" (checked 2026-12-23 by agent)
 [^since-war]: [Wikipedia: Prime Minister of Belgium](https://en.wikipedia.org/wiki/Prime_Minister_of_Belgium) "With the expansion of voting rights after World War I ... The prime minister was now asserted as the actual head of government" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Belgium](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Belgium](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Belgium](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Belgium](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Belgium](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Belgium](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Belgium](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BE) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Belgium City of Brussels Brussels Capital Region 24 August 1949" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Belgium BE March 25, 1957 Founder" (checked 2026-12-23 by agent)
+[^in-european-union-start]: [Wikipedia: European Economic Community](https://en.wikipedia.org/wiki/European_Economic_Community) "Treaty signed 25 March 1957 • Established 1 January 1958 ... among its six founding members : Belgium , France , Italy , Luxembourg , the Netherlands and West Germany" (checked 2026-12-23 by agent)

@@ -18,6 +18,13 @@ skip: trade
 
 A principality where the prince holds most of the power to govern.[^power] The minister of state heads the government under the prince.[^minister-of-state]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Monaco |  |  | [^factbook] | feed:factbook |
+| Area | 2 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -126,6 +133,8 @@ A principality where the prince holds most of the power to govern.[^power] The m
 | Aged under 15 | 13.77 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.1 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 86.5 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 100 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 100 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -133,6 +142,9 @@ A principality where the prince holds most of the power to govern.[^power] The m
 |---|---|---|---|---|---|
 | GDP | 11974544304 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 312317 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | 1.75 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Inflation | 5.9 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Upcoming elections
 
@@ -160,3 +172,7 @@ A principality where the prince holds most of the power to govern.[^power] The m
 [^wikidata-parties]: [Wikidata: party membership of leaders, Monaco](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ7298954%20wd%3AQ1398687%20wd%3AQ3588689%20wd%3AQ4392628%20wd%3AQ4148820%20wd%3AQ1685665%20wd%3AQ19924352%20wd%3AQ3479546%20wd%3AQ3027038%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-christophe-mirmand]: [Wikipedia: Christophe Mirmand](https://en.wikipedia.org/wiki/Christophe_Mirmand) "Party Independent" (checked 2026-12-23 by agent)
 [^autocrats]: [Wikipedia: Politics of Monaco](https://en.wikipedia.org/wiki/Politics_of_Monaco) "the princes of the ruling House of Grimaldi were autocrats of an absolute monarchy until the first Constitution of Monaco was adopted in 1911" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Monaco](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Monaco](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Monaco](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Monaco](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MC) (checked 2026-12-23 by feed:worldbank)

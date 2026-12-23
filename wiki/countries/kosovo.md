@@ -18,6 +18,13 @@ skip: trade
 
 A republic where the prime minister and cabinet govern.[^power] It declared independence from Serbia in 2008.[^declared] Serbia still claims it.[^claimed]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Pristina |  |  | [^factbook] | feed:factbook |
+| Area | 10887 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -76,6 +83,25 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 |---|---|---|---|
 | Vetëvendosje | centre-left to left | [^stands-vetevendosje] | agent |
 
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Assembly | Vetëvendosje (LVV) | 53 | 2026-06-07 |  | [^assembly-2026] | agent |
+| Assembly | Democratic Party of Kosovo (PDK) | 22 | 2026-06-07 |  | [^assembly-2026] | agent |
+| Assembly | Democratic League of Kosovo (LDK) | 18 | 2026-06-07 |  | [^assembly-2026] | agent |
+| Assembly | Serb List (SL) | 9 | 2026-06-07 |  | [^assembly-2026] | agent |
+| Assembly | Parties of other minorities (Multiethnic group) | 9 | 2026-06-07 |  | [^assembly-2026] | agent |
+| Assembly | Alliance for the Future of Kosovo (AAK) | 7 | 2026-06-07 |  | [^assembly-2026] | agent |
+| Assembly | Unique Gorani Party (JGP) | 1 | 2026-06-07 |  | [^assembly-2026] | agent |
+| Assembly | Social Democratic Union (SDU) | 1 | 2026-06-07 |  | [^assembly-2026] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -111,6 +137,8 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 | Aged under 15 | 19.99 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.54 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.22 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 50.93 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -18380 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -120,6 +148,9 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 | GDP per person | 7880 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 5941521270 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 9565869254 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.78 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.86 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Income from natural resources | 0.93 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Energy
 
@@ -141,6 +172,12 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 | 2011-02-22 | Behgjet Pacolli | [^wikidata-elections] | feed:presidents |
 | 2016-02-26 | Hashim Thaçi | [^wikidata-elections] | feed:presidents |
 | 2021-04-04 | Vjosa Osmani | [^wikidata-elections] | feed:presidents |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2030-07-07 | deadline | [^assembly-next] | agent |
 
 [^factbook]: [CIA World Factbook, final edition: Kosovo](https://github.com/factbook/factbook.json/blob/master/europe/kv.json) (checked 2026-12-23 by feed:factbook)
 [^worldbank-gdp]: [World Bank: GDP, Kosovo](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=XK) (checked 2026-12-23 by feed:worldbank)
@@ -169,3 +206,10 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 [^stands-vetevendosje]: [Wikipedia: Vetëvendosje](https://en.wikipedia.org/wiki/Vet%C3%ABvendosje) "has been described as centre-left and left-wing" (checked 2026-12-23 by agent)
 [^since-2008]: [Wikipedia: Prime Minister of Kosovo](https://en.wikipedia.org/wiki/Prime_Minister_of_Kosovo) "Kosovo's declaration of independence on 17 February 2008" (checked 2026-12-23 by agent)
 [^haradinaj]: [Wikipedia: Ramush Haradinaj](https://en.wikipedia.org/wiki/Ramush_Haradinaj) "Prime Minister of Kosovo In office 9 September 2017 – 3 February 2020" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Kosovo](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Kosovo](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Kosovo](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Kosovo](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Kosovo](https://data.worldbank.org/indicator/SM.POP.NETM?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^assembly-2026]: [Wikipedia: Assembly of the Republic of Kosovo](https://en.wikipedia.org/wiki/Assembly_of_the_Republic_of_Kosovo) "Seats 120 Political groups Government ( Kurti IV cabinet ) (62) LVV (53) Multiethnic group (9) Opposition (58) PDK (22) LDK (18) SL (9) AAK (7) JGP ( 1 ) SDU ( 1 ) Committees Various by legislature, currently 16 Length of term Four years Salary €1,547 monthly Elections Voting system Open party-list proportional representation First election 24 May 1992 (de jure) 17 November 2001 (de facto) Last election 7 June 2026" (checked 2026-12-23 by agent)
+[^assembly-next]: [Wikipedia: Assembly of the Republic of Kosovo](https://en.wikipedia.org/wiki/Assembly_of_the_Republic_of_Kosovo) "Next election On or before 7 July 2030" (checked 2026-12-23 by agent)

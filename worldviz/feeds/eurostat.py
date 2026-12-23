@@ -1,4 +1,4 @@
-"""Population and GDP of regions inside EU countries, from Eurostat (free to reuse with credit)."""
+"""Population and GDP of regions inside EU countries, and of overseas parts of France,, from Eurostat (free to reuse with credit)."""
 from __future__ import annotations
 
 from ..merge import merge

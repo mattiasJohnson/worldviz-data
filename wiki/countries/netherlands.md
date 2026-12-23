@@ -16,6 +16,13 @@ government_office: Q3058109
 
 A monarchy led in practice by the prime minister.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Amsterdam |  |  | [^factbook] | feed:factbook |
+| Area | 41543 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -174,6 +181,20 @@ A monarchy led in practice by the prime minister.[^power]
 | Parliament | Party for the over 50 (50Plus) | 2 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
 | Parliament | Volt | 1 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO | founding member | 1949-08-24 |  | [^in-nato] | agent |
+| European Union | founding member, then the European Economic Community | 1958-01-01 |  | [^in-european-union][^in-european-union-start] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.5 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 43000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -202,6 +223,8 @@ A monarchy led in practice by the prime minister.[^power]
 | Aged under 15 | 14.93 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.43 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 81.97 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 95.94 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 104681 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -211,6 +234,10 @@ A monarchy led in practice by the prime minister.[^power]
 | GDP per person | 73131 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1079455941273 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 940807010331 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.56 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.2 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.87 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.34 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -264,6 +291,7 @@ A monarchy led in practice by the prime minister.[^power]
 | Energy use per person | 3419 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 82.57 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 88.38 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 6.6 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 134960000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 121110000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 3 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -324,3 +352,13 @@ A monarchy led in practice by the prime minister.[^power]
 [^seyss]: [Wikipedia: Reichskommissariat Niederlande](https://en.wikipedia.org/wiki/Reichskommissariat_Niederlande) "The administration was headed by Arthur Seyss-Inquart" (checked 2026-12-23 by agent)
 [^seyss-dates]: [Wikipedia: Arthur Seyss-Inquart](https://en.wikipedia.org/wiki/Arthur_Seyss-Inquart) "Reichskommissar of the Netherlands In office 29 May 1940 – 5 May 1945" (checked 2026-12-23 by agent)
 [^fled]: [Wikipedia: Reichskommissariat Niederlande](https://en.wikipedia.org/wiki/Reichskommissariat_Niederlande) "On the day of the capitulation (15 May 1940), the entire ministerial staff fled to London to form a Dutch government in exile" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Netherlands](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Netherlands](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Netherlands](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Netherlands](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Netherlands](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Netherlands](https://data.worldbank.org/indicator/SM.POP.NETM?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Netherlands](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Netherlands Amsterdam 24 August 1949" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Netherlands NL March 25, 1957 Founder" (checked 2026-12-23 by agent)
+[^in-european-union-start]: [Wikipedia: European Economic Community](https://en.wikipedia.org/wiki/European_Economic_Community) "Treaty signed 25 March 1957 • Established 1 January 1958 ... among its six founding members : Belgium , France , Italy , Luxembourg , the Netherlands and West Germany" (checked 2026-12-23 by agent)

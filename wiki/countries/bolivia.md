@@ -18,6 +18,13 @@ government_office: Q373548
 
 A republic led by a president who is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | La Paz (administrative capital); Sucre (constitutional capital) |  |  | [^factbook] | feed:factbook |
+| Area | 1098581 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -212,6 +219,19 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Movement for Socialism (MAS-IPSP) | 2 | 2025-08-17 |  | [^ipu-2025-08-17] | feed:ipu |
 | Parliament | Yuqui Bia Recuate Indigenous Council (BIA-YUQUI) | 1 | 2025-08-17 |  | [^ipu-2025-08-17] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mercosur |  | 2024-07-08 |  | [^in-mercosur] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 30000-35000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -249,6 +269,8 @@ A republic led by a president who is both head of state and head of government.[
 | Aged under 15 | 29.44 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.52 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 68.74 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 71.56 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -3179 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -258,6 +280,10 @@ A republic led by a president who is both head of state and head of government.[
 | GDP per person | 5148 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 11763846802 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 14018232750 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | -1.58 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 19.52 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.97 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 9.47 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -311,6 +337,7 @@ A republic led by a president who is both head of state and head of government.[
 | Energy use per person | 833.27 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 84.73 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -25.57 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.29 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 13630000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 13630000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -389,3 +416,11 @@ A republic led by a president who is both head of state and head of government.[
 [^power]: [Wikipedia: Politics of Bolivia](https://en.wikipedia.org/wiki/Politics_of_Bolivia) "the president is head of state, head of government" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Bolivia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ3309369%20wd%3AQ2742696%20wd%3AQ734690%20wd%3AQ3138065%20wd%3AQ3309340%20wd%3AQ3306291%20wd%3AQ811928%20wd%3AQ3309336%20wd%3AQ886300%20wd%3AQ738270%20wd%3AQ2511035%20wd%3AQ195495%20wd%3AQ3306306%20wd%3AQ312055%20wd%3AQ1780127%20wd%3AQ332074%20wd%3AQ886540%20wd%3AQ269039%20wd%3AQ2566177%20wd%3AQ466098%20wd%3AQ886293%20wd%3AQ555207%20wd%3AQ379645%20wd%3AQ468805%20wd%3AQ312668%20wd%3AQ312761%20wd%3AQ42410%20wd%3AQ16581287%20wd%3AQ16149892%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^wikidata-elections]: [Wikidata: presidential elections, Bolivia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ750%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^worldbank-growth]: [World Bank: GDP growth, Bolivia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Bolivia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Bolivia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Bolivia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Bolivia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Bolivia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Bolivia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BO) (checked 2026-12-23 by feed:worldbank)
+[^in-mercosur]: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) "Bolivia became a newest full member state on 8 July 2024" (checked 2026-12-23 by agent)

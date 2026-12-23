@@ -15,6 +15,13 @@ flag: cn
 
 The People's Republic of China. Real power lies with the leader of the Communist Party, which has not always been the person holding the state's highest office.[^leader-xi]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Beijing |  |  | [^factbook] | feed:factbook |
+| Area | 9596960 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -79,6 +86,36 @@ The People's Republic of China. Real power lies with the leader of the Communist
 | Li Keqiang | Chinese Communist Party | 1976-05 | 2023-10-27 | [^wikidata-parties] | feed:parties |
 | Li Qiang | Chinese Communist Party | 1983-04 |  | [^wikidata-parties] | feed:parties |
 
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| National People's Congress | Chinese Communist Party and members without a party | 2478 | 2026 |  | [^npc-2023] | agent |
+| National People's Congress | Jiusan Society | 61 | 2026 |  | [^npc-2023] | agent |
+| National People's Congress | Chinese Peasants' and Workers' Democratic Party | 60 | 2026 |  | [^npc-2023] | agent |
+| National People's Congress | China Democratic League | 55 | 2026 |  | [^npc-2023] | agent |
+| National People's Congress | China Association for Promoting Democracy | 54 | 2026 |  | [^npc-2023] | agent |
+| National People's Congress | China National Democratic Construction Association | 44 | 2026 |  | [^npc-2023] | agent |
+| National People's Congress | Revolutionary Committee of the Chinese Kuomintang | 43 | 2026 |  | [^npc-2023] | agent |
+| National People's Congress | China Zhi Gong Party | 39 | 2026 |  | [^npc-2023] | agent |
+| National People's Congress | Taiwan Democratic Self-Government League | 13 | 2026 |  | [^npc-2023] | agent |
+
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+| Shanghai Cooperation Organisation | founding member | 2001-06-15 |  | [^in-shanghai-cooperation-organisation] | agent |
+| BRICS | founding member | 2009-06-16 |  | [^in-brics] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 2000000 | people | 2025 | [^factbook] | feed:factbook |
+| Nuclear warheads | 620 | warheads ready for use or in store | 2026 | [^nuclear-warheads] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -112,6 +149,8 @@ The People's Republic of China. Real power lies with the leader of the Communist
 | Aged under 15 | 15.41 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.01 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.02 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 66.34 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -268126 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -121,6 +160,10 @@ The People's Republic of China. Real power lies with the leader of the Communist
 | GDP per person | 13862 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 4108470555121 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 3292280901130 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.96 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.06 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.62 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.71 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -174,6 +217,7 @@ The People's Republic of China. Real power lies with the leader of the Communist
 | Energy use per person | 2947 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 86.27 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 24.02 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 9.32 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 10583360000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 10563900000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 4.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -296,3 +340,15 @@ The People's Republic of China. Real power lies with the leader of the Communist
 [^hua-chairman]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "Chairman of the CCP Central Committee 7 October 1976 – 28 June 1981" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, China](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ148%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, China](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ5816%20wd%3AQ16988%20wd%3AQ968038%20wd%3AQ22513%20wd%3AQ504372%20wd%3AQ311413%20wd%3AQ377935%20wd%3AQ16597%20wd%3AQ15029%20wd%3AQ15031%20wd%3AQ17410%20wd%3AQ41570%20wd%3AQ99829%20wd%3AQ18301%20wd%3AQ18285%20wd%3AQ16628%20wd%3AQ18111%20wd%3AQ4414390%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, China](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, China](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, China](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, China](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, China](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, China](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, China](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^in-brics]: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) "The BRIC group's first formal summit , also held in Yekaterinburg, commenced on 16 June 2009, with Luiz Inácio Lula da Silva , Dmitry Medvedev , Manmohan Singh , and Hu Jintao , the respective leaders of Brazil, Russia, India, and China" (checked 2026-12-23 by agent)
+[^in-shanghai-cooperation-organisation]: [Wikipedia: Shanghai Cooperation Organisation](https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation) "Country Accession started Member since China — 15 June 2001 Kazakhstan Kyrgyzstan Russia Tajikistan Uzbekistan" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... China 620" (checked 2026-12-23 by agent)
+[^npc-2023]: [Wikipedia: National People's Congress](https://en.wikipedia.org/wiki/National_People%27s_Congress) "NPC : 2847 deputies NPC Standing Committee : 162 members NPC political groups Ruling Party (2478) CCP and Nonpartisan (2478) Democratic Parties (369) JS (61) CPWDP (60) CDL (55) CAPD (54) CNDCA (44) RCCK (43) CZGP (39) TDSL (13)" (checked 2026-12-23 by agent)

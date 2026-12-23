@@ -17,6 +17,13 @@ government_office: Q45758
 
 A republic where the prime minister and cabinet govern.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Ljubljana |  |  | [^factbook] | feed:factbook |
+| Area | 20273 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -103,6 +110,20 @@ A republic where the prime minister and cabinet govern.[^power]
 | Parliament | Resni.ca | 5 | 2026-03-22 |  | [^ipu-2026-03-22] | feed:ipu |
 | Parliament | Representatives of ethnic minorities | 2 | 2026-03-22 |  | [^ipu-2026-03-22] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO |  | 2004-03-29 |  | [^in-nato] | agent |
+| European Union |  | 2004-05-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 6000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -138,6 +159,8 @@ A republic where the prime minister and cabinet govern.[^power]
 | Aged under 15 | 14.48 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.52 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.29 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 55.99 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 2711 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -147,6 +170,10 @@ A republic where the prime minister and cabinet govern.[^power]
 | GDP per person | 37704 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 62696516610 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 58318938206 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.54 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.37 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.17 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.19 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -210,6 +237,7 @@ A republic where the prime minister and cabinet govern.[^power]
 | Energy use per person | 2999 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 59.6 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 45.99 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 6.27 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -265,3 +293,12 @@ A republic where the prime minister and cabinet govern.[^power]
 [^wikidata-parties]: [Wikidata: party membership of leaders, Slovenia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ171228%20wd%3AQ206471%20wd%3AQ12797332%20wd%3AQ282653%20wd%3AQ434177%20wd%3AQ464922%20wd%3AQ57627%20wd%3AQ17117413%20wd%3AQ12795878%20wd%3AQ18645045%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-slovenian-democratic-party]: [Wikipedia: Slovenian Democratic Party](https://en.wikipedia.org/wiki/Slovenian_Democratic_Party) "eventually came to be described as a centre-right to right-wing party" (checked 2026-12-23 by agent)
 [^constitution-1991]: [Wikipedia: Constitution of Slovenia](https://en.wikipedia.org/wiki/Constitution_of_Slovenia) "The Constitution was adopted by the National Assembly of the Republic of Slovenia on 23 December 1991." (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Slovenia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Slovenia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Slovenia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Slovenia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Slovenia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Slovenia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Slovenia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SI) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Bulgaria , Estonia , Latvia , Lithuania , Romania , Slovakia , and Slovenia (2004) ... Romania Bucharest 29 March 2004 0 19,328,560 238,391 km (92,043 sq mi) 2.25 403,395 Romanian Slovakia Bratislava 00 5,447,622 49,035 km (18,933 sq mi) 2.0 147,031 Slovak Slovenia" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Slovenia SI 1 May 2004" (checked 2026-12-23 by agent)

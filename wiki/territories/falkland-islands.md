@@ -11,6 +11,13 @@ skip: worldbank
 
 # Falkland Islands
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Stanley |  |  | [^factbook] | feed:factbook |
+| Area | 12173 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -35,6 +42,13 @@ skip: worldbank
 | Ethnic group | Mixed | 6 | 2016 | [^factbook] | feed:factbook |
 | Ethnic group | Other | 8.5 | 2016 | [^factbook] | feed:factbook |
 | Ethnic group | Unspecified | 2 | 2016 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 3142 | people | 2021 | [^factbook] | feed:factbook |
+| Living in towns and cities | 79.7 | percent | 2023 | [^factbook] | feed:factbook |
 
 ## Energy
 

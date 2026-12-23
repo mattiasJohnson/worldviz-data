@@ -10,6 +10,13 @@ factbook: central-america-n-caribbean/tk.json
 
 # Turks and Caicos Islands
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Grand Turk |  |  | [^factbook] | feed:factbook |
+| Area | 948 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -40,6 +47,8 @@ factbook: central-america-n-caribbean/tk.json
 | Aged under 15 | 15.97 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.45 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.18 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 94.4 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 177 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -47,6 +56,11 @@ factbook: central-america-n-caribbean/tk.json
 |---|---|---|---|---|---|
 | GDP | 1839400000 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 39257 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | 4.4 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Exports of goods and services | 826824000 | US dollars | 2018 | [^factbook] | feed:factbook |
+| Imports of goods and services | 544219000 | US dollars | 2018 | [^factbook] | feed:factbook |
+| Inflation | 8.5 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Energy
 
@@ -62,6 +76,7 @@ factbook: central-america-n-caribbean/tk.json
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 96.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 4.92 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^governed]: [Wikipedia: Turks and Caicos Islands](https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands) "is a British Overseas Territory ... In 1799, both the Turks and the Caicos island groups were annexed by Britain" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, Turks and Caicos Islands](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=TC) (checked 2026-12-23 by feed:worldbank)
@@ -73,3 +88,8 @@ factbook: central-america-n-caribbean/tk.json
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Turks and Caicos Islands](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=TC) (checked 2026-12-23 by feed:worldbank)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Turks and Caicos Islands](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/tk.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-growth]: [World Bank: GDP growth, Turks and Caicos Islands](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Turks and Caicos Islands](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=TC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Turks and Caicos Islands](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Turks and Caicos Islands](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Turks and Caicos Islands](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TC) (checked 2026-12-23 by feed:worldbank)

@@ -17,6 +17,13 @@ government_office: Q946064
 
 An authoritarian state led by the president. The Aliyev family has dominated its politics since 1969.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Baku |  |  | [^factbook] | feed:factbook |
+| Area | 86600 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -110,6 +117,19 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 | Parliament | National Front Party | 1 | 2024-09-01 |  | [^ipu-2024-09-01] | feed:ipu |
 | Parliament | Azerbaijan Democratic Enlightenment Party | 1 | 2024-09-01 |  | [^ipu-2024-09-01] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| CSTO | then the Collective Security Treaty | 1993-09-24 | 1999-04-02 | [^in-csto] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 5.1 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 100000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -150,6 +170,8 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 | Aged under 15 | 21.2 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.43 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 74.58 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 58.64 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 8731 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -159,6 +181,10 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 | GDP per person | 7413 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 32670058824 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 27950647059 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.45 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 5.62 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.46 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 29.94 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -222,6 +248,7 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 | Energy use per person | 1732 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 98.26 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -254.66 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.81 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -282,3 +309,11 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 [^wikidata-parties]: [Wikidata: party membership of leaders, Azerbaijan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ319912%20wd%3AQ157451%20wd%3AQ57371%20wd%3AQ4449096%20wd%3AQ57618%20wd%3AQ7065106%20wd%3AQ12850075%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-new-azerbaijan-party]: [Wikipedia: New Azerbaijan Party](https://en.wikipedia.org/wiki/New_Azerbaijan_Party) "Political position Centre-right" (checked 2026-12-23 by agent)
 [^aliyev]: [Wikipedia: Heydar Aliyev](https://en.wikipedia.org/wiki/Heydar_Aliyev) "3rd President of Azerbaijan In office 24 June 1993 – 31 October 2003" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Azerbaijan](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Azerbaijan](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Azerbaijan](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Azerbaijan](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=AZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Azerbaijan](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Azerbaijan](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Azerbaijan](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AZ) (checked 2026-12-23 by feed:worldbank)
+[^in-csto]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "Former member country Capital Ratification of Collective Security Treaty Withdraw from the treaty Reasons Azerbaijan Baku 24 September 1993 2 April 1999" (checked 2026-12-23 by agent)

@@ -17,10 +17,19 @@ government_office: Q1064589
 
 A republic without a president since February 2026, when the transitional council that acted as one was dissolved.[^council] The acting prime minister leads the country alone.[^sole-leader]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Port-au-Prince |  |  | [^factbook] | feed:factbook |
+| Area | 27750 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| François Duvalier | President | 1957 | 1971-04-21 | [^leader-duvalier] | agent |
+| Jean-Claude Duvalier | President | 1971-04-22 | 1986-02 | [^leader-baby-doc] | agent |
 | = Head of government |  | 2026-02-07 |  | [^sole-leader] | agent |
 
 ## Head of state
@@ -192,6 +201,8 @@ A republic without a president since February 2026, when the transitional counci
 | Aged under 15 | 30.79 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.62 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 65.12 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 55.61 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -32052 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -201,6 +212,10 @@ A republic without a president since February 2026, when the transitional counci
 | GDP per person | 2694 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 500396996 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 4595232453 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | -2.71 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 28.64 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 14.94 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.33 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -253,6 +268,7 @@ A republic without a president since February 2026, when the transitional counci
 |---|---|---|---|---|---|
 | Energy use per person | 324.94 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 19.09 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 0.3 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 860000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 860000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -305,3 +321,12 @@ A republic without a president since February 2026, when the transitional counci
 [^election-president]: [Wikipedia: Next Haitian general election](https://en.wikipedia.org/wiki/Next_Haitian_general_election) "General elections are scheduled to be held in Haiti on 18 July 2027. The presidency" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Haiti](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ886456%20wd%3AQ738355%20wd%3AQ888818%20wd%3AQ187697%20wd%3AQ310775%20wd%3AQ470492%20wd%3AQ653169%20wd%3AQ461636%20wd%3AQ209617%20wd%3AQ208834%20wd%3AQ323218%20wd%3AQ57512%20wd%3AQ6207072%20wd%3AQ21294765%20wd%3AQ3166299%20wd%3AQ3045898%20wd%3AQ3045967%20wd%3AQ2143963%20wd%3AQ315427%20wd%3AQ18674649%20wd%3AQ5415948%20wd%3AQ21809321%20wd%3AQ23430047%20wd%3AQ87188650%20wd%3AQ106496152%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^wikidata-elections]: [Wikidata: presidential elections, Haiti](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ790%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^worldbank-growth]: [World Bank: GDP growth, Haiti](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Haiti](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Haiti](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Haiti](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Haiti](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Haiti](https://data.worldbank.org/indicator/SM.POP.NETM?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Haiti](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=HT) (checked 2026-12-23 by feed:worldbank)
+[^leader-duvalier]: [Wikipedia: François Duvalier](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Duvalier) "14 April 1907 – 21 April 1971 ... dictator and physician who served as president of Haiti from 1957 until his death in 1971 ... Duvalier remained in power until his death in 1971" (checked 2026-12-23 by agent)
+[^leader-baby-doc]: [Wikipedia: Jean-Claude Duvalier](https://en.wikipedia.org/wiki/Jean-Claude_Duvalier) "In office 22 April 1971 – 7 February 1986 ... Haitian dictator who held the presidency of Haiti from 1971 until he was overthrown by a popular uprising in February 1986" (checked 2026-12-23 by agent)

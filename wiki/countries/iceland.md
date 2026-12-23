@@ -17,6 +17,13 @@ government_office: Q19190022
 
 A republic where the prime minister and cabinet govern, while the president's role is mostly formal.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Reykjavik |  |  | [^factbook] | feed:factbook |
+| Area | 103000 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -133,6 +140,12 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Parliament | Center Party | 8 | 2024-11-30 |  | [^ipu-2024-11-30] | feed:ipu |
 | Parliament | Progressive Party (PP) | 5 | 2024-11-30 |  | [^ipu-2024-11-30] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO | founding member | 1949-08-24 |  | [^in-nato] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -164,6 +177,8 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Aged under 15 | 17.52 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.56 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.81 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 94.22 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 2709 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -173,6 +188,10 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | GDP per person | 98168 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 15550952817 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 16371359467 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.09 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 4.09 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.62 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -236,6 +255,7 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Energy use per person | 16248 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 10.64 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 20.49 | percent of energy use | 2009 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 8.52 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -296,3 +316,11 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^wikidata-parties]: [Wikidata: party membership of leaders, Iceland](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ310396%20wd%3AQ189797%20wd%3AQ24494577%20wd%3AQ177712%20wd%3AQ293025%20wd%3AQ962257%20wd%3AQ962138%20wd%3AQ165477%20wd%3AQ631523%20wd%3AQ984026%20wd%3AQ292994%20wd%3AQ962090%20wd%3AQ712686%20wd%3AQ984037%20wd%3AQ358173%20wd%3AQ335707%20wd%3AQ298030%20wd%3AQ208879%20wd%3AQ202032%20wd%3AQ57772%20wd%3AQ463588%20wd%3AQ201075%20wd%3AQ467464%20wd%3AQ108856371%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-social-democratic-alliance]: [Wikipedia: Social Democratic Alliance](https://en.wikipedia.org/wiki/Social_Democratic_Alliance) "Political position Centre-left" (checked 2026-12-23 by agent)
 [^republic]: [Wikipedia: Constitution of Iceland](https://en.wikipedia.org/wiki/Constitution_of_Iceland) "The current constitution was first instituted on 17 June 1944 when Iceland became a republic ... Iceland is a Republic with a parliamentary government" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Iceland](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Iceland](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Iceland](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Iceland](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Iceland](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Iceland](https://data.worldbank.org/indicator/SM.POP.NETM?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Iceland](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Iceland Reykjavík 24 August 1949" (checked 2026-12-23 by agent)

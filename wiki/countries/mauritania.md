@@ -17,6 +17,13 @@ government_office: Q30101469
 
 A republic where the constitution gives executive power to the president.[^power] It has had several military coups since independence in 1960.[^coups]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Nouakchott |  |  | [^factbook] | feed:factbook |
+| Area | 1030700 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -133,6 +140,20 @@ A republic where the constitution gives executive power to the president.[^power
 | Parliament | Social-Democratic Unionist Party (PUDS) | 1 | 2018-09-01 | 2023-05-13 | [^ipu-2018-09-01] | feed:ipu |
 | Parliament | Democratic People's Party (PPD) | 1 | 2018-09-01 | 2023-05-13 | [^ipu-2018-09-01] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+| Arab League |  | 1973-11-26 |  | [^in-arab-league] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.4 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 17000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -156,6 +177,8 @@ A republic where the constitution gives executive power to the president.[^power
 | Aged under 15 | 42.38 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.62 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 68.71 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 61.49 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -5044 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -165,6 +188,10 @@ A republic where the constitution gives executive power to the president.[^power
 | GDP per person | 2325 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 4810270910 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 7274222906 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.56 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.55 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 10.32 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 11.45 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -225,6 +252,7 @@ A republic where the constitution gives executive power to the president.[^power
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 77.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Carbon dioxide per person | 0.97 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -272,3 +300,12 @@ A republic where the constitution gives executive power to the president.[^power
 [^party-mokhtar-ould-djay]: [Wikipedia: Mokhtar Ould Djay](https://en.wikipedia.org/wiki/Mokhtar_Ould_Djay) "Party El Insaf (since 2022)" (checked 2026-12-23 by agent)
 [^coups]: [Wikipedia: Politics of Mauritania](https://en.wikipedia.org/wiki/Politics_of_Mauritania) "has suffered from repeated military coups since its Independence in November 1960" (checked 2026-12-23 by agent)
 [^power-since]: [Wikipedia: President of Mauritania](https://en.wikipedia.org/wiki/President_of_Mauritania) "The current head of state of Mauritania is President Mohamed Ould Ghazouani, since 1 August 2019" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Mauritania](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Mauritania](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Mauritania](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Mauritania](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Mauritania](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Mauritania](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Mauritania](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MR) (checked 2026-12-23 by feed:worldbank)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Mauritania ( 1973-11-26 ) 26 November 1973" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Mauritania 1963-05-25" (checked 2026-12-23 by agent)

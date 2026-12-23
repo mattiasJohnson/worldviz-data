@@ -18,6 +18,13 @@ government_office: Q6085537
 
 A republic led by a president who is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Guatemala City |  |  | [^factbook] | feed:factbook |
+| Area | 108889 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -197,6 +204,13 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Change | 1 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
 | Parliament | Coalition between Winaq and the URNG (National Revolutionary Unity of Guatemala) | 1 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.4 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 20000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -224,6 +238,8 @@ A republic led by a president who is both head of state and head of government.[
 | Aged under 15 | 31.03 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.29 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.75 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 56.3 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -7959 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -233,6 +249,10 @@ A republic led by a president who is both head of state and head of government.[
 | GDP per person | 6598 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 19185393858 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 38185944239 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.28 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.49 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.6 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.93 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -286,6 +306,7 @@ A republic led by a president who is both head of state and head of government.[
 | Energy use per person | 940.07 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 37.76 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 39.99 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 1.11 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 15790000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 16350000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -353,3 +374,10 @@ A republic led by a president who is both head of state and head of government.[
 [^wikidata-parties]: [Wikidata: party membership of leaders, Guatemala](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ436815%20wd%3AQ3177456%20wd%3AQ881158%20wd%3AQ216943%20wd%3AQ437407%20wd%3AQ468224%20wd%3AQ881015%20wd%3AQ879275%20wd%3AQ887685%20wd%3AQ467077%20wd%3AQ887617%20wd%3AQ887440%20wd%3AQ539891%20wd%3AQ250834%20wd%3AQ182441%20wd%3AQ293194%20wd%3AQ250924%20wd%3AQ57539%20wd%3AQ17995110%20wd%3AQ2134696%20wd%3AQ107254030%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-bernardo-arevalo]: [Wikipedia: Bernardo Arévalo](https://en.wikipedia.org/wiki/Bernardo_Ar%C3%A9valo) "Party Independent (2026–present)" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Guatemala](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ774%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^worldbank-growth]: [World Bank: GDP growth, Guatemala](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Guatemala](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Guatemala](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Guatemala](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=GT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Guatemala](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Guatemala](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Guatemala](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GT) (checked 2026-12-23 by feed:worldbank)

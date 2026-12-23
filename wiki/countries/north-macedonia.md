@@ -17,6 +17,13 @@ government_office: Q1776220
 
 A republic where the prime minister and cabinet govern.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Skopje |  |  | [^factbook] | feed:factbook |
+| Area | 25713 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -114,6 +121,19 @@ A republic where the prime minister and cabinet govern.[^power]
 | Parliament | ZNAM (Movement "I know": For our Macedonia) | 6 | 2024-05-08 |  | [^ipu-2024-05-08] | feed:ipu |
 | Parliament | The Left (Levica) | 6 | 2024-05-08 |  | [^ipu-2024-05-08] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO |  | 2020-03-27 |  | [^in-nato] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 6000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -150,6 +170,8 @@ A republic where the prime minister and cabinet govern.[^power]
 | Aged under 15 | 16.53 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.4 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.62 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 62.89 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -5645 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -159,6 +181,10 @@ A republic where the prime minister and cabinet govern.[^power]
 | GDP per person | 11108 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 12295533982 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 14653306896 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.85 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 4.07 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 12.26 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.14 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -222,6 +248,7 @@ A republic where the prime minister and cabinet govern.[^power]
 | Energy use per person | 1388 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 81.12 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 65.67 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 4 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -273,3 +300,11 @@ A republic where the prime minister and cabinet govern.[^power]
 [^wikidata-parties]: [Wikidata: party membership of leaders, North Macedonia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153381%20wd%3AQ237782%20wd%3AQ1363047%20wd%3AQ157111%20wd%3AQ57436%20wd%3AQ15967423%20wd%3AQ12277168%20wd%3AQ1990673%20wd%3AQ956519%20wd%3AQ162983%20wd%3AQ965523%20wd%3AQ2529738%20wd%3AQ57766%20wd%3AQ22077723%20wd%3AQ220579%20wd%3AQ21467814%20wd%3AQ110288715%20wd%3AQ5860953%20wd%3AQ46675558%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-vmro-dpmne]: [Wikipedia: VMRO-DPMNE](https://en.wikipedia.org/wiki/VMRO-DPMNE) "is a conservative and the main centre-right to right-wing political party in North Macedonia" (checked 2026-12-23 by agent)
 [^since-1991]: [Wikipedia: Constitution of North Macedonia](https://en.wikipedia.org/wiki/Constitution_of_North_Macedonia) "It was adopted in the Parliament of the then-Republic of Macedonia on 17 November 1991." (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, North Macedonia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, North Macedonia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, North Macedonia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, North Macedonia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, North Macedonia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, North Macedonia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, North Macedonia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MK) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "North Macedonia Skopje 27 March 2020" (checked 2026-12-23 by agent)

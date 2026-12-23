@@ -18,6 +18,13 @@ skip: presidents
 
 A one-party state, where the general secretary of the Communist Party is the country's leader.[^party-leader] Tô Lâm holds that post and is also president.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Hanoi |  |  | [^factbook] | feed:factbook |
+| Area | 331210 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -101,6 +108,19 @@ A one-party state, where the general secretary of the Communist Party is the cou
 | Parliament | Communist Party | 482 | 2026-03-15 |  | [^ipu-2026-03-15] | feed:ipu |
 | Parliament | Non-party | 18 | 2026-03-15 |  | [^ipu-2026-03-15] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| ASEAN |  | 1995-07-28 |  | [^in-asean] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.8 | percent of GDP | 2023 | [^factbook] | feed:factbook |
+| Active armed forces | 450000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -134,6 +154,8 @@ A one-party state, where the general secretary of the Communist Party is the cou
 | Aged under 15 | 22.86 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.9 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 74.74 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 38.83 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -48171 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -143,6 +165,10 @@ A one-party state, where the general secretary of the Communist Party is the cou
 | GDP per person | 5066 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 505661231337 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 473997023093 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 8.02 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.31 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 1.52 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 2.55 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -196,6 +222,7 @@ A one-party state, where the general secretary of the Communist Party is the cou
 | Energy use per person | 1188 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 81.27 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 48.26 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 4.27 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 309990000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 313590000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -266,3 +293,11 @@ A one-party state, where the general secretary of the Communist Party is the cou
 [^party-leader]: [Wikipedia: Politics of Vietnam](https://en.wikipedia.org/wiki/Politics_of_Vietnam) "as General Secretary (the leader of Vietnam)" (checked 2026-12-23 by agent)
 [^party-le-minh-hung]: [Wikipedia: Lê Minh Hưng](https://en.wikipedia.org/wiki/L%C3%AA_Minh_H%C6%B0ng) "Party Communist" (checked 2026-12-23 by agent)
 [^to-lam-elected]: [Wikipedia: Tô Lâm](https://en.wikipedia.org/wiki/T%C3%B4_L%C3%A2m) "On 22 May 2024, the National Assembly elected Lâm as president" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Vietnam](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=VN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Vietnam](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=VN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Vietnam](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=VN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Vietnam](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=VN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Vietnam](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=VN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Vietnam](https://data.worldbank.org/indicator/SM.POP.NETM?locations=VN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Vietnam](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=VN) (checked 2026-12-23 by feed:worldbank)
+[^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "Vietnamese Tô Lâm Lê Minh Hưng 28 July 1995" (checked 2026-12-23 by agent)

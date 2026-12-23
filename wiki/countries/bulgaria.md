@@ -17,6 +17,13 @@ government_office: Q4404583
 
 A republic where the prime minister and cabinet govern, while the president's role is mostly formal.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Sofia |  |  | [^factbook] | feed:factbook |
+| Area | 110879 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -258,6 +265,21 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Parliament | Movement for Rights and Freedoms (DPS) | 21 | 2026-04-19 |  | [^ipu-2026-04-19] | feed:ipu |
 | Parliament | Revival (Vuzrazhdane) | 12 | 2026-04-19 |  | [^ipu-2026-04-19] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Warsaw Pact | founding member | 1955-05-14 | 1991-07-01 | [^in-warsaw-pact] | agent |
+| NATO |  | 2004-03-29 |  | [^in-nato] | agent |
+| European Union |  | 2007-01-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.1 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 28000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -287,6 +309,8 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Aged under 15 | 14.4 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.72 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 75.76 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 74.17 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -2961 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -296,6 +320,10 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | GDP per person | 20431 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 66800953513 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 68153082027 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.02 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 4.58 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.54 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.92 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -359,6 +387,7 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Energy use per person | 2608 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 60.67 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 43.27 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 5.31 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -461,3 +490,13 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^shared-1954]: [Wikipedia: Valko Chervenkov](https://en.wikipedia.org/wiki/Valko_Chervenkov) "34th Prime Minister of Bulgaria In office 23 January 1950 – 18 April 1956" (checked 2026-12-23 by agent)
 [^zhivkov-1956]: [Wikipedia: Todor Zhivkov](https://en.wikipedia.org/wiki/Todor_Zhivkov) "Leader of Bulgaria from 1956 to 1989" (checked 2026-12-23 by agent)
 [^kept-powers]: [Wikipedia: Todor Zhivkov](https://en.wikipedia.org/wiki/Todor_Zhivkov) "Zhivkov took his place, but Chervenkov retained most of his powers as prime minister" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Bulgaria](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Bulgaria](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Bulgaria](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Bulgaria](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Bulgaria](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Bulgaria](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Bulgaria](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BG) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Bulgaria Sofia 29 March 2004" (checked 2026-12-23 by agent)
+[^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "Treaty disestablished 1 July 1991 ... the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of ... People's Republic of Bulgaria" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Bulgaria BG 1 January 2007" (checked 2026-12-23 by agent)

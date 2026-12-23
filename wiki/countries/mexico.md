@@ -18,10 +18,19 @@ government_office: Q628004
 
 A federal republic led by its president.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Mexico City |  |  | [^factbook] | feed:factbook |
+| Area | 1964375 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Porfirio Díaz | President | 1886 | 1911-05-25 | [^leader-diaz] | agent |
+| Plutarco Elías Calles | Former president, called the supreme leader | 1928-12-01 | 1934-12-01 | [^leader-calles] | agent |
 | = Head of state |  | 1934-12-01 |  | [^power][^cardenas][^maximato] | agent |
 
 ## Head of state
@@ -153,6 +162,19 @@ A federal republic led by its president.[^power]
 | Parliament | Democratic Revolutionary Party (PRD) | 1 | 2024-06-02 |  | [^ipu-2024-06-02] | feed:ipu |
 | Parliament | Independents | 1 | 2024-06-02 |  | [^ipu-2024-06-02] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.9 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 260000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -185,6 +207,8 @@ A federal republic led by its president.[^power]
 | Aged under 15 | 24.09 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.89 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 75.26 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 80.04 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -108037 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -194,6 +218,10 @@ A federal republic led by its president.[^power]
 | GDP per person | 13907 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 726761009742 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 753729405908 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.5 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.81 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.67 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 3.64 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -247,6 +275,7 @@ A federal republic led by its president.[^power]
 | Energy use per person | 1498 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 89.65 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 27.44 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.64 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 356970000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 356660000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 2.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -330,3 +359,13 @@ A federal republic led by its president.[^power]
 [^wikidata-elections]: [Wikidata: presidential elections, Mexico](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ96%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Mexico](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ150688%20wd%3AQ2001442%20wd%3AQ372164%20wd%3AQ313122%20wd%3AQ217498%20wd%3AQ137865%20wd%3AQ380982%20wd%3AQ455683%20wd%3AQ115328%20wd%3AQ296718%20wd%3AQ315626%20wd%3AQ315615%20wd%3AQ327920%20wd%3AQ335533%20wd%3AQ317681%20wd%3AQ315613%20wd%3AQ296691%20wd%3AQ315633%20wd%3AQ298149%20wd%3AQ190572%20wd%3AQ296741%20wd%3AQ318508%20wd%3AQ5771800%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-morena]: [Wikipedia: Morena (political party)](https://en.wikipedia.org/wiki/Morena_%28political_party%29) "is a centre-left to left-wing political party in Mexico" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Mexico](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MX) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Mexico](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MX) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Mexico](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MX) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Mexico](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MX) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Mexico](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MX) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Mexico](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MX) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Mexico](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MX) (checked 2026-12-23 by feed:worldbank)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^leader-diaz]: [Wikipedia: Porfirio Díaz](https://en.wikipedia.org/wiki/Porfirio_D%C3%ADaz) "leader of Mexico from 1876, and the actual dictator after 1886 until his overthrow in 1911 ... Díaz was forced to resign from office on 25 May 1911" (checked 2026-12-23 by agent)
+[^leader-calles]: [Wikipedia: Maximato](https://en.wikipedia.org/wiki/Maximato) "The Maximato was a transitional period in the historical and political development of Mexico from 1 December 1928 to 1 December 1934. Named after former president Plutarco Elías Calles 's sobriquet el Jefe Máximo (the supreme leader), the Maximato was the period in which Calles continued to exercise power and exert influence without holding the presidency" (checked 2026-12-23 by agent)

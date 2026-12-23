@@ -17,6 +17,13 @@ government_office: Q20530301
 
 A republic where the cabinet governs, led by the prime minister.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Port of Spain |  |  | [^factbook] | feed:factbook |
+| Area | 5128 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -83,6 +90,12 @@ A republic where the cabinet governs, led by the prime minister.[^power]
 | Parliament | People's National Movement (PNM) | 13 | 2025-04-28 |  | [^ipu-2025-04-28] | feed:ipu |
 | Parliament | Tobago People’s Party (TPP) | 2 | 2025-04-28 |  | [^ipu-2025-04-28] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.9 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -118,6 +131,8 @@ A republic where the cabinet governs, led by the prime minister.[^power]
 | Aged under 15 | 17.49 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.54 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 73.62 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 53.97 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 691 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -125,6 +140,12 @@ A republic where the cabinet governs, led by the prime minister.[^power]
 |---|---|---|---|---|---|
 | GDP | 25925646607 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 18955 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | -0.49 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.99 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.33 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 7.86 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Exports of goods and services | 11087000000 | US dollars | 2024 | [^factbook] | feed:factbook |
+| Imports of goods and services | 10190000000 | US dollars | 2024 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -178,6 +199,7 @@ A republic where the cabinet governs, led by the prime minister.[^power]
 | Energy use per person | 10506 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 99.91 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -69.05 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 19.58 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 9550000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 9550000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -238,3 +260,10 @@ A republic where the cabinet governs, led by the prime minister.[^power]
 [^stands-united-national-congress]: [Wikipedia: United National Congress](https://en.wikipedia.org/wiki/United_National_Congress) "The UNC is a centre-left party" (checked 2026-12-23 by agent)
 [^party-christine-kangaloo]: [Wikipedia: Christine Kangaloo](https://en.wikipedia.org/wiki/Christine_Kangaloo) "She resigned her party membership prior to taking office" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Trinidad and Tobago](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ754%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^worldbank-growth]: [World Bank: GDP growth, Trinidad and Tobago](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Trinidad and Tobago](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Trinidad and Tobago](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Trinidad and Tobago](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=TT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Trinidad and Tobago](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Trinidad and Tobago](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Trinidad and Tobago](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TT) (checked 2026-12-23 by feed:worldbank)

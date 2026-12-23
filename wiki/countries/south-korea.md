@@ -17,10 +17,18 @@ state_title: President
 
 A republic led by its president, who appoints a prime minister.[^pm][^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Seoul |  |  | [^factbook] | feed:factbook |
+| Area | 99720 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Park Chung Hee | Head of the junta, and President from 1963 | 1961-05-16 | 1979-10-26 | [^leader-park] | agent |
 | = Head of state |  | 2025-06-04 |  | [^power] | agent |
 
 ## Head of state
@@ -112,6 +120,19 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 | Parliament | New Future Party | 1 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
 | Parliament | Progressive Party | 1 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.3 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 500000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -133,6 +154,8 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 | Aged under 15 | 10.2 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 0.75 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.63 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 81.17 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 65731 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -142,6 +165,10 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 | GDP per person | 36408 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 865374763887 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 762503279460 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.14 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.12 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.68 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.05 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -195,6 +222,7 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 | Energy use per person | 5564 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 77.91 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 83.24 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 11.36 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 624660000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 624660000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 29.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -287,3 +315,12 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 [^wikidata-elections]: [Wikidata: presidential elections, South Korea](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ884%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, South Korea](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ171684%20wd%3AQ192049%20wd%3AQ14356%20wd%3AQ313350%20wd%3AQ14362%20wd%3AQ242651%20wd%3AQ165210%20wd%3AQ45785%20wd%3AQ14342%20wd%3AQ138048%20wd%3AQ21001%20wd%3AQ16090635%20wd%3AQ12612463%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-democratic-party-of-korea]: [Wikipedia: Democratic Party of Korea](https://en.wikipedia.org/wiki/Democratic_Party_of_Korea) "The party is seen as liberal and centre to centre-left" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, South Korea](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, South Korea](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, South Korea](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, South Korea](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, South Korea](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, South Korea](https://data.worldbank.org/indicator/SM.POP.NETM?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, South Korea](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^leader-park]: [Wikipedia: Park Chung Hee](https://en.wikipedia.org/wiki/Park_Chung_Hee) "Leader of South Korea De facto 16 May 1961 – 17 December 1963 ... 14 November 1917 – 26 October 1979 ... seized power in the May 16 coup of 1961, and served as the third president of South Korea from 1962 until his assassination in 1979" (checked 2026-12-23 by agent)

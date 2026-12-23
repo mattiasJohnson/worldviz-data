@@ -17,6 +17,13 @@ government_office: Q376006
 
 A republic where the president holds executive power, advised by a cabinet.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Georgetown |  |  | [^factbook] | feed:factbook |
+| Area | 214969 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -88,6 +95,13 @@ A republic where the president holds executive power, advised by a cabinet.[^pow
 | Parliament | A Partnership for National Unity (APNU) | 12 | 2025-09-01 |  | [^ipu-2025-09-01] | feed:ipu |
 | Parliament | Forward Guyana Movement (FGM) | 1 | 2025-09-01 |  | [^ipu-2025-09-01] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.9 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 3500 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -121,6 +135,8 @@ A republic where the president holds executive power, advised by a cabinet.[^pow
 | Aged under 15 | 28.93 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.4 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 70.32 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 26.49 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -5092 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -130,6 +146,10 @@ A republic where the president holds executive power, advised by a cabinet.[^pow
 | GDP per person | 32016 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 698037584 | US dollars | 2005 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 905124013 | US dollars | 2005 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 19.31 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.33 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 11.96 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 33.68 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -182,6 +202,7 @@ A republic where the president holds executive power, advised by a cabinet.[^pow
 |---|---|---|---|---|---|
 | Energy use per person | 660.62 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 4.56 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 1380000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 1380000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -233,3 +254,10 @@ A republic where the president holds executive power, advised by a cabinet.[^pow
 [^power]: [Wikipedia: Politics of Guyana](https://en.wikipedia.org/wiki/Politics_of_Guyana) "the President of Guyana is both head of state and head of government. Executive power is exercised by the president, advised by a cabinet." (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Guyana](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ718256%20wd%3AQ887418%20wd%3AQ57697%20wd%3AQ239709%20wd%3AQ212760%20wd%3AQ57422%20wd%3AQ5230470%20wd%3AQ64840184%20wd%3AQ6915896%20wd%3AQ98053664%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-people-s-progressive-party-civic]: [Wikipedia: People's Progressive Party/Civic](https://en.wikipedia.org/wiki/People's_Progressive_Party%2FCivic) "Political position Centre-left" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Guyana](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Guyana](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Guyana](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Guyana](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=GY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Guyana](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Guyana](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Guyana](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GY) (checked 2026-12-23 by feed:worldbank)

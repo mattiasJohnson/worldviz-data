@@ -17,6 +17,13 @@ government_office: Q3409212 Q1587677
 
 A republic where the president holds the leading role and appoints the prime minister. When parliament belonged to the other side, as in 1986–1988, 1993–1995 and 1997–2002, much of the power lay with the prime minister.[^cohabitation][^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Paris |  |  | [^factbook] | feed:factbook |
+| Area | 643801 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -327,6 +334,23 @@ A republic where the president holds the leading role and appoints the prime min
 | Parliament | Far Right (EXD) | 1 | 2024-06-30 |  | [^ipu-2024-06-30] | feed:ipu |
 | Parliament | Others (DIV) | 1 | 2024-06-30 |  | [^ipu-2024-06-30] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO | founding member | 1949-08-24 |  | [^in-nato] | agent |
+| European Union | founding member, then the European Economic Community | 1958-01-01 |  | [^in-european-union][^in-european-union-start] | agent |
+| G7 | founding member | 1975-11-15 |  | [^in-g7] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.1 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 200000 | people | 2025 | [^factbook] | feed:factbook |
+| Nuclear warheads | 290 | warheads ready for use or in store | 2026 | [^nuclear-warheads] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -357,6 +381,8 @@ A republic where the president holds the leading role and appoints the prime min
 | Aged under 15 | 16.22 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.61 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.98 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 78.84 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 91737 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -366,6 +392,10 @@ A republic where the president holds the leading role and appoints the prime min
 | GDP per person | 48985 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1140573678212 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 1156865436090 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.8 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.94 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 7.54 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.03 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -419,6 +449,7 @@ A republic where the president holds the leading role and appoints the prime min
 | Energy use per person | 3172 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 42.96 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 41.75 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.99 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 569980000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 476660000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 68.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -530,3 +561,16 @@ A republic where the president holds the leading role and appoints the prime min
 [^zones]: [Wikipedia: Vichy France](https://en.wikipedia.org/wiki/Vichy_France) "the Germans and Italians occupied the entirety of Metropolitan France, ending any pretense of independence by the Vichy government" (checked 2026-12-23 by agent)
 [^case-anton]: [Wikipedia: Vichy France](https://en.wikipedia.org/wiki/Vichy_France) "Case Anton 11 November 1942" (checked 2026-12-23 by agent)
 [^laval-return]: [Wikipedia: Pierre Laval](https://en.wikipedia.org/wiki/Pierre_Laval) "Laval returned to power in April 1942" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, France](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=FR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, France](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=FR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, France](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=FR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, France](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=FR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, France](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=FR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, France](https://data.worldbank.org/indicator/SM.POP.NETM?locations=FR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, France](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=FR) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... France Paris 24 August 1949" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "France FR March 25, 1957 Founder" (checked 2026-12-23 by agent)
+[^in-european-union-start]: [Wikipedia: European Economic Community](https://en.wikipedia.org/wiki/European_Economic_Community) "Treaty signed 25 March 1957 • Established 1 January 1958 ... among its six founding members : Belgium , France , Italy , Luxembourg , the Netherlands and West Germany" (checked 2026-12-23 by agent)
+[^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "The informal gathering of senior financial officials from the United States, United Kingdom, West Germany , Japan, and France became known as the 'Group of Five' ... France hosted a three-day summit in November 1975 , inviting the Group of Five plus Italy ... 1st 15–17 November 1975 France" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... France 290" (checked 2026-12-23 by agent)

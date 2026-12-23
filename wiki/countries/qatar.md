@@ -17,6 +17,13 @@ government_office: Q30100647
 
 A monarchy where the emir holds all executive authority.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Doha |  |  | [^factbook] | feed:factbook |
+| Area | 11586 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -44,6 +51,21 @@ A monarchy where the emir holds all executive authority.[^power]
 | Khalid bin Khalifa Al Thani | Prime Minister | 2020-01-28 | 2023-03-07 | [^khalid-bin-khalifa-al-thani] | agent |
 | Mohammed bin Abdulrahman Al Thani | Prime Minister | 2023-03-07 |  | [^mohammed-bin-abdulrahman-al-thani] | agent |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| OPEC |  | 1961 | 2019 | [^in-opec] | agent |
+| Arab League |  | 1971-09-11 |  | [^in-arab-league] | agent |
+| Gulf Cooperation Council | founding member | 1981-05-25 |  | [^in-gulf-cooperation-council] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 5 | percent of GDP | 2023 | [^factbook] | feed:factbook |
+| Active armed forces | 15000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -70,6 +92,8 @@ A monarchy where the emir holds all executive authority.[^power]
 | Aged under 15 | 15 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.72 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.52 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 99.36 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 36288 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -79,6 +103,10 @@ A monarchy where the emir holds all executive authority.[^power]
 | GDP per person | 75019 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 161692857143 | US dollars | 2022 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 74520054945 | US dollars | 2022 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.87 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 1.27 | percent in a year | 2024 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 0.13 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 27.29 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -142,6 +170,7 @@ A monarchy where the emir holds all executive authority.[^power]
 | Energy use per person | 13778 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 99.55 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -395.45 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 43.03 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -185,3 +214,13 @@ A monarchy where the emir holds all executive authority.[^power]
 [^mohammed-bin-abdulrahman-al-thani]: [Wikipedia: Mohammed bin Abdulrahman bin Jassim Al Thani](https://en.wikipedia.org/wiki/Mohammed_bin_Abdulrahman_bin_Jassim_Al_Thani) "Prime Minister of Qatar Incumbent Assumed office 7 March 2023" (checked 2026-12-23 by agent)
 [^tamim]: [Wikipedia: Tamim bin Hamad Al Thani](https://en.wikipedia.org/wiki/Tamim_bin_Hamad_Al_Thani) "Emir of Qatar Reign 25 June 2013 – present" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Qatar](https://en.wikipedia.org/wiki/Politics_of_Qatar) "The emir holds all executive authority in Qatar" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Qatar](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=QA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Qatar](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=QA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Qatar](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=QA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Qatar](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=QA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Qatar](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=QA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Qatar](https://data.worldbank.org/indicator/SM.POP.NETM?locations=QA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Qatar](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=QA) (checked 2026-12-23 by feed:worldbank)
+[^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "Qatar Middle East 1961–2019" (checked 2026-12-23 by agent)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Qatar ( 1971-09-11 ) 11 September 1971" (checked 2026-12-23 by agent)
+[^in-gulf-cooperation-council]: [Wikipedia: Gulf Cooperation Council](https://en.wikipedia.org/wiki/Gulf_Cooperation_Council) "comprising Bahrain , Kuwait , Oman , Qatar , Saudi Arabia , and the United Arab Emirates ... The Charter of the GCC was signed on 25 May 1981, formally establishing the institution ... The signatory states on the founding document are the only current members of the GCC" (checked 2026-12-23 by agent)

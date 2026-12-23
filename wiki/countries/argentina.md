@@ -18,10 +18,18 @@ government_office: Q12969145
 
 A federal republic led by a president who is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Buenos Aires |  |  | [^factbook] | feed:factbook |
+| Area | 2780400 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Military junta | The armed forces, with a general as president | 1976-03-24 | 1983-12-10 | [^leader-junta] | agent |
 | = Head of state |  | 2023-12-10 |  | [^power] | agent |
 
 ## Head of state
@@ -193,6 +201,44 @@ A federal republic led by a president who is both head of state and head of gove
 |---|---|---|---|
 | La Libertad Avanza | right to far right | [^stands-la-libertad-avanza] | agent |
 
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Chamber of Deputies | Freedom Advances (La Libertad Avanza) | 95 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Homeland Force (Peronists) | 93 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | United Provinces | 18 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Republican Proposal (PRO) | 12 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Federal Innovation | 7 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Radical Civic Union (UCR) | 6 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Workers' Left Front – Unity (FIT-U) | 4 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Elijo Catamarca | 3 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Independencia | 3 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | País Federal | 3 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Civic Coalition ARI | 2 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Encuentro Federal | 2 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Integration and Development Movement (MID) | 2 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Production and Labour | 2 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Adelante Buenos Aires | 1 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Defendamos Córdoba | 1 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | La Neuquinidad | 1 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | For Santa Cruz | 1 | 2025-12 |  | [^chamber-2025] | agent |
+| Chamber of Deputies | Primero San Luis | 1 | 2025-12 |  | [^chamber-2025] | agent |
+
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mercosur | founding member | 1991-03-26 |  | [^in-mercosur] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.6 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 75000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -222,6 +268,8 @@ A federal republic led by a president who is both head of state and head of gove
 | Aged under 15 | 21.02 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.5 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.54 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 92.35 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 2859 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -231,6 +279,10 @@ A federal republic led by a president who is both head of state and head of gove
 | GDP per person | 14944 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 106423990123 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 101521155783 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.48 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 219.88 | percent in a year | 2024 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 7.14 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 2.65 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -284,6 +336,7 @@ A federal republic led by a president who is both head of state and head of gove
 | Energy use per person | 1737 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 84.24 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -13.92 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 4.01 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 153150000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 162450000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 7 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -361,3 +414,14 @@ A federal republic led by a president who is both head of state and head of gove
 [^wikidata-elections]: [Wikidata: presidential elections, Argentina](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ414%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Argentina](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ356659%20wd%3AQ438892%20wd%3AQ270446%20wd%3AQ455709%20wd%3AQ270348%20wd%3AQ2271483%20wd%3AQ442729%20wd%3AQ383015%20wd%3AQ599235%20wd%3AQ297134%20wd%3AQ363586%20wd%3AQ363555%20wd%3AQ365352%20wd%3AQ188985%20wd%3AQ365314%20wd%3AQ356699%20wd%3AQ93330%20wd%3AQ365431%20wd%3AQ188974%20wd%3AQ270368%20wd%3AQ365326%20wd%3AQ380980%20wd%3AQ345487%20wd%3AQ356751%20wd%3AQ349261%20wd%3AQ191014%20wd%3AQ313996%20wd%3AQ365345%20wd%3AQ124993%20wd%3AQ381403%20wd%3AQ298430%20wd%3AQ193062%20wd%3AQ185107%20wd%3AQ295007%20wd%3AQ357257%20wd%3AQ312358%20wd%3AQ336226%20wd%3AQ294578%20wd%3AQ170899%20wd%3AQ561837%20wd%3AQ2642828%20wd%3AQ52395487%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-la-libertad-avanza]: [Wikipedia: La Libertad Avanza](https://en.wikipedia.org/wiki/La_Libertad_Avanza) "Political position Right-wing to far-right" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Argentina](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Argentina](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Argentina](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Argentina](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=AR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Argentina](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Argentina](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Argentina](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AR) (checked 2026-12-23 by feed:worldbank)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^in-mercosur]: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) "Paraguay and Uruguay joined the process and the four countries signed the Treaty of Asunción (1991) ... Argentina Buenos Aires 2,766,890 km (1,068,300 sq mi) 45,276,780 16.03/km (41.5/sq mi) 0.865 26 March 1991" (checked 2026-12-23 by agent)
+[^chamber-2025]: [Wikipedia: Argentine Chamber of Deputies](https://en.wikipedia.org/wiki/Argentine_Chamber_of_Deputies) "2025–2027 term ... Seats 257 ... Bloc Leader La Libertad Avanza (95) Gabriel Bornoroni Homeland Force (93) Germán Martínez United Provinces (18) Gisela Scaglia PRO (12) Cristian Ritondo Federal Innovation (7) Alberto Arrúa Radical Civic Union (6) Pamela Verasay Workers' Left Front – Unity (4) Myriam Bregman Elijo Catamarca (3) Sebastián Nóblega Independencia (3) Gladys Medina País Federal (3) Claudio Álvarez Civic Coalition (2) Maximiliano Ferraro Encuentro Federal (2) Miguel Ángel Pichetto Integration and Development Movement (2) Oscar Zago Production and Labour (2) Nancy Picón Adelante Buenos Aires (1) Karina Banfi Defendamos Córdoba (1) Natalia de la Sota La Neuquinidad (1) Karina Maureira For Santa Cruz (1) José Luis Garrido Primero San Luis (1) Jorge Fernández Source: hcdn.gob.ar (last update: 14 December 2025)" (checked 2026-12-23 by agent)
+[^leader-junta]: [Wikipedia: National Reorganization Process](https://en.wikipedia.org/wiki/National_Reorganization_Process) "was the military dictatorship that ruled Argentina from the coup d'état of 24 March 1976 until the transfer of power on 10 December 1983" (checked 2026-12-23 by agent)

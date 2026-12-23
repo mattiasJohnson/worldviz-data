@@ -18,6 +18,13 @@ leave_out: Tomasz Arciszewski; Tadeusz Bór-Komorowski; Tadeusz Tomaszewski; Rom
 
 A republic where the prime minister leads the government and the president also has executive power.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Warsaw |  |  | [^factbook] | feed:factbook |
+| Area | 312685 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -181,6 +188,21 @@ A republic where the prime minister leads the government and the president also 
 | Parliament | The New Left (Nowa Lewica) | 26 | 2023-10-15 |  | [^ipu-2023-10-15] | feed:ipu |
 | Parliament | Confederation Liberty and Independence (KWiN) | 18 | 2023-10-15 |  | [^ipu-2023-10-15] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Warsaw Pact | founding member | 1955-05-14 | 1991-07-01 | [^in-warsaw-pact] | agent |
+| NATO |  | 1999-03-12 |  | [^in-nato] | agent |
+| European Union |  | 2004-05-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 4.5 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 235000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -225,6 +247,8 @@ A republic where the prime minister leads the government and the president also 
 | Aged under 15 | 14.46 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.14 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.41 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 60.09 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -330820 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -234,6 +258,10 @@ A republic where the prime minister leads the government and the president also 
 | GDP per person | 28592 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 520553466362 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 492129635576 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.83 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.81 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 2.98 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.03 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -287,6 +315,7 @@ A republic where the prime minister leads the government and the president also 
 | Energy use per person | 2622 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 84.06 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 46.78 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 7.55 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 173260000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 174310000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -392,3 +421,13 @@ A republic where the prime minister leads the government and the president also 
 [^effective-1997]: [Wikipedia: Constitution of Poland](https://en.wikipedia.org/wiki/Constitution_of_Poland) "Date effective 17 October 1997 System Unitary parliamentary constitutional representative democratic republic" (checked 2026-12-23 by agent)
 [^rydz-power]: [Wikipedia: Edward Śmigły-Rydz](https://en.wikipedia.org/wiki/Edward_%C5%9Amig%C5%82y-Rydz) "saw Sławek marginalised as a serious political player by the end of the year. As a result of this agreement, Śmigły-Rydz was to become the de facto leader of Poland until the outbreak of the war, whereas Mościcki remained influential by continuing as president" (checked 2026-12-23 by agent)
 [^general-government]: [Wikipedia: Hans Frank](https://en.wikipedia.org/wiki/Hans_Frank) "overseeing the General Government , the area of Poland not directly incorporated into Germany" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Poland](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Poland](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Poland](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Poland](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Poland](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Poland](https://data.worldbank.org/indicator/SM.POP.NETM?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Poland](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Poland Warsaw 12 March 1999" (checked 2026-12-23 by agent)
+[^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "Treaty disestablished 1 July 1991 ... the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of ... Polish People's Republic" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Poland PL 1 May 2004" (checked 2026-12-23 by agent)

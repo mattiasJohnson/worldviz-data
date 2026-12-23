@@ -17,6 +17,13 @@ government_office: Q12379704
 
 An authoritarian state led by President Alexander Lukashenko.[^authoritarian] The prime minister's role is ceremonial.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Minsk |  |  | [^factbook] | feed:factbook |
+| Area | 207600 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -79,6 +86,21 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 | Parliament | Communist Party of Belarus | 7 | 2024-02-25 |  | [^ipu-2024-02-25] | feed:ipu |
 | Parliament | Liberal Democratic Party of Belarus | 4 | 2024-02-25 |  | [^ipu-2024-02-25] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| CSTO | then the Collective Security Treaty | 1993-12-31 |  | [^in-csto] | agent |
+| Eurasian Economic Union |  | 2015-01-01 |  | [^in-eurasian-economic-union] | agent |
+| Shanghai Cooperation Organisation |  | 2024-07-04 |  | [^in-shanghai-cooperation-organisation] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 50000-60000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -107,6 +129,8 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 | Aged under 15 | 15.89 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.22 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 74.37 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 79.49 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -3020 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -116,6 +140,10 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 | GDP per person | 10283 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 51443726734 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 53261674554 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.3 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 6.6 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.38 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.86 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -179,6 +207,7 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 | Energy use per person | 2965 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 78.34 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 71.14 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 5.94 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -239,3 +268,13 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 [^wikidata-elections]: [Wikidata: presidential elections, Belarus](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ184%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Belarus](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ2866%20wd%3AQ983965%20wd%3AQ502864%20wd%3AQ3813861%20wd%3AQ27043179%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-alexander-turchin]: [Wikipedia: Aleksandr Turchin](https://en.wikipedia.org/wiki/Aleksandr_Turchin) "Party Independent" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Belarus](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Belarus](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Belarus](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Belarus](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Belarus](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Belarus](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Belarus](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BY) (checked 2026-12-23 by feed:worldbank)
+[^in-shanghai-cooperation-organisation]: [Wikipedia: Shanghai Cooperation Organisation](https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation) "Country Accession started Member since ... Belarus 16 September 2022 4 July 2024" (checked 2026-12-23 by agent)
+[^in-csto]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "Belarus Minsk 00 9,155,000 207,595 km (80,153 sq mi) 31 December 1993" (checked 2026-12-23 by agent)
+[^in-eurasian-economic-union]: [Wikipedia: Eurasian Economic Union](https://en.wikipedia.org/wiki/Eurasian_Economic_Union) "Belarus 1 January 2015" (checked 2026-12-23 by agent)

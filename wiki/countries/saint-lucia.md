@@ -17,6 +17,13 @@ government_office: Q30101433
 
 A constitutional monarchy where the prime minister and cabinet govern.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Castries |  |  | [^factbook] | feed:factbook |
+| Area | 616 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -108,6 +115,8 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Aged under 15 | 17.25 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.39 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.85 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 29.1 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -23 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -115,6 +124,12 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|
 | GDP | 2656448148 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 14746 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | -0.57 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.03 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 9.45 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.01 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Exports of goods and services | 1600000000 | US dollars | 2024 | [^factbook] | feed:factbook |
+| Imports of goods and services | 1446000000 | US dollars | 2024 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -167,6 +182,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|
 | Energy use per person | 763 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 1.71 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 400000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 400000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -206,3 +222,10 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^power]: [Wikipedia: Politics of Saint Lucia](https://en.wikipedia.org/wiki/Politics_of_Saint_Lucia) "The actual power in St. Lucia lies with the prime minister and the cabinet" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Saint Lucia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ716020%20wd%3AQ966659%20wd%3AQ1281039%20wd%3AQ353922%20wd%3AQ353918%20wd%3AQ57750%20wd%3AQ708289%20wd%3AQ16203640%20wd%3AQ7184214%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-saint-lucia-labour-party]: [Wikipedia: Saint Lucia Labour Party](https://en.wikipedia.org/wiki/Saint_Lucia_Labour_Party) "Political position Centre-left" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Saint Lucia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Saint Lucia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Saint Lucia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Saint Lucia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=LC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Saint Lucia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=LC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Saint Lucia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Saint Lucia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=LC) (checked 2026-12-23 by feed:worldbank)

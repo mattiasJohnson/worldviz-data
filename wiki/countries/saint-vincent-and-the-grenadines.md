@@ -17,6 +17,13 @@ government_office: Q30101507
 
 A constitutional monarchy where the prime minister and cabinet govern.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Kingstown |  |  | [^factbook] | feed:factbook |
+| Area | 389 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -97,6 +104,8 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Aged under 15 | 20.87 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.76 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.38 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 47.98 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -714 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -104,6 +113,12 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|
 | GDP | 1195514815 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 11964 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | 1.21 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.82 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 18 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.02 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Exports of goods and services | 425182000 | US dollars | 2024 | [^factbook] | feed:factbook |
+| Imports of goods and services | 641179000 | US dollars | 2024 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -156,6 +171,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|
 | Energy use per person | 627.63 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 1.31 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 150000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 150000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -197,3 +213,10 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^power]: [Wikipedia: Politics of Saint Vincent and the Grenadines](https://en.wikipedia.org/wiki/Politics_of_Saint_Vincent_and_the_Grenadines) "acts on the advice of the prime minister and the cabinet ... the cabinet conducts affairs of state. The governor-general exercises ceremonial functions" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Saint Vincent and the Grenadines](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ165402%20wd%3AQ1281056%20wd%3AQ1268324%20wd%3AQ57800%20wd%3AQ28319076%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-new-democratic-party]: [Wikipedia: New Democratic Party (Saint Vincent and the Grenadines)](https://en.wikipedia.org/wiki/New_Democratic_Party_%28Saint_Vincent_and_the_Grenadines%29) "Political position Centre-right" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SM.POP.NETM?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=VC) (checked 2026-12-23 by feed:worldbank)

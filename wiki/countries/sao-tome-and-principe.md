@@ -17,6 +17,13 @@ government_office: Q20551579
 
 A republic where the president and the government share executive power. The prime minister leads the government.[^power] Real power is left empty, because it is shared.
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Sao Tome |  |  | [^factbook] | feed:factbook |
+| Area | 964 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
@@ -97,6 +104,18 @@ A republic where the president and the government share executive power. The pri
 | Parliament | Movement of Independent Citizens - Socialist Party (MCI - PS) - National Unity Party (PUN) | 5 | 2022-09-25 | 2026-09-27 | [^ipu-2022-09-25] | feed:ipu |
 | Parliament | BASTA Movement | 2 | 2022-09-25 | 2026-09-27 | [^ipu-2022-09-25] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1975-07-18 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Active armed forces | 500 | people | 2023 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -137,6 +156,8 @@ A republic where the president and the government share executive power. The pri
 | Aged under 15 | 37.46 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.6 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 69.91 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 69.17 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -650 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -146,6 +167,10 @@ A republic where the president and the government share executive power. The pri
 | GDP per person | 4044 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 128864856 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 323579058 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.03 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 11.05 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 9.13 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.88 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -208,6 +233,7 @@ A republic where the president and the government share executive power. The pri
 | Electricity from oil and other fossil fuels | 88.9 | percent | 2023 | [^ember-electricity] | feed:electricity |
 | Energy use per person | 259.28 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 0.63 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -252,3 +278,11 @@ A republic where the president and the government share executive power. The pri
 [^party-carlos-vila-nova]: [Wikipedia: Carlos Vila Nova](https://en.wikipedia.org/wiki/Carlos_Vila_Nova) "Party Independent (since 2026) Other political affiliations ADI (until 2026)" (checked 2026-12-23 by agent)
 [^stands-independent-democratic-action]: [Wikipedia: Independent Democratic Action](https://en.wikipedia.org/wiki/Independent_Democratic_Action) "is a politically centre-right party" (checked 2026-12-23 by agent)
 [^party-americo-ramos]: [Wikipedia: Américo Ramos](https://en.wikipedia.org/wiki/Am%C3%A9rico_Ramos) "Party ADI" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, São Tomé and Príncipe](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ST) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, São Tomé and Príncipe](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ST) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, São Tomé and Príncipe](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ST) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, São Tomé and Príncipe](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=ST) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, São Tomé and Príncipe](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=ST) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, São Tomé and Príncipe](https://data.worldbank.org/indicator/SM.POP.NETM?locations=ST) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, São Tomé and Príncipe](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=ST) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... São Tomé and Príncipe 1975-07-18" (checked 2026-12-23 by agent)

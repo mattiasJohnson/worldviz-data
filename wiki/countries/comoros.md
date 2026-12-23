@@ -18,6 +18,13 @@ government_office: Q28015452
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Moroni |  |  | [^factbook] | feed:factbook |
+| Area | 2235 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -101,6 +108,13 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Party for the Reform of Institutions (PARI) | 1 | 2025-01-12 |  | [^ipu-2025-01-12] | feed:ipu |
 | Parliament | Independents | 1 | 2025-01-12 |  | [^ipu-2025-01-12] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1975-07-18 |  | [^in-african-union] | agent |
+| Arab League |  | 1993-11-20 |  | [^in-arab-league] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -128,6 +142,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 36.87 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.82 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 67.02 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 33.94 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -2127 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -137,6 +153,10 @@ A republic where the president is both head of state and head of government.[^po
 | GDP per person | 2034 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 168553086 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 508142169 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.7 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.25 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.82 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.63 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -199,6 +219,7 @@ A republic where the president is both head of state and head of government.[^po
 | Electricity from oil and other fossil fuels | 100 | percent | 2023 | [^ember-electricity] | feed:electricity |
 | Energy use per person | 66.46 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 0.51 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -242,3 +263,12 @@ A republic where the president is both head of state and head of government.[^po
 [^wikidata-elections]: [Wikidata: presidential elections, Comoros](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ970%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Comoros](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ401076%20wd%3AQ889112%20wd%3AQ888465%20wd%3AQ515602%20wd%3AQ311129%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-convention-for-the-renewal-of-the-comoros]: [Wikipedia: Convention for the Renewal of the Comoros](https://en.wikipedia.org/wiki/Convention_for_the_Renewal_of_the_Comoros) "Political position Centre-left" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Comoros](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=KM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Comoros](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=KM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Comoros](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=KM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Comoros](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=KM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Comoros](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Comoros](https://data.worldbank.org/indicator/SM.POP.NETM?locations=KM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Comoros](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KM) (checked 2026-12-23 by feed:worldbank)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Comoros ( 1993-11-20 ) 20 November 1993" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Comoros 1975-07-18" (checked 2026-12-23 by agent)

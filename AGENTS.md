@@ -59,6 +59,14 @@ The `Real power` table says who really rules, which can differ from the formal o
 
 Say who controls a place and who claims it, and source both. Do not say who is right.
 
+## Alliances, military and basics
+
+- `Memberships` lists 15 groups, and only those: the names are in `GROUPS` in `worldviz/check.py`. A new group also needs its name in `VIEWS.alliances` in the website's `app.js`. `From` is the day the country became a member, in a group that came before it as well (say so in `Note`). `To` is the day it left. A suspended or frozen member stays in, with a note.
+- Leave out a country whose membership is unclear, such as Saudi Arabia in BRICS.
+- `Defence` may hold a range, such as `850000-1000000` soldiers. Never fill it from SIPRI, or from the World Bank's military indicators, which are SIPRI's: they may not be republished in full.
+- In `Economy`, `Demographics`, `Energy` and `Defence`, your own row with the same `Fact` also replaces the figure on the map for that year.
+- When you write a parliament by hand, write all of it. The feed then leaves that period alone.
+
 ## Territories
 
 A place that another country governs, such as Greenland, has a small page in `wiki/territories/`. It needs one table, `Governed by` (Country, Status, From, To, Ref, By).

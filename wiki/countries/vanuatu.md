@@ -17,6 +17,13 @@ government_office: Q1029958
 
 A republic where the prime minister and the council of ministers govern, while the president's powers are mostly ceremonial.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Port-Vila |  |  | [^factbook] | feed:factbook |
+| Area | 12189 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -222,6 +229,8 @@ A republic where the prime minister and the council of ministers govern, while t
 | Aged under 15 | 37.96 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.57 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.65 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 22.32 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -52 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -231,6 +240,10 @@ A republic where the prime minister and the council of ministers govern, while t
 | GDP per person | 4009 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 329014392 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 623471657 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.66 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.66 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.07 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.57 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -283,6 +296,7 @@ A republic where the prime minister and the council of ministers govern, while t
 |---|---|---|---|---|---|
 | Energy use per person | 158.17 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 0.87 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 80000000 | kWh | 2023 | [^ember-electricity] | feed:electricity |
 | Electricity used | 80000000 | kWh | 2023 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2023 | [^ember-electricity] | feed:electricity |
@@ -334,3 +348,10 @@ A republic where the prime minister and the council of ministers govern, while t
 [^power]: [Wikipedia: Politics of Vanuatu](https://en.wikipedia.org/wiki/Politics_of_Vanuatu) "a president who has primarily ceremonial powers ... The prime minister and the Council of Ministers constitute the executive government" (checked 2026-12-23 by agent)
 [^party-jotham-napat]: [Wikipedia: Jotham Napat](https://en.wikipedia.org/wiki/Jotham_Napat) "Party Leaders Party of Vanuatu" (checked 2026-12-23 by agent)
 [^stands-vanua-aku-pati]: [Wikipedia: Vanua'aku Pati](https://en.wikipedia.org/wiki/Vanua'aku_Pati) "Political position Centre-left to left-wing" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Vanuatu](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=VU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Vanuatu](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=VU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Vanuatu](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=VU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Vanuatu](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=VU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Vanuatu](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=VU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Vanuatu](https://data.worldbank.org/indicator/SM.POP.NETM?locations=VU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Vanuatu](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=VU) (checked 2026-12-23 by feed:worldbank)

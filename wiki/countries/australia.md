@@ -15,6 +15,13 @@ flag: au
 
 A federal monarchy where the prime minister governs.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Canberra |  |  | [^factbook] | feed:factbook |
+| Area | 7741220 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -157,6 +164,19 @@ A federal monarchy where the prime minister governs.[^power]
 | Parliament | Centre Alliance | 1 | 2025-05-03 |  | [^ipu-2025-05-03] | feed:ipu |
 | Parliament | Katter's Australian Party (KAP) | 1 | 2025-05-03 |  | [^ipu-2025-05-03] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 60000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -199,6 +219,8 @@ A federal monarchy where the prime minister governs.[^power]
 | Aged under 15 | 17.68 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.48 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.05 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 87.72 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 137109 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -208,6 +230,10 @@ A federal monarchy where the prime minister governs.[^power]
 | GDP per person | 65369 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 418484075172 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 417666006732 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.58 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.87 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.09 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 13.36 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -261,6 +287,7 @@ A federal monarchy where the prime minister governs.[^power]
 | Energy use per person | 5000 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 90.24 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -211.16 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 14.1 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 286340000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 286340000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -340,3 +367,11 @@ A federal monarchy where the prime minister governs.[^power]
 [^power]: [Wikipedia: Government of Australia](https://en.wikipedia.org/wiki/Government_of_Australia) "The prime minister is the head of the federal government and is a role which exists by constitutional convention, rather than by law." (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Australia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ735387%20wd%3AQ335323%20wd%3AQ333824%20wd%3AQ335310%20wd%3AQ1382174%20wd%3AQ1354851%20wd%3AQ250087%20wd%3AQ1354229%20wd%3AQ23342%20wd%3AQ313805%20wd%3AQ23347%20wd%3AQ23352%20wd%3AQ314016%20wd%3AQ152666%20wd%3AQ23362%20wd%3AQ370966%20wd%3AQ370926%20wd%3AQ214438%20wd%3AQ23369%20wd%3AQ23375%20wd%3AQ459146%20wd%3AQ23379%20wd%3AQ312722%20wd%3AQ23386%20wd%3AQ356411%20wd%3AQ356261%20wd%3AQ23333%20wd%3AQ315979%20wd%3AQ269372%20wd%3AQ242654%20wd%3AQ51330%20wd%3AQ43135%20wd%3AQ41563%20wd%3AQ348577%20wd%3AQ927550%20wd%3AQ7436908%20wd%3AQ335697%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-australian-labor-party]: [Wikipedia: Australian Labor Party](https://en.wikipedia.org/wiki/Australian_Labor_Party) "Sitting on the centre-left of the political spectrum" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Australia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Australia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Australia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Australia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Australia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Australia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Australia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)

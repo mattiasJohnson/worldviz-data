@@ -17,6 +17,13 @@ government_office: Q28133105
 
 A country ruled by a military junta since September 2022, led by Captain Ibrahim Traoré.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Ouagadougou |  |  | [^factbook] | feed:factbook |
+| Area | 274200 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -116,6 +123,18 @@ A country ruled by a military junta since September 2022, led by Captain Ibrahim
 | Parliament | Pan-African Alliance for Reform (APR) | 1 | 2020-11-22 | 2022-03-21 | [^ipu-2020-11-22] | feed:ipu |
 | Parliament | United Progressives for Renewal (PUR) | 1 | 2020-11-22 | 2022-03-21 | [^ipu-2020-11-22] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity, suspended since 2022-01 | 1963-05-25 |  | [^in-african-union][^african-union-suspended] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 4.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -162,6 +181,8 @@ A country ruled by a military junta since September 2022, led by Captain Ibrahim
 | Aged under 15 | 41.17 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.11 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 61.29 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 28.92 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -27130 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -171,6 +192,10 @@ A country ruled by a military junta since September 2022, led by Captain Ibrahim
 | GDP per person | 1148 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 9666763788 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 8291794759 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.29 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | -0.59 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.48 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 20.14 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -233,6 +258,7 @@ A country ruled by a military junta since September 2022, led by Captain Ibrahim
 | Electricity from oil and other fossil fuels | 82.8 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Energy use per person | 332.7 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 28.8 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 0.27 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
 
@@ -281,3 +307,12 @@ A country ruled by a military junta since September 2022, led by Captain Ibrahim
 [^wikidata-elections]: [Wikidata: presidential elections, Burkina Faso](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ965%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Burkina Faso](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ442765%20wd%3AQ57324%20wd%3AQ18402168%20wd%3AQ16105972%20wd%3AQ599988%20wd%3AQ605414%20wd%3AQ58205%20wd%3AQ434742%20wd%3AQ354710%20wd%3AQ57882%20wd%3AQ22043905%20wd%3AQ60813372%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-rimtalba-jean-emmanuel-ouedraogo]: [Wikipedia: Rimtalba Jean Emmanuel Ouédraogo](https://en.wikipedia.org/wiki/Rimtalba_Jean_Emmanuel_Ou%C3%A9draogo) "Party Independent" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Burkina Faso](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Burkina Faso](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Burkina Faso](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Burkina Faso](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Burkina Faso](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Burkina Faso](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Burkina Faso](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BF) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Burkina Faso 1963-05-25" (checked 2026-12-23 by agent)
+[^african-union-suspended]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "Suspended again in January 2022 after another military coup" (checked 2026-12-23 by agent)

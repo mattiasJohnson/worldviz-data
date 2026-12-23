@@ -72,6 +72,12 @@ A former state that split into Czechia and Slovakia at the end of 1992.[^about]
 | Marián Čalfa | Prime Minister | 1989-12-07 | 1992-07-02 | [^wikidata-p6] | feed:wikidata |
 | Jan Stráský | Prime Minister | 1992-07-02 | 1992-12-31 | [^wikidata-p6] | feed:wikidata |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Warsaw Pact | founding member | 1955-05-14 | 1991-07-01 | [^in-warsaw-pact] | agent |
+
 [^neurath]: [Wikipedia: Konstantin von Neurath](https://en.wikipedia.org/wiki/Konstantin_von_Neurath) "Neurath served as Reich Protector of Bohemia and Moravia between 1939 and 1943, but his authority was only nominal after September 1941." (checked 2026-12-23 by agent)
 [^neurath-dates]: [Wikipedia: Konstantin von Neurath](https://en.wikipedia.org/wiki/Konstantin_von_Neurath) "Protector of Bohemia and Moravia In office 21 March 1939 – 24 August 1943" (checked 2026-12-23 by agent)
 [^heydrich]: [Wikipedia: Reinhard Heydrich](https://en.wikipedia.org/wiki/Reinhard_Heydrich) "Heydrich was appointed Deputy Reich Protector of the Protectorate of Bohemia and Moravia (the part of Czechoslovakia incorporated into the Reich on 15 March 1939) and assumed control of the territory" (checked 2026-12-23 by agent)
@@ -95,3 +101,4 @@ A former state that split into Czechia and Slovakia at the end of 1992.[^about]
 [^benes-dates]: [Wikipedia: Edvard Beneš](https://en.wikipedia.org/wiki/Edvard_Bene%C5%A1) "Beneš was forced to resign on 5 October 1938" (checked 2026-12-23 by agent)
 [^wikidata-p35]: [Wikidata: Czechoslovakia, head of state](https://www.wikidata.org/wiki/Q33946#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Czechoslovakia, head of government](https://www.wikidata.org/wiki/Q33946#P6) (checked 2026-12-23 by feed:wikidata)
+[^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "Treaty disestablished 1 July 1991 ... the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of ... Czechoslovak Republic" (checked 2026-12-23 by agent)

@@ -16,6 +16,13 @@ government_office: Q14211
 
 A monarchy governed by the prime minister and the cabinet.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | London |  |  | [^factbook] | feed:factbook |
+| Area | 243610 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -160,6 +167,23 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | Parliament | Ulster Unionist Party | 1 | 2024-07-04 |  | [^ipu-2024-07-04] | feed:ipu |
 | Parliament | The Speaker | 1 | 2024-07-04 |  | [^ipu-2024-07-04] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO | founding member | 1949-08-24 |  | [^in-nato] | agent |
+| European Union | then the European Communities | 1973-01-01 | 2020-01-31 | [^in-european-union][^left-european-union] | agent |
+| G7 | founding member | 1975-11-15 |  | [^in-g7] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.4 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 138000 | people | 2025 | [^factbook] | feed:factbook |
+| Nuclear warheads | 225 | warheads ready for use or in store | 2026 | [^nuclear-warheads] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -187,6 +211,8 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | Aged under 15 | 16.96 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.55 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 81.39 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 83.32 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 389911 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -196,6 +222,10 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | GDP per person | 57679 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1202420426897 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 1254360325058 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.31 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.88 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.75 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.59 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -249,6 +279,7 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | Energy use per person | 2095 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 73.63 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 47.56 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 4.22 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 292310000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 321380000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 12.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -307,3 +338,16 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 [^party-andy-burnham]: [Wikipedia: Labour Party (UK)](https://en.wikipedia.org/wiki/Labour_Party_%28UK%29) "Andy Burnham became Leader of the Labour Party and Prime Minister of the United Kingdom in a 2026 leadership election" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, United Kingdom](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ243705%20wd%3AQ160852%20wd%3AQ244620%20wd%3AQ19008%20wd%3AQ106618%20wd%3AQ166714%20wd%3AQ134982%20wd%3AQ166663%20wd%3AQ166635%20wd%3AQ166646%20wd%3AQ10664%20wd%3AQ8016%20wd%3AQ129006%20wd%3AQ128995%20wd%3AQ128985%20wd%3AQ128976%20wd%3AQ128956%20wd%3AQ128967%20wd%3AQ9576%20wd%3AQ7416%20wd%3AQ9559%20wd%3AQ9545%20wd%3AQ10648%20wd%3AQ192%20wd%3AQ264766%20wd%3AQ180589%20wd%3AQ272201%20wd%3AQ20055561%20wd%3AQ6383803%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^premiership]: [Wikipedia: Prime Minister of the United Kingdom](https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom) "Prime ministerial power evolved gradually alongside the office itself, and the prime minister has played an increasingly prominent role in British politics since the early 20th century." (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, United Kingdom](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GB) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, United Kingdom](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GB) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, United Kingdom](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GB) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, United Kingdom](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=GB) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, United Kingdom](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GB) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, United Kingdom](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GB) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, United Kingdom](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GB) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... United Kingdom London 24 August 1949" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Brexit](https://en.wikipedia.org/wiki/Brexit) "The UK, which joined the EU precursor, the European Communities (EC), on 1 January 1973" (checked 2026-12-23 by agent)
+[^left-european-union]: [Wikipedia: Brexit](https://en.wikipedia.org/wiki/Brexit) "The UK officially left the European Union on 31 January 2020" (checked 2026-12-23 by agent)
+[^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "The informal gathering of senior financial officials from the United States, United Kingdom, West Germany , Japan, and France became known as the 'Group of Five' ... France hosted a three-day summit in November 1975 , inviting the Group of Five plus Italy ... 1st 15–17 November 1975 France" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... United Kingdom 225" (checked 2026-12-23 by agent)

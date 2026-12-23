@@ -18,10 +18,18 @@ government_office: Q19056226
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Harare |  |  | [^factbook] | feed:factbook |
+| Area | 390757 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Robert Mugabe | Prime Minister, and President from 1987 | 1980 | 2017 | [^leader-mugabe] | agent |
 | = Head of state |  | 2017-11-24 |  | [^power] | agent |
 
 ## Head of state
@@ -64,6 +72,19 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Citizens Coalition for Change (CCC) | 104 | 2023-08-23 |  | [^ipu-2023-08-23] | feed:ipu |
 | Parliament | Not listed by the source | 1 | 2023-08-23 |  | [^ipu-2023-08-23] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1980-06-01 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.4 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 30000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -93,6 +114,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 40.28 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.67 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 63.06 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 40.5 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -54555 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -102,6 +125,10 @@ A republic where the president is both head of state and head of government.[^po
 | GDP per person | 2877 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 9232545228 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 9698160331 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 8.29 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 104.71 | percent in a year | 2022 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 9.29 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 6.4 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -165,6 +192,7 @@ A republic where the president is both head of state and head of government.[^po
 | Energy use per person | 490.24 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 58.82 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 15.17 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.77 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -221,3 +249,12 @@ A republic where the president is both head of state and head of government.[^po
 [^power]: [Wikipedia: Politics of Zimbabwe](https://en.wikipedia.org/wiki/Politics_of_Zimbabwe) "the President serves as both head of state and head of government" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Zimbabwe](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ954%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Zimbabwe](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ313711%20wd%3AQ10707%20wd%3AQ7181212%20wd%3AQ510523%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, Zimbabwe](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ZW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Zimbabwe](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ZW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Zimbabwe](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ZW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Zimbabwe](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=ZW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Zimbabwe](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=ZW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Zimbabwe](https://data.worldbank.org/indicator/SM.POP.NETM?locations=ZW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Zimbabwe](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=ZW) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Zimbabwe 1980-06-01" (checked 2026-12-23 by agent)
+[^leader-mugabe]: [Wikipedia: Robert Mugabe](https://en.wikipedia.org/wiki/Robert_Mugabe) "who led Zimbabwe from 1980 until 2017. He served as the country's first prime minister from 1980 to 1987 and as its second president from 1987 to 2017" (checked 2026-12-23 by agent)

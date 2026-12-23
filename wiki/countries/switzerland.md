@@ -15,6 +15,13 @@ flag: ch
 
 A federal republic governed by seven people together. The yearly president is one of them and is largely ceremonial.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Bern |  |  | [^factbook] | feed:factbook |
+| Area | 41277 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -59,6 +66,12 @@ A federal republic governed by seven people together. The yearly president is on
 | Parliament | Geneva Citizens' Movement (MCR/MCG) | 2 | 2023-10-22 |  | [^ipu-2023-10-22] | feed:ipu |
 | Parliament | Ticino League (Lega) | 1 | 2023-10-22 |  | [^ipu-2023-10-22] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.7 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -98,6 +111,8 @@ A federal republic governed by seven people together. The yearly president is on
 | Aged under 15 | 14.88 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.29 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 84.41 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 85.73 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 37253 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -107,6 +122,10 @@ A federal republic governed by seven people together. The yearly president is on
 | GDP per person | 114829 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 814503715316 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 721176290537 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.3 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.15 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.87 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.01 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -160,6 +179,7 @@ A federal republic governed by seven people together. The yearly president is on
 | Energy use per person | 2483 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 43.73 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 47.95 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.75 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 65020000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 65120000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 29.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -204,3 +224,10 @@ A federal republic governed by seven people together. The yearly president is on
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^power]: [Wikipedia: Politics of Switzerland](https://en.wikipedia.org/wiki/Politics_of_Switzerland) "The executive branch is the Federal Council, which has seven members ... The largely ceremonial President and Vice President of the Confederation ... From 1959 to 2003 the Federal Council was composed of" (checked 2026-12-23 by agent)
 [^council-1848]: [Wikipedia: Federal Council (Switzerland)](https://en.wikipedia.org/wiki/Federal_Council_%28Switzerland%29) "The Federal Council was instituted by the 1848 Federal Constitution" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Switzerland](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Switzerland](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Switzerland](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Switzerland](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=CH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Switzerland](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Switzerland](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Switzerland](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CH) (checked 2026-12-23 by feed:worldbank)

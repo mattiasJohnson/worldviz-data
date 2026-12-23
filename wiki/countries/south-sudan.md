@@ -18,6 +18,13 @@ government_office: Q19362922
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Juba |  |  | [^factbook] | feed:factbook |
+| Area | 644329 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -47,6 +54,19 @@ A republic where the president is both head of state and head of government.[^po
 | Party | Position | Ref | By |
 |---|---|---|---|
 | Sudan People's Liberation Movement | centre-left | [^stands-sudan-people-s-liberation-movement] | agent |
+
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union |  | 2011-08-15 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 150000-200000 | people | 2025 | [^factbook] | feed:factbook |
 
 ## People
 
@@ -94,6 +114,8 @@ A republic where the president is both head of state and head of government.[^po
 | Aged under 15 | 37.99 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.79 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 57.74 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 21.68 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 6145 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -103,6 +125,10 @@ A republic where the president is both head of state and head of government.[^po
 | GDP per person | 1080 | US dollars | 2015 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 4397355863 | US dollars | 2015 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 3467364408 | US dollars | 2015 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | -10.79 | percent in a year | 2015 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 91.44 | percent in a year | 2024 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 12.37 | percent of the labour force | 2023 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 13.05 | percent of GDP | 2015 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -201,3 +227,10 @@ A republic where the president is both head of state and head of government.[^po
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... South Sudan 4 — N/a 11 Feb 2027 4 — N/a 11 Feb 2027" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, South Sudan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57315%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-sudan-people-s-liberation-movement]: [Wikipedia: Sudan People's Liberation Movement](https://en.wikipedia.org/wiki/Sudan_People's_Liberation_Movement) "Political position Centre-left" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, South Sudan](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, South Sudan](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, South Sudan](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, South Sudan](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, South Sudan](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, South Sudan](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SS) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "South Sudan 2011-08-15" (checked 2026-12-23 by agent)

@@ -17,6 +17,13 @@ government_office: Q978708
 
 A republic where the prime minister heads the government. The president's executive powers are limited.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Dili |  |  | [^factbook] | feed:factbook |
+| Area | 14874 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -80,6 +87,18 @@ A republic where the prime minister heads the government. The president's execut
 | Parliament | Kmanek Haburas Unidade Nasional Timor Oan (KHUNTO) | 5 | 2023-05-21 |  | [^ipu-2023-05-21] | feed:ipu |
 | Parliament | People's Liberation Party (PLP) | 4 | 2023-05-21 |  | [^ipu-2023-05-21] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| ASEAN |  | 2025-10-26 |  | [^in-asean] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -118,6 +137,8 @@ A republic where the prime minister heads the government. The president's execut
 | Aged under 15 | 33.12 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.63 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 67.9 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 28.79 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -2550 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -127,6 +148,10 @@ A republic where the prime minister heads the government. The president's execut
 | GDP per person | 1410 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 211270500 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 1576637300 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 6.92 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.43 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 1.59 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 34.73 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -179,6 +204,7 @@ A republic where the prime minister heads the government. The president's execut
 |---|---|---|---|---|---|
 | Energy use per person | 60.7 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Carbon dioxide per person | 0.5 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 510000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 510000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -242,3 +268,11 @@ A republic where the prime minister heads the government. The president's execut
 [^party-jose-ramos-horta]: [Wikipedia: José Ramos-Horta](https://en.wikipedia.org/wiki/Jos%C3%A9_Ramos-Horta) "Party CNRT (2022–present) Other political affiliations Fretilin (until 1988) Independent (1988–2022)" (checked 2026-12-23 by agent)
 [^party-xanana-gusmao]: [Wikipedia: Xanana Gusmão](https://en.wikipedia.org/wiki/Xanana_Gusm%C3%A3o) "Party National Congress for Timorese Reconstruction" (checked 2026-12-23 by agent)
 [^stands-national-congress-for-timorese-reconstruction]: [Wikipedia: National Congress for Timorese Reconstruction](https://en.wikipedia.org/wiki/National_Congress_for_Timorese_Reconstruction) "Political position Centre-left" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Timor-Leste](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Timor-Leste](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Timor-Leste](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Timor-Leste](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=TL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Timor-Leste](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Timor-Leste](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Timor-Leste](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TL) (checked 2026-12-23 by feed:worldbank)
+[^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "Timor-Leste Centavo Tetum and Portuguese José Ramos-Horta Xanana Gusmão 26 October 2025" (checked 2026-12-23 by agent)

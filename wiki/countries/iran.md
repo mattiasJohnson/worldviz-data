@@ -15,6 +15,13 @@ flag: ir
 
 An Islamic republic with an elected president. Its constitution gives the last word to the supreme leader.[^power-leader] Since the war of 2026, the Revolutionary Guards are described as the main power.[^war-2026]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Tehran |  |  | [^factbook] | feed:factbook |
+| Area | 1648195 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -57,6 +64,21 @@ An Islamic republic with an elected president. Its constitution gives the last w
 | Ali Khamenei | Islamic Republican Party | 1979 | 1987 | [^wikidata-parties] | feed:parties |
 | Ali Khamenei | Independent | 1989 |  | [^wikidata-parties] | feed:parties |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| OPEC | founding member | 1960 |  | [^in-opec] | agent |
+| Shanghai Cooperation Organisation |  | 2023-07-04 |  | [^in-shanghai-cooperation-organisation] | agent |
+| BRICS |  | 2024-01-01 |  | [^in-brics] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 600000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -91,6 +113,8 @@ An Islamic republic with an elected president. Its constitution gives the last w
 | Aged under 15 | 22.02 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.68 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.85 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 77.38 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 116786 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -100,6 +124,10 @@ An Islamic republic with an elected president. Its constitution gives the last w
 | GDP per person | 4796 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 108725545523 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 124694966866 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | -0.98 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 42.17 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 8.3 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 30.45 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -153,6 +181,7 @@ An Islamic republic with an elected president. Its constitution gives the last w
 | Energy use per person | 3456 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 98.76 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -27.76 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 9.05 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 395780000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 395600000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 1.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -218,3 +247,13 @@ An Islamic republic with an elected president. Its constitution gives the last w
 [^election-president]: [Wikipedia: 2028 Iranian presidential election](https://en.wikipedia.org/wiki/2028_Iranian_presidential_election) "Presidential elections are scheduled to be held in the Islamic Republic of Iran in 2028" (checked 2026-12-23 by agent)
 [^war-2026]: [Wikipedia: Politics of Iran](https://en.wikipedia.org/wiki/Politics_of_Iran) "During the 2026 Iran war and following the elimination Iran's leadership, the IRGC rose as the main power in the country." (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Iran](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ38823%20wd%3AQ57336%20wd%3AQ2919350%20wd%3AQ310592%20wd%3AQ186111%20wd%3AQ180795%20wd%3AQ5947347%20wd%3AQ5933752%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, Iran](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Iran](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Iran](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Iran](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Iran](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Iran](https://data.worldbank.org/indicator/SM.POP.NETM?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Iran](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^in-brics]: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) "Full membership was scheduled to take effect on 1 January 2024 ... By January 2024, Egypt, Ethiopia, Iran, and the United Arab Emirates joined the bloc" (checked 2026-12-23 by agent)
+[^in-shanghai-cooperation-organisation]: [Wikipedia: Shanghai Cooperation Organisation](https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation) "Country Accession started Member since ... Iran 17 September 2021 4 July 2023" (checked 2026-12-23 by agent)
+[^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "It was founded on 14 September 1960 in Baghdad by the first five members: Iran , Iraq , Kuwait , Saudi Arabia and Venezuela ... Iran Middle East Since 1960" (checked 2026-12-23 by agent)

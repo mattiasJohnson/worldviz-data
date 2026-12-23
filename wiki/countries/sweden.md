@@ -16,6 +16,13 @@ flag: se
 
 A monarchy where the elected prime minister governs. The king lost his say over who governs in 1917.[^power-king][^power-pm]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Stockholm |  |  | [^factbook] | feed:factbook |
+| Area | 450295 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -153,6 +160,20 @@ A monarchy where the elected prime minister governs. The king lost his say over 
 | Riksdag | Green Party (Mpg) | 22 | 2026-09-13 |  | [^ipu-2026-09-13] | feed:ipu |
 | Riksdag | Liberal Party (L) | 19 | 2026-09-13 |  | [^ipu-2026-09-13] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| European Union |  | 1995-01-01 |  | [^in-european-union] | agent |
+| NATO |  | 2024-03-07 |  | [^in-nato] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.5 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 25000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -176,6 +197,8 @@ A monarchy where the elected prime minister governs. The king lost his say over 
 | Aged under 15 | 16.71 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.43 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 84.06 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 89.08 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 47079 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -185,6 +208,10 @@ A monarchy where the elected prime minister governs. The king lost his say over 
 | GDP per person | 63845 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 356601256935 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 339447907168 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.4 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.68 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 8.69 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.21 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -238,6 +265,7 @@ A monarchy where the elected prime minister governs. The king lost his say over 
 | Energy use per person | 4329 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 26.99 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 27.71 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.57 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 170710000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 137110000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 27.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -298,3 +326,12 @@ A monarchy where the elected prime minister governs. The king lost his say over 
 [^carlsson-ii]: [Wikipedia: Ingvar Carlsson](https://en.wikipedia.org/wiki/Ingvar_Carlsson) "In office 13 March 1986 – 4 October 1991" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Sweden](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ52964%20wd%3AQ52968%20wd%3AQ52972%20wd%3AQ53286%20wd%3AQ53292%20wd%3AQ53294%20wd%3AQ53305%20wd%3AQ53310%20wd%3AQ53620%20wd%3AQ53628%20wd%3AQ53633%20wd%3AQ53637%20wd%3AQ53660%20wd%3AQ298317%20wd%3AQ53707%20wd%3AQ53713%20wd%3AQ53721%20wd%3AQ53733%20wd%3AQ53740%20wd%3AQ52922%20wd%3AQ53747%20wd%3AQ52920%20wd%3AQ2740012%20wd%3AQ4935873%20wd%3AQ1780398%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-moderate-party]: [Wikipedia: List of political parties in Sweden](https://en.wikipedia.org/wiki/List_of_political_parties_in_Sweden) "Ulf Kristersson Liberal conservatism Centre-right" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Sweden](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Sweden](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Sweden](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Sweden](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Sweden](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Sweden](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Sweden](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SE) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Sweden on 7 March 2024" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Sweden SE 1 January 1995" (checked 2026-12-23 by agent)

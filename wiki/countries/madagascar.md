@@ -17,6 +17,13 @@ government_office: Q23782691
 
 A republic whose president, Michael Randrianirina, took office in October 2025 after an army unit overthrew Andry Rajoelina.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Antananarivo |  |  | [^factbook] | feed:factbook |
+| Area | 587041 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -116,6 +123,18 @@ A republic whose president, Michael Randrianirina, took office in October 2025 a
 | Parliament | GJMP | 1 | 2024-05-29 |  | [^ipu-2024-05-29] | feed:ipu |
 | Parliament | Green Party | 1 | 2024-05-29 |  | [^ipu-2024-05-29] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity, suspended since 2025 | 1963-05-25 |  | [^in-african-union][^african-union-suspended] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 0.7 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -147,6 +166,8 @@ A republic whose president, Michael Randrianirina, took office in October 2025 a
 | Aged under 15 | 38.94 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.91 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 63.84 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 32.9 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -2227 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -156,6 +177,10 @@ A republic whose president, Michael Randrianirina, took office in October 2025 a
 | GDP per person | 594.94 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 4155465286 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 6410108381 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 8.05 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.04 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 5.53 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -219,6 +244,7 @@ A republic whose president, Michael Randrianirina, took office in October 2025 a
 | Energy use per person | 302.38 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 12.93 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 13.7 | percent of energy use | 2017 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.15 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -275,3 +301,12 @@ A republic whose president, Michael Randrianirina, took office in October 2025 a
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Madagascar 5 29 May 2024 Jul 2029 5 16 Nov 2023 Sep 2027" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Madagascar](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ1019%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Madagascar](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ315944%20wd%3AQ315953%20wd%3AQ727140%20wd%3AQ155554%20wd%3AQ57363%20wd%3AQ984519%20wd%3AQ468825%20wd%3AQ6064077%20wd%3AQ455641%20wd%3AQ2724337%20wd%3AQ2080781%20wd%3AQ57859%20wd%3AQ16326590%20wd%3AQ18785199%20wd%3AQ23782689%20wd%3AQ54806925%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^worldbank-growth]: [World Bank: GDP growth, Madagascar](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Madagascar](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Madagascar](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Madagascar](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Madagascar](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Madagascar](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Madagascar](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MG) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Madagascar 1963-05-25" (checked 2026-12-23 by agent)
+[^african-union-suspended]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "Suspended again in 2025 due to a military coup" (checked 2026-12-23 by agent)

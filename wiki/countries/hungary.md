@@ -17,6 +17,13 @@ government_office: Q3315094
 
 A parliamentary republic led by the prime minister, with a largely ceremonial president.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Budapest |  |  | [^factbook] | feed:factbook |
+| Area | 93028 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -179,6 +186,21 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 | Parliament | Hungarian Civic Union-Christian Democratic People's Party (FIDESZ-KDNP) | 52 | 2026-04-12 |  | [^ipu-2026-04-12] | feed:ipu |
 | Parliament | Our Homeland (Mi Hazánk) | 6 | 2026-04-12 |  | [^ipu-2026-04-12] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Warsaw Pact | founding member | 1955-05-14 | 1991-07-01 | [^in-warsaw-pact] | agent |
+| NATO |  | 1999-03-12 |  | [^in-nato] | agent |
+| European Union |  | 2004-05-01 |  | [^in-european-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.1 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 30000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -212,6 +234,8 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 | Aged under 15 | 14.35 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.41 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.72 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 70.69 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -16331 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -221,6 +245,10 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 | GDP per person | 25908 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 179026907176 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 167980299598 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.51 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 4.41 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4.52 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.4 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -274,6 +302,7 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 | Energy use per person | 2521 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 63.19 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 49.48 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 4.46 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 40240000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 48900000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 40 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -364,3 +393,13 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 [^karolyi-dates]: [Wikipedia: Mihály Károlyi](https://en.wikipedia.org/wiki/Mih%C3%A1ly_K%C3%A1rolyi) "as president between 16 November 1918 and 21 March 1919" (checked 2026-12-23 by agent)
 [^german-control]: [Wikipedia: Miklós Horthy](https://en.wikipedia.org/wiki/Mikl%C3%B3s_Horthy) "leading the Germans to invade and take control of the country in March 1944" (checked 2026-12-23 by agent)
 [^collective]: [Wikipedia: Károly Grósz](https://en.wikipedia.org/wiki/K%C3%A1roly_Gr%C3%B3sz) "On 26 June 1989, following an extraordinary party congress, he became a member of a four-man collective presidency chaired by Nyers." (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Hungary](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Hungary](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Hungary](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Hungary](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Hungary](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Hungary](https://data.worldbank.org/indicator/SM.POP.NETM?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Hungary](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Hungary Budapest 12 March 1999" (checked 2026-12-23 by agent)
+[^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "Treaty disestablished 1 July 1991 ... the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of ... Hungarian People's Republic" (checked 2026-12-23 by agent)
+[^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Hungary HU 1 May 2004" (checked 2026-12-23 by agent)

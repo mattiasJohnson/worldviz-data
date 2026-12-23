@@ -17,6 +17,13 @@ government_office: Q19842743
 
 A monarchy where the king holds wide executive and legislative powers, above all over the military, foreign policy and religion.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Rabat |  |  | [^factbook] | feed:factbook |
+| Area | 716550 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -121,6 +128,21 @@ A monarchy where the king holds wide executive and legislative powers, above all
 | Parliament | Progress and Socialism Party (PPS) | 19 | 2026-09-23 |  | [^ipu-2026-09-23] | feed:ipu |
 | Parliament | Constitutional Union (UC) | 17 | 2026-09-23 |  | [^ipu-2026-09-23] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League |  | 1958-10-01 |  | [^in-arab-league] | agent |
+| African Union | then the Organisation of African Unity | 1963-05-25 | 1984-11-12 | [^in-african-union][^left-oau] | agent |
+| African Union |  | 2017-01-31 |  | [^in-african-union-again] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 4 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 220000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -142,6 +164,8 @@ A monarchy where the king holds wide executive and legislative powers, above all
 | Aged under 15 | 25.2 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.21 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 75.49 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 63.13 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -56254 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -151,6 +175,10 @@ A monarchy where the king holds wide executive and legislative powers, above all
 | GDP per person | 4713 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 77161802295 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 93510261703 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.86 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 0.7 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 9 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.39 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -214,6 +242,7 @@ A monarchy where the king holds wide executive and legislative powers, above all
 | Energy use per person | 612.46 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 88.25 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 93.89 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 1.84 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -260,3 +289,14 @@ A monarchy where the king holds wide executive and legislative powers, above all
 [^power]: [Wikipedia: Morocco](https://en.wikipedia.org/wiki/Morocco) "king holds vast executive and legislative powers, especially over the military, foreign policy and religious affairs" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Morocco](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ401160%20wd%3AQ307596%20wd%3AQ176490%20wd%3AQ401360%20wd%3AQ1392535%20wd%3AQ401422%20wd%3AQ1394004%20wd%3AQ710964%20wd%3AQ307997%20wd%3AQ470946%20wd%3AQ317670%20wd%3AQ305956%20wd%3AQ307921%20wd%3AQ2033385%20wd%3AQ1638114%20wd%3AQ3067221%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-authenticity-and-modernity-party]: [Wikipedia: Authenticity and Modernity Party](https://en.wikipedia.org/wiki/Authenticity_and_Modernity_Party) "Political position Centre to centre-left" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Morocco](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Morocco](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Morocco](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Morocco](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Morocco](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Morocco](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Morocco](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MA) (checked 2026-12-23 by feed:worldbank)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Morocco ( 1958-10-01 ) 1 October 1958" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Morocco 1963-05-25" (checked 2026-12-23 by agent)
+[^left-oau]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "However, withdrew in 12 November 1984" (checked 2026-12-23 by agent)
+[^in-african-union-again]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "Morocco is the newest member state, having joined on 31 January 2017" (checked 2026-12-23 by agent)

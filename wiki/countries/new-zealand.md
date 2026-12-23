@@ -17,6 +17,13 @@ government_office: Q1071117
 
 A constitutional monarchy where the prime minister is head of government and the king's role is largely ceremonial.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Wellington |  |  | [^factbook] | feed:factbook |
+| Area | 268838 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -131,6 +138,13 @@ A constitutional monarchy where the prime minister is head of government and the
 | Parliament | Opportunity Party | 7 | 2026-11-07 |  | [^ipu-2026-11-07] | feed:ipu |
 | Parliament | Te Pāti Māori | 5 | 2026-11-07 |  | [^ipu-2026-11-07] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.2 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 8800 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -173,6 +187,8 @@ A constitutional monarchy where the prime minister is head of government and the
 | Aged under 15 | 17.88 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.57 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.01 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 84 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 17403 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -182,6 +198,10 @@ A constitutional monarchy where the prime minister is head of government and the
 | GDP per person | 49591 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 64603559667 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 67872925251 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.46 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.84 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.08 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 1.49 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -235,6 +255,7 @@ A constitutional monarchy where the prime minister is head of government and the
 | Energy use per person | 3572 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 52.77 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 35.16 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 6.01 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 43340000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 43340000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -290,3 +311,10 @@ A constitutional monarchy where the prime minister is head of government and the
 [^wikidata-parties]: [Wikidata: party membership of leaders, New Zealand](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1371024%20wd%3AQ206153%20wd%3AQ923806%20wd%3AQ742508%20wd%3AQ731342%20wd%3AQ1371015%20wd%3AQ1400226%20wd%3AQ1390488%20wd%3AQ637012%20wd%3AQ721770%20wd%3AQ284733%20wd%3AQ1237120%20wd%3AQ4476255%20wd%3AQ862430%20wd%3AQ737739%20wd%3AQ367589%20wd%3AQ1385100%20wd%3AQ558647%20wd%3AQ139785%20wd%3AQ235996%20wd%3AQ180383%20wd%3AQ57783%20wd%3AQ4384608%20wd%3AQ3606816%20wd%3AQ5106890%20wd%3AQ74370310%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^power]: [Wikipedia: Politics of New Zealand](https://en.wikipedia.org/wiki/Politics_of_New_Zealand) "his prime minister serves as the head of government ... The King's role is largely ceremonial" (checked 2026-12-23 by agent)
 [^stands-new-zealand-national-party]: [Wikipedia: New Zealand National Party](https://en.wikipedia.org/wiki/New_Zealand_National_Party) "Political position Centre-right" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, New Zealand](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, New Zealand](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, New Zealand](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=NZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, New Zealand](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=NZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, New Zealand](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, New Zealand](https://data.worldbank.org/indicator/SM.POP.NETM?locations=NZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, New Zealand](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=NZ) (checked 2026-12-23 by feed:worldbank)

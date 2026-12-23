@@ -87,6 +87,12 @@ A former state, from 1922 to 1991. The person who led it did not always hold the
 | Mikhail Gorbachev | Communist Party of the Soviet Union | 1950 | 1991 | [^wikidata-parties] | feed:parties |
 | Nikolai Ryzhkov | Communist Party of the Soviet Union | 1956 | 1991 | [^wikidata-parties] | feed:parties |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Warsaw Pact | founding member | 1955-05-14 | 1991-07-01 | [^in-warsaw-pact] | agent |
+
 [^wikidata-p35]: [Wikidata: Soviet Union, head of state](https://www.wikidata.org/wiki/Q15180#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Soviet Union, head of government](https://www.wikidata.org/wiki/Q15180#P6) (checked 2026-12-23 by feed:wikidata)
 [^leader-lenin]: [Wikipedia: List of leaders of the Soviet Union](https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union) "Vladimir Lenin ... 30 December 1922 ... 21 January 1924" (checked 2026-12-23 by agent)
@@ -98,3 +104,4 @@ A former state, from 1922 to 1991. The person who led it did not always hold the
 [^leader-chernenko]: [Wikipedia: List of leaders of the Soviet Union](https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union) "Konstantin Chernenko ... 9 February 1984 ... 10 March 1985" (checked 2026-12-23 by agent)
 [^leader-gorbachev]: [Wikipedia: List of leaders of the Soviet Union](https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union) "Mikhail Gorbachev ... 10 March 1985 ... 25 December 1991" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Soviet Union](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ229828%20wd%3AQ355639%20wd%3AQ186185%20wd%3AQ765165%20wd%3AQ152738%20wd%3AQ295781%20wd%3AQ325038%20wd%3AQ44071%20wd%3AQ127442%20wd%3AQ184267%20wd%3AQ30487%20wd%3AQ1394%20wd%3AQ294339%20wd%3AQ132899%20wd%3AQ855%20wd%3AQ180588%20wd%3AQ48093%20wd%3AQ35314%20wd%3AQ202770%20wd%3AQ315518%20wd%3AQ366524%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "Soviet Union ... Treaty disestablished 1 July 1991 ... the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of" (checked 2026-12-23 by agent)

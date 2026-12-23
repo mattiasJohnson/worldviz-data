@@ -17,6 +17,13 @@ government_office: Q2734978
 
 An authoritarian republic governed by President Emomali Rahmon.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Dushanbe |  |  | [^factbook] | feed:factbook |
+| Area | 144100 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -80,6 +87,20 @@ An authoritarian republic governed by President Emomali Rahmon.[^power]
 | Parliament | Socialist Party of Tajikistan (SPT) | 1 | 2025-03-02 |  | [^ipu-2025-03-02] | feed:ipu |
 | Parliament | Democratic Party of Tajikistan (DPT) | 1 | 2025-03-02 |  | [^ipu-2025-03-02] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| CSTO | then the Collective Security Treaty; founding member | 1992-05-15 |  | [^in-csto] | agent |
+| Shanghai Cooperation Organisation | founding member | 2001-06-15 |  | [^in-shanghai-cooperation-organisation] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.8 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 10000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -103,6 +124,8 @@ An authoritarian republic governed by President Emomali Rahmon.[^power]
 | Aged under 15 | 35.87 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.04 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.93 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 26.16 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -21606 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -112,6 +135,10 @@ An authoritarian republic governed by President Emomali Rahmon.[^power]
 | GDP per person | 1637 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 1617437191 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 6906352632 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 8.4 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.39 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 6.93 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 9.05 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -165,6 +192,7 @@ An authoritarian republic governed by President Emomali Rahmon.[^power]
 | Energy use per person | 419.77 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 64.28 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 32.01 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.92 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 24670000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 19470000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -235,3 +263,12 @@ An authoritarian republic governed by President Emomali Rahmon.[^power]
 [^power]: [Wikipedia: Politics of Tajikistan](https://en.wikipedia.org/wiki/Politics_of_Tajikistan) "In practice, Tajikistan is governed by President Emomali Rahmon who has headed an authoritarian regime with elements of a cult of personality since 1994" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Tajikistan 5 2 Mar 2025 Mar 2030 7 11 Oct 2020 Oct 2027" (checked 2026-12-23 by agent)
 [^stands-people-s-democratic-party-of-tajikistan]: [Wikipedia: People's Democratic Party of Tajikistan](https://en.wikipedia.org/wiki/People's_Democratic_Party_of_Tajikistan) "Political position Centre-right" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Tajikistan](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Tajikistan](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Tajikistan](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Tajikistan](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=TJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Tajikistan](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Tajikistan](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Tajikistan](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TJ) (checked 2026-12-23 by feed:worldbank)
+[^in-shanghai-cooperation-organisation]: [Wikipedia: Shanghai Cooperation Organisation](https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation) "Country Accession started Member since China — 15 June 2001 Kazakhstan Kyrgyzstan Russia Tajikistan Uzbekistan" (checked 2026-12-23 by agent)
+[^in-csto]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "On 15 May 1992, six post-Soviet states belonging to the Commonwealth of Independent States — Russia, Armenia, Kazakhstan, Kyrgyzstan, Tajikistan, and Uzbekistan—signed the Collective Security Treaty" (checked 2026-12-23 by agent)

@@ -17,6 +17,13 @@ government_office: Q2430415
 
 A republic led by its president since the office of prime minister was abolished in 2018.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Ankara |  |  | [^factbook] | feed:factbook |
+| Area | 783562 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -191,6 +198,20 @@ A republic led by its president since the office of prime minister was abolished
 | Parliament | Peoples' Democratic Party (HDP) | 2 | 2023-05-14 |  | [^ipu-2023-05-14] | feed:ipu |
 | Parliament | Democratic Left Party (DSP) | 1 | 2023-05-14 |  | [^ipu-2023-05-14] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| NATO |  | 1952-02-18 |  | [^in-nato] | agent |
+| G20 |  | 1999-09-26 |  | [^in-g20] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 2.3 | percent of GDP | 2025 | [^factbook] | feed:factbook |
+| Active armed forces | 495000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -213,6 +234,8 @@ A republic led by its president since the office of prime minister was abolished
 | Aged under 15 | 21.02 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.48 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.42 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 89.49 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -258205 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -222,6 +245,10 @@ A republic led by its president since the office of prime minister was abolished
 | GDP per person | 18664 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 396675107270 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 400721833544 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.74 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 34.88 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 8.52 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.83 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -275,6 +302,7 @@ A republic led by its president since the office of prime minister was abolished
 | Energy use per person | 1936 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 80.71 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 70.09 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 5.38 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 353860000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 351930000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -383,3 +411,12 @@ A republic led by its president since the office of prime minister was abolished
 [^akbulut-dates]: [Wikipedia: Yıldırım Akbulut](https://en.wikipedia.org/wiki/Y%C4%B1ld%C4%B1r%C4%B1m_Akbulut) "20th Prime Minister of Turkey In office 9 November 1989 – 23 June 1991" (checked 2026-12-23 by agent)
 [^inonu-1961]: [Wikipedia: İsmet İnönü](https://en.wikipedia.org/wiki/%C4%B0smet_%C4%B0n%C3%B6n%C3%BC) "1st Prime Minister of Turkey In office 20 November 1961 – 20 February 1965" (checked 2026-12-23 by agent)
 [^ozal-start]: [Wikipedia: Turgut Özal](https://en.wikipedia.org/wiki/Turgut_%C3%96zal) "he formed the government to become the 19th Prime minister on 13 December 1983" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Türkiye](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Türkiye](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Türkiye](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Türkiye](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=TR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Türkiye](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Türkiye](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Türkiye](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TR) (checked 2026-12-23 by feed:worldbank)
+[^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Turkey Ankara Istanbul 18 February 1952" (checked 2026-12-23 by agent)
+[^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)

@@ -17,6 +17,13 @@ government_office: Q30101440
 
 An absolute monarchy where the king holds executive authority over all branches of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Mbabane (administrative capital); Lobamba (royal and legislative capital) |  |  | [^factbook] | feed:factbook |
+| Area | 17364 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -62,6 +69,19 @@ An absolute monarchy where the king holds executive authority over all branches 
 | Cleopas Dlamini | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Russell Dlamini | Independent |  |  | [^party-russell-dlamini] | agent |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| African Union | first the Organisation of African Unity | 1968-09-24 |  | [^in-african-union] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.4 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 3000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -85,6 +105,8 @@ An absolute monarchy where the king holds executive authority over all branches 
 | Aged under 15 | 33 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.72 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 64.26 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 26.72 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -5775 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -94,6 +116,10 @@ An absolute monarchy where the king holds executive authority over all branches 
 | GDP per person | 4300 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 2885473081 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 2925441954 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.84 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.6 | percent in a year | 2019 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 34.2 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 3 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -157,6 +183,7 @@ An absolute monarchy where the king holds executive authority over all branches 
 | Energy use per person | 977.31 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 27.56 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 17.29 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.88 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -193,3 +220,11 @@ An absolute monarchy where the king holds executive authority over all branches 
 [^power]: [Wikipedia: Mswati III](https://en.wikipedia.org/wiki/Mswati_III) "He is the head of an absolute monarchy, holding executive authority over all branches of government" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Eswatini](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57715%20wd%3AQ57973856%20wd%3AQ16973942%20wd%3AQ107600891%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-russell-dlamini]: [Wikipedia: Russell Dlamini](https://en.wikipedia.org/wiki/Russell_Dlamini) "Party Independent" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Eswatini](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Eswatini](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Eswatini](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Eswatini](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Eswatini](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Eswatini](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Eswatini](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Eswatini 1968-09-24" (checked 2026-12-23 by agent)

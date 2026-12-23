@@ -15,10 +15,18 @@ flag: il
 
 A parliamentary republic led by the prime minister, with a mostly ceremonial president.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Jerusalem |  |  | [^factbook] | feed:factbook |
+| Area | 21937 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| = Head of government |  | 1948-05-14 | 2026-12-10 | [^power-pm] | agent |
 | = Head of government |  | 2026-12-10 |  | [^power] | agent |
 
 ## Head of state
@@ -178,6 +186,14 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 | Parliament | Shas | 6 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
 | Parliament | Religious Zionism | 6 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 8 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 170000 | people | 2025 | [^factbook] | feed:factbook |
+| Nuclear warheads | 90 | warheads ready for use or in store | 2026 | [^nuclear-warheads] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -203,6 +219,8 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 | Aged under 15 | 27.16 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.87 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.2 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 91.58 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 11466 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -212,6 +230,10 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 | GDP per person | 60911 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 173682188752 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 157421800124 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 3.49 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 3.04 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.49 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.44 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -265,6 +287,7 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 | Energy use per person | 2443 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 95.55 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 4.74 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 5.77 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 82100000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 75700000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -334,3 +357,12 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 [^wikidata-elections]: [Wikidata: presidential elections, Israel](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ801%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Israel](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ37610%20wd%3AQ172183%20wd%3AQ974766%20wd%3AQ128894%20wd%3AQ1720966%20wd%3AQ299100%20wd%3AQ110330%20wd%3AQ311583%20wd%3AQ736237%20wd%3AQ181832%20wd%3AQ57410%20wd%3AQ455854%20wd%3AQ208477%20wd%3AQ34060%20wd%3AQ43723%20wd%3AQ60206%20wd%3AQ93181%20wd%3AQ39318%20wd%3AQ1396120%20wd%3AQ796885%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-yashar]: [Wikipedia: Yashar (political party)](https://en.wikipedia.org/wiki/Yashar_%28political_party%29) "is a centrist to centre-right political party in Israel led by Gadi Eisenkot" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Israel](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Israel](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Israel](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Israel](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Israel](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Israel](https://data.worldbank.org/indicator/SM.POP.NETM?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Israel](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... Israel 90" (checked 2026-12-23 by agent)
+[^power-pm]: [Wikipedia: Prime Minister of Israel](https://en.wikipedia.org/wiki/Prime_Minister_of_Israel) "the president's role is mostly ceremonial, while the prime minister is vested with de jure and de facto executive authority ... The office of Prime Minister came into existence on 14 May 1948" (checked 2026-12-23 by agent)

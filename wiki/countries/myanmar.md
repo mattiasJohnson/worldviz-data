@@ -17,10 +17,18 @@ government_office: Q852152
 
 A country ruled by Min Aung Hlaing since a military coup in February 2021. Min Aung Hlaing became president in April 2026.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Area | 676578 | square kilometres |  | [^factbook] | feed:factbook |
+| Capital | Naypyidaw |  |  | [^capital] | agent |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Ne Win | Head of the junta, then of the only party | 1962 | 1988-07 | [^leader-ne-win] | agent |
 | Min Aung Hlaing |  | 2021-02 |  | [^power] | agent |
 
 ## Head of state
@@ -121,6 +129,19 @@ A country ruled by Min Aung Hlaing since a military coup in February 2021. Min A
 | Parliament | Wa National Party | 1 | 2020-11-08 |  | [^ipu-2020-11-08] | feed:ipu |
 | Parliament | Zomi Congress for Democracy (Zomi CD) | 1 | 2020-11-08 |  | [^ipu-2020-11-08] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| ASEAN |  | 1997-07-23 |  | [^in-asean] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3.9 | percent of GDP | 2023 | [^factbook] | feed:factbook |
+| Active armed forces | 150000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -151,6 +172,8 @@ A country ruled by Min Aung Hlaing since a military coup in February 2021. Min A
 | Aged under 15 | 24.08 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.1 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 67.09 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 30.58 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -39661 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -158,6 +181,12 @@ A country ruled by Min Aung Hlaing since a military coup in February 2021. Min A
 |---|---|---|---|---|---|
 | GDP | 84501873571 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 1541 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP growth | -2.01 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 8.83 | percent in a year | 2019 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 3.05 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 8.68 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Exports of goods and services | 20400000000 | US dollars | 2021 | [^factbook] | feed:factbook |
+| Imports of goods and services | 23100000000 | US dollars | 2021 | [^factbook] | feed:factbook |
 
 ## Trade
 
@@ -211,6 +240,7 @@ A country ruled by Min Aung Hlaing since a military coup in February 2021. Min A
 | Energy use per person | 417 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 45.62 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -10.03 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 0.58 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 21710000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 21920000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -269,3 +299,13 @@ A country ruled by Min Aung Hlaing since a military coup in February 2021. Min A
 [^min-aung-hlaing-acting]: [Wikipedia: Min Aung Hlaing](https://en.wikipedia.org/wiki/Min_Aung_Hlaing) "11th President of Myanmar Incumbent Assumed office 10 April 2026 Acting: 7 August 2025 – 10 April 2026" (checked 2026-12-23 by agent)
 [^min-aung-hlaing-pm]: [Wikipedia: Min Aung Hlaing](https://en.wikipedia.org/wiki/Min_Aung_Hlaing) "12th Prime Minister of Myanmar In office 1 August 2021 – 31 July 2025" (checked 2026-12-23 by agent)
 [^thein-sein-appointed]: [Wikipedia: Thein Sein](https://en.wikipedia.org/wiki/Thein_Sein) "formally appointed as General Soe Win's permanent successor on 24 October 2007" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Myanmar](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Myanmar](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Myanmar](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Myanmar](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Myanmar](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Myanmar](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Myanmar](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MM) (checked 2026-12-23 by feed:worldbank)
+[^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "Myanmar Naypyidaw 676,578 51,419,420 81 258,677 0.609 Burmese kyat (MMK; K) Burmese Min Aung Hlaing 23 July 1997" (checked 2026-12-23 by agent)
+[^capital]: [Wikipedia: Myanmar](https://en.wikipedia.org/wiki/Myanmar) "Capital Naypyidaw" (checked 2026-12-23 by agent)
+[^leader-ne-win]: [Wikipedia: Ne Win](https://en.wikipedia.org/wiki/Ne_Win) "Ne Win was Burma's military dictator during the Socialist Republic of the Union of Burma period of 1962 to 1988 ... Ne Win resigned in July 1988" (checked 2026-12-23 by agent)

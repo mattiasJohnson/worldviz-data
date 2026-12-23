@@ -18,6 +18,13 @@ government_office: Q889927
 
 An absolute monarchy where the sultan is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Bandar Seri Begawan |  |  | [^factbook] | feed:factbook |
+| Area | 5765 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -35,6 +42,19 @@ An absolute monarchy where the sultan is both head of state and head of governme
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
 | Hassanal Bolkiah | Sultan | 1967-10-05 |  | [^wikidata-p6-earlier] | feed:wikidata |
+
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| ASEAN |  | 1984-01-07 |  | [^in-asean] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 3 | percent of GDP | 2023 | [^factbook] | feed:factbook |
+| Active armed forces | 7000 | people | 2025 | [^factbook] | feed:factbook |
 
 ## People
 
@@ -60,6 +80,8 @@ An absolute monarchy where the sultan is both head of state and head of governme
 | Aged under 15 | 20.63 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.73 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 75.5 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 75.01 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 0 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -69,6 +91,10 @@ An absolute monarchy where the sultan is both head of state and head of governme
 | GDP per person | 32160 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 10758583397 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 7822316770 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 0.98 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | -0.3 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 5.28 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 24.28 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -122,6 +148,7 @@ An absolute monarchy where the sultan is both head of state and head of governme
 | Energy use per person | 8930 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 99.99 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -203.83 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 20.24 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 5560000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 5560000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -165,3 +192,11 @@ An absolute monarchy where the sultan is both head of state and head of governme
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Sultan)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ889927%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^power]: [Wikipedia: Politics of Brunei](https://en.wikipedia.org/wiki/Politics_of_Brunei) "whereby the Sultan of Brunei is both head of state and head of government ... The Sultan holds absolute power in the state for administrative purposes" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Brunei](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Brunei](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Brunei](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Brunei](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=BN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Brunei](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Brunei](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Brunei](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BN) (checked 2026-12-23 by feed:worldbank)
+[^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "Brunei dollar (BND; B$) Malay Hassanal Bolkiah 7 January 1984" (checked 2026-12-23 by agent)

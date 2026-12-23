@@ -16,6 +16,13 @@ government_office: Q1145714
 
 A republic where both the president and the prime minister have power, and the presidency is generally seen as the stronger office.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Kyiv |  |  | [^factbook] | feed:factbook |
+| Area | 603550 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -123,6 +130,13 @@ A republic where both the president and the prime minister have power, and the p
 | Parliament | United Center | 1 | 2019-07-21 |  | [^ipu-2019-07-21] | feed:ipu |
 | Parliament | Bila Tserkva Together | 1 | 2019-07-21 |  | [^ipu-2019-07-21] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Active armed forces | 850000-1000000 | people | 2025 | [^factbook] | feed:factbook |
+| Military spending | 39.56 | percent of GDP | 2025 | [^military-2025] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -157,6 +171,8 @@ A republic where both the president and the prime minister have power, and the p
 | Aged under 15 | 13.69 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 0.99 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 74.69 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 69.6 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 1702358 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -166,6 +182,10 @@ A republic where both the president and the prime minister have power, and the p
 | GDP per person | 5866 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 54272867488 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 111072990302 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 1.82 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 12.73 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 9.83 | percent of the labour force | 2021 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 7.51 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -219,6 +239,7 @@ A republic where both the president and the prime minister have power, and the p
 | Energy use per person | 1642 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 68.41 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 23.23 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.13 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 111510000000 | kWh | 2022 | [^ember-electricity] | feed:electricity |
 | Electricity used | 111610000000 | kWh | 2022 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 55.8 | percent | 2022 | [^ember-electricity] | feed:electricity |
@@ -282,3 +303,11 @@ A republic where both the president and the prime minister have power, and the p
 [^shared-power]: [Wikipedia: Politics of Ukraine](https://en.wikipedia.org/wiki/Politics_of_Ukraine) "the president of Ukraine had to cohabit with a powerful prime minister . The Constitutional Amendments took force between January and May 2006. The Constitutional Court of Ukraine in October 2010 overturned the 2004 amendments" (checked 2026-12-23 by agent)
 [^reinstated]: [Wikipedia: Politics of Ukraine](https://en.wikipedia.org/wiki/Politics_of_Ukraine) "On 21 February 2014, the parliament passed a law that reinstated the 8 December 2004 amendments of the constitution" (checked 2026-12-23 by agent)
 [^zelenskyy]: [Wikipedia: President of Ukraine](https://en.wikipedia.org/wiki/President_of_Ukraine) "the post of president is generally thought of as the more powerful role. The current president is Volodymyr Zelenskyy , who took the oath of office on 20 May 2019" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Ukraine](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=UA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Ukraine](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=UA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Ukraine](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=UA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Ukraine](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=UA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Ukraine](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=UA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Ukraine](https://data.worldbank.org/indicator/SM.POP.NETM?locations=UA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Ukraine](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=UA) (checked 2026-12-23 by feed:worldbank)
+[^military-2025]: [Wikipedia: List of countries with highest military expenditures](https://en.wikipedia.org/wiki/List_of_countries_with_highest_military_expenditures) "Rank Country % of GDP Military spending 2025 (US$ bn) 1 Ukraine 39.56% 84.1" (checked 2026-12-23 by agent)

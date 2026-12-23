@@ -17,10 +17,18 @@ government_office: Q1999325
 
 A constitutional monarchy, where Hun Sen has been seen as the real leader since about 1993.[^power] Hun Manet, a son of Hun Sen,[^hun-manet] has been prime minister since 2023.[^hun-manet-office]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Phnom Penh |  |  | [^factbook] | feed:factbook |
+| Area | 181035 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Pol Pot | Head of the Khmer Rouge | 1975 | 1979 | [^leader-pol-pot] | agent |
 | Hun Sen | President of the Cambodian People's Party and of the Senate | 1993 |  | [^power] | agent |
 
 ## Head of state
@@ -127,6 +135,18 @@ A constitutional monarchy, where Hun Sen has been seen as the real leader since 
 | Parliament | Cambodian People's Party (CPP) | 120 | 2023-07-23 |  | [^ipu-2023-07-23] | feed:ipu |
 | Parliament | United National Front for an Independent, Neutral, Peaceful and Co-operative Cambodia (FUNCINPEC) | 5 | 2023-07-23 |  | [^ipu-2023-07-23] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| ASEAN |  | 1999-04-30 |  | [^in-asean] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -154,6 +174,8 @@ A constitutional monarchy, where Hun Sen has been seen as the real leader since 
 | Aged under 15 | 29.5 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.55 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 70.82 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 41.11 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -31469 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -163,6 +185,10 @@ A constitutional monarchy, where Hun Sen has been seen as the real leader since 
 | GDP per person | 2872 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 35193057307 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 34576163751 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 5.35 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.35 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 0.26 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.84 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -216,6 +242,7 @@ A constitutional monarchy, where Hun Sen has been seen as the real leader since 
 | Energy use per person | 593.19 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 65.7 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 66.63 | percent of energy use | 2023 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 1.1 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 17760000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 22390000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from hydropower | 29.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
@@ -266,3 +293,12 @@ A constitutional monarchy, where Hun Sen has been seen as the real leader since 
 [^power]: [Wikipedia: Hun Sen](https://en.wikipedia.org/wiki/Hun_Sen) "He is the president of the Cambodian People's Party (CPP) ... Hun Sen has been regarded as the de facto leader of Cambodia since circa 1993 ... in 2024 , was appointed president of the Senate, ensuring his continued influence" (checked 2026-12-23 by agent)
 [^hun-manet]: [Wikipedia: Hun Manet](https://en.wikipedia.org/wiki/Hun_Manet) "as the second son of Hun Sen and Bun Rany" (checked 2026-12-23 by agent)
 [^hun-manet-office]: [Wikipedia: Hun Manet](https://en.wikipedia.org/wiki/Hun_Manet) "Prime Minister of Cambodia Incumbent Assumed office 22 August 2023" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Cambodia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=KH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Cambodia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=KH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Cambodia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=KH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Cambodia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=KH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Cambodia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Cambodia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=KH) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Cambodia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KH) (checked 2026-12-23 by feed:worldbank)
+[^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "Cambodian riel (KHR; ៛) United States dollar (USD; $) Khmer Norodom Sihamoni Hun Manet 30 April 1999" (checked 2026-12-23 by agent)
+[^leader-pol-pot]: [Wikipedia: Pol Pot](https://en.wikipedia.org/wiki/Pol_Pot) "dictator who ruled Democratic Kampuchea from 1975 until his overthrow in 1979" (checked 2026-12-23 by agent)

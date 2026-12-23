@@ -17,6 +17,13 @@ government_office: Q778651
 
 A one-party state, where the general secretary of the Lao People's Revolutionary Party is the real leader.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Vientiane |  |  | [^factbook] | feed:factbook |
+| Area | 236800 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -87,6 +94,18 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 | Parliament | Independents | 6 | 2021-02-21 | 2026-02-22 | [^ipu-2021-02-21] | feed:ipu |
 | Parliament | Lao People's Revolutionary Party (LPRP) | 175 | 2026-02-22 |  | [^ipu-2026-02-22] | feed:ipu |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| ASEAN |  | 1997-07-23 |  | [^in-asean] | agent |
+
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Active armed forces | 30000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -119,6 +138,8 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 | Aged under 15 | 29.84 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.4 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 69.22 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 40.31 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -10645 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -128,6 +149,10 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 | GDP per person | 2325 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 5284450716 | US dollars | 2016 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 6664547720 | US dollars | 2016 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.83 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 7.74 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 1.19 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 5.38 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -181,6 +206,7 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 | Energy use per person | 842.01 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 70.71 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -59.15 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 3.35 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 52310000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 15610000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -238,3 +264,11 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 [^wikidata-parties]: [Wikidata: party membership of leaders, Laos](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ320103%20wd%3AQ878933%20wd%3AQ320100%20wd%3AQ360138%20wd%3AQ57444%20wd%3AQ470024%20wd%3AQ58323%20wd%3AQ469498%20wd%3AQ2196351%20wd%3AQ986768%20wd%3AQ354684%20wd%3AQ57826%20wd%3AQ7180477%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^power]: [Wikipedia: Thongloun Sisoulith](https://en.wikipedia.org/wiki/Thongloun_Sisoulith) "on 15 January 2021, he was elected the party's general secretary, and hence the de facto leader of Laos" (checked 2026-12-23 by agent)
 [^party-saleumxay-kommasith]: [Wikipedia: Saleumxay Kommasith](https://en.wikipedia.org/wiki/Saleumxay_Kommasith) "Party Lao People's Revolutionary Party" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Laos](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Laos](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Laos](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Laos](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=LA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Laos](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=LA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Laos](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Laos](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=LA) (checked 2026-12-23 by feed:worldbank)
+[^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "Laos Vientiane 236,800 6,492,400 24 62,797 0.617 Lao kip (LAK; ₭) Lao Thongloun Sisoulith Sonexay Siphandone 23 July 1997" (checked 2026-12-23 by agent)

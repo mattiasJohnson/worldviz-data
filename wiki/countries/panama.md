@@ -18,10 +18,19 @@ government_office: Q886965
 
 A republic led by a president who is both head of state and head of government.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Panama City |  |  | [^factbook] | feed:factbook |
+| Area | 75420 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Omar Torrijos | Commander of the National Guard | 1968 | 1981-07-31 | [^leader-torrijos] | agent |
+| Manuel Noriega | Commander of the military | 1983 | 1989 | [^leader-noriega] | agent |
 | = Head of state |  | 2024-07-01 |  | [^power] | agent |
 
 ## Head of state
@@ -148,6 +157,12 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | People's Party (PP) | 2 | 2024-05-05 |  | [^ipu-2024-05-05] | feed:ipu |
 | Parliament | Nationalist Republican Liberal Movement (MOLIRENA) | 1 | 2024-05-05 |  | [^ipu-2024-05-05] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.1 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -179,6 +194,8 @@ A republic led by a president who is both head of state and head of government.[
 | Aged under 15 | 24.53 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.11 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 79.78 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 66.15 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | 6151 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -188,6 +205,10 @@ A republic led by a president who is both head of state and head of government.[
 | GDP per person | 19841 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 40193358150 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 35569841398 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.37 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | -0.19 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 8.36 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 3.66 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -241,6 +262,7 @@ A republic led by a president who is both head of state and head of government.[
 | Energy use per person | 1002 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 76.01 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 203.66 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 2.74 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 13430000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity used | 13290000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -299,3 +321,12 @@ A republic led by a president who is both head of state and head of government.[
 [^wikidata-parties]: [Wikidata: party membership of leaders, Panama](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ3509285%20wd%3AQ322234%20wd%3AQ888186%20wd%3AQ721719%20wd%3AQ338983%20wd%3AQ603836%20wd%3AQ338915%20wd%3AQ338952%20wd%3AQ338997%20wd%3AQ176091%20wd%3AQ665630%20wd%3AQ739390%20wd%3AQ443831%20wd%3AQ231946%20wd%3AQ276283%20wd%3AQ57491%20wd%3AQ1134096%20wd%3AQ28122455%20wd%3AQ108454869%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-realizing-goals]: [Wikipedia: Realizing Goals](https://en.wikipedia.org/wiki/Realizing_Goals) "Political position Right-wing" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Panama](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ804%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^worldbank-growth]: [World Bank: GDP growth, Panama](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Panama](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Panama](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Panama](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=PA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Panama](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Panama](https://data.worldbank.org/indicator/SM.POP.NETM?locations=PA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Panama](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=PA) (checked 2026-12-23 by feed:worldbank)
+[^leader-torrijos]: [Wikipedia: Omar Torrijos](https://en.wikipedia.org/wiki/Omar_Torrijos) "February 13, 1929 – July 31, 1981 ... de facto president of Panama , as well as the Commander of the Panamanian National Guard from 1968 to his death in 1981" (checked 2026-12-23 by agent)
+[^leader-noriega]: [Wikipedia: Manuel Noriega](https://en.wikipedia.org/wiki/Manuel_Noriega) "de facto ruler of Panama from 1983 to 1989. He never officially served as president of Panama, instead ruling as an unelected military dictator through puppet presidents ... Noriega, now head of the PDF, thus became the de facto ruler of Panama" (checked 2026-12-23 by agent)

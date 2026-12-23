@@ -17,6 +17,19 @@ government_office: Q15305714
 
 A country split between rival governments. One, recognised by the UN, controls the west and the capital Tripoli. The other controls the east, backed by the army of Khalifa Haftar.[^power] Real power is left empty, because no one rules the whole country.
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Tripoli |  |  | [^factbook] | feed:factbook |
+| Area | 1759540 | square kilometres |  | [^factbook] | feed:factbook |
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Muammar Gaddafi | Revolutionary leader | 1969 | 2011 | [^leader-gaddafi] | agent |
+
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
@@ -80,6 +93,14 @@ A country split between rival governments. One, recognised by the UN, controls t
 | Fayez al-Sarraj | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Abdul Hamid Dbeibeh | Independent |  |  | [^wikidata-parties] | feed:parties |
 
+## Memberships
+
+| Group | Note | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Arab League |  | 1953-03-28 |  | [^in-arab-league] | agent |
+| OPEC |  | 1962 |  | [^in-opec] | agent |
+| African Union | first the Organisation of African Unity | 1963-05-25 |  | [^in-african-union] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -108,6 +129,8 @@ A country split between rival governments. One, recognised by the UN, controls t
 | Aged under 15 | 26.85 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.3 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.12 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 87.91 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -172 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -117,6 +140,10 @@ A country split between rival governments. One, recognised by the UN, controls t
 | GDP per person | 5974 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 35918792737 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 38428287389 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 15.87 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | 2.13 | percent in a year | 2024 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 18.76 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 61.03 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -180,6 +207,7 @@ A country split between rival governments. One, recognised by the UN, controls t
 | Energy use per person | 3322 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 97.41 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -185.84 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 8.66 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
 
@@ -225,3 +253,14 @@ A country split between rival governments. One, recognised by the UN, controls t
 [^election-president]: [Wikipedia: Next Libyan presidential election](https://en.wikipedia.org/wiki/Next_Libyan_presidential_election) "In June 2026, the heads of the HoR, the High Council of State and the Presidential Council agreed on holding elections by 17 February 2027" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Libya](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ105319610%20wd%3AQ307242%20wd%3AQ307121%20wd%3AQ296724%20wd%3AQ715354%20wd%3AQ57847%20wd%3AQ15925685%20wd%3AQ16747415%20wd%3AQ21089561%20wd%3AQ105319569%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^abusahmain-disputed]: [Wikipedia: Nouri Abusahmain](https://en.wikipedia.org/wiki/Nouri_Abusahmain) "Abusahmain's position as head of state was disputed by Abu Bakr Baira from 4 August 2014 to 5 August 2014, then by Aguila Saleh Issa from 5 August 2014 to 5 April 2016" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Libya](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Libya](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Libya](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Libya](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=LY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Libya](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=LY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Libya](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Libya](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=LY) (checked 2026-12-23 by feed:worldbank)
+[^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "Libya North Africa Since 1962" (checked 2026-12-23 by agent)
+[^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Libya ( 1953-03-28 ) 28 March 1953" (checked 2026-12-23 by agent)
+[^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Libya 1963-05-25" (checked 2026-12-23 by agent)
+[^leader-gaddafi]: [Wikipedia: Muammar Gaddafi](https://en.wikipedia.org/wiki/Muammar_Gaddafi) "ruled Libya from 1969 until his overthrow by Libyan rebel forces in 2011" (checked 2026-12-23 by agent)

@@ -18,6 +18,13 @@ government_office: Q1758894
 
 A republic where the president is head of state, head of government and commander of the armed forces.[^power]
 
+## Basics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Capital | Colombo (commercial capital); Sri Jayewardenepura Kotte (legislative capital) |  |  | [^factbook] | feed:factbook |
+| Area | 65610 | square kilometres |  | [^factbook] | feed:factbook |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -127,6 +134,13 @@ A republic where the president is head of state, head of government and commande
 | Parliament | Jaffna - Independent Group 17 | 1 | 2024-11-14 |  | [^ipu-2024-11-14] | feed:ipu |
 | Parliament | Sri Lanka Labour Party | 1 | 2024-11-14 |  | [^ipu-2024-11-14] | feed:ipu |
 
+## Defence
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Military spending | 1.5 | percent of GDP | 2024 | [^factbook] | feed:factbook |
+| Active armed forces | 210000 | people | 2025 | [^factbook] | feed:factbook |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -155,6 +169,8 @@ A republic where the president is head of state, head of government and commande
 | Aged under 15 | 21.7 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.95 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.67 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Living in towns and cities | 20.45 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
+| Net migration | -30724 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
 ## Economy
 
@@ -164,6 +180,10 @@ A republic where the president is head of state, head of government and commande
 | GDP per person | 5002 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
 | Exports of goods and services | 20641294838 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 24857449229 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+| GDP growth | 4.95 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
+| Inflation | -4.76 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
+| Unemployment | 4 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
+| Income from natural resources | 0.08 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 
 ## Trade
 
@@ -217,6 +237,7 @@ A republic where the president is head of state, head of government and commande
 | Energy use per person | 439.07 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 49.31 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 59.52 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Carbon dioxide per person | 1.06 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 | Electricity made | 17250000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity used | 17250000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
@@ -277,3 +298,10 @@ A republic where the president is head of state, head of government and commande
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Sri Lanka 5 14 Nov 2024 21 Feb 2030 5 21 Sep 2024 Sep 2029" (checked 2026-12-23 by agent)
 [^party-anura-kumara-dissanayake]: [Wikipedia: Anura Kumara Dissanayake](https://en.wikipedia.org/wiki/Anura_Kumara_Dissanayake) "Party National People's Power" (checked 2026-12-23 by agent)
 [^stands-national-people-s-power]: [Wikipedia: National People's Power](https://en.wikipedia.org/wiki/National_People's_Power) "Political position Left-wing" (checked 2026-12-23 by agent)
+[^worldbank-growth]: [World Bank: GDP growth, Sri Lanka](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-inflation]: [World Bank: Inflation, Sri Lanka](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-unemployment]: [World Bank: Unemployment, Sri Lanka](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-resource-income]: [World Bank: Income from natural resources, Sri Lanka](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=LK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-urban]: [World Bank: Living in towns and cities, Sri Lanka](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=LK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-migration]: [World Bank: Net migration, Sri Lanka](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Sri Lanka](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=LK) (checked 2026-12-23 by feed:worldbank)
