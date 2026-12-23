@@ -270,6 +270,33 @@ A republic led by a president who is both head of state and head of government.[
 | Natural gas, production | 1362000000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 474000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1901-06-25 | Germán Riesco | [^wikidata-elections] | feed:presidents |
+| 1906-06-25 | Pedro Montt | [^wikidata-elections] | feed:presidents |
+| 1910-10-15 | Ramón Barros Luco | [^wikidata-elections] | feed:presidents |
+| 1915-06-25 | Juan Luis Sanfuentes | [^wikidata-elections] | feed:presidents |
+| 1920-06-25 | Arturo Alessandri | [^wikidata-elections] | feed:presidents |
+| 1925-10-22 | Emiliano Figueroa | [^wikidata-elections] | feed:presidents |
+| 1927-05-22 | Carlos Ibáñez del Campo | [^wikidata-elections] | feed:presidents |
+| 1931-10-04 | Juan Esteban Montero | [^wikidata-elections] | feed:presidents |
+| 1938-10-25 | Pedro Aguirre Cerda | [^wikidata-elections] | feed:presidents |
+| 1942-02-01 | Juan Antonio Ríos | [^wikidata-elections] | feed:presidents |
+| 1946-09-04 | Gabriel González Videla | [^wikidata-elections] | feed:presidents |
+| 1952-09-04 | Carlos Ibáñez del Campo | [^wikidata-elections] | feed:presidents |
+| 1958-09-04 | Jorge Alessandri | [^wikidata-elections] | feed:presidents |
+| 1964-09-04 | Eduardo Frei Montalva | [^wikidata-elections] | feed:presidents |
+| 1970-09-04 | Salvador Allende | [^wikidata-elections] | feed:presidents |
+| 1989-12-14 | Patricio Aylwin | [^wikidata-elections] | feed:presidents |
+| 1993-12-11 | Eduardo Frei Ruiz-Tagle | [^wikidata-elections] | feed:presidents |
+| 2000-01-16 | Ricardo Lagos | [^wikidata-elections] | feed:presidents |
+| 2005-12-11 | Michelle Bachelet | [^wikidata-elections] | feed:presidents |
+| 2010-01-17 | Sebastián Piñera | [^wikidata-elections] | feed:presidents |
+| 2013-12-15 | Michelle Bachelet | [^wikidata-elections] | feed:presidents |
+| 2017-12-17 | Sebastián Piñera | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -305,3 +332,4 @@ A republic led by a president who is both head of state and head of government.[
 [^pinochet]: [Wikipedia: Augusto Pinochet](https://en.wikipedia.org/wiki/Augusto_Pinochet) "President of Chile (de facto) In office 17 December 1974 – 11 March 1990" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Chile](https://en.wikipedia.org/wiki/Politics_of_Chile) "the President of Chile serves as both head of state and head of government ... Executive power is exercised by the president and their cabinet." (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Chile 4 16 Nov 2025 Nov 2029 4 16 Nov 2025 Nov 2029" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Chile](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ298%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

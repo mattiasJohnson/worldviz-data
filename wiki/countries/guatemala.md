@@ -278,6 +278,16 @@ A republic led by a president who is both head of state and head of government.[
 | Oil, production | 6000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Natural gas, production | 2016000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2007-09-09 | Álvaro Colom | [^wikidata-elections] | feed:presidents |
+| 2011-11-06 | Otto Pérez Molina | [^wikidata-elections] | feed:presidents |
+| 2015-05-14 | Alejandro Maldonado | [^wikidata-elections] | feed:presidents |
+| 2015-09-06 | Jimmy Morales | [^wikidata-elections] | feed:presidents |
+| 2019-08-11 | Alejandro Giammattei | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -313,3 +323,4 @@ A republic led by a president who is both head of state and head of government.[
 [^romeo-lucas-garcia]: [Wikipedia: Fernando Romeo Lucas García](https://en.wikipedia.org/wiki/Fernando_Romeo_Lucas_Garc%C3%ADa) "President of Guatemala In office July 1, 1978 ... March 23, 1982" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: President of Guatemala](https://en.wikipedia.org/wiki/President_of_Guatemala) "is the head of state and head of government of Guatemala" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2027 Guatemalan general election](https://en.wikipedia.org/wiki/2027_Guatemalan_general_election) "General elections will be held in Guatemala in June 2027 to elect the president and vice president" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Guatemala](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ774%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

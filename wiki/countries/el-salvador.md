@@ -230,6 +230,18 @@ A republic led by a president who is both head of state and head of government.[
 |---|---|---|---|---|---|---|
 | Oil, production | 3 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1923-01-14 | Alfonso Quiñónez Molina | [^wikidata-elections] | feed:presidents |
+| 1982-03-28 | Álvaro Magaña | [^wikidata-elections] | feed:presidents |
+| 1999-03-07 | Francisco Flores Pérez | [^wikidata-elections] | feed:presidents |
+| 2004-03-21 | Antonio Saca | [^wikidata-elections] | feed:presidents |
+| 2009-03-15 | Mauricio Funes | [^wikidata-elections] | feed:presidents |
+| 2014-02-02 | Salvador Sánchez Cerén | [^wikidata-elections] | feed:presidents |
+| 2019-02-03 | Nayib Bukele | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -264,3 +276,4 @@ A republic led by a president who is both head of state and head of government.[
 [^junta]: [Wikipedia: Revolutionary Government Junta of El Salvador](https://en.wikipedia.org/wiki/Revolutionary_Government_Junta_of_El_Salvador) "joint civilian-military dictatorships that ruled El Salvador between 15 October 1979 and 2 May 1982" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: President of El Salvador](https://en.wikipedia.org/wiki/President_of_El_Salvador) "is the head of state and head of government of El Salvador" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2027 Salvadoran general election](https://en.wikipedia.org/wiki/2027_Salvadoran_general_election) "Presidential elections are scheduled to be held in El Salvador on 28 February 2027" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, El Salvador](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ792%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

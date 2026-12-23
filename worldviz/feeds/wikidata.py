@@ -178,6 +178,8 @@ def run(pages, today: str) -> list[str]:
     full = lambda found: [{**who[b["who"]], **b} for b in found if b["who"] in who]
     for page in pages:
         for prop, (section, title) in SECTIONS.items():
+            if section in page.meta.get("by_hand", "").split("; "):  # an office held by several people at once
+                continue
             rows = tidy(full(current[page.slug, prop]), page, notes, section)
             refs = [Ref(f"wikidata-{prop.lower()}", f"Wikidata: {page.name}, {section.lower()}", f"https://www.wikidata.org/wiki/{page.meta['wikidata']}#{prop}", "", today, "feed:wikidata")]
             for r in rows:

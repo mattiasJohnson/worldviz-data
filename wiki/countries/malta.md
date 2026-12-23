@@ -1,0 +1,197 @@
+---
+name: Malta
+map: 338
+from: 1964-09-21
+iso2: MT
+iso3: MLT
+wikidata: Q233
+factbook: europe/mt.json
+state_title: President
+government_title: Prime Minister
+flag: mt
+state_office: Q796593
+government_office: Q152814
+---
+
+# Malta
+
+A republic where the prime minister directs the government.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2020-01-13 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Anthony Mamo | President | 1974-12-13 | 1976-12-27 | [^wikidata-p35-earlier] | feed:wikidata |
+| Anton Buttigieg | President | 1976-12-27 | 1981-12-27 | [^wikidata-p35-earlier] | feed:wikidata |
+| Agatha Barbara | President | 1982-02-15 | 1987-02-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Paul Xuereb | President | 1987-02-16 | 1989-04-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ċensu Tabone | President | 1989-04-04 | 1994-04-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ugo Mifsud Bonnici | President | 1994-04-04 | 1999-04-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Guido de Marco | President | 1999-04-04 | 2004-04-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Eddie Fenech Adami | President | 2004-04-04 | 2009-04-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| George Abela | President | 2009-04-04 | 2014-04-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Marie-Louise Coleiro Preca | President | 2014-04-04 | 2019-04-04 | [^wikidata-p35] | feed:wikidata |
+| George Vella | President | 2019-04-04 | 2024-04-04 | [^wikidata-p35] | feed:wikidata |
+| Myriam Spiteri Debono | President | 2024-04-04 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| George Borg Olivier | Prime Minister | 1962-03-05 | 1971 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dom Mintoff | Prime Minister | 1971 | 1984 | [^wikidata-p6] | feed:wikidata |
+| Karmenu Mifsud Bonnici | Prime Minister | 1984 | 1987 | [^wikidata-p6] | feed:wikidata |
+| Eddie Fenech Adami | Prime Minister | 1987 | 1996 | [^wikidata-p6] | feed:wikidata |
+| Alfred Sant | Prime Minister | 1996 | 1998 | [^wikidata-p6] | feed:wikidata |
+| Eddie Fenech Adami | Prime Minister | 1998 | 2004 | [^wikidata-p6] | feed:wikidata |
+| Lawrence Gonzi | Prime Minister | 2004 | 2013 | [^wikidata-p6] | feed:wikidata |
+| Joseph Muscat | Prime Minister | 2013-03-11 | 2020-01-13 | [^joseph-muscat] | agent |
+| Robert Abela | Prime Minister | 2020-01-13 |  | [^robert-abela] | agent |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Labour Party (LP) | 44 | 2022-03-26 | 2026-05-30 | [^ipu-2022-03-26] | feed:ipu |
+| Parliament | Nationalist Party (PN) | 35 | 2022-03-26 | 2026-05-30 | [^ipu-2022-03-26] | feed:ipu |
+| Parliament | Labour Party (LP) | 42 | 2026-05-30 |  | [^ipu-2026-05-30] | feed:ipu |
+| Parliament | Nationalist Party (PN) | 37 | 2026-05-30 |  | [^ipu-2026-05-30] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Maltese (official) | 90.1 | 2005 | [^factbook] | feed:factbook |
+| Language | English (official) | 6 | 2005 | [^factbook] | feed:factbook |
+| Language | Multilingual | 3 | 2005 | [^factbook] | feed:factbook |
+| Language | Other | 0.9 | 2005 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic (official) more than | 90 | 2006 | [^factbook] | feed:factbook |
+| Ethnic group | Maltese |  |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 581252 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 20.54 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 12.9 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.01 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 82.96 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 27898853474 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 47998 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 36320256303 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 31065167618 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Germany | 916338898 | US dollars | 12.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Nigeria | 821029609 | US dollars | 11.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 371415582 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Greece | 370987961 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | USA | 341294650 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Singapore | 271204948 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Spain | 227259683 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Other Asia, nes | 198539951 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China, Hong Kong SAR | 197672524 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 190469991 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 2009239205 | US dollars | 28.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 1519311050 | US dollars | 21.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 721647496 | US dollars | 10.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ships | 428803082 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Books and print | 337260555 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aircraft and spacecraft | 278744335 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 270041768 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fish and seafood | 192265702 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Toys and sports goods | 160308125 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 153628012 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 3336935610 | US dollars | 20.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Rep. of Korea | 2313709819 | US dollars | 14.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 2116111824 | US dollars | 13.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 1332530363 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Spain | 795597457 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 669378417 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Kingdom | 620113447 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | TÃ¼rkiye | 401184350 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 398008664 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 337929059 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Ships | 6475583845 | US dollars | 40.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 2352269153 | US dollars | 14.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 1210087089 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Aircraft and spacecraft | 900091036 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 578119900 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 531742038 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 433597833 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 232799725 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Paper | 167629312 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Furniture and lamps | 150814624 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 2190000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 3230000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 15.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 83.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 0.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Energy use per person | 1370 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 82.99 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 387.23 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2014-04-01 | Marie-Louise Coleiro Preca | [^wikidata-elections] | feed:presidents |
+| 2019-04-02 | George Vella | [^wikidata-elections] | feed:presidents |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2031-05 | expected | [^ipu-next] | feed:ipu |
+
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Malta](https://github.com/factbook/factbook.json/blob/master/europe/mt.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2022-03-26]: [IPU Parline: Malta, election of 2022-03-26](https://data.ipu.org/parliament/MT/MT-LC01/election/MT-LC01-E20220326) (checked 2026-12-23 by feed:ipu)
+[^ipu-2026-05-30]: [IPU Parline: Malta, election of 2026-05-30](https://data.ipu.org/parliament/MT/MT-LC01/election/MT-LC01-E20260530) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Malta, next expected election](https://data.ipu.org/parliament/MT/MT-LC01/election/MT-LC01-E20260530) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^worldbank-gdp]: [World Bank: GDP, Malta](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Malta](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Malta](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Malta](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Malta](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Malta](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Malta](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Malta](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Malta](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Malta](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Malta](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Malta](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=MT) (checked 2026-12-23 by feed:worldbank)
+[^wikidata-p35]: [Wikidata: Malta, head of state](https://www.wikidata.org/wiki/Q233#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ796593%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Malta, head of government](https://www.wikidata.org/wiki/Q233#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ152814%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^joseph-muscat]: [Wikipedia: Joseph Muscat](https://en.wikipedia.org/wiki/Joseph_Muscat) "Prime Minister of Malta In office 11 March 2013 – 13 January 2020" (checked 2026-12-23 by agent)
+[^robert-abela]: [Wikipedia: Robert Abela](https://en.wikipedia.org/wiki/Robert_Abela) "Prime Minister of Malta Incumbent Assumed office 13 January 2020" (checked 2026-12-23 by agent)
+[^power]: [Wikipedia: Politics of Malta](https://en.wikipedia.org/wiki/Politics_of_Malta) "the general direction and control of the Government of Malta remaining with the prime minister of Malta" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Malta](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ233%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

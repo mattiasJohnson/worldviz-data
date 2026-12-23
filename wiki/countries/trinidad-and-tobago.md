@@ -176,6 +176,13 @@ A republic where the cabinet governs, led by the prime minister.[^power]
 | Oil, production | 72000 | barrels a day | 0.1 | 2023 | [^factbook] | feed:factbook |
 | Natural gas, production | 25994000000 | cubic metres a year | 0.6 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2013-02-15 | Anthony Carmona | [^wikidata-elections] | feed:presidents |
+| 2018-01-05 | Paula-Mae Weekes | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -206,3 +213,4 @@ A republic where the cabinet governs, led by the prime minister.[^power]
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ20530301%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^george-chambers]: [Wikipedia: George Chambers](https://en.wikipedia.org/wiki/George_Chambers) "Prime Minister of Trinidad and Tobago In office 30 March 1981 – 18 December 1986" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Trinidad and Tobago](https://en.wikipedia.org/wiki/Politics_of_Trinidad_and_Tobago) "The general direction and control of the government rests with the Cabinet, led by a Prime Minister." (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Trinidad and Tobago](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ754%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

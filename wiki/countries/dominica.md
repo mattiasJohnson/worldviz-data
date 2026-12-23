@@ -161,6 +161,16 @@ A republic where the prime minister leads the government.[^power]
 | Electricity from coal | 0 | percent | 2023 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 86.7 | percent | 2023 | [^ember-electricity] | feed:electricity |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1978-12-21 | Fred Degazon | [^wikidata-elections] | feed:presidents |
+| 2012-09-17 | Eliud Williams | [^wikidata-elections] | feed:presidents |
+| 2013-09-30 | Charles Savarin | [^wikidata-elections] | feed:presidents |
+| 2018-10-01 | Charles Savarin | [^wikidata-elections] | feed:presidents |
+| 2023-09-27 | Sylvanie Burton | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -188,3 +198,4 @@ A republic where the prime minister leads the government.[^power]
 [^wikidata-p6]: [Wikidata: Dominica, head of government](https://www.wikidata.org/wiki/Q784#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1756747%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Dominica](https://en.wikipedia.org/wiki/Politics_of_Dominica) "the Prime Minister of Dominica is the head of government ... Executive power is exercised by the government." (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Dominica](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ784%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
