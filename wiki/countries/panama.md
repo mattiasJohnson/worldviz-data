@@ -252,6 +252,12 @@ A republic led by a president who is both head of state and head of government.[
 | Electricity from coal | 3.7 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 7.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2019-05-05 | Laurentino Cortizo | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -292,3 +298,4 @@ A republic led by a president who is both head of state and head of government.[
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Panama 5 5 May 2024 5 May 2029 5 5 May 2024 5 May 2029" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Panama](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ3509285%20wd%3AQ322234%20wd%3AQ888186%20wd%3AQ721719%20wd%3AQ338983%20wd%3AQ603836%20wd%3AQ338915%20wd%3AQ338952%20wd%3AQ338997%20wd%3AQ176091%20wd%3AQ665630%20wd%3AQ739390%20wd%3AQ443831%20wd%3AQ231946%20wd%3AQ276283%20wd%3AQ57491%20wd%3AQ1134096%20wd%3AQ28122455%20wd%3AQ108454869%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-realizing-goals]: [Wikipedia: Realizing Goals](https://en.wikipedia.org/wiki/Realizing_Goals) "Political position Right-wing" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Panama](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ804%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

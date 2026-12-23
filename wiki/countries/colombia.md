@@ -307,6 +307,35 @@ A republic led by a president who is both head of state and head of government.[
 | Natural gas, production | 10927000000 | cubic metres a year | 0.3 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 52376000 | tonnes a year | 0.6 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1914-02-10 | José Vicente Concha | [^wikidata-elections] | feed:presidents |
+| 1918-02-10 | Marco Fidel Suárez | [^wikidata-elections] | feed:presidents |
+| 1926-02-14 | Miguel Abadía Méndez | [^wikidata-elections] | feed:presidents |
+| 1930-02-09 | Enrique Olaya Herrera | [^wikidata-elections] | feed:presidents |
+| 1938-05-01 | Eduardo Santos Montejo | [^wikidata-elections] | feed:presidents |
+| 1942-05-03 | Alfonso López Pumarejo | [^wikidata-elections] | feed:presidents |
+| 1946-05-05 | Mariano Ospina Pérez | [^wikidata-elections] | feed:presidents |
+| 1949-11-27 | Laureano Gómez | [^wikidata-elections] | feed:presidents |
+| 1958-05-04 | Alberto Lleras Camargo | [^wikidata-elections] | feed:presidents |
+| 1962-05-06 | Guillermo León Valencia | [^wikidata-elections] | feed:presidents |
+| 1966-05-01 | Carlos Lleras Restrepo | [^wikidata-elections] | feed:presidents |
+| 1970-04-19 | Misael Pastrana Borrero | [^wikidata-elections] | feed:presidents |
+| 1974-04-21 | Alfonso López Michelsen | [^wikidata-elections] | feed:presidents |
+| 1978-06-04 | Julio César Turbay Ayala | [^wikidata-elections] | feed:presidents |
+| 1982-05-30 | Belisario Betancur | [^wikidata-elections] | feed:presidents |
+| 1986-05-25 | Virgilio Barco Vargas | [^wikidata-elections] | feed:presidents |
+| 1990-05-27 | César Gaviria | [^wikidata-elections] | feed:presidents |
+| 1994-05-29 | Ernesto Samper | [^wikidata-elections] | feed:presidents |
+| 1998-05-31 | Andrés Pastrana Arango | [^wikidata-elections] | feed:presidents |
+| 2002-05-26 | Álvaro Uribe | [^wikidata-elections] | feed:presidents |
+| 2006-05-28 | Álvaro Uribe | [^wikidata-elections] | feed:presidents |
+| 2010-06-20 | Juan Manuel Santos | [^wikidata-elections] | feed:presidents |
+| 2014-05-25 | Juan Manuel Santos | [^wikidata-elections] | feed:presidents |
+| 2018-06-17 | Iván Duque | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -341,3 +370,4 @@ A republic led by a president who is both head of state and head of government.[
 [^stands-defenders-of-the-homeland]: [Wikipedia: Defenders of the Homeland (Colombia)](https://en.wikipedia.org/wiki/Defenders_of_the_Homeland_%28Colombia%29) "Political position Right-wing to far-right" (checked 2026-12-23 by agent)
 [^party-abelardo-de-la-espriella]: [Wikipedia: Abelardo de la Espriella](https://en.wikipedia.org/wiki/Abelardo_de_la_Espriella) "He is the founder and leader of the far-right Defenders of the Homeland party" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Colombia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ683532%20wd%3AQ971339%20wd%3AQ3091549%20wd%3AQ2838418%20wd%3AQ3027388%20wd%3AQ3091554%20wd%3AQ3045986%20wd%3AQ2744236%20wd%3AQ2327452%20wd%3AQ3054701%20wd%3AQ470924%20wd%3AQ727099%20wd%3AQ559034%20wd%3AQ467701%20wd%3AQ455692%20wd%3AQ878285%20wd%3AQ12002%20wd%3AQ540146%20wd%3AQ540230%20wd%3AQ728833%20wd%3AQ356678%20wd%3AQ356957%20wd%3AQ345571%20wd%3AQ540192%20wd%3AQ332020%20wd%3AQ365427%20wd%3AQ4016455%20wd%3AQ315975%20wd%3AQ187413%20wd%3AQ57311%20wd%3AQ17478000%20wd%3AQ704022%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-elections]: [Wikidata: presidential elections, Colombia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ739%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

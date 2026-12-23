@@ -329,6 +329,26 @@ A republic led by a president who is both head of state and head of government.[
 | Oil, production | 480000 | barrels a day | 0.5 | 2023 | [^factbook] | feed:factbook |
 | Natural gas, production | 271053000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1924-01-16 | Gonzalo Córdova | [^wikidata-elections] | feed:presidents |
+| 1948-06-06 | Galo Plaza | [^wikidata-elections] | feed:presidents |
+| 1979-04-29 | Jaime Roldós Aguilera | [^wikidata-elections] | feed:presidents |
+| 1984-05-06 | León Febres Cordero | [^wikidata-elections] | feed:presidents |
+| 1988-05-08 | Rodrigo Borja Cevallos | [^wikidata-elections] | feed:presidents |
+| 1992-07-05 | Sixto Durán Ballén | [^wikidata-elections] | feed:presidents |
+| 1996-07-07 | Abdalá Bucaram | [^wikidata-elections] | feed:presidents |
+| 1997-02-11 | Fabián Alarcón | [^wikidata-elections] | feed:presidents |
+| 1998-07-12 | Jamil Mahuad | [^wikidata-elections] | feed:presidents |
+| 2002-11-24 | Lucio Gutiérrez | [^wikidata-elections] | feed:presidents |
+| 2006-10-15 | Rafael Correa | [^wikidata-elections] | feed:presidents |
+| 2009-04-26 | Rafael Correa | [^wikidata-elections] | feed:presidents |
+| 2013-02-17 | Rafael Correa | [^wikidata-elections] | feed:presidents |
+| 2017-04-02 | Lenín Moreno | [^wikidata-elections] | feed:presidents |
+| 2021-04-11 | Guillermo Lasso | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -367,3 +387,4 @@ A republic led by a president who is both head of state and head of government.[
 [^power]: [Wikipedia: President of Ecuador](https://en.wikipedia.org/wiki/President_of_Ecuador) "serves as the head of state and head of government of Ecuador. It is the highest political office in the country" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Ecuador](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ889119%20wd%3AQ3510163%20wd%3AQ378158%20wd%3AQ936939%20wd%3AQ3509261%20wd%3AQ2026643%20wd%3AQ1015395%20wd%3AQ728787%20wd%3AQ3509277%20wd%3AQ440177%20wd%3AQ888866%20wd%3AQ879056%20wd%3AQ878508%20wd%3AQ471324%20wd%3AQ743354%20wd%3AQ307701%20wd%3AQ878497%20wd%3AQ471248%20wd%3AQ471291%20wd%3AQ336234%20wd%3AQ217555%20wd%3AQ19581%20wd%3AQ518626%20wd%3AQ4414537%20wd%3AQ112075625%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-national-democratic-action]: [Wikipedia: National Democratic Action (Ecuador)](https://en.wikipedia.org/wiki/National_Democratic_Action_%28Ecuador%29) "Political position Right-wing" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Ecuador](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ736%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

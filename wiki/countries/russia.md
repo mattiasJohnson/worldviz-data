@@ -248,7 +248,6 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 | Date | Winner | Ref | By |
 |---|---|---|---|
 | 1991-06-12 | Boris Yeltsin | [^election-1991-06-12] | agent |
-| 1996-06-16 | Boris Yeltsin | [^wikidata-elections] | feed:presidents |
 | 1996-07-03 | Boris Yeltsin | [^election-1996-07-03] | agent |
 | 2000-03-26 | Vladimir Putin | [^wikidata-elections] | feed:presidents |
 | 2004-03-14 | Vladimir Putin | [^wikidata-elections] | feed:presidents |

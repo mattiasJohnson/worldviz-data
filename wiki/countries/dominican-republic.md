@@ -238,6 +238,18 @@ A republic led by a president who is both head of state and head of government.[
 | Electricity from coal | 29.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 20.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1996-05-16 | Leonel Fernández | [^wikidata-elections] | feed:presidents |
+| 2000-05-16 | Hipólito Mejía | [^wikidata-elections] | feed:presidents |
+| 2004-05-16 | Leonel Fernández | [^wikidata-elections] | feed:presidents |
+| 2008-05-16 | Leonel Fernández | [^wikidata-elections] | feed:presidents |
+| 2012-05-20 | Danilo Medina | [^wikidata-elections] | feed:presidents |
+| 2016-05-15 | Danilo Medina | [^wikidata-elections] | feed:presidents |
+| 2020-07-05 | Luis Abinader | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -270,3 +282,4 @@ A republic led by a president who is both head of state and head of government.[
 [^power]: [Wikipedia: President of the Dominican Republic](https://en.wikipedia.org/wiki/President_of_the_Dominican_Republic) "is both the head of state and head of government of the Dominican Republic" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Dominican Republic](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ722921%20wd%3AQ887594%20wd%3AQ436482%20wd%3AQ152474%20wd%3AQ147989%20wd%3AQ439980%20wd%3AQ880065%20wd%3AQ602428%20wd%3AQ5972763%20wd%3AQ562002%20wd%3AQ653611%20wd%3AQ57429%20wd%3AQ16594097%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-modern-revolutionary-party]: [Wikipedia: Modern Revolutionary Party](https://en.wikipedia.org/wiki/Modern_Revolutionary_Party) "Political position Centre to centre-left" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Dominican Republic](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ786%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

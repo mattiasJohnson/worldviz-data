@@ -246,6 +246,18 @@ A republic led by a president who is both head of state and head of government.[
 |---|---|---|---|---|---|---|
 | Oil, production | 3 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1923-01-14 | Alfonso Quiñónez Molina | [^wikidata-elections] | feed:presidents |
+| 1982-03-28 | Álvaro Magaña | [^wikidata-elections] | feed:presidents |
+| 1999-03-07 | Francisco Flores Pérez | [^wikidata-elections] | feed:presidents |
+| 2004-03-21 | Antonio Saca | [^wikidata-elections] | feed:presidents |
+| 2009-03-15 | Mauricio Funes | [^wikidata-elections] | feed:presidents |
+| 2014-02-02 | Salvador Sánchez Cerén | [^wikidata-elections] | feed:presidents |
+| 2019-02-03 | Nayib Bukele | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -282,3 +294,4 @@ A republic led by a president who is both head of state and head of government.[
 [^election-president]: [Wikipedia: 2027 Salvadoran general election](https://en.wikipedia.org/wiki/2027_Salvadoran_general_election) "Presidential elections are scheduled to be held in El Salvador on 28 February 2027" (checked 2026-12-23 by agent)
 [^party-nayib-bukele]: [Wikipedia: Nayib Bukele](https://en.wikipedia.org/wiki/Nayib_Bukele) "Party Nuevas Ideas (since 2017)" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, El Salvador](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ887693%20wd%3AQ715119%20wd%3AQ250808%20wd%3AQ360283%20wd%3AQ365374%20wd%3AQ381018%20wd%3AQ381002%20wd%3AQ211000%20wd%3AQ57342%20wd%3AQ936831%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-elections]: [Wikidata: presidential elections, El Salvador](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ792%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

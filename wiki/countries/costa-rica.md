@@ -274,6 +274,13 @@ A republic led by a president who is both head of state and head of government.[
 |---|---|---|---|---|---|---|
 | Oil, production | 400 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2014-02-02 | Luis Guillermo Solís | [^wikidata-elections] | feed:presidents |
+| 2018-04-01 | Carlos Alvarado | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -306,3 +313,4 @@ A republic led by a president who is both head of state and head of government.[
 [^power]: [Wikipedia: Politics of Costa Rica](https://en.wikipedia.org/wiki/Politics_of_Costa_Rica) "the President of Costa Rica is both the head of state and head of government" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Costa Rica](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ880720%20wd%3AQ721799%20wd%3AQ732720%20wd%3AQ629991%20wd%3AQ580355%20wd%3AQ887715%20wd%3AQ880714%20wd%3AQ614736%20wd%3AQ889166%20wd%3AQ887597%20wd%3AQ311126%20wd%3AQ145952%20wd%3AQ887589%20wd%3AQ718351%20wd%3AQ574685%20wd%3AQ318298%20wd%3AQ879195%20wd%3AQ49344%20wd%3AQ887712%20wd%3AQ82593%20wd%3AQ562577%20wd%3AQ217794%20wd%3AQ57321%20wd%3AQ26996246%20wd%3AQ98017689%20wd%3AQ114705150%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-sovereign-people-s-party]: [Wikipedia: Sovereign People's Party (Costa Rica)](https://en.wikipedia.org/wiki/Sovereign_People's_Party_%28Costa_Rica%29) "Political position Right-wing" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Costa Rica](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ800%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

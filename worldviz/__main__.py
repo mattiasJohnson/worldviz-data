@@ -29,7 +29,8 @@ def cmd_update(a) -> int:
     if unknown := set(a.feeds) - set(FEEDS):
         raise SystemExit(f"No such feed: {', '.join(unknown)}. Choose from {', '.join(FEEDS)}")
     for name in a.feeds or FEEDS:
-        pages = load_all()
+        # skip: names the databases that have nothing on a place. The World Bank refuses the whole request for one unknown country.
+        pages = [p for p in load_all() if name not in p.meta.get("skip", "").split("; ")]
         if a.country:
             pages = [p for p in pages if p.slug in a.country]
         try:

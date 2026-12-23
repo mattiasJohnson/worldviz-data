@@ -1,0 +1,141 @@
+---
+name: Kosovo
+map: 347
+from: 2008-02-17
+iso2: XK
+iso3: XKX
+wikidata: Q1246
+factbook: europe/kv.json
+state_title: President
+government_title: Prime Minister
+flag: xk
+state_office: Q886947
+government_office: Q116102
+skip: trade
+---
+
+# Kosovo
+
+A republic where the prime minister and cabinet govern.[^power] It declared independence from Serbia in 2008.[^declared] Serbia still claims it.[^claimed]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2021-03-22 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Fatmir Sejdiu | President | 2008-02-17 | 2010-09-27 | [^wikidata-p35] | feed:wikidata |
+| Jakup Krasniqi | President | 2010-09-27 | 2011-02-22 | [^wikidata-p35-earlier] | feed:wikidata |
+| Behgjet Pacolli | President | 2011-02-22 | 2011-03-30 | [^wikidata-p35] | feed:wikidata |
+| Jakup Krasniqi | President | 2011-04-04 | 2011-04-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Atifete Jahjaga | President | 2011-04-07 | 2016-04-07 | [^wikidata-p35] | feed:wikidata |
+| Hashim Thaçi | President | 2016-04-07 | 2020-11-05 | [^wikidata-p35] | feed:wikidata |
+| Vjosa Osmani | President | 2020-11-05 | 2021-03-22 | [^wikidata-p35-earlier] | feed:wikidata |
+| Glauk Konjufca | President | 2021-03-22 | 2021-04-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Vjosa Osmani | President | 2021-04-04 | 2026-04-04 | [^wikidata-p35] | feed:wikidata |
+| Albulena Haxhiu | Acting President | 2026-04-04 | 2026-10-07 | [^albulena-haxhiu] | agent |
+| Justina Shiroka Pula | President | 2026-10-07 |  | [^justina-shiroka-pula] | agent |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Hashim Thaçi | Prime Minister | 2008-01-09 | 2014-12-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Isa Mustafa | Prime Minister | 2014-12-09 | 2017-09-09 | [^wikidata-p6] | feed:wikidata |
+| Ramush Haradinaj | Prime Minister | 2017-09-09 | 2019-07-19 | [^wikidata-p6] | feed:wikidata |
+| Albin Kurti | Prime Minister | 2020-02-03 | 2020-06-03 | [^wikidata-p6] | feed:wikidata |
+| Avdullah Hoti | Prime Minister | 2020-06-03 | 2021-03-22 | [^wikidata-p6] | feed:wikidata |
+| Albin Kurti | Prime Minister | 2021-03-22 |  | [^wikidata-p6] | feed:wikidata |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Albanian (official) | 94.5 | 2011 | [^factbook] | feed:factbook |
+| Language | Bosnian | 1.7 | 2011 | [^factbook] | feed:factbook |
+| Language | Serbian (official) | 1.6 | 2011 | [^factbook] | feed:factbook |
+| Language | Turkish | 1.1 | 2011 | [^factbook] | feed:factbook |
+| Language | Other (includes Romani) | 0.9 | 2011 | [^factbook] | feed:factbook |
+| Language | Unspecified | 0.1 | 2011 | [^factbook] | feed:factbook |
+| Religion | Muslim | 95.6 | 2011 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 2.2 | 2011 | [^factbook] | feed:factbook |
+| Religion | Orthodox | 1.5 | 2011 | [^factbook] | feed:factbook |
+| Religion | Other | 0.1 | 2011 | [^factbook] | feed:factbook |
+| Religion | None | 0.1 | 2011 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 0.6 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Albanians | 92.9 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Bosniaks | 1.6 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Serbs | 1.5 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Turk | 1.1 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Ashkali | 0.9 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Egyptian | 0.7 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Gorani | 0.6 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Romani | 0.5 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Other/unspecified | 0.2 | 2011 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 1583956 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 10.51 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 19.99 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.54 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 78.22 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 12481308384 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 7880 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 5941521270 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 9565869254 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 1219 | kg of oil equivalent | 2014 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 86.12 | percent of energy use | 2014 | [^worldbank-energy-fossil] | feed:worldbank |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Coal, production | 6924000 | tonnes a year | 0.1 | 2023 | [^factbook] | feed:factbook |
+
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2011-02-22 | Behgjet Pacolli | [^wikidata-elections] | feed:presidents |
+| 2016-02-26 | Hashim Thaçi | [^wikidata-elections] | feed:presidents |
+| 2021-04-04 | Vjosa Osmani | [^wikidata-elections] | feed:presidents |
+
+[^factbook]: [CIA World Factbook, final edition: Kosovo](https://github.com/factbook/factbook.json/blob/master/europe/kv.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-gdp]: [World Bank: GDP, Kosovo](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Kosovo](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Kosovo](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Kosovo](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Kosovo](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Kosovo](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Kosovo](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Kosovo](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Kosovo](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Kosovo](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Kosovo](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=XK) (checked 2026-12-23 by feed:worldbank)
+[^wikidata-p35]: [Wikidata: Kosovo, head of state](https://www.wikidata.org/wiki/Q1246#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ886947%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Kosovo, head of government](https://www.wikidata.org/wiki/Q1246#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ116102%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^albulena-haxhiu]: [Wikipedia: Albulena Haxhiu](https://en.wikipedia.org/wiki/Albulena_Haxhiu) "Acting President of Kosovo In office 4 April 2026 – 7 October 2026" (checked 2026-12-23 by agent)
+[^justina-shiroka-pula]: [Wikipedia: Justina Shiroka Pula](https://en.wikipedia.org/wiki/Justina_Shiroka_Pula) "President of Kosovo Incumbent Assumed office 7 October 2026" (checked 2026-12-23 by agent)
+[^power]: [Wikipedia: Politics of Kosovo](https://en.wikipedia.org/wiki/Politics_of_Kosovo) "The executive power is exercised by the government (Qeveria), presided over by the prime minister" (checked 2026-12-23 by agent)
+[^claimed]: [Wikipedia: Kosovo](https://en.wikipedia.org/wiki/Kosovo) "Serbia does not officially recognise Kosovo as a sovereign state and continues to claim it" (checked 2026-12-23 by agent)
+[^declared]: [Wikipedia: Kosovo](https://en.wikipedia.org/wiki/Kosovo) "Kosovo unilaterally declared its independence from Serbia on 17 February 2008" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Kosovo](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ1246%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

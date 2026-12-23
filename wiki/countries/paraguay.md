@@ -310,6 +310,14 @@ A republic led by a president who is both head of state and head of government.[
 |---|---|---|---|---|---|---|
 | Oil, production | 2000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1943-01-16 | Higinio Morínigo | [^wikidata-elections] | feed:presidents |
+| 1954-07-11 | Alfredo Stroessner | [^wikidata-elections] | feed:presidents |
+| 2023-04-30 | Santiago Peña | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -348,3 +356,4 @@ A republic led by a president who is both head of state and head of government.[
 [^party-pedro-alliana]: [Wikipedia: Colorado Party (Paraguay)](https://en.wikipedia.org/wiki/Colorado_Party_%28Paraguay%29) "Leader Pedro Alliana" (checked 2026-12-23 by agent)
 [^stands-colorado-party]: [Wikipedia: Colorado Party (Paraguay)](https://en.wikipedia.org/wiki/Colorado_Party_%28Paraguay%29) "Political position Right-wing" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Paraguay](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ738679%20wd%3AQ860968%20wd%3AQ860983%20wd%3AQ1653461%20wd%3AQ861014%20wd%3AQ561554%20wd%3AQ861590%20wd%3AQ861373%20wd%3AQ861579%20wd%3AQ860978%20wd%3AQ150829%20wd%3AQ150816%20wd%3AQ860963%20wd%3AQ861599%20wd%3AQ861582%20wd%3AQ387044%20wd%3AQ861003%20wd%3AQ860987%20wd%3AQ860997%20wd%3AQ559950%20wd%3AQ1654225%20wd%3AQ2357083%20wd%3AQ1654212%20wd%3AQ861008%20wd%3AQ628530%20wd%3AQ861023%20wd%3AQ888249%20wd%3AQ888255%20wd%3AQ888098%20wd%3AQ601657%20wd%3AQ152534%20wd%3AQ438594%20wd%3AQ222652%20wd%3AQ151879%20wd%3AQ57496%20wd%3AQ5901842%20wd%3AQ48136013%20wd%3AQ22695687%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-elections]: [Wikidata: presidential elections, Paraguay](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ733%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

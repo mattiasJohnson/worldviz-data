@@ -264,6 +264,15 @@ A republic without a president since February 2026, when the transitional counci
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 81.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1902-05-26 | Pierre Théoma Boisrond-Canal | [^wikidata-elections] | feed:presidents |
+| 2000-11-26 | Jean-Bertrand Aristide | [^wikidata-elections] | feed:presidents |
+| 2016-02-14 | Jocelerme Privert | [^wikidata-elections] | feed:presidents |
+| 2016-11-20 | Jovenel Moïse | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -295,3 +304,4 @@ A republic without a president since February 2026, when the transitional counci
 [^sole-leader]: [Wikipedia: Alix Didier Fils-Aimé](https://en.wikipedia.org/wiki/Alix_Didier_Fils-Aim%C3%A9) "became the country’s sole leader following the dissolution of the Transitional Presidential Council, starting on 7 February 2026" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: Next Haitian general election](https://en.wikipedia.org/wiki/Next_Haitian_general_election) "General elections are scheduled to be held in Haiti on 18 July 2027. The presidency" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Haiti](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ886456%20wd%3AQ738355%20wd%3AQ888818%20wd%3AQ187697%20wd%3AQ310775%20wd%3AQ470492%20wd%3AQ653169%20wd%3AQ461636%20wd%3AQ209617%20wd%3AQ208834%20wd%3AQ323218%20wd%3AQ57512%20wd%3AQ6207072%20wd%3AQ21294765%20wd%3AQ3166299%20wd%3AQ3045898%20wd%3AQ3045967%20wd%3AQ2143963%20wd%3AQ315427%20wd%3AQ18674649%20wd%3AQ5415948%20wd%3AQ21809321%20wd%3AQ23430047%20wd%3AQ87188650%20wd%3AQ106496152%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-elections]: [Wikidata: presidential elections, Haiti](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ790%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

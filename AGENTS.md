@@ -61,6 +61,14 @@ Say who controls a place and who claims it, and source both. Do not say who is r
 
 Add `wiki/countries/<name>.md` with only the front matter and a `# Name` heading, copying the fields from another page. `map` is its number in `borders/names.json`. Then run `update`. Regions go in `wiki/regions/<country>/`, with shapes in `borders/regions/<country>.json`.
 
+Some countries need an extra line in the front matter:
+
+- `leave_out:` people on Wikidata who should not be listed, such as a rival who never governed.
+- `by_hand:` offices the leader feed must not fill in, such as `Head of state` where two people hold it together.
+- `one_office: yes` when one person is both head of state and head of government.
+- `no_elections: yes` when no national election is coming.
+- `skip:` databases that have nothing on this country, such as `trade`.
+
 ## Relations between two countries
 
 Only when the inbox lists the pair as `accepted`. Write `wiki/relations/<a>--<b>.md`, the two page names in alphabetical order, with `name`, a short text and a `Ties` table (Topic, What, From, To, Ref, By). Then run `python3 -m worldviz inbox done <id>`.

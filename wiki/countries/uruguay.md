@@ -291,6 +291,14 @@ A republic led by a president who is both head of state and head of government.[
 |---|---|---|---|---|---|---|
 | Oil, production | 400 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2009-11-29 | José Mujica | [^wikidata-elections] | feed:presidents |
+| 2019-10-27 | Luis Lacalle Pou | [^wikidata-elections] | feed:presidents |
+| 2024-11-24 | Yamandú Orsi | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -326,3 +334,4 @@ A republic led by a president who is both head of state and head of government.[
 [^stands-broad-front]: [Wikipedia: Broad Front (Uruguay)](https://en.wikipedia.org/wiki/Broad_Front_%28Uruguay%29) "Political position Centre-left to left-wing" (checked 2026-12-23 by agent)
 [^party-yamandu-orsi]: [Wikipedia: Broad Front (Uruguay)](https://en.wikipedia.org/wiki/Broad_Front_%28Uruguay%29) "it has been the ruling party of Uruguay ... and has produced three presidents ... and Yamandú Orsi" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Uruguay](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ885858%20wd%3AQ885877%20wd%3AQ15145%20wd%3AQ744145%20wd%3AQ728478%20wd%3AQ879020%20wd%3AQ879025%20wd%3AQ879007%20wd%3AQ728925%20wd%3AQ522975%20wd%3AQ535797%20wd%3AQ2562362%20wd%3AQ885865%20wd%3AQ179136%20wd%3AQ2518653%20wd%3AQ2561833%20wd%3AQ2725121%20wd%3AQ2530099%20wd%3AQ878635%20wd%3AQ583922%20wd%3AQ2355998%20wd%3AQ8264060%20wd%3AQ293318%20wd%3AQ367083%20wd%3AQ313531%20wd%3AQ471250%20wd%3AQ471275%20wd%3AQ365334%20wd%3AQ455687%20wd%3AQ311428%20wd%3AQ336253%20wd%3AQ15147%20wd%3AQ6800406%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-elections]: [Wikidata: presidential elections, Uruguay](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ77%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

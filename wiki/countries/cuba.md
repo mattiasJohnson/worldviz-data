@@ -193,6 +193,15 @@ A one-party state. The most powerful office is first secretary of the Communist 
 | Oil, production | 34000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Natural gas, production | 850133000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1905-12-01 | Tomás Estrada Palma | [^wikidata-elections] | feed:presidents |
+| 1928-11-01 | Gerardo Machado | [^wikidata-elections] | feed:presidents |
+| 2019-10-10 | Miguel Díaz-Canel | [^wikidata-elections] | feed:presidents |
+| 2023-04-19 | Miguel Díaz-Canel | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -224,3 +233,4 @@ A one-party state. The most powerful office is first secretary of the Communist 
 [^diaz-canel]: [Wikipedia: Miguel Díaz-Canel](https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel) "On 19 April 2021, Díaz-Canel officially became the First Secretary of the Communist Party of Cuba after the resignation of Raúl Castro making him the leader of Cuba in fact as well as in name." (checked 2026-12-23 by agent)
 [^raul-castro]: [Wikipedia: Raúl Castro](https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro) "is still considered the de facto leader of the country by some commentators" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Cuba](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ322173%20wd%3AQ554259%20wd%3AQ880250%20wd%3AQ365703%20wd%3AQ1043038%20wd%3AQ878835%20wd%3AQ655779%20wd%3AQ11270%20wd%3AQ449356%20wd%3AQ11256%20wd%3AQ46809%20wd%3AQ1932603%20wd%3AQ7290573%20wd%3AQ7299798%20wd%3AQ79358625%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-elections]: [Wikidata: presidential elections, Cuba](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ241%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

@@ -292,6 +292,14 @@ A republic led by a president who is both head of state and head of government.[
 |---|---|---|---|---|---|---|
 | Oil, production | 20 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1957-11-16 | Ramón Villeda Morales | [^wikidata-elections] | feed:presidents |
+| 2013-11-24 | Juan Orlando Hernández | [^wikidata-elections] | feed:presidents |
+| 2017-11-26 | Juan Orlando Hernández | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -326,3 +334,4 @@ A republic led by a president who is both head of state and head of government.[
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Honduras 4 30 Nov 2025 Nov 2029 4 30 Nov 2025 Nov 2029" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Honduras](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ433809%20wd%3AQ438324%20wd%3AQ507922%20wd%3AQ433531%20wd%3AQ433553%20wd%3AQ5953737%20wd%3AQ881518%20wd%3AQ433873%20wd%3AQ881119%20wd%3AQ433525%20wd%3AQ7406380%20wd%3AQ438437%20wd%3AQ433698%20wd%3AQ178575%20wd%3AQ887587%20wd%3AQ562044%20wd%3AQ881114%20wd%3AQ881094%20wd%3AQ881133%20wd%3AQ126819%20wd%3AQ783111%20wd%3AQ371186%20wd%3AQ880586%20wd%3AQ880056%20wd%3AQ880335%20wd%3AQ881507%20wd%3AQ887424%20wd%3AQ887322%20wd%3AQ879219%20wd%3AQ654177%20wd%3AQ441393%20wd%3AQ299442%20wd%3AQ4737%20wd%3AQ5951723%20wd%3AQ8044708%20wd%3AQ16146159%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-national-party-of-honduras]: [Wikipedia: 2025 Honduran general election](https://en.wikipedia.org/wiki/2025_Honduran_general_election) "from the left-wing populism of LIBRE to the right-wing conservatism of the National Party" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Honduras](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ783%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

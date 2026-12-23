@@ -1,0 +1,260 @@
+---
+name: Iceland
+map: 395
+from: 1944-06-17
+iso2: IS
+iso3: ISL
+wikidata: Q189
+factbook: europe/ic.json
+state_title: President
+government_title: Prime Minister
+flag: is
+state_office: Q19188924
+government_office: Q19190022
+---
+
+# Iceland
+
+A republic where the prime minister and cabinet govern, while the president's role is mostly formal.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2024-12-21 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Sveinn Björnsson | President | 1944-06-17 | 1952-07-31 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ásgeir Ásgeirsson | President | 1952-08-01 | 1968-07-31 | [^wikidata-p35-earlier] | feed:wikidata |
+| Kristján Eldjárn | President | 1968-08-01 | 1980-07-31 | [^wikidata-p35-earlier] | feed:wikidata |
+| Vigdís Finnbogadóttir | President | 1980-08-01 | 1996-07-31 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ólafur Ragnar Grímsson | President | 1996-08-01 | 2016-07-31 | [^wikidata-p35] | feed:wikidata |
+| Guðni Th. Jóhannesson | President | 2016-08-01 | 2024-07-31 | [^wikidata-p35] | feed:wikidata |
+| Halla Tómasdóttir | President | 2024-08-01 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Björn Þórðarson | Prime Minister | 1942-12-16 | 1944-10-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ólafur Thors | Prime Minister | 1944-10-21 | 1947-02-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Stefán Jóhann Stefánsson | Prime Minister | 1947-02-04 | 1949-12-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ólafur Thors | Prime Minister | 1949-12-06 | 1950-03-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Steingrímur Steinþórsson | Prime Minister | 1950-03-14 | 1953-09-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ólafur Thors | Prime Minister | 1953-09-11 | 1956-07-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hermann Jónasson | Prime Minister | 1956-07-24 | 1958-12-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Emil Jónsson | Prime Minister | 1958-12-23 | 1959-11-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ólafur Thors | Prime Minister | 1959-11-20 | 1961-09-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Bjarni Benediktsson | Prime Minister | 1961-09-08 | 1961-12-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ólafur Thors | Prime Minister | 1962-01-01 | 1963-11-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Bjarni Benediktsson | Prime Minister | 1963-11-14 | 1970-07-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jóhann Hafstein | Prime Minister | 1970-07-10 | 1971-07-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ólafur Jóhannesson | Prime Minister | 1971-07-14 | 1974-08-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Geir Hallgrímsson | Prime Minister | 1974-08-28 | 1978-09-01 | [^geir-hallgrimsson] | agent |
+| Ólafur Jóhannesson | Prime Minister | 1978-09-01 | 1979-10-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Benedikt Gröndal | Prime Minister | 1979-10-15 | 1980-02-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gunnar Thoroddsen | Prime Minister | 1980-02-08 | 1983-05-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Steingrímur Hermannsson | Prime Minister | 1983-05-26 | 1987-07-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Þorsteinn Pálsson | Prime Minister | 1987-07-08 | 1988-09-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Steingrímur Hermannsson | Prime Minister | 1988-09-28 | 1991-04-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Davíð Oddsson | Prime Minister | 1991-04-30 | 2004-09-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Halldór Ásgrímsson | Prime Minister | 2004-09-15 | 2006-06-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Geir Haarde | Prime Minister | 2006-06-15 | 2009-02-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jóhanna Sigurðardóttir | Prime Minister | 2009-02-01 | 2013-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sigmundur Davíð Gunnlaugsson | Prime Minister | 2013-05-23 | 2016-04-07 | [^sigmundur-davi-gunnlaugsson] | agent |
+| Sigurður Ingi Jóhannsson | Prime Minister | 2016-04-07 | 2017-01-11 | [^sigurur-ingi-johannsson] | agent |
+| Bjarni Benediktsson | Prime Minister | 2017-01-11 | 2017-11-30 | [^wikidata-p6] | feed:wikidata |
+| Katrín Jakobsdóttir | Prime Minister | 2017-11-30 | 2024-04-09 | [^wikidata-p6] | feed:wikidata |
+| Bjarni Benediktsson | Prime Minister | 2024-04-09 | 2024-12-21 | [^wikidata-p6] | feed:wikidata |
+| Kristrún Frostadóttir | Prime Minister | 2024-12-21 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Independence Party (IP) | 16 | 2017-10-28 | 2021-09-25 | [^ipu-2017-10-28] | feed:ipu |
+| Parliament | Left - Green Movement (LGM) | 11 | 2017-10-28 | 2021-09-25 | [^ipu-2017-10-28] | feed:ipu |
+| Parliament | Progressive Party (PP) | 8 | 2017-10-28 | 2021-09-25 | [^ipu-2017-10-28] | feed:ipu |
+| Parliament | Social Democratic Alliance (SDA) | 7 | 2017-10-28 | 2021-09-25 | [^ipu-2017-10-28] | feed:ipu |
+| Parliament | Centre Party (CP) | 7 | 2017-10-28 | 2021-09-25 | [^ipu-2017-10-28] | feed:ipu |
+| Parliament | Pirate Party | 6 | 2017-10-28 | 2021-09-25 | [^ipu-2017-10-28] | feed:ipu |
+| Parliament | Reform Party | 4 | 2017-10-28 | 2021-09-25 | [^ipu-2017-10-28] | feed:ipu |
+| Parliament | People's Party | 4 | 2017-10-28 | 2021-09-25 | [^ipu-2017-10-28] | feed:ipu |
+| Parliament | Independence Party (IP) | 16 | 2021-09-25 | 2024-11-30 | [^ipu-2021-09-25] | feed:ipu |
+| Parliament | Progressive Party (PP) | 13 | 2021-09-25 | 2024-11-30 | [^ipu-2021-09-25] | feed:ipu |
+| Parliament | Left - Green Movement (LGM) | 8 | 2021-09-25 | 2024-11-30 | [^ipu-2021-09-25] | feed:ipu |
+| Parliament | Social Democratic Alliance (SDA) | 6 | 2021-09-25 | 2024-11-30 | [^ipu-2021-09-25] | feed:ipu |
+| Parliament | People’s Party | 6 | 2021-09-25 | 2024-11-30 | [^ipu-2021-09-25] | feed:ipu |
+| Parliament | Pirate Party | 6 | 2021-09-25 | 2024-11-30 | [^ipu-2021-09-25] | feed:ipu |
+| Parliament | Reform Party | 5 | 2021-09-25 | 2024-11-30 | [^ipu-2021-09-25] | feed:ipu |
+| Parliament | Center Party | 3 | 2021-09-25 | 2024-11-30 | [^ipu-2021-09-25] | feed:ipu |
+| Parliament | Social Democratic Alliance (SDA) | 15 | 2024-11-30 |  | [^ipu-2024-11-30] | feed:ipu |
+| Parliament | Independence Party (IP) | 14 | 2024-11-30 |  | [^ipu-2024-11-30] | feed:ipu |
+| Parliament | Liberal Reform Party | 11 | 2024-11-30 |  | [^ipu-2024-11-30] | feed:ipu |
+| Parliament | People’s Party | 10 | 2024-11-30 |  | [^ipu-2024-11-30] | feed:ipu |
+| Parliament | Center Party | 8 | 2024-11-30 |  | [^ipu-2024-11-30] | feed:ipu |
+| Parliament | Progressive Party (PP) | 5 | 2024-11-30 |  | [^ipu-2024-11-30] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Icelandic |  |  | [^factbook] | feed:factbook |
+| Language | English |  |  | [^factbook] | feed:factbook |
+| Language | Polish |  |  | [^factbook] | feed:factbook |
+| Language | Nordic languages |  |  | [^factbook] | feed:factbook |
+| Language | German |  |  | [^factbook] | feed:factbook |
+| Religion | Evangelical Lutheran Church of Iceland (official) Roman Catholic 3.8% | 58.6 | 2024 | [^factbook] | feed:factbook |
+| Religion | Independent Congregation of Reykjavik | 2.6 | 2024 | [^factbook] | feed:factbook |
+| Religion | Independent Congregation of Hafnarfjordur | 1.9 | 2024 | [^factbook] | feed:factbook |
+| Religion | Pagan worship | 1.5 | 2024 | [^factbook] | feed:factbook |
+| Religion | Icelandic Ethical Humanist Association | 1.4 | 2024 | [^factbook] | feed:factbook |
+| Religion | Other (includes Zuist and Pentecostal) or unspecified | 18.7 | 2024 | [^factbook] | feed:factbook |
+| Religion | None | 7.7 | 2024 | [^factbook] | feed:factbook |
+| Ethnic group | Icelandic | 78.7 | 2024 | [^factbook] | feed:factbook |
+| Ethnic group | Polish | 5.8 | 2024 | [^factbook] | feed:factbook |
+| Ethnic group | Danish | 1 | 2024 | [^factbook] | feed:factbook |
+| Ethnic group | Ukrainian | 1 | 2024 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 13.5 | 2024 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 391884 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 15.98 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 17.52 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.56 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 82.81 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 38470520938 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 98168 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 15550952817 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 16371359467 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Netherlands | 2282282627 | US dollars | 28.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | USA | 924805854 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 728318080 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 556981783 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 493563887 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Norway | 427836706 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Poland | 353010286 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Spain | 312181867 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Denmark | 170549798 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 152948009 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 2880546546 | US dollars | 36.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fish and seafood | 2281704929 | US dollars | 28.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 578826354 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 322687886 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fats and oils | 253299219 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Animal feed | 242517415 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 222080896 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 178379468 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Prepared meat and fish | 131262489 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 117198982 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Norway | 1057881565 | US dollars | 10.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 1032484511 | US dollars | 10.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 841256861 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 817972352 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Denmark | 723544377 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 655972676 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Sweden | 439117504 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Kingdom | 434490255 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 318718161 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Poland | 276417757 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 1463027740 | US dollars | 14.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 1131078123 | US dollars | 11.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 1114658563 | US dollars | 11.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Inorganic chemicals | 782230742 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 757844652 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Furniture and lamps | 288990308 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 283312372 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 257676624 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 235956778 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Aircraft and spacecraft | 235007314 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 19050000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 19050000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 70.7 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 0.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 29.2 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Energy use per person | 16248 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 10.64 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 20.49 | percent of energy use | 2009 | [^worldbank-energy-imported] | feed:worldbank |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Silicon, ferrosilicon, production | 72000 | tonnes | 1.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Aluminum, smelter production | 750000 | tonnes | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1996-06-29 | Ólafur Ragnar Grímsson | [^wikidata-elections] | feed:presidents |
+| 2004-06-26 | Ólafur Ragnar Grímsson | [^wikidata-elections] | feed:presidents |
+| 2008-06-28 | Ólafur Ragnar Grímsson | [^wikidata-elections] | feed:presidents |
+| 2012-06-30 | Ólafur Ragnar Grímsson | [^wikidata-elections] | feed:presidents |
+| 2016-06-25 | Guðni Th. Jóhannesson | [^wikidata-elections] | feed:presidents |
+| 2020-06-27 | Guðni Th. Jóhannesson | [^wikidata-elections] | feed:presidents |
+| 2024-06-01 | Halla Tómasdóttir | [^wikidata-elections] | feed:presidents |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| President | national | 2028-06 | expected | [^election-president] | agent |
+| Parliament | national | 2028-11 | expected | [^ipu-next] | feed:ipu |
+
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^factbook]: [CIA World Factbook, final edition: Iceland](https://github.com/factbook/factbook.json/blob/master/europe/ic.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2017-10-28]: [IPU Parline: Iceland, election of 2017-10-28](https://data.ipu.org/parliament/IS/IS-LC01/election/IS-LC01-E20171028) (checked 2026-12-23 by feed:ipu)
+[^ipu-2021-09-25]: [IPU Parline: Iceland, election of 2021-09-25](https://data.ipu.org/parliament/IS/IS-LC01/election/IS-LC01-E20210925) (checked 2026-12-23 by feed:ipu)
+[^ipu-2024-11-30]: [IPU Parline: Iceland, election of 2024-11-30](https://data.ipu.org/parliament/IS/IS-LC01/election/IS-LC01-E20241130) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Iceland, next expected election](https://data.ipu.org/parliament/IS/IS-LC01/election/IS-LC01-E20241130) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^worldbank-gdp]: [World Bank: GDP, Iceland](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Iceland](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Iceland](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Iceland](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Iceland](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Iceland](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Iceland](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Iceland](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Iceland](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Iceland](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Iceland](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Iceland](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=IS) (checked 2026-12-23 by feed:worldbank)
+[^wikidata-p35]: [Wikidata: Iceland, head of state](https://www.wikidata.org/wiki/Q189#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ19188924%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Iceland, head of government](https://www.wikidata.org/wiki/Q189#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ19190022%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^geir-hallgrimsson]: [Wikipedia: Geir Hallgrímsson](https://en.wikipedia.org/wiki/Geir_Hallgr%C3%ADmsson) "Prime Minister of Iceland In office 28 August 1974 – 1 September 1978" (checked 2026-12-23 by agent)
+[^sigmundur-davi-gunnlaugsson]: [Wikipedia: Sigmundur Davíð Gunnlaugsson](https://en.wikipedia.org/wiki/Sigmundur_Dav%C3%AD%C3%B0_Gunnlaugsson) "Prime Minister of Iceland In office 23 May 2013 – 7 April 2016" (checked 2026-12-23 by agent)
+[^sigurur-ingi-johannsson]: [Wikipedia: Sigurður Ingi Jóhannsson](https://en.wikipedia.org/wiki/Sigur%C3%B0ur_Ingi_J%C3%B3hannsson) "Prime Minister of Iceland In office 7 April 2016 – 11 January 2017" (checked 2026-12-23 by agent)
+[^power]: [Wikipedia: Politics of Iceland](https://en.wikipedia.org/wiki/Politics_of_Iceland) "the President has limited powers and is poised in a largely ceremonial office ... The head of government is the prime minister, who, together with the cabinet, takes care of the executive part of government" (checked 2026-12-23 by agent)
+[^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Iceland 4 30 Nov 2024 2 Dec 2028 4 1 Jun 2024 Jun 2028" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Iceland](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ189%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
