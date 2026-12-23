@@ -33478,6 +33478,4690 @@
 "to": "",
 "best": false
 }
+],
+"Q1060949": [
+{
+"party": "Q21004257",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q808210",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q86890510",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1668154",
+"from": "1971",
+"to": "2016",
+"best": false
+},
+{
+"party": "Q26871088",
+"from": "2016",
+"to": "",
+"best": true
+}
+],
+"Q1068511": [
+{
+"party": "Q1142913",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q10800073": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q10806940": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q10831196": [
+{
+"party": "Q427325",
+"from": "1981",
+"to": "",
+"best": false
+}
+],
+"Q10833302": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q10841571": [
+{
+"party": "Q427325",
+"from": "1979-11-19",
+"to": "",
+"best": false
+}
+],
+"Q108444479": [
+{
+"party": "Q42418",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q109012733": [
+{
+"party": "Q110677493",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1096208": [
+{
+"party": "Q31373",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q111772343": [
+{
+"party": "Q112895056",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q111980": [
+{
+"party": "Q1067749",
+"from": "",
+"to": "2008-12-02",
+"best": false
+}
+],
+"Q1131432": [
+{
+"party": "Q1566850",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q113239716": [
+{
+"party": "Q31373",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1150570": [
+{
+"party": "Q1321770",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q11509": [
+{
+"party": "Q1126036",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q935996",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q116293030": [
+{
+"party": "Q4682455",
+"from": "2010",
+"to": "2014",
+"best": false
+},
+{
+"party": "Q17070590",
+"from": "2014",
+"to": "2018",
+"best": false
+},
+{
+"party": "Q7248786",
+"from": "2018",
+"to": "2023-10",
+"best": false
+},
+{
+"party": "Q61750742",
+"from": "2023-10",
+"to": "",
+"best": false
+}
+],
+"Q11664": [
+{
+"party": "Q935996",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q11665": [
+{
+"party": "Q935996",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q117096": [
+{
+"party": "Q1476937",
+"from": "1946",
+"to": "1953",
+"best": false
+},
+{
+"party": "Q302210",
+"from": "1953",
+"to": "",
+"best": false
+}
+],
+"Q1171817": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q118213697": [
+{
+"party": "Q1142913",
+"from": "2022",
+"to": "",
+"best": false
+}
+],
+"Q12149": [
+{
+"party": "Q1318070",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q123665": [
+{
+"party": "Q3240730",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1237120": [
+{
+"party": "Q1048192",
+"from": "1943",
+"to": "",
+"best": false
+}
+],
+"Q124436646": [
+{
+"party": "Q111077075",
+"from": "",
+"to": "2026-06-12",
+"best": false
+}
+],
+"Q125139": [
+{
+"party": "Q371395",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1262021": [
+{
+"party": "Q1186234",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1281027": [
+{
+"party": "Q1256720",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q12912": [
+{
+"party": "Q1566850",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q12913": [
+{
+"party": "Q1566850",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q12914": [
+{
+"party": "Q1566850",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q12915": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q12917": [
+{
+"party": "Q4687713",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1299331": [
+{
+"party": "Q3366396",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q96373866",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q546130",
+"from": "",
+"to": "2020-05-22",
+"best": false
+}
+],
+"Q13018661": [
+{
+"party": "Q1359816",
+"from": "1976",
+"to": "1977",
+"best": false
+},
+{
+"party": "Q1186248",
+"from": "1977",
+"to": "1997",
+"best": false
+},
+{
+"party": "Q1542181",
+"from": "1998",
+"to": "2007",
+"best": false
+},
+{
+"party": "Q1142913",
+"from": "2012",
+"to": "",
+"best": false
+}
+],
+"Q13024351": [
+{
+"party": "Q769308",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q13026319": [
+{
+"party": "Q1142913",
+"from": "2021",
+"to": "",
+"best": false
+}
+],
+"Q131248": [
+{
+"party": "Q371395",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1317228": [
+{
+"party": "Q7248734",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1349749": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1370998": [
+{
+"party": "Q4809848",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1371015": [
+{
+"party": "Q1048192",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1371024": [
+{
+"party": "Q1793808",
+"from": "",
+"to": "1928",
+"best": false
+}
+],
+"Q1373905": [
+{
+"party": "Q1127720",
+"from": "1932",
+"to": "1947-11-08",
+"best": false
+},
+{
+"party": "Q13017229",
+"from": "1947",
+"to": "1949",
+"best": false
+}
+],
+"Q1377525": [
+{
+"party": "Q1195092",
+"from": "",
+"to": "2022-03-01",
+"best": false
+},
+{
+"party": "Q111077075",
+"from": "",
+"to": "2026-06-12",
+"best": false
+}
+],
+"Q1379708": [
+{
+"party": "Q7558648",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1380230": [
+{
+"party": "Q7165728",
+"from": "",
+"to": "1979",
+"best": false
+}
+],
+"Q1381425": [
+{
+"party": "Q7133171",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1313018",
+"from": "2020-05-07",
+"to": "",
+"best": false
+}
+],
+"Q1385100": [
+{
+"party": "Q1048192",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1390488": [
+{
+"party": "Q204716",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1132236",
+"from": "",
+"to": "1936",
+"best": false
+}
+],
+"Q1392112": [
+{
+"party": "Q1281480",
+"from": "",
+"to": "2025-05-10",
+"best": false
+}
+],
+"Q139324": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1393569": [
+{
+"party": "Q1186234",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1393621": [
+{
+"party": "Q1186234",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q139785": [
+{
+"party": "Q204716",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1398207": [
+{
+"party": "Q2515030",
+"from": "",
+"to": "1987",
+"best": false
+}
+],
+"Q1398637": [
+{
+"party": "Q216660",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1400226": [
+{
+"party": "Q1048192",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1463": [
+{
+"party": "Q2597155",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q302210",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1464": [
+{
+"party": "Q1476937",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1480": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q15222839": [
+{
+"party": "Q1045162",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q152381": [
+{
+"party": "Q1778600",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q152777": [
+{
+"party": "Q1127720",
+"from": "",
+"to": "1947-11-08",
+"best": false
+}
+],
+"Q1538702": [
+{
+"party": "Q28456145",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q15724737": [
+{
+"party": "Q55077745",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q15934317": [
+{
+"party": "Q1186234",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q160027": [
+{
+"party": "Q3073267",
+"from": "",
+"to": "1957",
+"best": false
+},
+{
+"party": "Q2401103",
+"from": "",
+"to": "1971-03-18",
+"best": false
+},
+{
+"party": "Q3051895",
+"from": "",
+"to": "1993",
+"best": false
+},
+{
+"party": "Q4984256",
+"from": "",
+"to": "1997",
+"best": false
+}
+],
+"Q160318": [
+{
+"party": "Q117815",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q2401103",
+"from": "",
+"to": "1971-03-18",
+"best": false
+}
+],
+"Q16139757": [
+{
+"party": "Q1542181",
+"from": "2000",
+"to": "2007",
+"best": false
+},
+{
+"party": "Q855111",
+"from": "2012",
+"to": "",
+"best": false
+}
+],
+"Q16190741": [
+{
+"party": "Q31373",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q16193958": [
+{
+"party": "Q426963",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q974577",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q164373": [
+{
+"party": "Q1127750",
+"from": "1994",
+"to": "1998",
+"best": false
+},
+{
+"party": "Q1542181",
+"from": "1998",
+"to": "2006",
+"best": false
+},
+{
+"party": "Q1142913",
+"from": "2024",
+"to": "",
+"best": false
+}
+],
+"Q1646066": [
+{
+"party": "Q769308",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1647887": [
+{
+"party": "Q935996",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q16734600": [
+{
+"party": "Q104853338",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1256720",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q16856690": [
+{
+"party": "Q2401103",
+"from": "",
+"to": "1971-03-18",
+"best": false
+}
+],
+"Q172388": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q174267": [
+{
+"party": "Q1186248",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q17580335": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q17580355": [
+{
+"party": "Q2401103",
+"from": "",
+"to": "1971-03-18",
+"best": false
+}
+],
+"Q17631447": [
+{
+"party": "Q2401103",
+"from": "",
+"to": "1971-03-18",
+"best": false
+}
+],
+"Q17636193": [
+{
+"party": "Q3073267",
+"from": "",
+"to": "1957",
+"best": false
+}
+],
+"Q180383": [
+{
+"party": "Q1048192",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q18117069": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q181383": [
+{
+"party": "Q1668154",
+"from": "1947",
+"to": "1969-09-26",
+"best": false
+},
+{
+"party": "Q327591",
+"from": "1969-09-26",
+"to": "1972-03-07",
+"best": false
+},
+{
+"party": "Q1668154",
+"from": "1972-03-07",
+"to": "1988-02-04",
+"best": false
+},
+{
+"party": "Q1668154",
+"from": "1988-02-16",
+"to": "2008-05-19",
+"best": false
+},
+{
+"party": "Q327591",
+"from": "2008-05-19",
+"to": "2009-04-04",
+"best": false
+},
+{
+"party": "Q1668154",
+"from": "2009-04-04",
+"to": "2016-02-29",
+"best": false
+},
+{
+"party": "Q327591",
+"from": "2016-02-29",
+"to": "2016-09-09",
+"best": false
+},
+{
+"party": "Q26871088",
+"from": "2016-09-09",
+"to": "2020-05-28",
+"best": false
+},
+{
+"party": "Q327591",
+"from": "2020-05-28",
+"to": "2020-08-07",
+"best": false
+},
+{
+"party": "Q98321473",
+"from": "2020-08-07",
+"to": "2023-02-10",
+"best": false
+},
+{
+"party": "Q327591",
+"from": "2023-02-10",
+"to": "2023-02-24",
+"best": false
+},
+{
+"party": "Q65068759",
+"from": "2023-02-24",
+"to": "",
+"best": false
+}
+],
+"Q18214160": [
+{
+"party": "Q31373",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q18221607": [
+{
+"party": "Q3073267",
+"from": "",
+"to": "1957",
+"best": false
+}
+],
+"Q18459548": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q188667": [
+{
+"party": "Q1142284",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1261999",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q191375": [
+{
+"party": "Q3346366",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1281480",
+"from": "",
+"to": "2025-05-10",
+"best": false
+}
+],
+"Q1935910": [
+{
+"party": "Q1857742",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q5025164",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q769308",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q5025162",
+"from": "",
+"to": "2017-11-16",
+"best": false
+}
+],
+"Q193968": [
+{
+"party": "Q3364932",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q194291": [
+{
+"party": "Q1591064",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q19631293": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q1963481": [
+{
+"party": "Q79854",
+"from": "",
+"to": "1991",
+"best": false
+},
+{
+"party": "Q5437702",
+"from": "",
+"to": "2006-12",
+"best": false
+},
+{
+"party": "Q111077075",
+"from": "",
+"to": "2026-06-12",
+"best": false
+}
+],
+"Q1975273": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q198313": [
+{
+"party": "Q496810",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q19921375": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q200881": [
+{
+"party": "Q1195092",
+"from": "",
+"to": "2022-03-01",
+"best": false
+},
+{
+"party": "Q111077075",
+"from": "",
+"to": "2026-06-12",
+"best": false
+}
+],
+"Q20090884": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q202553": [
+{
+"party": "Q3269475",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q2464703",
+"from": "",
+"to": "1988-09-24",
+"best": false
+},
+{
+"party": "Q1062377",
+"from": "",
+"to": "2011-03-30",
+"best": false
+}
+],
+"Q20533811": [
+{
+"party": "Q7076484",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q205993": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q206153": [
+{
+"party": "Q1793808",
+"from": "",
+"to": "1928",
+"best": false
+}
+],
+"Q2064179": [
+{
+"party": "Q3366396",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q23058731",
+"from": "2016-01",
+"to": "",
+"best": false
+}
+],
+"Q20658229": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q207432": [
+{
+"party": "Q1591064",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q207728": [
+{
+"party": "Q1186355",
+"from": "",
+"to": "1992-03",
+"best": false
+}
+],
+"Q2093162": [
+{
+"party": "Q3346366",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1281480",
+"from": "",
+"to": "2025-05-10",
+"best": false
+}
+],
+"Q209639": [
+{
+"party": "Q1195092",
+"from": "",
+"to": "2022-03-01",
+"best": false
+},
+{
+"party": "Q111077075",
+"from": "",
+"to": "2026-06-12",
+"best": false
+}
+],
+"Q2097052": [
+{
+"party": "Q612939",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2108126": [
+{
+"party": "Q55077745",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q115864566",
+"from": "2023",
+"to": "2023",
+"best": false
+}
+],
+"Q212188": [
+{
+"party": "Q371395",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q212733": [
+{
+"party": "Q302210",
+"from": "1969",
+"to": "1988",
+"best": false
+},
+{
+"party": "Q1476937",
+"from": "1988",
+"to": "1991",
+"best": false
+},
+{
+"party": "Q1798571",
+"from": "1991",
+"to": "1997",
+"best": false
+},
+{
+"party": "Q2788486",
+"from": "1997",
+"to": "",
+"best": false
+}
+],
+"Q215351": [
+{
+"party": "Q3240730",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2196351": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q21968142": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q220991": [
+{
+"party": "Q216660",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2232418": [
+{
+"party": "Q3073267",
+"from": "",
+"to": "1957",
+"best": false
+}
+],
+"Q223419": [
+{
+"party": "Q1476937",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q22696254": [
+{
+"party": "Q94249083",
+"from": "",
+"to": "",
+"best": true
+},
+{
+"party": "Q31360",
+"from": "2002",
+"to": "2012",
+"best": false
+},
+{
+"party": "Q1987899",
+"from": "2012",
+"to": "",
+"best": false
+}
+],
+"Q23020990": [
+{
+"party": "Q849603",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q23034482": [
+{
+"party": "Q23058731",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q234814": [
+{
+"party": "Q496810",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q235996": [
+{
+"party": "Q204716",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q23810819": [
+{
+"party": "Q79854",
+"from": "1988",
+"to": "1991",
+"best": false
+},
+{
+"party": "Q24511",
+"from": "1998",
+"to": "",
+"best": true
+}
+],
+"Q23842116": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q24237654": [
+{
+"party": "Q42418",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q24248226": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2427042": [
+{
+"party": "Q1281480",
+"from": "",
+"to": "2025-05-10",
+"best": false
+}
+],
+"Q243623": [
+{
+"party": "Q112051",
+"from": "",
+"to": "2008-12-02",
+"best": false
+}
+],
+"Q24480": [
+{
+"party": "Q623457",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q24508": [
+{
+"party": "Q357262",
+"from": "",
+"to": "2013-04-26",
+"best": false
+}
+],
+"Q24575": [
+{
+"party": "Q413561",
+"from": "",
+"to": "2010-04-15",
+"best": false
+}
+],
+"Q24579": [
+{
+"party": "Q42116087",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q24482",
+"from": "",
+"to": "2019",
+"best": false
+}
+],
+"Q24653": [
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q24669": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": true
+}
+],
+"Q24671": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q24692": [
+{
+"party": "Q24511",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q24693": [
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q24950945": [
+{
+"party": "Q31360",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2506992": [
+{
+"party": "Q2401103",
+"from": "",
+"to": "1971-03-18",
+"best": false
+}
+],
+"Q2510568": [
+{
+"party": "Q216660",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q25597826": [
+{
+"party": "Q24582",
+"from": "",
+"to": "2010",
+"best": false
+},
+{
+"party": "Q413561",
+"from": "2007",
+"to": "2009",
+"best": false
+},
+{
+"party": "Q104778590",
+"from": "2010",
+"to": "",
+"best": true
+}
+],
+"Q25597831": [
+{
+"party": "Q24482",
+"from": "",
+"to": "2019",
+"best": false
+}
+],
+"Q25848773": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q259331": [
+{
+"party": "Q371395",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2628417": [
+{
+"party": "Q7165800",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2628548": [
+{
+"party": "Q2632719",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2637574": [
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q2641609": [
+{
+"party": "Q4921442",
+"from": "",
+"to": "1975",
+"best": false
+}
+],
+"Q2641682": [
+{
+"party": "Q1281480",
+"from": "",
+"to": "2025-05-10",
+"best": false
+}
+],
+"Q264516": [
+{
+"party": "Q1668154",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q26703072": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2701376": [
+{
+"party": "Q4925715",
+"from": "",
+"to": "1975-04",
+"best": false
+}
+],
+"Q27058418": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q272588": [
+{
+"party": "Q1668154",
+"from": "1964",
+"to": "2025",
+"best": false
+}
+],
+"Q275025": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q278218": [
+{
+"party": "Q1361491",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q278403": [
+{
+"party": "Q496810",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q28002959": [
+{
+"party": "Q1146334",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2828958": [
+{
+"party": "Q1780620",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q284733": [
+{
+"party": "Q204716",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2877623": [
+{
+"party": "Q574639",
+"from": "",
+"to": "1958-06",
+"best": false
+},
+{
+"party": "Q574639",
+"from": "",
+"to": "1964-03-23",
+"best": false
+}
+],
+"Q2877627": [
+{
+"party": "Q574639",
+"from": "",
+"to": "1958-06",
+"best": false
+},
+{
+"party": "Q574639",
+"from": "",
+"to": "1964-03-23",
+"best": false
+}
+],
+"Q296317": [
+{
+"party": "Q1668154",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2975772": [
+{
+"party": "Q1281480",
+"from": "",
+"to": "2025-05-10",
+"best": false
+}
+],
+"Q297957": [
+{
+"party": "Q2477147",
+"from": "2005",
+"to": "2011",
+"best": false
+},
+{
+"party": "Q7248786",
+"from": "2011",
+"to": "2017",
+"best": false
+},
+{
+"party": "Q85783445",
+"from": "2019",
+"to": "",
+"best": false
+}
+],
+"Q298088": [
+{
+"party": "Q112051",
+"from": "2007",
+"to": "2008",
+"best": false
+},
+{
+"party": "Q16304818",
+"from": "2017",
+"to": "2020",
+"best": false
+},
+{
+"party": "Q1142913",
+"from": "2021",
+"to": "2024",
+"best": false
+}
+],
+"Q2982132": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q29865128": [
+{
+"party": "Q24511",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2994382": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2994413": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q2995293": [
+{
+"party": "Q42418",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q299574": [
+{
+"party": "Q1668154",
+"from": "1982",
+"to": "1998",
+"best": false
+},
+{
+"party": "Q1756601",
+"from": "2008",
+"to": "",
+"best": false
+}
+],
+"Q301290": [
+{
+"party": "Q1127720",
+"from": "",
+"to": "1947-11-08",
+"best": false
+}
+],
+"Q3028702": [
+{
+"party": "Q117815",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q3073267",
+"from": "",
+"to": "1957",
+"best": false
+}
+],
+"Q3034878": [
+{
+"party": "Q574639",
+"from": "",
+"to": "1958-06",
+"best": false
+},
+{
+"party": "Q574639",
+"from": "",
+"to": "1964-03-23",
+"best": false
+}
+],
+"Q310247": [
+{
+"party": "Q18379591",
+"from": "",
+"to": "1978-04",
+"best": false
+}
+],
+"Q311488": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q312539": [
+{
+"party": "Q1476937",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q313300": [
+{
+"party": "Q371395",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q313400": [
+{
+"party": "Q4919957",
+"from": "1951",
+"to": "1955",
+"best": false
+},
+{
+"party": "Q2401103",
+"from": "1955",
+"to": "1971-03-18",
+"best": false
+},
+{
+"party": "Q4921442",
+"from": "1972",
+"to": "1975",
+"best": false
+}
+],
+"Q313997": [
+{
+"party": "Q1591064",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q315500": [
+{
+"party": "Q1778524",
+"from": "",
+"to": "1983",
+"best": false
+},
+{
+"party": "Q4589371",
+"from": "1983",
+"to": "1984",
+"best": false
+},
+{
+"party": "Q3357407",
+"from": "1984",
+"to": "1991",
+"best": false
+},
+{
+"party": "Q1778145",
+"from": "1991",
+"to": "1994",
+"best": false
+},
+{
+"party": "Q506537",
+"from": "1994",
+"to": "2025-11-04",
+"best": false
+}
+],
+"Q315522": [
+{
+"party": "Q2464703",
+"from": "1944",
+"to": "1988-09-24",
+"best": false
+},
+{
+"party": "Q574639",
+"from": "1962",
+"to": "1958-06",
+"best": false
+},
+{
+"party": "Q574639",
+"from": "1962",
+"to": "1964-03-23",
+"best": false
+}
+],
+"Q315983": [
+{
+"party": "Q1062377",
+"from": "",
+"to": "2011-03-30",
+"best": false
+}
+],
+"Q316133": [
+{
+"party": "Q1096198",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q316264": [
+{
+"party": "Q2007531",
+"from": "",
+"to": "1988",
+"best": false
+},
+{
+"party": "Q1313018",
+"from": "",
+"to": "2017",
+"best": false
+},
+{
+"party": "Q327591",
+"from": "1988",
+"to": "1994",
+"best": false
+},
+{
+"party": "Q2007531",
+"from": "1994",
+"to": "1995",
+"best": false
+}
+],
+"Q316317": [
+{
+"party": "Q2515030",
+"from": "",
+"to": "1987",
+"best": false
+}
+],
+"Q316384": [
+{
+"party": "Q574639",
+"from": "",
+"to": "1958-06",
+"best": false
+},
+{
+"party": "Q574639",
+"from": "",
+"to": "1964-03-23",
+"best": false
+}
+],
+"Q317450": [
+{
+"party": "Q3135107",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q317879": [
+{
+"party": "Q1029663",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q317891": [
+{
+"party": "Q496810",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q317969": [
+{
+"party": "Q496810",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3183124": [
+{
+"party": "Q216660",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q318458": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3195923": [
+{
+"party": "Q426963",
+"from": "",
+"to": "",
+"best": true
+},
+{
+"party": "Q974577",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1776993",
+"from": "",
+"to": "1987",
+"best": false
+},
+{
+"party": "Q53700514",
+"from": "",
+"to": "2021",
+"best": false
+}
+],
+"Q319939": [
+{
+"party": "Q302210",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q319943": [
+{
+"party": "Q1476937",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q319953": [
+{
+"party": "Q1982691",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q320100": [
+{
+"party": "Q756180",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q320103": [
+{
+"party": "Q756180",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q32014514": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3246667": [
+{
+"party": "Q1281480",
+"from": "",
+"to": "2025-05-10",
+"best": false
+}
+],
+"Q324950": [
+{
+"party": "Q1195092",
+"from": "",
+"to": "2022-03-01",
+"best": false
+},
+{
+"party": "Q111077075",
+"from": "",
+"to": "2026-06-12",
+"best": false
+}
+],
+"Q3249683": [
+{
+"party": "Q496810",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3250277": [
+{
+"party": "Q496810",
+"from": "1978",
+"to": "1984",
+"best": false
+},
+{
+"party": "Q1361491",
+"from": "1984",
+"to": "1996",
+"best": false
+},
+{
+"party": "Q496810",
+"from": "1996",
+"to": "",
+"best": true
+}
+],
+"Q328864": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3317554": [
+{
+"party": "Q1987660",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q332509": [
+{
+"party": "Q108140275",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3331362": [
+{
+"party": "Q1318070",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3339377": [
+{
+"party": "Q117815",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q4919957",
+"from": "1947",
+"to": "1955",
+"best": false
+},
+{
+"party": "Q2401103",
+"from": "1955",
+"to": "1970",
+"best": false
+}
+],
+"Q3346340": [
+{
+"party": "Q3346366",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1281480",
+"from": "",
+"to": "2025-05-10",
+"best": false
+}
+],
+"Q3346378": [
+{
+"party": "Q496810",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1281480",
+"from": "",
+"to": "2025-05-10",
+"best": false
+}
+],
+"Q334679": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q334722": [
+{
+"party": "Q1568845",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3350628": [
+{
+"party": "Q1361491",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q30689540",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q335379": [
+{
+"party": "Q1281480",
+"from": "",
+"to": "2025-05-10",
+"best": false
+}
+],
+"Q336319": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q339580": [
+{
+"party": "Q31360",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q342600": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3462649": [
+{
+"party": "Q1318070",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3519293": [
+{
+"party": "Q612939",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3544781": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q354684": [
+{
+"party": "Q756180",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3558114": [
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q358051": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3594634": [
+{
+"party": "Q3366423",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q360138": [
+{
+"party": "Q756180",
+"from": "1955",
+"to": "2006",
+"best": false
+}
+],
+"Q3606816": [
+{
+"party": "Q1048192",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q367210": [
+{
+"party": "Q4922580",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q3073267",
+"from": "",
+"to": "1957",
+"best": false
+}
+],
+"Q36740": [
+{
+"party": "Q849603",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q367589": [
+{
+"party": "Q1048192",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q372131": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q372202": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q373605": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q3736573": [
+{
+"party": "Q11282919",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q374296": [
+{
+"party": "Q2578342",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q37777535": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q379203": [
+{
+"party": "Q5025167",
+"from": "",
+"to": "1997",
+"best": false
+},
+{
+"party": "Q6401884",
+"from": "",
+"to": "1998-12",
+"best": false
+},
+{
+"party": "Q2401103",
+"from": "1958",
+"to": "1967",
+"best": false
+},
+{
+"party": "Q8711543",
+"from": "1967",
+"to": "1981",
+"best": true
+},
+{
+"party": "Q3366376",
+"from": "1981",
+"to": "1993",
+"best": false
+}
+],
+"Q379225": [
+{
+"party": "Q5154405",
+"from": "",
+"to": "1951",
+"best": false
+},
+{
+"party": "Q1359816",
+"from": "",
+"to": "1990",
+"best": false
+},
+{
+"party": "Q8711543",
+"from": "1951",
+"to": "1981",
+"best": false
+}
+],
+"Q379489": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q379550": [
+{
+"party": "Q31373",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q379827": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q380145": [
+{
+"party": "Q216660",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q381817": [
+{
+"party": "Q117815",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q120538",
+"from": "",
+"to": "2014-04-07",
+"best": false
+}
+],
+"Q38987": [
+{
+"party": "Q371395",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q39464": [
+{
+"party": "Q8711543",
+"from": "",
+"to": "1981-12-06",
+"best": false
+},
+{
+"party": "Q3366376",
+"from": "",
+"to": "1993",
+"best": false
+},
+{
+"party": "Q5025167",
+"from": "",
+"to": "1997",
+"best": false
+}
+],
+"Q399998": [
+{
+"party": "Q371395",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q4058350": [
+{
+"party": "Q1045162",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q4071361": [
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q4142905": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q4159817": [
+{
+"party": "Q496810",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q417490": [
+{
+"party": "Q9392328",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q4214522": [
+{
+"party": "Q24511",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q24482",
+"from": "",
+"to": "2019",
+"best": false
+}
+],
+"Q422413": [
+{
+"party": "Q574639",
+"from": "",
+"to": "1958-06",
+"best": false
+},
+{
+"party": "Q574639",
+"from": "",
+"to": "1964-03-23",
+"best": false
+}
+],
+"Q422969": [
+{
+"party": "Q216660",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q425785": [
+{
+"party": "Q7558648",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q4267170": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q4271789": [
+{
+"party": "Q1321770",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q4384608": [
+{
+"party": "Q204716",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q43969": [
+{
+"party": "Q644615",
+"from": "2007-02-17",
+"to": "2007-05-03",
+"best": false
+}
+],
+"Q439990": [
+{
+"party": "Q64391855",
+"from": "1957",
+"to": "1958",
+"best": false
+},
+{
+"party": "Q13017228",
+"from": "1968",
+"to": "1971",
+"best": false
+}
+],
+"Q4404442": [
+{
+"party": "Q1195092",
+"from": "",
+"to": "2022-03-01",
+"best": false
+},
+{
+"party": "Q111077075",
+"from": "",
+"to": "2026-06-12",
+"best": false
+}
+],
+"Q441881": [
+{
+"party": "Q2035999",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q4476255": [
+{
+"party": "Q1048192",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q448251": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q457786": [
+{
+"party": "Q7140531",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q457929": [
+{
+"party": "Q2448312",
+"from": "",
+"to": "1950",
+"best": false
+},
+{
+"party": "Q371395",
+"from": "1954",
+"to": "1965",
+"best": false
+},
+{
+"party": "Q1185837",
+"from": "1965",
+"to": "1967",
+"best": false
+},
+{
+"party": "Q371395",
+"from": "1979",
+"to": "1981",
+"best": false
+}
+],
+"Q457980": [
+{
+"party": "Q623457",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q461816": [
+{
+"party": "Q1361491",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q464301": [
+{
+"party": "Q1186248",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q464346": [
+{
+"party": "Q1127178",
+"from": "1923",
+"to": "",
+"best": false
+}
+],
+"Q465481": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q466022": [
+{
+"party": "Q21662330",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q413561",
+"from": "",
+"to": "2010-04-15",
+"best": false
+}
+],
+"Q4665452": [
+{
+"party": "Q42418",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q4665896": [
+{
+"party": "Q7248786",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q469036": [
+{
+"party": "Q1321770",
+"from": "1946",
+"to": "",
+"best": false
+}
+],
+"Q469498": [
+{
+"party": "Q6669707",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q469507": [
+{
+"party": "Q2515030",
+"from": "",
+"to": "1987",
+"best": false
+}
+],
+"Q469661": [
+{
+"party": "Q1321770",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q469823": [
+{
+"party": "Q1150838",
+"from": "1995",
+"to": "2001",
+"best": false
+},
+{
+"party": "Q31314",
+"from": "2001",
+"to": "",
+"best": false
+}
+],
+"Q469851": [
+{
+"party": "Q1096198",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q470024": [
+{
+"party": "Q756180",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q470903": [
+{
+"party": "Q216660",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q470920": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q472323": [
+{
+"party": "Q1321770",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q473214": [
+{
+"party": "Q640308",
+"from": "",
+"to": "2013-01",
+"best": false
+}
+],
+"Q4777855": [
+{
+"party": "Q104901719",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1682545",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q484816": [
+{
+"party": "Q327591",
+"from": "2005-03-25",
+"to": "2005-08-14",
+"best": false
+},
+{
+"party": "Q7165632",
+"from": "2005-08-14",
+"to": "2007-10-15",
+"best": false
+},
+{
+"party": "Q413561",
+"from": "2009-08-02",
+"to": "2010-04-15",
+"best": false
+}
+],
+"Q485136": [
+{
+"party": "Q24511",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q485702": [
+{
+"party": "Q1186248",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q48778102": [
+{
+"party": "Q108184712",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q489893": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": true
+},
+{
+"party": "Q3742736",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q4919313": [
+{
+"party": "Q4921442",
+"from": "",
+"to": "1975-04",
+"best": false
+}
+],
+"Q4945386": [
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q495517": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q499593": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q502083": [
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q5106890": [
+{
+"party": "Q1048192",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q51874548": [
+{
+"party": "Q1152752",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q52183": [
+{
+"party": "Q1281480",
+"from": "",
+"to": "2025-05-10",
+"best": false
+}
+],
+"Q527063": [
+{
+"party": "Q1195092",
+"from": "",
+"to": "2022-03-01",
+"best": false
+},
+{
+"party": "Q111077075",
+"from": "",
+"to": "2026-06-12",
+"best": false
+}
+],
+"Q5285365": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q529391": [
+{
+"party": "Q1668154",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q529433": [
+{
+"party": "Q1000840",
+"from": "1992",
+"to": "2000",
+"best": false
+},
+{
+"party": "Q112051",
+"from": "2007",
+"to": "2008",
+"best": false
+},
+{
+"party": "Q855111",
+"from": "2008",
+"to": "",
+"best": false
+}
+],
+"Q5350256": [
+{
+"party": "Q2401103",
+"from": "",
+"to": "1971-03-18",
+"best": false
+}
+],
+"Q5398549": [
+{
+"party": "Q1150838",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q541239": [
+{
+"party": "Q1186234",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q543664": [
+{
+"party": "Q371395",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q5437258": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q5439229": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q5446290": [
+{
+"party": "Q104853338",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q134703806",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q54820": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q6899651",
+"from": "",
+"to": "2021-05-28",
+"best": false
+}
+],
+"Q5541411": [
+{
+"party": "Q17069868",
+"from": "",
+"to": "2024-07-01",
+"best": false
+}
+],
+"Q55614252": [
+{
+"party": "Q1778600",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q557313": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q558515": [
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q558640": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q558647": [
+{
+"party": "Q1048192",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q558683": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q558706": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q558802": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q558880": [
+{
+"party": "Q612939",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q561177": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q561559": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q561575": [
+{
+"party": "Q7307392",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q5642345": [
+{
+"party": "Q371395",
+"from": "2001",
+"to": "2017",
+"best": false
+}
+],
+"Q567761": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q56825894": [
+{
+"party": "Q111077075",
+"from": "",
+"to": "2026-06-12",
+"best": false
+}
+],
+"Q57313851": [
+{
+"party": "Q15980883",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57338": [
+{
+"party": "Q1591064",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q28456145",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q2724491",
+"from": "",
+"to": "2019-10-31",
+"best": false
+}
+],
+"Q57366": [
+{
+"party": "Q1780620",
+"from": "",
+"to": "1991-11-06",
+"best": false
+},
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-11-06",
+"best": false
+},
+{
+"party": "Q1045162",
+"from": "1994-12",
+"to": "",
+"best": false
+}
+],
+"Q57394": [
+{
+"party": "Q7165800",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+},
+{
+"party": "Q5437702",
+"from": "",
+"to": "2006-12",
+"best": false
+},
+{
+"party": "Q1195092",
+"from": "",
+"to": "2022-03-01",
+"best": true
+},
+{
+"party": "Q111077075",
+"from": "",
+"to": "2026-06-12",
+"best": false
+}
+],
+"Q57400": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57407": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57421": [
+{
+"party": "Q1186234",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57441": [
+{
+"party": "Q216660",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57444": [
+{
+"party": "Q756180",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57456": [
+{
+"party": "Q546130",
+"from": "",
+"to": "2020-05-22",
+"best": false
+}
+],
+"Q57485": [
+{
+"party": "Q1281480",
+"from": "",
+"to": "2025-05-10",
+"best": false
+}
+],
+"Q57493": [
+{
+"party": "Q31373",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57499": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57515": [
+{
+"party": "Q5527681",
+"from": "",
+"to": "2013",
+"best": false
+}
+],
+"Q57519": [
+{
+"party": "Q25379578",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57523": [
+{
+"party": "Q5109511",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57530": [
+{
+"party": "Q7049542",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1152752",
+"from": "",
+"to": "2013",
+"best": false
+},
+{
+"party": "Q327591",
+"from": "2013",
+"to": "",
+"best": true
+}
+],
+"Q57543": [
+{
+"party": "Q1964815",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57558": [
+{
+"party": "Q1029663",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1146334",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q3218145",
+"from": "",
+"to": "1991",
+"best": false
+},
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+},
+{
+"party": "Q2945416",
+"from": "",
+"to": "2008-06-20",
+"best": false
+}
+],
+"Q57600": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57643": [
+{
+"party": "Q371395",
+"from": "1984",
+"to": "",
+"best": false
+}
+],
+"Q57670": [
+{
+"party": "Q1142913",
+"from": "2008",
+"to": "",
+"best": false
+}
+],
+"Q57675": [
+{
+"party": "Q1668154",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57677": [
+{
+"party": "Q2035999",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57723": [
+{
+"party": "Q1256720",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57754": [
+{
+"party": "Q1045162",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q79854",
+"from": "",
+"to": "1991-08-29",
+"best": false
+}
+],
+"Q57783": [
+{
+"party": "Q204716",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57788": [
+{
+"party": "Q191764",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q769308",
+"from": "",
+"to": "",
+"best": true
+}
+],
+"Q57808": [
+{
+"party": "Q2945416",
+"from": "",
+"to": "2008-06-20",
+"best": false
+},
+{
+"party": "Q79854",
+"from": "1985",
+"to": "1991",
+"best": false
+},
+{
+"party": "Q1029663",
+"from": "1991",
+"to": "1995",
+"best": false
+},
+{
+"party": "Q7076484",
+"from": "2008",
+"to": "2016",
+"best": false
+},
+{
+"party": "Q1146334",
+"from": "2016",
+"to": "",
+"best": false
+}
+],
+"Q57816": [
+{
+"party": "Q110307680",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q506537",
+"from": "",
+"to": "2025-11-04",
+"best": false
+}
+],
+"Q57819": [
+{
+"party": "Q108140275",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57826": [
+{
+"party": "Q756180",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q57830": [
+{
+"party": "Q17069868",
+"from": "",
+"to": "2024-07-01",
+"best": false
+}
+],
+"Q57863": [
+{
+"party": "Q1195092",
+"from": "",
+"to": "2022-03-01",
+"best": false
+},
+{
+"party": "Q111077075",
+"from": "",
+"to": "2026-06-12",
+"best": false
+}
+],
+"Q57888": [
+{
+"party": "Q6899665",
+"from": "1990-02-21",
+"to": "2000-12-06",
+"best": false
+},
+{
+"party": "Q1186234",
+"from": "2000-12-06",
+"to": "2019",
+"best": false
+}
+],
+"Q57892": [
+{
+"party": "Q24708",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q58096": [
+{
+"party": "Q1964815",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q58169": [
+{
+"party": "Q1313018",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q58222": [
+{
+"party": "Q31373",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q58323": [
+{
+"party": "Q756180",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q586850": [
+{
+"party": "Q2464703",
+"from": "",
+"to": "1988-09-24",
+"best": false
+}
+],
+"Q590537": [
+{
+"party": "Q2069646",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q6084858": [
+{
+"party": "Q1668154",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q6138903": [
+{
+"party": "Q2069646",
+"from": "2002",
+"to": "2007",
+"best": false
+},
+{
+"party": "Q1313018",
+"from": "2007",
+"to": "2012-02",
+"best": false
+},
+{
+"party": "Q24708",
+"from": "2012-02",
+"to": "2019-04-29",
+"best": false
+},
+{
+"party": "Q2007531",
+"from": "2019",
+"to": "",
+"best": true
+}
+],
+"Q63697": [
+{
+"party": "Q2464703",
+"from": "",
+"to": "1988-09-24",
+"best": false
+}
+],
+"Q637012": [
+{
+"party": "Q204716",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1132236",
+"from": "",
+"to": "1936",
+"best": false
+}
+],
+"Q63827": [
+{
+"party": "Q1186355",
+"from": "",
+"to": "1992-03",
+"best": false
+}
+],
+"Q63831": [
+{
+"party": "Q1186355",
+"from": "",
+"to": "1992-03",
+"best": false
+}
+],
+"Q63872093": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q6504758": [
+{
+"party": "Q371395",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q654672": [
+{
+"party": "Q7165458",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q663001": [
+{
+"party": "Q1321770",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q66765492": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q6737124": [
+{
+"party": "Q600703",
+"from": "1966",
+"to": "1968",
+"best": false
+},
+{
+"party": "Q1591064",
+"from": "1968",
+"to": "",
+"best": false
+},
+{
+"party": "Q13422309",
+"from": "1994",
+"to": "2004",
+"best": false
+},
+{
+"party": "Q2724491",
+"from": "2004",
+"to": "2019-10-31",
+"best": false
+},
+{
+"party": "Q7006885",
+"from": "2014",
+"to": "2015",
+"best": false
+}
+],
+"Q6791373": [
+{
+"party": "Q5255692",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q6874839": [
+{
+"party": "Q496810",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q6959729": [
+{
+"party": "Q7550539",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q701841": [
+{
+"party": "Q1067749",
+"from": "",
+"to": "2008-12-02",
+"best": false
+}
+],
+"Q7070859": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q714042": [
+{
+"party": "Q1186248",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q715836": [
+{
+"party": "Q1186291",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q7180477": [
+{
+"party": "Q756180",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q719235": [
+{
+"party": "Q1186248",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q719336": [
+{
+"party": "Q24708",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q721770": [
+{
+"party": "Q1048192",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q724317": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q724686": [
+{
+"party": "Q31373",
+"from": "",
+"to": "1991",
+"best": false
+},
+{
+"party": "Q1096198",
+"from": "1991",
+"to": "",
+"best": false
+}
+],
+"Q727119": [
+{
+"party": "Q935996",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q731342": [
+{
+"party": "Q1132236",
+"from": "",
+"to": "1936",
+"best": false
+}
+],
+"Q732940": [
+{
+"party": "Q426963",
+"from": "1949",
+"to": "",
+"best": false
+}
+],
+"Q7331464": [
+{
+"party": "Q5255692",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q736823": [
+{
+"party": "Q31360",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q737739": [
+{
+"party": "Q204716",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q740342": [
+{
+"party": "Q1062377",
+"from": "",
+"to": "2011-03-30",
+"best": false
+}
+],
+"Q742508": [
+{
+"party": "Q1132236",
+"from": "",
+"to": "1936",
+"best": false
+}
+],
+"Q74370310": [
+{
+"party": "Q204716",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q7449656": [
+{
+"party": "Q3366423",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q755794": [
+{
+"party": "Q31373",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q7686199": [
+{
+"party": "Q496810",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q775773": [
+{
+"party": "Q204716",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q2495287",
+"from": "",
+"to": "1936",
+"best": false
+}
+],
+"Q7833292": [
+{
+"party": "Q427325",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q7849613": [
+{
+"party": "Q2578342",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q7884430": [
+{
+"party": "Q117815",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q8023642": [
+{
+"party": "Q849603",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q8052418": [
+{
+"party": "Q371395",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q807232": [
+{
+"party": "Q1150838",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q808685": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q809332": [
+{
+"party": "Q5943774",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q82918": [
+{
+"party": "Q79854",
+"from": "1962",
+"to": "1991",
+"best": false
+},
+{
+"party": "Q1152752",
+"from": "1991",
+"to": "2006",
+"best": false
+}
+],
+"Q862430": [
+{
+"party": "Q1048192",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q864561": [
+{
+"party": "Q2035999",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q878331": [
+{
+"party": "Q31360",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q878543": [
+{
+"party": "Q31373",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q878933": [
+{
+"party": "Q756180",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q887753": [
+{
+"party": "Q1127178",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q888025": [
+{
+"party": "Q1934307",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q888040": [
+{
+"party": "Q1186291",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q888262": [
+{
+"party": "Q31360",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q888602": [
+{
+"party": "Q31360",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q888859": [
+{
+"party": "Q3366787",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q897790": [
+{
+"party": "Q935996",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q9122260": [
+{
+"party": "Q1186234",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q917601": [
+{
+"party": "Q1964815",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q923806": [
+{
+"party": "Q1132236",
+"from": "",
+"to": "1936",
+"best": false
+}
+],
+"Q9318440": [
+{
+"party": "Q1186234",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q933149": [
+{
+"party": "Q31360",
+"from": "",
+"to": "1998",
+"best": false
+},
+{
+"party": "Q1096175",
+"from": "1998",
+"to": "",
+"best": false
+}
+],
+"Q9337018": [
+{
+"party": "Q3073267",
+"from": "",
+"to": "1957",
+"best": false
+}
+],
+"Q939825": [
+{
+"party": "Q6971557",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q950406": [
+{
+"party": "Q2069646",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q954205": [
+{
+"party": "Q4687713",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q959588": [
+{
+"party": "Q13017208",
+"from": "1945",
+"to": "1946",
+"best": false
+},
+{
+"party": "Q1186248",
+"from": "1946",
+"to": "1948",
+"best": false
+},
+{
+"party": "Q1127730",
+"from": "1974",
+"to": "1991",
+"best": false
+}
+],
+"Q959614": [
+{
+"party": "Q13017226",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q96338578": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q965155": [
+{
+"party": "Q98099232",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q1254124",
+"from": "",
+"to": "2010-08",
+"best": false
+}
+],
+"Q965247": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q975621": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q981549": [
+{
+"party": "Q110677493",
+"from": "",
+"to": "",
+"best": false
+},
+{
+"party": "Q7563246",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q982207": [
+{
+"party": "Q1591064",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q982335": [
+{
+"party": "Q327591",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q983324": [
+{
+"party": "Q2597155",
+"from": "1980",
+"to": "2009",
+"best": false
+},
+{
+"party": "Q302210",
+"from": "2009",
+"to": "2021",
+"best": false
+},
+{
+"party": "Q60749150",
+"from": "2021",
+"to": "",
+"best": false
+}
+],
+"Q983402": [
+{
+"party": "Q1321770",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q983444": [
+{
+"party": "Q2632719",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q983752": [
+{
+"party": "Q371395",
+"from": "",
+"to": "",
+"best": false
+}
+],
+"Q983839": [
+{
+"party": "Q427325",
+"from": "1949",
+"to": "",
+"best": false
+}
+],
+"Q986768": [
+{
+"party": "Q756180",
+"from": "",
+"to": "",
+"best": false
+}
 ]
 }
 }

@@ -13,7 +13,7 @@ Our reading of the published terms, not legal advice.
 | [Eurostat](https://ec.europa.eu/eurostat/help/copyright-notice) | German states' GDP and population | Free with credit |
 | [USGS Mineral Commodity Summaries](https://www.usgs.gov/centers/national-minerals-information-center) | Minerals | US public domain |
 | [CIA World Factbook](https://github.com/factbook/factbook.json), last edition | Languages, religions, ethnic groups, oil, gas, coal | US public domain |
-| [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) | Shapes of disputed places, German states, Palestine and thirteen small states (Antigua and Barbuda, Dominica, Grenada, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Andorra, Liechtenstein, Monaco, San Marino, Vatican City, Seychelles, São Tomé and Príncipe), which CShapes leaves out | Public domain |
+| [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) | Shapes of disputed places, German states, Palestine and 22 small states (Antigua and Barbuda, Dominica, Grenada, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Andorra, Liechtenstein, Monaco, San Marino, Vatican City, Seychelles, São Tomé and Príncipe, Kiribati, the Marshall Islands, Micronesia, Nauru, Palau, Samoa, Tonga, Tuvalu, Vanuatu), which CShapes leaves out | Public domain |
 | Wikipedia | Facts and short quotes as evidence, never its text | Facts are free. The text is CC BY-SA, which cannot be mixed with CC BY-NC-SA. |
 
 Do not add UN Comtrade data: it may not be republished without permission. BACI is built from it and is free.
