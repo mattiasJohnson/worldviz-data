@@ -1,0 +1,279 @@
+---
+name: Honduras
+map: 91
+from: 1886
+iso2: HN
+iso3: HND
+wikidata: Q783
+factbook: central-america-n-caribbean/ho.json
+state_title: President
+government_title: President
+flag: hn
+one_office: yes
+state_office: Q13341442
+government_office: Q13341442
+---
+
+# Honduras
+
+A republic led by a president who is both head of state and head of government.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 2026-01-27 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Luis Bográn | President | 1883-11-30 | 1891-11-30 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ponciano Leiva | President | 1891-11-30 | 1893-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Domingo Vásquez | President | 1893-08-07 | 1894-02-22 | [^wikidata-p35-earlier] | feed:wikidata |
+| Policarpo Bonilla | President | 1894-02-22 | 1899-02-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Terencio Sierra | President | 1899-02-01 | 1903-02-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Juan Ángel Arias Boquín | President | 1903-02-01 | 1903-04-13 | [^wikidata-p35-earlier] | feed:wikidata |
+| Manuel Bonilla | President | 1903-04-13 | 1907-02-25 | [^wikidata-p35-earlier] | feed:wikidata |
+| Miguel Oquelí Bustillo | President | 1907-02-25 | 1907-04-18 | [^wikidata-p35-earlier] | feed:wikidata |
+| Miguel R. Dávila | President | 1907-04-18 | 1911-03-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| Francisco Bertrand | President | 1911-03-28 | 1912-02-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Manuel Bonilla | President | 1912-02-01 | 1913-03-21 | [^wikidata-p35-earlier] | feed:wikidata |
+| Francisco Bertrand | President | 1913-03-21 | 1919-09-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| Salvador Aguirre | President | 1919-09-09 | 1919-09-16 | [^wikidata-p35-earlier] | feed:wikidata |
+| Vicente Mejía Colindres | President | 1919-09-16 | 1919-10-05 | [^wikidata-p35-earlier] | feed:wikidata |
+| Francisco Bográn | President | 1919-10-05 | 1920-02-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Rafael López Gutiérrez | President | 1920-02-01 | 1924-03-10 | [^wikidata-p35-earlier] | feed:wikidata |
+| Francisco Bueso | President | 1924-03-10 | 1924-04-27 | [^wikidata-p35-earlier] | feed:wikidata |
+| Tiburcio Carías Andino | President | 1924-04-27 | 1924-04-30 | [^wikidata-p35-earlier] | feed:wikidata |
+| Vicente Tosta | President | 1924-04-30 | 1925-02-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Miguel Paz Barahona | President | 1925-02-01 | 1929-02-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Vicente Mejía Colindres | President | 1929-02-01 | 1933-02-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Tiburcio Carías Andino | President | 1933-02-01 | 1949-01-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Juan Manuel Gálvez | President | 1949-01-01 | 1954-12-05 | [^wikidata-p35-earlier] | feed:wikidata |
+| Julio Lozano Díaz | President | 1954-12-05 | 1956-10-21 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ramón Villeda Morales | President | 1957-12-21 | 1963-10-03 | [^wikidata-p35-earlier] | feed:wikidata |
+| Oswaldo López Arellano | President | 1963-10-03 | 1971-06-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ramón Ernesto Cruz Uclés | President | 1971-06-07 | 1972-12-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Oswaldo López Arellano | President | 1972-12-04 | 1975-04-22 | [^wikidata-p35-earlier] | feed:wikidata |
+| Juan Alberto Melgar Castro | President | 1975-04-22 | 1978-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Policarpo Paz García | President | 1978-08-07 | 1982-01-27 | [^wikidata-p35-earlier] | feed:wikidata |
+| Roberto Suazo Córdova | President | 1982-01-27 | 1986-01-27 | [^wikidata-p35-earlier] | feed:wikidata |
+| José Azcona del Hoyo | President | 1986-01-27 | 1990-01-26 | [^wikidata-p35-earlier] | feed:wikidata |
+| Rafael Leonardo Callejas Romero | President | 1990-01-27 | 1994-01-27 | [^wikidata-p35-earlier] | feed:wikidata |
+| Carlos Roberto Reina | President | 1994-01-27 | 1998-01-27 | [^wikidata-p35-earlier] | feed:wikidata |
+| Carlos Roberto Flores | President | 1998-01-27 | 2002-01-27 | [^wikidata-p35] | feed:wikidata |
+| Ricardo Maduro | President | 2002-01-27 | 2006-01-27 | [^wikidata-p35] | feed:wikidata |
+| Manuel Zelaya | President | 2006-01-27 | 2009-06-28 | [^wikidata-p35] | feed:wikidata |
+| Roberto Micheletti | President | 2009-06-28 | 2010-01-27 | [^wikidata-p35] | feed:wikidata |
+| Porfirio Lobo Sosa | President | 2010-01-27 | 2014-01-27 | [^wikidata-p35] | feed:wikidata |
+| Juan Orlando Hernández | President | 2014-01-27 | 2022-01-27 | [^wikidata-p35] | feed:wikidata |
+| Xiomara Castro | President | 2022-01-27 | 2026-01-27 | [^wikidata-p35] | feed:wikidata |
+| Nasry Asfura | President | 2026-01-27 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Luis Bográn | President | 1883-11-30 | 1891-11-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ponciano Leiva | President | 1891-11-30 | 1893-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Domingo Vásquez | President | 1893-08-07 | 1894-02-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| Policarpo Bonilla | President | 1894-02-22 | 1899-02-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Terencio Sierra | President | 1899-02-01 | 1903-02-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juan Ángel Arias Boquín | President | 1903-02-01 | 1903-04-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel Bonilla | President | 1903-04-13 | 1907-02-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Miguel Oquelí Bustillo | President | 1907-02-25 | 1907-04-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Miguel R. Dávila | President | 1907-04-18 | 1911-03-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francisco Bertrand | President | 1911-03-28 | 1912-02-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel Bonilla | President | 1912-02-01 | 1913-03-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francisco Bertrand | President | 1913-03-21 | 1919-09-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Salvador Aguirre | President | 1919-09-09 | 1919-09-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vicente Mejía Colindres | President | 1919-09-16 | 1919-10-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francisco Bográn | President | 1919-10-05 | 1920-02-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Rafael López Gutiérrez | President | 1920-02-01 | 1924-03-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francisco Bueso | President | 1924-03-10 | 1924-04-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tiburcio Carías Andino | President | 1924-04-27 | 1924-04-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vicente Tosta | President | 1924-04-30 | 1925-02-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Miguel Paz Barahona | President | 1925-02-01 | 1929-02-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vicente Mejía Colindres | President | 1929-02-01 | 1933-02-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tiburcio Carías Andino | President | 1933-02-01 | 1949-01-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juan Manuel Gálvez | President | 1949-01-01 | 1954-12-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Julio Lozano Díaz | President | 1954-12-05 | 1956-10-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ramón Villeda Morales | President | 1957-12-21 | 1963-10-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Oswaldo López Arellano | President | 1963-10-03 | 1971-06-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ramón Ernesto Cruz Uclés | President | 1971-06-07 | 1972-12-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Oswaldo López Arellano | President | 1972-12-04 | 1975-04-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juan Alberto Melgar Castro | President | 1975-04-22 | 1978-08-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Policarpo Paz García | President | 1978-08-07 | 1982-01-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Roberto Suazo Córdova | President | 1982-01-27 | 1986-01-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Azcona del Hoyo | President | 1986-01-27 | 1990-01-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Rafael Leonardo Callejas Romero | President | 1990-01-27 | 1994-01-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Roberto Reina | President | 1994-01-27 | 1998-01-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Roberto Flores | President | 1998-01-27 | 2002-01-27 | [^wikidata-p6] | feed:wikidata |
+| Ricardo Maduro | President | 2002-01-27 | 2006-01-27 | [^wikidata-p6] | feed:wikidata |
+| Manuel Zelaya | President | 2006-01-27 | 2009-06-28 | [^wikidata-p6] | feed:wikidata |
+| Roberto Micheletti | President | 2009-06-28 | 2010-01-27 | [^wikidata-p6] | feed:wikidata |
+| Porfirio Lobo Sosa | President | 2010-01-27 | 2014-01-27 | [^wikidata-p6] | feed:wikidata |
+| Juan Orlando Hernández | President | 2014-01-27 | 2022-01-27 | [^wikidata-p6] | feed:wikidata |
+| Xiomara Castro | President | 2022-01-27 | 2026-01-27 | [^wikidata-p6] | feed:wikidata |
+| Nasry Asfura | President | 2026-01-27 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | National Party (PN) | 61 | 2017-11-26 | 2021-11-28 | [^ipu-2017-11-26] | feed:ipu |
+| Parliament | Liberty and Refoundation Party (LIBRE) | 30 | 2017-11-26 | 2021-11-28 | [^ipu-2017-11-26] | feed:ipu |
+| Parliament | Liberal Party (PL) | 26 | 2017-11-26 | 2021-11-28 | [^ipu-2017-11-26] | feed:ipu |
+| Parliament | Innovation and Unity Party - Social Democrats (PINU-SD) | 4 | 2017-11-26 | 2021-11-28 | [^ipu-2017-11-26] | feed:ipu |
+| Parliament | Honduran Patriotic Alliance | 4 | 2017-11-26 | 2021-11-28 | [^ipu-2017-11-26] | feed:ipu |
+| Parliament | Party of Democratic Unification (UD) | 1 | 2017-11-26 | 2021-11-28 | [^ipu-2017-11-26] | feed:ipu |
+| Parliament | Christian Democratic Party of Honduras (DC) | 1 | 2017-11-26 | 2021-11-28 | [^ipu-2017-11-26] | feed:ipu |
+| Parliament | Anti-Corruption Party (PAC) | 1 | 2017-11-26 | 2021-11-28 | [^ipu-2017-11-26] | feed:ipu |
+| Parliament | Liberty and Refoundation Party (LIBRE) | 50 | 2021-11-28 | 2025-11-30 | [^ipu-2021-11-28] | feed:ipu |
+| Parliament | National Party (PN) | 44 | 2021-11-28 | 2025-11-30 | [^ipu-2021-11-28] | feed:ipu |
+| Parliament | Liberal Party (PL) | 22 | 2021-11-28 | 2025-11-30 | [^ipu-2021-11-28] | feed:ipu |
+| Parliament | Salvador de Honduras Party (PSH) | 10 | 2021-11-28 | 2025-11-30 | [^ipu-2021-11-28] | feed:ipu |
+| Parliament | Christian Democratic Party of Honduras (PDCH) | 1 | 2021-11-28 | 2025-11-30 | [^ipu-2021-11-28] | feed:ipu |
+| Parliament | Anti-Corruption Party (PAC) | 1 | 2021-11-28 | 2025-11-30 | [^ipu-2021-11-28] | feed:ipu |
+| Parliament | National Party (PN) | 49 | 2025-11-30 |  | [^ipu-2025-11-30] | feed:ipu |
+| Parliament | Liberal Party (PL) | 41 | 2025-11-30 |  | [^ipu-2025-11-30] | feed:ipu |
+| Parliament | Liberty and Refoundation Party (LIBRE) | 35 | 2025-11-30 |  | [^ipu-2025-11-30] | feed:ipu |
+| Parliament | Innovation and Unity Party (PINU) | 2 | 2025-11-30 |  | [^ipu-2025-11-30] | feed:ipu |
+| Parliament | Christian Democratic Party of Honduras (DC) | 1 | 2025-11-30 |  | [^ipu-2025-11-30] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Spanish (official) |  |  | [^factbook] | feed:factbook |
+| Language | Amerindian dialects |  |  | [^factbook] | feed:factbook |
+| Religion | Evangelical | 55 | 2023 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 33.4 | 2023 | [^factbook] | feed:factbook |
+| Religion | None | 10.1 | 2023 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 1.5 | 2023 | [^factbook] | feed:factbook |
+| Ethnic group | Mestizo (mixed Indigenous and European) | 90 |  | [^factbook] | feed:factbook |
+| Ethnic group | Indigenous | 7 |  | [^factbook] | feed:factbook |
+| Ethnic group | African descent | 2 |  | [^factbook] | feed:factbook |
+| Ethnic group | White | 1 |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 11005850 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 4.54 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 30.26 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 2.48 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 73.04 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 39601409103 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 3598 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 13857222810 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 22380972289 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | USA | 4744637401 | US dollars | 47.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Guatemala | 689484097 | US dollars | 6.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | El Salvador | 674331344 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Nicaragua | 670655865 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Mexico | 525725630 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Canada | 321210284 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 317900960 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 193336264 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Costa Rica | 183410827 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 179478068 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Knitted clothes | 1892930309 | US dollars | 18.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 1453638009 | US dollars | 14.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Coffee, tea and spices | 1381933064 | US dollars | 13.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fats and oils | 541708824 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fruit and nuts | 460911874 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Woven clothes | 388753958 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fish and seafood | 351254574 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 270156854 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 243526845 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Sugar | 204297283 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 6144647706 | US dollars | 35.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 2571935632 | US dollars | 14.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Guatemala | 1629435267 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Mexico | 1075342616 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | El Salvador | 1033095340 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Costa Rica | 593507212 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Nicaragua | 402814071 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 355084458 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 300829588 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 250640420 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 2496891137 | US dollars | 14.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 1501167841 | US dollars | 8.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 1322884767 | US dollars | 7.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 1302082025 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 751661618 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cotton | 687020704 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 661317096 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 586921277 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Knitted clothes | 535948527 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Other prepared food | 493142533 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 585.76 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 61.61 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 62.5 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 12480000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 12630000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 30.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 6 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 9.5 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 9.5 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0.5 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 44.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Oil, production | 20 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2029-11 | expected | [^ipu-next] | feed:ipu |
+| President | national | 2029-11 | expected | [^election-president] | agent |
+
+[^worldbank-gdp]: [World Bank: GDP, Honduras](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Honduras](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Honduras](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Honduras](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Honduras](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Honduras](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Honduras](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Honduras](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Honduras](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Honduras](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Honduras](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Honduras](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Honduras](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/ho.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2017-11-26]: [IPU Parline: Honduras, election of 2017-11-26](https://data.ipu.org/parliament/HN/HN-LC01/election/HN-LC01-E20171126) (checked 2026-12-23 by feed:ipu)
+[^ipu-2021-11-28]: [IPU Parline: Honduras, election of 2021-11-28](https://data.ipu.org/parliament/HN/HN-LC01/election/HN-LC01-E20211128) (checked 2026-12-23 by feed:ipu)
+[^ipu-2025-11-30]: [IPU Parline: Honduras, election of 2025-11-30](https://data.ipu.org/parliament/HN/HN-LC01/election/HN-LC01-E20251130) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Honduras, next expected election](https://data.ipu.org/parliament/HN/HN-LC01/election/HN-LC01-E20251130) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Honduras, head of state](https://www.wikidata.org/wiki/Q783#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ13341442%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Honduras, head of government](https://www.wikidata.org/wiki/Q783#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ13341442%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: President of Honduras](https://en.wikipedia.org/wiki/President_of_Honduras) "is the head of state and head of government of Honduras" (checked 2026-12-23 by agent)
+[^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Honduras 4 30 Nov 2025 Nov 2029 4 30 Nov 2025 Nov 2029" (checked 2026-12-23 by agent)

@@ -1,0 +1,181 @@
+---
+name: Saint Vincent and the Grenadines
+map: 57
+from: 1979-10-27
+iso2: VC
+iso3: VCT
+wikidata: Q757
+factbook: central-america-n-caribbean/vc.json
+state_title: Monarch
+government_title: Prime Minister
+flag: vc
+state_office: Q26869653
+government_office: Q30101507
+---
+
+# Saint Vincent and the Grenadines
+
+A constitutional monarchy where the prime minister and cabinet govern.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2025-11-28 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Elizabeth II | Monarch | 1979-10-27 | 2022-09-08 | [^wikidata-p35-earlier] | feed:wikidata |
+| Charles III | Monarch | 2022-09-08 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Milton Cato | Prime Minister | 1979-10-27 | 1984-07-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| James Fitz-Allen Mitchell | Prime Minister | 1984-07-30 | 2000-10-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Arnhim Eustace | Prime Minister | 2000-10-27 | 2001-03-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ralph Gonsalves | Prime Minister | 2001-03-29 | 2025-11-28 | [^ralph-gonsalves] | agent |
+| Godwin Friday | Prime Minister | 2025-11-28 |  | [^godwin-friday] | agent |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | United Labour Party (ULP) | 8 | 2015-12-09 | 2020-11-05 | [^ipu-2015-12-09] | feed:ipu |
+| Parliament | New Democratic Party (NDP) | 7 | 2015-12-09 | 2020-11-05 | [^ipu-2015-12-09] | feed:ipu |
+| Parliament | United Labour Party (ULP) | 9 | 2020-11-05 | 2025-11-27 | [^ipu-2020-11-05] | feed:ipu |
+| Parliament | New Democratic Party (NDP) | 6 | 2020-11-05 | 2025-11-27 | [^ipu-2020-11-05] | feed:ipu |
+| Parliament | New Democratic Party (NDP) | 14 | 2025-11-27 |  | [^ipu-2025-11-27] | feed:ipu |
+| Parliament | United Labour Party (ULP) | 1 | 2025-11-27 |  | [^ipu-2025-11-27] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | English |  |  | [^factbook] | feed:factbook |
+| Language | Vincentian Creole English |  |  | [^factbook] | feed:factbook |
+| Language | French patois |  |  | [^factbook] | feed:factbook |
+| Religion | Protestant | 75 | 2012 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 6.3 | 2012 | [^factbook] | feed:factbook |
+| Religion | Rastafarian | 1.1 | 2012 | [^factbook] | feed:factbook |
+| Religion | Jehovah's Witness | 0.8 | 2012 | [^factbook] | feed:factbook |
+| Religion | Other | 4.7 | 2012 | [^factbook] | feed:factbook |
+| Religion | None | 7.5 | 2012 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 4.7 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | African descent | 71.2 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | Mixed | 23 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | Indigenous | 3 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | East Indian/Indian | 1.1 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | European | 1.5 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 0.2 | 2012 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 99924 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 12.25 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 20.87 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.76 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 71.38 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 1195514815 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 11964 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Greece | 10081034 | US dollars | 38.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Barbados | 6764139 | US dollars | 25.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | USA | 6086174 | US dollars | 23.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 900673 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 772115 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 244506 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 235974 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 217456 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Dominican Republic | 202552 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 183562 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ships | 10303753 | US dollars | 39.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fish and seafood | 2996031 | US dollars | 11.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 2635929 | US dollars | 10.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Flour, malt and starch | 1951099 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Animal feed | 1524546 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil seeds and grains | 810671 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Drinks | 735389 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Art and antiques | 627366 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Paper | 549901 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fruit and nuts | 531836 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 125500861 | US dollars | 35.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Kingdom | 38886151 | US dollars | 10.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 33437106 | US dollars | 9.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 24763830 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 23372036 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Barbados | 12789024 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 12439556 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | TÃ¼rkiye | 10596669 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 10059966 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Canada | 6546608 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Ships | 65305457 | US dollars | 18.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 38601853 | US dollars | 10.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 27311011 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 25627154 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 23621143 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Meat | 21109264 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cereals | 12975254 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 12090912 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Furniture and lamps | 11522318 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Wood | 11314343 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 627.63 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Electricity made | 150000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 150000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 13.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 86.7 | percent | 2024 | [^ember-electricity] | feed:electricity |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2030-11 | expected | [^ipu-next] | feed:ipu |
+
+[^worldbank-gdp]: [World Bank: GDP, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Saint Vincent and the Grenadines](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/vc.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2015-12-09]: [IPU Parline: Saint Vincent and the Grenadines, election of 2015-12-09](https://data.ipu.org/parliament/VC/VC-LC01/election/VC-LC01-E20151209) (checked 2026-12-23 by feed:ipu)
+[^ipu-2020-11-05]: [IPU Parline: Saint Vincent and the Grenadines, election of 2020-11-05](https://data.ipu.org/parliament/VC/VC-LC01/election/VC-LC01-E20201105) (checked 2026-12-23 by feed:ipu)
+[^ipu-2025-11-27]: [IPU Parline: Saint Vincent and the Grenadines, election of 2025-11-27](https://data.ipu.org/parliament/VC/VC-LC01/election/VC-LC01-E20251127) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Saint Vincent and the Grenadines, next expected election](https://data.ipu.org/parliament/VC/VC-LC01/election/VC-LC01-E20251127) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Saint Vincent and the Grenadines, head of state](https://www.wikidata.org/wiki/Q757#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Monarch)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ26869653%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30101507%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^ralph-gonsalves]: [Wikipedia: Ralph Gonsalves](https://en.wikipedia.org/wiki/Ralph_Gonsalves) "Prime Minister of Saint Vincent and the Grenadines In office 29 March 2001 – 28 November 2025" (checked 2026-12-23 by agent)
+[^godwin-friday]: [Wikipedia: Godwin Friday](https://en.wikipedia.org/wiki/Godwin_Friday) "Prime Minister of Saint Vincent and the Grenadines Incumbent Assumed office 28 November 2025" (checked 2026-12-23 by agent)
+[^power]: [Wikipedia: Politics of Saint Vincent and the Grenadines](https://en.wikipedia.org/wiki/Politics_of_Saint_Vincent_and_the_Grenadines) "acts on the advice of the prime minister and the cabinet ... the cabinet conducts affairs of state. The governor-general exercises ceremonial functions" (checked 2026-12-23 by agent)

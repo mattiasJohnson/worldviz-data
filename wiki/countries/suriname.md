@@ -1,0 +1,227 @@
+---
+name: Suriname
+map: 115
+from: 1975-11-25
+iso2: SR
+iso3: SUR
+wikidata: Q730
+factbook: south-america/ns.json
+state_title: President
+government_title: President
+flag: sr
+one_office: yes
+state_office: Q878254
+government_office: Q878254
+---
+
+# Suriname
+
+A republic led by a president who is both head of state and head of government.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 2025-07-16 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Johan Ferrier | President | 1975-11-25 | 1980-08-13 | [^wikidata-p35-earlier] | feed:wikidata |
+| Henk Chin A Sen | President | 1980-03-05 | 1982-02-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Fred Ramdat Misier | President | 1982-02 | 1988-02 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ramsewak Shankar | President | 1988-01-25 | 1990-12-24 | [^wikidata-p35-earlier] | feed:wikidata |
+| Johan Kraag | President | 1990-12-29 | 1991-09-16 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ronald Venetiaan | President | 1991-09-16 | 1996-09-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jules Wijdenbosch | President | 1996-09-15 | 2000-08-12 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ronald Venetiaan | President | 2000-08-12 | 2010-08-12 | [^wikidata-p35-earlier] | feed:wikidata |
+| Dési Bouterse | President | 2010-08-12 | 2020-07-16 | [^wikidata-p35-earlier] | feed:wikidata |
+| Chan Santokhi | President | 2020-07-16 | 2025-07-06 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jennifer Geerlings-Simons | President | 2025-07-16 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Johan Ferrier | President | 1975-11-25 | 1980-08-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Henk Chin A Sen | President | 1980-03-05 | 1982-02-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Fred Ramdat Misier | President | 1982-02 | 1988-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ramsewak Shankar | President | 1988-01-25 | 1990-12-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Johan Kraag | President | 1990-12-29 | 1991-09-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ronald Venetiaan | President | 1991-09-16 | 1996-09-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jules Wijdenbosch | President | 1996-09-15 | 2000-08-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ronald Venetiaan | President | 2000-08-12 | 2010-08-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dési Bouterse | President | 2010-08-12 | 2020-07-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Chan Santokhi | President | 2020-07-16 | 2025-07-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jennifer Geerlings-Simons | President | 2025-07-16 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | National Democratic Party (NDP) | 26 | 2015-05-24 | 2020-05-25 | [^ipu-2015-05-24] | feed:ipu |
+| Parliament | V7 | 18 | 2015-05-24 | 2020-05-25 | [^ipu-2015-05-24] | feed:ipu |
+| Parliament | A Combination | 5 | 2015-05-24 | 2020-05-25 | [^ipu-2015-05-24] | feed:ipu |
+| Parliament | Progressive Workers' and Farmers' Union (PALU) | 1 | 2015-05-24 | 2020-05-25 | [^ipu-2015-05-24] | feed:ipu |
+| Parliament | Party for Democracy and Development through Unity (DOE) | 1 | 2015-05-24 | 2020-05-25 | [^ipu-2015-05-24] | feed:ipu |
+| Parliament | Progressive Reform Party (VHP) | 20 | 2020-05-25 | 2025-05-25 | [^ipu-2020-05-25] | feed:ipu |
+| Parliament | National Democratic Party (NDP) | 16 | 2020-05-25 | 2025-05-25 | [^ipu-2020-05-25] | feed:ipu |
+| Parliament | General Liberation and Development Party (ABOP) | 8 | 2020-05-25 | 2025-05-25 | [^ipu-2020-05-25] | feed:ipu |
+| Parliament | National Party of Suriname (NPS) | 3 | 2020-05-25 | 2025-05-25 | [^ipu-2020-05-25] | feed:ipu |
+| Parliament | Pertjajah Luhur (PL) | 2 | 2020-05-25 | 2025-05-25 | [^ipu-2020-05-25] | feed:ipu |
+| Parliament | Brotherhood and Unity in Politics (BEP) | 2 | 2020-05-25 | 2025-05-25 | [^ipu-2020-05-25] | feed:ipu |
+| Parliament | National Democratic Party (NDP) | 18 | 2025-05-25 |  | [^ipu-2025-05-25] | feed:ipu |
+| Parliament | Progressive Reform Party (VHP) | 17 | 2025-05-25 |  | [^ipu-2025-05-25] | feed:ipu |
+| Parliament | National Party of Suriname (NPS) | 6 | 2025-05-25 |  | [^ipu-2025-05-25] | feed:ipu |
+| Parliament | General Liberation and Development Party (ABOP) | 6 | 2025-05-25 |  | [^ipu-2025-05-25] | feed:ipu |
+| Parliament | Pertjajah Luhur (PL) | 2 | 2025-05-25 |  | [^ipu-2025-05-25] | feed:ipu |
+| Parliament | Alternative 2020 (A20) | 1 | 2025-05-25 |  | [^ipu-2025-05-25] | feed:ipu |
+| Parliament | Brotherhood and Unity in Politics (BEP) | 1 | 2025-05-25 |  | [^ipu-2025-05-25] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Dutch (official) |  |  | [^factbook] | feed:factbook |
+| Language | English (widely spoken) |  |  | [^factbook] | feed:factbook |
+| Language | Sranang Tongo |  |  | [^factbook] | feed:factbook |
+| Language | Caribbean Hindustani (a dialect of Hindi) |  |  | [^factbook] | feed:factbook |
+| Language | Javanese |  |  | [^factbook] | feed:factbook |
+| Religion | Protestant (includes Evangelical 11.2%, Moravian 11.2%, Reformed 0.7%, Lutheran 0.5%) | 23.6 | 2012 | [^factbook] | feed:factbook |
+| Religion | Hindu | 22.3 | 2012 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 21.6 | 2012 | [^factbook] | feed:factbook |
+| Religion | Muslim | 13.8 | 2012 | [^factbook] | feed:factbook |
+| Religion | Other Christian | 3.2 | 2012 | [^factbook] | feed:factbook |
+| Religion | Winti | 1.8 | 2012 | [^factbook] | feed:factbook |
+| Religion | Jehovah's Witness | 1.2 | 2012 | [^factbook] | feed:factbook |
+| Religion | Other | 1.7 | 2012 | [^factbook] | feed:factbook |
+| Religion | None | 7.5 | 2012 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 3.2 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | Hindustani | 27.4 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | Maroon | 21.7 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | Creole (mixed White and Black) | 15.7 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | Javanese | 13.7 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | Mixed | 13.4 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 7.6 | 2012 | [^factbook] | feed:factbook |
+| Ethnic group | Unspecified | 0.6 | 2012 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 639850 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 8.19 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 25.34 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 2.23 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 73.76 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 4745177947 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 7416 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 2295461855 | US dollars | 2010 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 1678069306 | US dollars | 2010 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Switzerland | 1317770972 | US dollars | 79.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | USA | 89474096 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 60975737 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Canada | 36700559 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 33319202 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 30263225 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 16540202 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Malaysia | 11561950 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Rep. of Korea | 8182893 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China, Macao SAR | 6578521 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 1331813143 | US dollars | 80.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Wood | 94588568 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fish and seafood | 93433325 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ores | 60454960 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 12080029 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 11145163 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cereals | 8023669 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 6635075 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Copper | 6310463 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 5028198 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 362753918 | US dollars | 24.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 356986110 | US dollars | 24.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 238235670 | US dollars | 16.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 65480350 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 54588292 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 47451629 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | TÃ¼rkiye | 38653033 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Thailand | 33134787 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 24771738 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Belgium | 22060571 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 310674692 | US dollars | 21.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 187054255 | US dollars | 12.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 95135196 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 69050445 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 65812045 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 52498297 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Meat | 39079645 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Drinks | 33247909 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Other prepared food | 30753856 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Furniture and lamps | 29482046 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 1688 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 90.03 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 13.78 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 1740000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 1740000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 51.7 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 0.6 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0.6 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 1.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 46 | percent | 2024 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Oil, production | 14000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 7173000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2030-05 | expected | [^ipu-next] | feed:ipu |
+
+[^worldbank-gdp]: [World Bank: GDP, Suriname](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Suriname](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=SR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Suriname](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Suriname](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=SR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Suriname](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=SR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Suriname](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=SR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Suriname](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=SR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Suriname](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=SR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Suriname](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=SR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Suriname](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=SR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Suriname](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=SR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Suriname](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=SR) (checked 2026-12-23 by feed:worldbank)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Suriname](https://github.com/factbook/factbook.json/blob/master/south-america/ns.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2015-05-24]: [IPU Parline: Suriname, election of 2015-05-24](https://data.ipu.org/parliament/SR/SR-LC01/election/SR-LC01-E20150524) (checked 2026-12-23 by feed:ipu)
+[^ipu-2020-05-25]: [IPU Parline: Suriname, election of 2020-05-25](https://data.ipu.org/parliament/SR/SR-LC01/election/SR-LC01-E20200525) (checked 2026-12-23 by feed:ipu)
+[^ipu-2025-05-25]: [IPU Parline: Suriname, election of 2025-05-25](https://data.ipu.org/parliament/SR/SR-LC01/election/SR-LC01-E20250525) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Suriname, next expected election](https://data.ipu.org/parliament/SR/SR-LC01/election/SR-LC01-E20250525) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Suriname, head of state](https://www.wikidata.org/wiki/Q730#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ878254%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Suriname, head of government](https://www.wikidata.org/wiki/Q730#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ878254%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: President of Suriname](https://en.wikipedia.org/wiki/President_of_Suriname) "the head of state and head of government of Suriname" (checked 2026-12-23 by agent)

@@ -1,0 +1,249 @@
+---
+name: Venezuela
+map: 101
+from: 1886
+iso2: VE
+iso3: VEN
+wikidata: Q717
+factbook: south-america/ve.json
+state_title: President
+government_title: President
+flag: ve
+one_office: yes
+state_office: Q11942698
+government_office: Q11942698
+leave_out: Juan Guaidó
+---
+
+# Venezuela
+
+The United States captured President Nicolás Maduro in January 2026, and Delcy Rodríguez became acting president, though both say that Maduro is still the legal president.[^acting-president] Real power is left empty since then, because she holds the office while the U.S. Secretary of State, Marco Rubio, is described as controlling the country.[^us-control] From 2019 to 2023 Juan Guaidó also claimed the presidency and many countries recognised the claim, but this list follows who held the office in Caracas.[^guaido]
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Joaquín Crespo | President | 1884-04-26 | 1886-09-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Hermógenes López | President | 1887-08-08 | 1888-07-02 | [^wikidata-p35-earlier] | feed:wikidata |
+| Juan Pablo Rojas Paúl | President | 1888-07-02 | 1890-03-19 | [^wikidata-p35-earlier] | feed:wikidata |
+| Guillermo Tell Villegas Pulido | President | 1892-08-31 | 1892-10-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Joaquín Crespo | President | 1892-10-07 | 1898-02-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| Cipriano Castro | President | 1899-10-20 | 1902-03-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Cipriano Castro | President | 1902-03-01 | 1908-12-19 | [^wikidata-p35-earlier] | feed:wikidata |
+| Juan Vicente Gómez | President | 1908-12-19 | 1913-08-13 | [^wikidata-p35-earlier] | feed:wikidata |
+| José Gil Fortoul | President | 1913-08-05 | 1914-04-19 | [^wikidata-p35-earlier] | feed:wikidata |
+| Juan Vicente Gómez | President | 1922-06-24 | 1929-05-30 | [^wikidata-p35-earlier] | feed:wikidata |
+| Juan Bautista Pérez | President | 1929-05-30 | 1931-06-13 | [^wikidata-p35-earlier] | feed:wikidata |
+| Juan Vicente Gómez | President | 1931-06-13 | 1935-12-17 | [^wikidata-p35-earlier] | feed:wikidata |
+| Eleazar López Contreras | President | 1935-12-17 | 1941-05-05 | [^wikidata-p35-earlier] | feed:wikidata |
+| Isaías Medina Angarita | President | 1941-05-05 | 1945-10-18 | [^wikidata-p35-earlier] | feed:wikidata |
+| Rómulo Betancourt | President | 1945-10-19 | 1948-02-17 | [^wikidata-p35-earlier] | feed:wikidata |
+| Rómulo Gallegos | President | 1948-02-17 | 1948-11-24 | [^wikidata-p35-earlier] | feed:wikidata |
+| Carlos Delgado Chalbaud | President | 1948-11-24 | 1950-11-13 | [^wikidata-p35-earlier] | feed:wikidata |
+| Germán Suárez Flamerich | President | 1950-11-27 | 1952-12-02 | [^wikidata-p35-earlier] | feed:wikidata |
+| Marcos Pérez Jiménez | President | 1953-04-19 | 1958-01-23 | [^wikidata-p35-earlier] | feed:wikidata |
+| Raúl Leoni | President | 1964-03-13 | 1969-03-11 | [^wikidata-p35-earlier] | feed:wikidata |
+| Carlos Andrés Pérez | President | 1974-03-12 | 1979-03-12 | [^wikidata-p35-earlier] | feed:wikidata |
+| Luis Herrera Campins | President | 1979-03-12 | 1984-02-02 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jaime Lusinchi | President | 1984-02-02 | 1989-02-02 | [^wikidata-p35-earlier] | feed:wikidata |
+| Carlos Andrés Pérez | President | 1989-02-02 | 1993-05-20 | [^wikidata-p35-earlier] | feed:wikidata |
+| Octavio Lepage | Acting President | 1993-05-21 | 1993-06-05 | [^octavio-lepage] | agent |
+| Ramón José Velásquez | President | 1993-06-05 | 1994-02-02 | [^wikidata-p35-earlier] | feed:wikidata |
+| Rafael Caldera | President | 1994-02-02 | 1999-02-02 | [^wikidata-p35-earlier] | feed:wikidata |
+| Hugo Chávez | President | 1999-02-02 | 2013-03-05 | [^wikidata-p35-earlier] | feed:wikidata |
+| Pedro Carmona | President | 2002-04-12 | 2002-04-13 | [^wikidata-p35-earlier] | feed:wikidata |
+| Diosdado Cabello | President | 2002-04-13 | 2002-04-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| Nicolás Maduro | President | 2013-03-05 | 2026-01-03 | [^wikidata-p35-earlier] | feed:wikidata |
+| Delcy Rodríguez | Acting President | 2026-01-05 |  | [^rodriguez] | agent |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Joaquín Crespo | President | 1884-04-26 | 1886-09-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hermógenes López | President | 1887-08-08 | 1888-07-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juan Pablo Rojas Paúl | President | 1888-07-02 | 1890-03-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Guillermo Tell Villegas Pulido | President | 1892-08-31 | 1892-10-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Joaquín Crespo | President | 1892-10-07 | 1898-02-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Cipriano Castro | President | 1899-10-20 | 1902-03-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Cipriano Castro | President | 1902-03-01 | 1908-12-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juan Vicente Gómez | President | 1908-12-19 | 1913-08-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Gil Fortoul | President | 1913-08-05 | 1914-04-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juan Vicente Gómez | President | 1922-06-24 | 1929-05-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juan Bautista Pérez | President | 1929-05-30 | 1931-06-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juan Vicente Gómez | President | 1931-06-13 | 1935-12-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eleazar López Contreras | President | 1935-12-17 | 1941-05-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Isaías Medina Angarita | President | 1941-05-05 | 1945-10-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Rómulo Betancourt | President | 1945-10-19 | 1948-02-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Rómulo Gallegos | President | 1948-02-17 | 1948-11-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Delgado Chalbaud | President | 1948-11-24 | 1950-11-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Germán Suárez Flamerich | President | 1950-11-27 | 1952-12-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Marcos Pérez Jiménez | President | 1953-04-19 | 1958-01-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Raúl Leoni | President | 1964-03-13 | 1969-03-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Andrés Pérez | President | 1974-03-12 | 1979-03-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Luis Herrera Campins | President | 1979-03-12 | 1984-02-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jaime Lusinchi | President | 1984-02-02 | 1989-02-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Andrés Pérez | President | 1989-02-02 | 1993-05-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Octavio Lepage | Acting President | 1993-05-21 | 1993-06-05 | [^octavio-lepage] | agent |
+| Ramón José Velásquez | President | 1993-06-05 | 1994-02-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Rafael Caldera | President | 1994-02-02 | 1999-02-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hugo Chávez | President | 1999-02-02 | 2013-03-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Pedro Carmona | President | 2002-04-12 | 2002-04-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Diosdado Cabello | President | 2002-04-13 | 2002-04-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nicolás Maduro | President | 2013-03-05 | 2026-01-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Delcy Rodríguez | Acting President | 2026-01-05 |  | [^rodriguez] | agent |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Democratic Unity Roundtable alliance (MUD) | 109 | 2015-12-06 | 2020-12-06 | [^ipu-2015-12-06] | feed:ipu |
+| Parliament | United Socialist Party of Venezuela (PSUV) | 55 | 2015-12-06 | 2020-12-06 | [^ipu-2015-12-06] | feed:ipu |
+| Parliament | Not listed by the source | 3 | 2015-12-06 | 2020-12-06 | [^ipu-2015-12-06] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Spanish (official) | 98.2 | 2023 | [^factbook] | feed:factbook |
+| Language | Indigenous | 1.3 | 2023 | [^factbook] | feed:factbook |
+| Language | Portuguese | 0.1 | 2023 | [^factbook] | feed:factbook |
+| Language | Other | 0.4 | 2023 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 48.1 | 2023 | [^factbook] | feed:factbook |
+| Religion | Protestant (Evangelical 31.4%, Adventist 0.2%) | 31.6 | 2023 | [^factbook] | feed:factbook |
+| Religion | Jehovah's Witness | 1.4 | 2023 | [^factbook] | feed:factbook |
+| Religion | African American/umbanda | 0.7 | 2023 | [^factbook] | feed:factbook |
+| Religion | Other | 0.1 | 2023 | [^factbook] | feed:factbook |
+| Religion | Believer | 3.5 | 2023 | [^factbook] | feed:factbook |
+| Religion | Agnostic | 0.1 | 2023 | [^factbook] | feed:factbook |
+| Religion | Atheist |  | 2023 | [^factbook] | feed:factbook |
+| Religion | None | 13.6 | 2023 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 0.6 | 2023 | [^factbook] | feed:factbook |
+| Ethnic group | Unspecified Spanish |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Italian |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Portuguese |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Arab |  |  | [^factbook] | feed:factbook |
+| Ethnic group | German |  |  | [^factbook] | feed:factbook |
+| Ethnic group | African |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Indigenous |  |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 28516896 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 10.02 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 24.92 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 2.08 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 72.67 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 99661244156 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 3495 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 14852682003 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 10074121350 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | USA | 6299940597 | US dollars | 46.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 2040855054 | US dollars | 15.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 1603809344 | US dollars | 11.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Spain | 1445856363 | US dollars | 10.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Brazil | 472273498 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | TÃ¼rkiye | 356054741 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 295823098 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 226967248 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Colombia | 134010327 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 92628490 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 10807203309 | US dollars | 79.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 463428339 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Organic chemicals | 447551979 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fish and seafood | 372681996 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 318168859 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ores | 296720730 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fertilisers | 212458494 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Copper | 133648579 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cocoa | 108202834 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Drinks | 73817156 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 4799066184 | US dollars | 35.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 4125735044 | US dollars | 30.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 1199818689 | US dollars | 8.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Colombia | 1003528282 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | TÃ¼rkiye | 306820545 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Spain | 222850148 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 216598351 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 186674651 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Canada | 180440630 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Peru | 141189605 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 2348458361 | US dollars | 17.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 1435989980 | US dollars | 10.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 1214842331 | US dollars | 8.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 1079361819 | US dollars | 7.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cereals | 700407918 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 679891046 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Animal feed | 353056082 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Sugar | 314361457 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Baked goods and cereal foods | 290088919 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 288515399 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 1457 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 83.69 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | -100.59 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 80130000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 80130000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 91.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 4.5 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 4.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Oil, production | 801000 | barrels a day | 0.8 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 23873000000 | cubic metres a year | 0.6 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 149000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2030-05 | expected | [^ipu-next] | feed:ipu |
+
+[^worldbank-gdp]: [World Bank: GDP, Venezuela](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Venezuela](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Venezuela](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Venezuela](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Venezuela](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Venezuela](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Venezuela](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Venezuela](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Venezuela](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Venezuela](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Venezuela](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Venezuela](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=VE) (checked 2026-12-23 by feed:worldbank)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Venezuela](https://github.com/factbook/factbook.json/blob/master/south-america/ve.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2015-12-06]: [IPU Parline: Venezuela, election of 2015-12-06](https://data.ipu.org/parliament/VE/VE-LC01/election/VE-LC01-E20151206) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Venezuela, next expected election](https://data.ipu.org/parliament/VE/VE-LC01/election/VE-LC01-E20250525) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ11942698%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ11942698%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^acting-president]: [Wikipedia: President of Venezuela](https://en.wikipedia.org/wiki/President_of_Venezuela) "president Nicolás Maduro was captured by and taken to the United States, Rodríguez was appointed acting president by order of the Supreme Tribunal of Justice ... Both Rodríguez and Maduro have asserted that the latter remains the legal officeholder." (checked 2026-12-23 by agent)
+[^us-control]: [Wikipedia: President of Venezuela](https://en.wikipedia.org/wiki/President_of_Venezuela) "Venezuela has effectively been controlled by the U.S. Secretary of State Marco Rubio" (checked 2026-12-23 by agent)
+[^guaido]: [Wikipedia: Juan Guaidó](https://en.wikipedia.org/wiki/Juan_Guaid%C3%B3) "Venezuelan presidential crisis between 2019 and 2023, when he was recognized" (checked 2026-12-23 by agent)
+[^octavio-lepage]: [Wikipedia: Octavio Lepage](https://en.wikipedia.org/wiki/Octavio_Lepage) "Acting President of Venezuela In office 21 May 1993 – 5 June 1993" (checked 2026-12-23 by agent)
+[^rodriguez]: [Wikipedia: President of Venezuela](https://en.wikipedia.org/wiki/President_of_Venezuela) "Incumbent Delcy Rodríguez Acting since 5 January 2026" (checked 2026-12-23 by agent)

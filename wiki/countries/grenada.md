@@ -1,0 +1,186 @@
+---
+name: Grenada
+map: 55
+from: 1974-02-07
+iso2: GD
+iso3: GRD
+wikidata: Q769
+factbook: central-america-n-caribbean/gj.json
+state_title: Monarch
+government_title: Prime Minister
+flag: gd
+state_office: Q26869646
+government_office: Q30100613
+---
+
+# Grenada
+
+A constitutional monarchy where the prime minister and cabinet govern.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2022-06-24 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Elizabeth II | Monarch | 1974-02-07 | 2022-09-08 | [^wikidata-p35-earlier] | feed:wikidata |
+| Charles III | Monarch | 2022-09-08 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Eric Gairy | Prime Minister | 1974-02-07 | 1979-03-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Maurice Bishop | Prime Minister | 1979-03-13 | 1983-10-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hudson Austin | Prime Minister | 1983-10-19 | 1983-10-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nicholas Brathwaite | Prime Minister | 1983-12-09 | 1984-12-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Herbert Blaize | Prime Minister | 1984-12-04 | 1989-12-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ben Jones | Prime Minister | 1989-12-20 | 1990-03-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nicholas Brathwaite | Prime Minister | 1990-03-16 | 1995-02-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| George Brizan | Prime Minister | 1995-02-01 | 1995-06-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| Keith Mitchell | Prime Minister | 1995-06-22 | 2008-07-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tillman Thomas | Prime Minister | 2008-07-09 | 2013-02-20 | [^tillman-thomas] | agent |
+| Keith Mitchell | Prime Minister | 2013-02-20 | 2022-06-24 | [^keith-mitchell] | agent |
+| Dickon Mitchell | Prime Minister | 2022-06-24 |  | [^dickon-mitchell] | agent |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | New National Party (NNP) | 15 | 2018-03-13 | 2022-06-23 | [^ipu-2018-03-13] | feed:ipu |
+| Parliament | National Democratic Congress (NDC) | 9 | 2022-06-23 | 2026-11-05 | [^ipu-2022-06-23] | feed:ipu |
+| Parliament | New National Party (NNP) | 6 | 2022-06-23 | 2026-11-05 | [^ipu-2022-06-23] | feed:ipu |
+| Parliament | National Democratic Congress (NDC) | 14 | 2026-11-05 |  | [^ipu-2026-11-05] | feed:ipu |
+| Parliament | New National Party (NNP) | 1 | 2026-11-05 |  | [^ipu-2026-11-05] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | English (official) |  |  | [^factbook] | feed:factbook |
+| Language | French patois |  |  | [^factbook] | feed:factbook |
+| Religion | Protestant | 49.2 | 2011 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 36 | 2011 | [^factbook] | feed:factbook |
+| Religion | Jehovah's Witness | 1.2 | 2011 | [^factbook] | feed:factbook |
+| Religion | Rastafarian | 1.2 | 2011 | [^factbook] | feed:factbook |
+| Religion | Other | 5.5 | 2011 | [^factbook] | feed:factbook |
+| Religion | None | 5.7 | 2011 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 1.3 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | African descent | 82.4 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Mixed | 13.3 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | East Indian | 2.2 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 1.3 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Unspecified | 0.9 | 2011 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 117303 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 12.63 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 19.01 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.47 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 75.37 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 1460345626 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 12449 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | USA | 14808125 | US dollars | 56.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Belize | 2503430 | US dollars | 9.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Canada | 1105937 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Argentina | 958965 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 889167 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Barbados | 823658 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 745296 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 688125 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 685273 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Austria | 523796 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fish and seafood | 8388305 | US dollars | 32.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Coffee, tea and spices | 4858574 | US dollars | 18.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fruit and nuts | 3624421 | US dollars | 13.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Flour, malt and starch | 2471706 | US dollars | 9.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Copper | 1146461 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cocoa | 973532 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Drinks | 541341 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 453798 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Paper | 391907 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 356683 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 143642270 | US dollars | 37.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 53719561 | US dollars | 14.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 27012149 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Africa | 22221925 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 21347458 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Kingdom | 17748208 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 15073223 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Barbados | 10688140 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Dominican Republic | 7307356 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Canada | 6849654 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Ships | 70776991 | US dollars | 18.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 40102591 | US dollars | 10.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 30975212 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 25076086 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 19798492 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Meat | 19092106 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Wood | 13219325 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Dairy, eggs and honey | 10962557 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Other prepared food | 10561410 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 9790399 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 732.89 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
+| Electricity made | 240000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 240000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 100 | percent | 2024 | [^ember-electricity] | feed:electricity |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2031-10 | expected | [^ipu-next] | feed:ipu |
+
+[^worldbank-gdp]: [World Bank: GDP, Grenada](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Grenada](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=GD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Grenada](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=GD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Grenada](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=GD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Grenada](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=GD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Grenada](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=GD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Grenada](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=GD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Grenada](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=GD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Grenada](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=GD) (checked 2026-12-23 by feed:worldbank)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Grenada](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/gj.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2018-03-13]: [IPU Parline: Grenada, election of 2018-03-13](https://data.ipu.org/parliament/GD/GD-LC01/election/GD-LC01-E20180313) (checked 2026-12-23 by feed:ipu)
+[^ipu-2022-06-23]: [IPU Parline: Grenada, election of 2022-06-23](https://data.ipu.org/parliament/GD/GD-LC01/election/GD-LC01-E20220623) (checked 2026-12-23 by feed:ipu)
+[^ipu-2026-11-05]: [IPU Parline: Grenada, election of 2026-11-05](https://data.ipu.org/parliament/GD/GD-LC01/election/GD-LC01-E20261105) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Grenada, next expected election](https://data.ipu.org/parliament/GD/GD-LC01/election/GD-LC01-E20261105) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Grenada, head of state](https://www.wikidata.org/wiki/Q769#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Monarch)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ26869646%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30100613%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^tillman-thomas]: [Wikipedia: Tillman Thomas](https://en.wikipedia.org/wiki/Tillman_Thomas) "Prime Minister of Grenada In office 9 July 2008 – 20 February 2013" (checked 2026-12-23 by agent)
+[^keith-mitchell]: [Wikipedia: Keith Mitchell](https://en.wikipedia.org/wiki/Keith_Mitchell) "Prime Minister of Grenada In office 20 February 2013 – 24 June 2022" (checked 2026-12-23 by agent)
+[^dickon-mitchell]: [Wikipedia: Dickon Mitchell](https://en.wikipedia.org/wiki/Dickon_Mitchell) "Prime Minister of Grenada Incumbent Assumed office 24 June 2022" (checked 2026-12-23 by agent)
+[^power]: [Wikipedia: Politics of Grenada](https://en.wikipedia.org/wiki/Politics_of_Grenada) "whereby the prime minister is the head of government ... Executive power is exercised by the government." (checked 2026-12-23 by agent)
