@@ -79,6 +79,45 @@ A monarchy led by the prime minister.[^power]
 | Erna Solberg | Prime Minister | 2013-10-16 | 2021-10-14 | [^wikidata-p6] | feed:wikidata |
 | Jonas Gahr Støre | Prime Minister | 2021-10-14 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Jørgen Løvland | Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Gunnar Knudsen | Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Otto Bahr Halvorsen | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Otto Blehr | Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Johan Ludwig Mowinckel | Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Ivar Lykke | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Peder Kolstad | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Johan Nygaardsvold | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Einar Gerhardsen | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Oscar Torp | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Per Borten | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Trygve Bratteli | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Lars Korvald | Christian Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Odvar Nordli | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Gro Harlem Brundtland | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Kåre Willoch | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Svenn Stray | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Jan P. Syse | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Thorbjørn Jagland | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Kjell Magne Bondevik | Christian Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Anne Enger | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Erna Solberg | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Christopher Hornsrud | Labour Party | 1887 | 1959 | [^wikidata-parties] | feed:parties |
+| Abraham Berge | Free-minded Liberal Party | 1906 | 1945 | [^wikidata-parties] | feed:parties |
+| Jens Hundseid | Centre Party | 1920 | 1940 | [^wikidata-parties] | feed:parties |
+| John Lyng | Conservative Party | 1938 | 1978 | [^wikidata-parties] | feed:parties |
+| Jens Stoltenberg | Labour Party | 1973 |  | [^wikidata-parties] | feed:parties |
+| Jonas Gahr Støre | Labour Party | 1995 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Labour Party | centre-left | [^stands-labour-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -254,3 +293,5 @@ A monarchy led by the prime minister.[^power]
 [^wikidata-p6]: [Wikidata: Norway, head of government](https://www.wikidata.org/wiki/Q20#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2334076%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Norway](https://en.wikipedia.org/wiki/Prime_Minister_of_Norway) "Prime ministers control both the legislature and the executive (the cabinet) and hence wield considerable de facto powers." (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Norway](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ457149%20wd%3AQ560949%20wd%3AQ742596%20wd%3AQ560571%20wd%3AQ329789%20wd%3AQ540308%20wd%3AQ727748%20wd%3AQ144422%20wd%3AQ457244%20wd%3AQ704836%20wd%3AQ317659%20wd%3AQ164346%20wd%3AQ355258%20wd%3AQ337301%20wd%3AQ380659%20wd%3AQ326587%20wd%3AQ317412%20wd%3AQ337295%20wd%3AQ133009%20wd%3AQ317405%20wd%3AQ683650%20wd%3AQ311421%20wd%3AQ209611%20wd%3AQ207655%20wd%3AQ463758%20wd%3AQ57665%20wd%3AQ291644%20wd%3AQ467948%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-labour-party]: [Wikipedia: Labour Party (Norway)](https://en.wikipedia.org/wiki/Labour_Party_%28Norway%29) "It is positioned on the centre-left of the political spectrum" (checked 2026-12-23 by agent)

@@ -49,6 +49,30 @@ A parliamentary republic where the government, led by the prime minister, has mo
 | Petr Fiala | Prime Minister | 2021-11-28 | 2025-12-09 | [^wikidata-p6] | feed:wikidata |
 | Andrej Babiš | Prime Minister | 2025-12-09 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Jiří Rusnok | Party of Civic Rights |  | 2022-12-31 | [^wikidata-parties] | feed:parties |
+| Vladimír Špidla | Social Democracy | 1989 | 2026 | [^wikidata-parties] | feed:parties |
+| Stanislav Gross | Social Democracy | 1989 |  | [^wikidata-parties] | feed:parties |
+| Jiří Paroubek | Social Democracy | 1989 | 2011 | [^wikidata-parties] | feed:parties |
+| Bohuslav Sobotka | Social Democracy | 1989 | 2021 | [^wikidata-parties] | feed:parties |
+| Petr Pavel | Independent | 1989-11 |  | [^wikidata-parties] | feed:parties |
+| Václav Klaus | Civic Democratic Party | 1991 | 2009 | [^wikidata-parties] | feed:parties |
+| Petr Nečas | Civic Democratic Party | 1991 |  | [^wikidata-parties] | feed:parties |
+| Miloš Zeman | Social Democracy | 1992 | 2007 | [^wikidata-parties] | feed:parties |
+| Mirek Topolánek | Civic Democratic Party | 1994 | 2015 | [^wikidata-parties] | feed:parties |
+| Miloš Zeman | Party of Civic Rights | 2009 | 2022 | [^wikidata-parties] | feed:parties |
+| Andrej Babiš | ANO 2011 | 2012 |  | [^wikidata-parties] | feed:parties |
+| Petr Fiala | Civic Democratic Party | 2013-11-07 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| ANO 2011 | right | [^stands-ano-2011] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -227,3 +251,5 @@ A parliamentary republic where the government, led by the prime minister, has mo
 [^election-president]: [Wikipedia: 2028 Czech presidential election](https://en.wikipedia.org/wiki/2028_Czech_presidential_election) "Presidential elections will be held in the Czech Republic no later than January 2028" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Czechia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ213%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-1993-01-26]: [Wikipedia: 1993 Czech presidential election](https://en.wikipedia.org/wiki/1993_Czech_presidential_election) "held in the Czech Republic on 26 January 1993 ... with Václav Havel emerging as the winner" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Czechia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57434%20wd%3AQ29032%20wd%3AQ2080040%20wd%3AQ32777%20wd%3AQ348896%20wd%3AQ161671%20wd%3AQ155880%20wd%3AQ35786%20wd%3AQ12025475%20wd%3AQ890971%20wd%3AQ10819807%20wd%3AQ3377548%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-ano-2011]: [Wikipedia: ANO 2011](https://en.wikipedia.org/wiki/ANO_2011) "Political position Right-wing" (checked 2026-12-23 by agent)

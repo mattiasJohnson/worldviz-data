@@ -50,6 +50,24 @@ A state ruled by a single party and led by three generations of the Kim family.[
 | Kim Tok-hun | Premier | 2020-08-13 | 2024-12-27 | [^wikidata-p6-earlier] | feed:wikidata |
 | Pak Thae-song | Premier | 2024-12 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Kim Jong Il | Workers' Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Kim Jong Un | Workers' Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Kim Il | Workers' Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Pak Song-chol | Workers' Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Yon Hyong-muk | Workers' Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Hong Song-nam | Workers' Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Pak Pong-ju | Workers' Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Kim Yong-il | Workers' Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Choe Yong-rim | Workers' Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Kim Jae-ryong | Workers' Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Kim Tok-hun | Workers' Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Pak Thae-song | Workers' Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Kim Il Sung | Workers' Party of Korea | 1945-10-10 |  | [^wikidata-parties] | feed:parties |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -176,3 +194,4 @@ A state ruled by a single party and led by three generations of the Kim family.[
 [^kim-jong-il]: [Wikipedia: Kim Jong Il](https://en.wikipedia.org/wiki/Kim_Jong_Il) "Leader of North Korea from 1994 to 2011 ... On 8 July 1994, Kim Il Sung died" (checked 2026-12-23 by agent)
 [^kim-jong-un]: [Wikipedia: Kim Jong Un](https://en.wikipedia.org/wiki/Kim_Jong_Un) "has been serving as the supreme leader of North Korea since 2011 ... On 17 December 2011, Kim Jong Il died." (checked 2026-12-23 by agent)
 [^party]: [Wikipedia: North Korea](https://en.wikipedia.org/wiki/North_Korea) "The Workers' Party of Korea (WPK) is the sole ruling party of North Korea" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, North Korea](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ41117%20wd%3AQ10665%20wd%3AQ56226%20wd%3AQ482645%20wd%3AQ494597%20wd%3AQ485424%20wd%3AQ335164%20wd%3AQ494800%20wd%3AQ310875%20wd%3AQ310889%20wd%3AQ56818689%20wd%3AQ25035961%20wd%3AQ16905281%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

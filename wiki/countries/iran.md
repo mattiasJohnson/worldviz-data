@@ -43,6 +43,20 @@ An Islamic republic with an elected president. Its constitution gives the last w
 | Ebrahim Raisi | President | 2021-08-03 | 2024-05-19 | [^wikidata-p6] | feed:wikidata |
 | Masoud Pezeshkian | President | 2024-07-28 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mojtaba Khamenei | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Mohammad-Ali Rajai | Islamic Republican Party |  | 1987-06-01 | [^wikidata-parties] | feed:parties |
+| Akbar Hashemi Rafsanjani | Executives of Construction Party |  |  | [^wikidata-parties] | feed:parties |
+| Mohammad Khatami | Association of Combatant Clerics |  |  | [^wikidata-parties] | feed:parties |
+| Ebrahim Raisi | Combatant Clergy Association |  |  | [^wikidata-parties] | feed:parties |
+| Masoud Pezeshkian | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ruhollah Khomeini | Islamic Republican Party | 1979 | 1987 | [^wikidata-parties] | feed:parties |
+| Ali Khamenei | Islamic Republican Party | 1979 | 1987 | [^wikidata-parties] | feed:parties |
+| Ali Khamenei | Independent | 1989 |  | [^wikidata-parties] | feed:parties |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -203,3 +217,4 @@ An Islamic republic with an elected president. Its constitution gives the last w
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^election-president]: [Wikipedia: 2028 Iranian presidential election](https://en.wikipedia.org/wiki/2028_Iranian_presidential_election) "Presidential elections are scheduled to be held in the Islamic Republic of Iran in 2028" (checked 2026-12-23 by agent)
 [^war-2026]: [Wikipedia: Politics of Iran](https://en.wikipedia.org/wiki/Politics_of_Iran) "During the 2026 Iran war and following the elimination Iran's leadership, the IRGC rose as the main power in the country." (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Iran](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ38823%20wd%3AQ57336%20wd%3AQ2919350%20wd%3AQ310592%20wd%3AQ186111%20wd%3AQ180795%20wd%3AQ5947347%20wd%3AQ5933752%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

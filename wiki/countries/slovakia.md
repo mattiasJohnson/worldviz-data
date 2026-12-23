@@ -1,0 +1,263 @@
+---
+name: Slovakia
+map: 317
+from: 1993-01-01
+iso2: SK
+iso3: SVK
+wikidata: Q214
+factbook: europe/lo.json
+state_title: President
+government_title: Prime Minister
+flag: sk
+state_office: Q6468838
+government_office: Q45369
+---
+
+# Slovakia
+
+A republic where the prime minister and cabinet govern.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2023-10-25 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Michal Kováč | President | 1993-03-02 | 1998-03-02 | [^wikidata-p35] | feed:wikidata |
+| Vladimír Mečiar | President | 1998-03-02 | 1998-10-30 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ivan Gašparovič | President | 1998-07-14 | 1998-10-30 | [^wikidata-p35-earlier] | feed:wikidata |
+| Mikuláš Dzurinda | President | 1998-10-30 | 1999-06-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Rudolf Schuster | President | 1999-06-15 | 2004-06-15 | [^wikidata-p35] | feed:wikidata |
+| Ivan Gašparovič | President | 2004-06-15 | 2014-06-15 | [^wikidata-p35] | feed:wikidata |
+| Andrej Kiska | President | 2014-06-15 | 2019-06-15 | [^wikidata-p35] | feed:wikidata |
+| Zuzana Čaputová | President | 2019-06-15 | 2024-06-15 | [^wikidata-p35] | feed:wikidata |
+| Peter Pellegrini | President | 2024-06-15 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Vladimír Mečiar | Prime Minister | 1993-01-01 | 1994-03-14 | [^wikidata-p6] | feed:wikidata |
+| Jozef Moravčík | Prime Minister | 1994-03-16 | 1994-12-13 | [^wikidata-p6] | feed:wikidata |
+| Vladimír Mečiar | Prime Minister | 1994-12-13 | 1998-10-29 | [^wikidata-p6] | feed:wikidata |
+| Mikuláš Dzurinda | Prime Minister | 1998-10-30 | 2006-07-04 | [^wikidata-p6] | feed:wikidata |
+| Robert Fico | Prime Minister | 2006-07-04 | 2010-07-08 | [^wikidata-p6] | feed:wikidata |
+| Iveta Radičová | Prime Minister | 2010-07-08 | 2012-04-04 | [^wikidata-p6] | feed:wikidata |
+| Robert Fico | Prime Minister | 2012-04-04 | 2018-03-22 | [^wikidata-p6] | feed:wikidata |
+| Peter Pellegrini | Prime Minister | 2018-03-22 | 2020-03-20 | [^wikidata-p6] | feed:wikidata |
+| Igor Matovič | Prime Minister | 2020-03-21 | 2021-04-01 | [^wikidata-p6] | feed:wikidata |
+| Eduard Heger | Prime Minister | 2021-04-01 | 2023-05-15 | [^wikidata-p6] | feed:wikidata |
+| Ľudovít Ódor | Prime Minister | 2023-05-15 | 2023-10-25 | [^wikidata-p6] | feed:wikidata |
+| Robert Fico | Prime Minister | 2023-10-25 |  | [^wikidata-p6] | feed:wikidata |
+
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Michal Kováč | People's Party – Movement for a Democratic Slovakia |  | 2014-01-11 | [^wikidata-parties] | feed:parties |
+| Vladimír Mečiar | People's Party – Movement for a Democratic Slovakia |  | 2014-01-11 | [^wikidata-parties] | feed:parties |
+| Igor Matovič | Slovakia Movement |  |  | [^wikidata-parties] | feed:parties |
+| Eduard Heger | Slovakia Movement |  | 2023 | [^wikidata-parties] | feed:parties |
+| Ivan Gašparovič | Republic Movement | 1992 |  | [^wikidata-parties] | feed:parties |
+| Robert Fico | Direction – Social Democracy | 1999 |  | [^wikidata-parties] | feed:parties |
+| Peter Pellegrini | Direction – Social Democracy | 2000 | 2020 | [^party-peter-pellegrini] | agent |
+| Iveta Radičová | Slovak Democratic and Christian Union – Democratic Party | 2006 | 2012 | [^wikidata-parties] | feed:parties |
+| Peter Pellegrini | Voice – Social Democracy | 2020 | 2024 | [^party-peter-pellegrini] | agent |
+| Peter Pellegrini | Independent | 2024 |  | [^party-peter-pellegrini] | agent |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Direction – Social Democracy | centre-left to left | [^stands-direction-social-democracy] | agent |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Smer - Social Democracy (Smer-SD) | 49 | 2016-03-05 | 2020-02-29 | [^ipu-2016-03-05] | feed:ipu |
+| Parliament | Freedom and Solidarity (SaS) | 21 | 2016-03-05 | 2020-02-29 | [^ipu-2016-03-05] | feed:ipu |
+| Parliament | Ordinary People and Independent Personalities (O'LANO - NOVA) | 19 | 2016-03-05 | 2020-02-29 | [^ipu-2016-03-05] | feed:ipu |
+| Parliament | Slovak National Party (SNS) | 15 | 2016-03-05 | 2020-02-29 | [^ipu-2016-03-05] | feed:ipu |
+| Parliament | People's Party - Our Slovakia (L'SNS) | 14 | 2016-03-05 | 2020-02-29 | [^ipu-2016-03-05] | feed:ipu |
+| Parliament | We are a family (SME RODINA - Boris Kollár) | 11 | 2016-03-05 | 2020-02-29 | [^ipu-2016-03-05] | feed:ipu |
+| Parliament | Most-Híd | 11 | 2016-03-05 | 2020-02-29 | [^ipu-2016-03-05] | feed:ipu |
+| Parliament | Network (#SIET) | 10 | 2016-03-05 | 2020-02-29 | [^ipu-2016-03-05] | feed:ipu |
+| Parliament | Ordinary People and Independent Personalities (O'LANO ) - NOVA - KU - ZMENA ZDOLA | 53 | 2020-02-29 | 2023-09-30 | [^ipu-2020-02-29] | feed:ipu |
+| Parliament | Smer - Social Democracy (Smer-SD) | 38 | 2020-02-29 | 2023-09-30 | [^ipu-2020-02-29] | feed:ipu |
+| Parliament | We Are Family (SME RODINA) | 17 | 2020-02-29 | 2023-09-30 | [^ipu-2020-02-29] | feed:ipu |
+| Parliament | Kotlebovci - People's Party Our Slovakia (L'SNS) | 17 | 2020-02-29 | 2023-09-30 | [^ipu-2020-02-29] | feed:ipu |
+| Parliament | Freedom and Solidarity (SaS) | 13 | 2020-02-29 | 2023-09-30 | [^ipu-2020-02-29] | feed:ipu |
+| Parliament | For the People (ZA ĽUDÍ) | 12 | 2020-02-29 | 2023-09-30 | [^ipu-2020-02-29] | feed:ipu |
+| Parliament | Smer - Social Democracy (Smer-SD) | 42 | 2023-09-30 |  | [^ipu-2023-09-30] | feed:ipu |
+| Parliament | Progressive Slovakia (PS) | 32 | 2023-09-30 |  | [^ipu-2023-09-30] | feed:ipu |
+| Parliament | Hlas (“Voice”) - SD | 27 | 2023-09-30 |  | [^ipu-2023-09-30] | feed:ipu |
+| Parliament | Coalition OĽaNO and Friends, 'For the People' and 'Christian Union' | 16 | 2023-09-30 |  | [^ipu-2023-09-30] | feed:ipu |
+| Parliament | Christian Democratic Movement (KDH) | 12 | 2023-09-30 |  | [^ipu-2023-09-30] | feed:ipu |
+| Parliament | Freedom and Solidarity (SaS) | 11 | 2023-09-30 |  | [^ipu-2023-09-30] | feed:ipu |
+| Parliament | Slovak National Party (SNS) | 10 | 2023-09-30 |  | [^ipu-2023-09-30] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Slovak (official) | 81.8 | 2021 | [^factbook] | feed:factbook |
+| Language | Hungarian | 8.5 | 2021 | [^factbook] | feed:factbook |
+| Language | Roma | 1.8 | 2021 | [^factbook] | feed:factbook |
+| Language | Other | 2.2 | 2021 | [^factbook] | feed:factbook |
+| Language | Unspecified | 5.7 | 2021 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 55.8 | 2021 | [^factbook] | feed:factbook |
+| Religion | Evangelical Church of the Augsburg Confession | 5.3 | 2021 | [^factbook] | feed:factbook |
+| Religion | Greek Catholic | 4 | 2021 | [^factbook] | feed:factbook |
+| Religion | Reformed Christian | 1.6 | 2021 | [^factbook] | feed:factbook |
+| Religion | Other | 3 | 2021 | [^factbook] | feed:factbook |
+| Religion | None | 23.8 | 2021 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 6.5 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Slovak | 83.8 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Hungarian | 7.8 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Romani | 1.2 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Other (includes Czech, Ruthenian, Ukrainian, Russian, German, Polish) | 1.8 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Unspecified | 5.4 | 2021 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 5414429 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 19.04 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 15.57 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.46 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 78.37 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 154530066507 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 28540 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 131496787423 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 131733585559 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Germany | 23652579033 | US dollars | 20.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Czechia | 12332268968 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hungary | 9123887639 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Poland | 7862594927 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | USA | 7421810818 | US dollars | 6.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 5917887047 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Austria | 5440088618 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 5335866426 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 4702794037 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 4382252715 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 45920186117 | US dollars | 38.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 16705101773 | US dollars | 14.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 13093106995 | US dollars | 11.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 4672346953 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 4226309534 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Rubber | 3290224312 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 2762195135 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel articles | 2439617612 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Furniture and lamps | 1475870240 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 1402287836 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 18578306194 | US dollars | 16.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Czechia | 17977615652 | US dollars | 15.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Poland | 10091911659 | US dollars | 8.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Hungary | 7572924414 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 7242647396 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Viet Nam | 4726745591 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russian Federation | 4719358608 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Austria | 3983015323 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 3949404395 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Rep. of Korea | 3761855151 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 21390694260 | US dollars | 18.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 18250984621 | US dollars | 16.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 13639390013 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 8796264122 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 4467255523 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 2942651397 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 2927397958 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 2764923563 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 2150095373 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Furniture and lamps | 2089778246 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 29100000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 26750000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 66.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 10.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 2.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 5.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 11.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 1.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 2.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Energy use per person | 2925 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 58.13 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 53.05 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Zeolites (Natural), mine production | 280000 | tonnes | 21.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Compounds, mine production | 330000 | tonnes | 1.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Perlite, production | 40000 | tonnes | 0.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 7000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 46585000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 2315000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1999-05-15 | Rudolf Schuster | [^wikidata-elections] | feed:presidents |
+| 2004-04-03 | Ivan Gašparovič | [^wikidata-elections] | feed:presidents |
+| 2014-03-29 | Andrej Kiska | [^wikidata-elections] | feed:presidents |
+| 2019-03-30 | Zuzana Čaputová | [^wikidata-elections] | feed:presidents |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2027-09 | expected | [^ipu-next] | feed:ipu |
+| President | national | 2029-03 | expected | [^election-president] | agent |
+
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^factbook]: [CIA World Factbook, final edition: Slovakia](https://github.com/factbook/factbook.json/blob/master/europe/lo.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2016-03-05]: [IPU Parline: Slovakia, election of 2016-03-05](https://data.ipu.org/parliament/SK/SK-LC01/election/SK-LC01-E20160305) (checked 2026-12-23 by feed:ipu)
+[^ipu-2020-02-29]: [IPU Parline: Slovakia, election of 2020-02-29](https://data.ipu.org/parliament/SK/SK-LC01/election/SK-LC01-E20200229) (checked 2026-12-23 by feed:ipu)
+[^ipu-2023-09-30]: [IPU Parline: Slovakia, election of 2023-09-30](https://data.ipu.org/parliament/SK/SK-LC01/election/SK-LC01-E20230930) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Slovakia, next expected election](https://data.ipu.org/parliament/SK/SK-LC01/election/SK-LC01-E20230930) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^worldbank-gdp]: [World Bank: GDP, Slovakia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Slovakia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Slovakia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Slovakia](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Slovakia](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Slovakia](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Slovakia](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Slovakia](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Slovakia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Slovakia](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Slovakia](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Slovakia](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=SK) (checked 2026-12-23 by feed:worldbank)
+[^wikidata-p35]: [Wikidata: Slovakia, head of state](https://www.wikidata.org/wiki/Q214#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ6468838%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Slovakia, head of government](https://www.wikidata.org/wiki/Q214#P6) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Politics of Slovakia](https://en.wikipedia.org/wiki/Politics_of_Slovakia) "Executive power is exercised by the government led by the Prime Minister" (checked 2026-12-23 by agent)
+[^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Slovakia 4 30 Sep 2023 25 Sep 2027 5 23 Mar 2024 Mar 2029" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Slovakia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ214%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Slovakia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ356990%20wd%3AQ316526%20wd%3AQ57295%20wd%3AQ57606%20wd%3AQ211771%20wd%3AQ552706%20wd%3AQ46227987%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-peter-pellegrini]: [Wikipedia: Peter Pellegrini](https://en.wikipedia.org/wiki/Peter_Pellegrini) "Party Independent Other political affiliations Direction – Social Democracy (2000–2020) Voice – Social Democracy (2020–2024)" (checked 2026-12-23 by agent)
+[^stands-direction-social-democracy]: [Wikipedia: Direction – Social Democracy](https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy) "Political position Centre-left to left-wing" (checked 2026-12-23 by agent)

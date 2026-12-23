@@ -140,6 +140,59 @@ A federal republic led by a president who is both head of state and head of gove
 | Alberto Fernández | President | 2019-12-10 | 2023-12-10 | [^wikidata-p6-earlier] | feed:wikidata |
 | Javier Milei | President | 2023-12-10 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Julio Argentino Roca | National Autonomist Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Miguel Ángel Juárez | National Autonomist Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Carlos Pellegrini | National Autonomist Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Luis Sáenz Peña | National Autonomist Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| José Evaristo Uriburu | National Autonomist Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Manuel Quintana | National Civic Union |  | 1916-04-03 | [^wikidata-parties] | feed:parties |
+| José Figueroa Alcorta | National Autonomist Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Roque Sáenz Peña | National Autonomist Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Victorino de la Plaza | National Autonomist Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Hipólito Yrigoyen | Radical Civic Union |  |  | [^wikidata-parties] | feed:parties |
+| Marcelo Torcuato de Alvear | Radical Civic Union |  |  | [^wikidata-parties] | feed:parties |
+| José Félix Uriburu | Nationalist Liberation Alliance |  | 1955 | [^wikidata-parties] | feed:parties |
+| Agustín Pedro Justo | Radical Civic Union |  |  | [^wikidata-parties] | feed:parties |
+| Ramón Castillo | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Pedro Pablo Ramírez | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Edelmiro Julián Farrell | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Juan Perón | Justicialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Eduardo Lonardi | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Pedro Eugenio Aramburu | Union of the Argentine People |  | 1966 | [^wikidata-parties] | feed:parties |
+| Juan Carlos Onganía | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Roberto Marcelo Levingston | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Alejandro Agustín Lanusse | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Héctor José Cámpora | Justicialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Raúl Lastiri | Justicialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Isabel Perón | Justicialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Roberto Eduardo Viola | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Lacoste | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Leopoldo Galtieri | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Alfredo Oscar Saint Jean | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Reynaldo Bignone | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Raúl Alfonsín | Radical Civic Union |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Menem | Justicialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Fernando de la Rúa | Radical Civic Union |  |  | [^wikidata-parties] | feed:parties |
+| Ramón Puerta | Justicialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Adolfo Rodríguez Saá | Justicialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Eduardo Camaño | Justicialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Eduardo Duhalde | Justicialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Arturo Umberto Illia | Unión Cívica Radical del Pueblo | 1957 | 1972 | [^wikidata-parties] | feed:parties |
+| Néstor Kirchner | Front for Victory | 2003 | 2010 | [^wikidata-parties] | feed:parties |
+| Mauricio Macri | Republican Proposal | 2009 |  | [^wikidata-parties] | feed:parties |
+| Alberto Fernández | Justicialist Party | 2017 | 2024 | [^wikidata-parties] | feed:parties |
+| Javier Milei | La Libertad Avanza | 2021 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| La Libertad Avanza | right to far right | [^stands-la-libertad-avanza] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -306,3 +359,5 @@ A federal republic led by a president who is both head of state and head of gove
 [^power]: [Wikipedia: President of Argentina](https://en.wikipedia.org/wiki/President_of_Argentina) "Under the national constitution, the president is also the chief executive of the federal government" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2027 Argentine general election](https://en.wikipedia.org/wiki/2027_Argentine_general_election) "General elections are scheduled to take place in Argentina on 24 October 2027" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Argentina](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ414%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Argentina](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ356659%20wd%3AQ438892%20wd%3AQ270446%20wd%3AQ455709%20wd%3AQ270348%20wd%3AQ2271483%20wd%3AQ442729%20wd%3AQ383015%20wd%3AQ599235%20wd%3AQ297134%20wd%3AQ363586%20wd%3AQ363555%20wd%3AQ365352%20wd%3AQ188985%20wd%3AQ365314%20wd%3AQ356699%20wd%3AQ93330%20wd%3AQ365431%20wd%3AQ188974%20wd%3AQ270368%20wd%3AQ365326%20wd%3AQ380980%20wd%3AQ345487%20wd%3AQ356751%20wd%3AQ349261%20wd%3AQ191014%20wd%3AQ313996%20wd%3AQ365345%20wd%3AQ124993%20wd%3AQ381403%20wd%3AQ298430%20wd%3AQ193062%20wd%3AQ185107%20wd%3AQ295007%20wd%3AQ357257%20wd%3AQ312358%20wd%3AQ336226%20wd%3AQ294578%20wd%3AQ170899%20wd%3AQ561837%20wd%3AQ2642828%20wd%3AQ52395487%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-la-libertad-avanza]: [Wikipedia: La Libertad Avanza](https://en.wikipedia.org/wiki/La_Libertad_Avanza) "Political position Right-wing to far-right" (checked 2026-12-23 by agent)

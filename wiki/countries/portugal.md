@@ -120,6 +120,69 @@ A republic led in practice by the prime minister.[^power]
 | António Costa | Prime Minister | 2015-11-26 | 2024-04-02 | [^wikidata-p6] | feed:wikidata |
 | Luís Montenegro | Prime Minister | 2024-04-02 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Teófilo Braga | Democratic Party |  | 1926-05-31 | [^wikidata-parties] | feed:parties |
+| Sidónio Pais | National Republican Party |  | 1923 | [^wikidata-parties] | feed:parties |
+| João do Canto e Castro | National Republican Party |  | 1923 | [^wikidata-parties] | feed:parties |
+| Manuel Teixeira Gomes | Democratic Party |  | 1926-05-31 | [^wikidata-parties] | feed:parties |
+| José Mendes Cabeçadas | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Manuel Gomes da Costa | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Óscar Carmona | National Union |  | 1974 | [^wikidata-parties] | feed:parties |
+| Francisco Craveiro Lopes | National Union |  | 1974 | [^wikidata-parties] | feed:parties |
+| Américo Tomás | National Union |  | 1974 | [^wikidata-parties] | feed:parties |
+| António de Spínola | Democratic Movement for the Liberation of Portugal |  | 1976-04-29 | [^wikidata-parties] | feed:parties |
+| Francisco da Costa Gomes | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Mário Soares | Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Jorge Sampaio | Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Aníbal Cavaco Silva | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Marcelo Rebelo de Sousa | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| António José Seguro | Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| João Crisóstomo de Abreu e Sousa | Independent |  |  | [^wikidata-parties] | feed:parties |
+| João Pinheiro Chagas | Portuguese Republican Party |  | 1911-10-30 | [^wikidata-parties] | feed:parties |
+| Victor Hugo de Azevedo Coutinho | Democratic Party |  | 1926-05-31 | [^wikidata-parties] | feed:parties |
+| João Tamagnini Barbosa | National Republican Party |  | 1923 | [^wikidata-parties] | feed:parties |
+| Domingos Pereira | Democratic Party |  | 1926-05-31 | [^wikidata-parties] | feed:parties |
+| António Maria Baptista | Democratic Party |  | 1926-05-31 | [^wikidata-parties] | feed:parties |
+| José Ramos Preto | Democratic Party |  | 1926-05-31 | [^wikidata-parties] | feed:parties |
+| António Maria da Silva | Democratic Party |  | 1926-05-31 | [^wikidata-parties] | feed:parties |
+| Álvaro de Castro | Reconstitution Party |  |  | [^wikidata-parties] | feed:parties |
+| Liberato Pinto | Democratic Party |  | 1926-05-31 | [^wikidata-parties] | feed:parties |
+| Francisco Cunha Leal | National Republican Party |  | 1923 | [^wikidata-parties] | feed:parties |
+| António Ginestal Machado | Nationalist Republican Party |  | 1935-02-07 | [^wikidata-parties] | feed:parties |
+| Alfredo Rodrigues Gaspar | Democratic Party |  | 1926-05-31 | [^wikidata-parties] | feed:parties |
+| José Domingues dos Santos | Democratic Leftwing Republican Party |  | 1927 | [^wikidata-parties] | feed:parties |
+| Vitorino Guimarães | Democratic Party |  | 1926-05-31 | [^wikidata-parties] | feed:parties |
+| José Vicente de Freitas | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Artur Ivens Ferraz | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Domingos Oliveira | National Union |  | 1974 | [^wikidata-parties] | feed:parties |
+| Marcello Caetano | National Union |  | 1974 | [^wikidata-parties] | feed:parties |
+| Adelino da Palma Carlos | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Vasco Gonçalves | Independent |  |  | [^wikidata-parties] | feed:parties |
+| José Baptista Pinheiro de Azevedo | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Alfredo Nobre da Costa | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Mota Pinto | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Francisco Sá Carneiro | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Francisco Pinto Balsemão | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Pedro Santana Lopes | Social Democratic Party |  | 2018 | [^wikidata-parties] | feed:parties |
+| José Sócrates | Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Pedro Passos Coelho | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| António Costa | Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Luís Montenegro | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Diogo Freitas do Amaral | CDS – People's Party | 1974 | 1992 | [^wikidata-parties] | feed:parties |
+| António Guterres | Socialist Party | 1974 |  | [^wikidata-parties] | feed:parties |
+| José Manuel Barroso | Social Democratic Party | 1976 |  | [^wikidata-parties] | feed:parties |
+| António Ramalho Eanes | Democratic Renewal Party | 1985 | 1987 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Social Democratic Party | centre-right | [^stands-social-democratic-party] | agent |
+| Socialist Party | centre-left | [^stands-socialist-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -333,3 +396,6 @@ A republic led in practice by the prime minister.[^power]
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1723031%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Portugal](https://en.wikipedia.org/wiki/Prime_Minister_of_Portugal) "the prime minister is the country's leading political figure and de facto chief executive" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Portugal](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ45%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Portugal](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ345926%20wd%3AQ356691%20wd%3AQ878572%20wd%3AQ878532%20wd%3AQ470926%20wd%3AQ470961%20wd%3AQ314022%20wd%3AQ359362%20wd%3AQ371840%20wd%3AQ336884%20wd%3AQ348880%20wd%3AQ60114%20wd%3AQ156781%20wd%3AQ156780%20wd%3AQ57398%20wd%3AQ6756617%20wd%3AQ1580316%20wd%3AQ331394%20wd%3AQ580523%20wd%3AQ719020%20wd%3AQ226023%20wd%3AQ1237519%20wd%3AQ343470%20wd%3AQ331414%20wd%3AQ611175%20wd%3AQ251430%20wd%3AQ281702%20wd%3AQ1245887%20wd%3AQ357489%20wd%3AQ357343%20wd%3AQ1392602%20wd%3AQ741496%20wd%3AQ982204%20wd%3AQ714463%20wd%3AQ727082%20wd%3AQ310870%20wd%3AQ355202%20wd%3AQ712532%20wd%3AQ722270%20wd%3AQ720915%20wd%3AQ388965%20wd%3AQ367010%20wd%3AQ438868%20wd%3AQ381029%20wd%3AQ311440%20wd%3AQ15849%20wd%3AQ239248%20wd%3AQ182367%20wd%3AQ57615%20wd%3AQ610788%20wd%3AQ11764394%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-social-democratic-party]: [Wikipedia: Social Democratic Party (Portugal)](https://en.wikipedia.org/wiki/Social_Democratic_Party_%28Portugal%29) "A party of the centre-right, the PSD is one of the three major parties" (checked 2026-12-23 by agent)
+[^stands-socialist-party]: [Wikipedia: Socialist Party (Portugal)](https://en.wikipedia.org/wiki/Socialist_Party_%28Portugal%29) "A party of the centre-left, the PS is one of the three major parties" (checked 2026-12-23 by agent)

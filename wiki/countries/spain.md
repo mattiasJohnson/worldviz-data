@@ -52,6 +52,28 @@ A monarchy governed by the prime minister.[^power]
 | Mariano Rajoy | Prime Minister | 2011-12-21 | 2018-06-01 | [^wikidata-p6] | feed:wikidata |
 | Pedro Sánchez | Prime Minister | 2018-06-02 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Francisco Franco | FET y de las JONS |  | 1977 | [^wikidata-parties] | feed:parties |
+| Torcuato Fernández-Miranda | FET y de las JONS |  | 1977 | [^wikidata-parties] | feed:parties |
+| Carlos Arias Navarro | FET y de las JONS |  | 1977 | [^wikidata-parties] | feed:parties |
+| Fernando de Santiago | FET y de las JONS |  | 1977 | [^wikidata-parties] | feed:parties |
+| Luis Carrero Blanco | FET y de las JONS | 1937 | 1977 | [^wikidata-parties] | feed:parties |
+| Felipe González | Spanish Socialist Workers' Party | 1964 |  | [^wikidata-parties] | feed:parties |
+| Leopoldo Calvo-Sotelo | Union of the Democratic Centre | 1977 | 1983 | [^wikidata-parties] | feed:parties |
+| José Luis Rodríguez Zapatero | Spanish Socialist Workers' Party | 1978 |  | [^wikidata-parties] | feed:parties |
+| José María Aznar | People's Party | 1989 |  | [^wikidata-parties] | feed:parties |
+| Mariano Rajoy | People's Party | 1989-01-20 |  | [^wikidata-parties] | feed:parties |
+| Pedro Sánchez | Spanish Socialist Workers' Party | 1993 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Spanish Socialist Workers' Party | centre-left | [^stands-spanish-socialist-workers-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -267,3 +289,5 @@ A monarchy governed by the prime minister.[^power]
 [^wikidata-p6]: [Wikidata: Spain, head of government](https://www.wikidata.org/wiki/Q29#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ844587%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Spain](https://en.wikipedia.org/wiki/Prime_Minister_of_Spain) "As chief executive, the prime minister also advises the monarch on the exercise of their royal prerogatives." (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Spain](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ29179%20wd%3AQ313117%20wd%3AQ645325%20wd%3AQ365172%20wd%3AQ547426%20wd%3AQ273129%20wd%3AQ156799%20wd%3AQ55637%20wd%3AQ41395%20wd%3AQ10819%20wd%3AQ6070218%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-spanish-socialist-workers-party]: [Wikipedia: Spanish Socialist Workers' Party](https://en.wikipedia.org/wiki/Spanish_Socialist_Workers'_Party) "is a centre-left and social democratic political party in Spain" (checked 2026-12-23 by agent)

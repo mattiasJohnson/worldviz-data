@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import csv
 import html
+import hashlib
 import json
 import os
 import re
@@ -317,6 +318,19 @@ def write(path: Path, data) -> None:
     path.write_text(text, encoding="utf-8")
 
 
+def name_by_content(folder: Path) -> dict[str, str]:
+    """Give every data file a name that changes with what is in it, such as leaders.1f3a9c02b7.json.
+
+    A new build takes a minute to reach all of the host's servers. With the same names in every build,
+    a page opened in that minute could mix old and new files. index.json keeps its name and lists the others."""
+    found = {}
+    for path in sorted(folder.rglob("*.json")):
+        mark = hashlib.sha256(path.read_bytes()).hexdigest()[:10]
+        found[path.relative_to(folder).with_suffix("").as_posix()] = mark
+        path.rename(path.with_suffix(f".{mark}.json"))
+    return found
+
+
 def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW) -> None:
     cfg = json.loads((view / "config.json").read_text())
     # the job that puts the site online knows the addresses, and whether there is an inbox
@@ -332,19 +346,20 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
     shown = ("name", "map", "from", "to", "country", "flag", "state_title", "government_title")
     places = lambda ps: {p.slug: {k: p.meta[k] for k in shown if p.meta.get(k)} for p in ps}
     disputed = next(p for p in pages if p.slug == "disputed")
-    write(dist / "data/index.json", {
+    index_data = {
         "built": date.today().isoformat(), "updated": last_run(), "version": os.environ.get("WORLDVIZ_VERSION", ""), "wiki": cfg["wiki_url"], "title": cfg["title"], "inbox": cfg["inbox_url"],
         "key": [k["map"] for k in key_countries()], "countries": places(states), "regions": places(regions),
         "relations": {p.slug: p.name for p in pairs},
         "disputed": (d := rows(disputed, "Disputed places")), "disputedSources": sources(disputed, d),
-    })
+    }
     every = states + regions
-    write(dist / "data/leaders.json", {p.slug: {**(o := {**office_rows(p), "won": rows(p, "Presidential elections"), "votes": votes(p)}), "src": sources(p, [r for rs in o.values() for r in rs])} for p in every})
+    write(dist / "data/leaders.json", {p.slug: {**(o := {**office_rows(p), "won": rows(p, "Presidential elections"), "votes": votes(p), "party": rows(p, "Leaders' parties"), "stands": rows(p, "Party positions")}), "src": sources(p, [r for rs in o.values() for r in rs])} for p in every})
     for section, name in (("Parliament", "parties"), ("Resources", "resources"), ("Upcoming elections", "elections"), ("People", "groups"), ("Trade", "trade")):
         write(dist / f"data/{name}.json", {p.slug: {"rows": r, "src": sources(p, r)} for p in every if (r := rows(p, section))})
     write(dist / "data/economy.json", series(lambda n: n not in PEOPLE and not n.startswith(("energy-", "electricity-"))))
     write(dist / "data/energy.json", series(lambda n: n.startswith(("energy-", "electricity-"))))
     write(dist / "data/people.json", series(lambda n: n in PEOPLE))
+    write(dist / "data/index.json", {**index_data, "files": name_by_content(dist / "data")})
 
     wiki = dist / "wiki"
     for p in pages:

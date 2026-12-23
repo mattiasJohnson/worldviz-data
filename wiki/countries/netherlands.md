@@ -71,6 +71,42 @@ A monarchy led in practice by the prime minister.[^power]
 | Dick Schoof | Prime Minister | 2024-07-02 | 2026-02-23 | [^wikidata-p6] | feed:wikidata |
 | Rob Jetten | Prime Minister | 2026-02-23 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Æneas Mackay Jr. | Anti-Revolutionary Party |  | 1980-09-27 | [^wikidata-parties] | feed:parties |
+| Gijsbert van Tienhoven | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Joan Röell | League of Free Liberals |  | 1921 | [^wikidata-parties] | feed:parties |
+| Nicolaas Pierson | Liberal Union |  | 1921-04-16 | [^wikidata-parties] | feed:parties |
+| Abraham Kuyper | Anti-Revolutionary Party |  | 1980-09-27 | [^wikidata-parties] | feed:parties |
+| Theo de Meester | Liberal Union |  | 1921-04-16 | [^wikidata-parties] | feed:parties |
+| Theo Heemskerk | Anti-Revolutionary Party |  | 1980-09-27 | [^wikidata-parties] | feed:parties |
+| Pieter Cort van der Linden | Liberalism |  |  | [^wikidata-parties] | feed:parties |
+| Charles Ruijs de Beerenbrouck | Roman Catholic State Party |  | 1945-12-22 | [^wikidata-parties] | feed:parties |
+| Hendrikus Colijn | Anti-Revolutionary Party |  | 1980-09-27 | [^wikidata-parties] | feed:parties |
+| Dirk Jan de Geer | Christian Historical Union |  | 1980-09-13 | [^wikidata-parties] | feed:parties |
+| Pieter Sjoerds Gerbrandy | Anti-Revolutionary Party |  | 1980-09-27 | [^wikidata-parties] | feed:parties |
+| Jan de Quay | Catholic People's Party |  | 1980-10-10 | [^wikidata-parties] | feed:parties |
+| Victor Marijnen | Catholic People's Party |  | 1980-10-10 | [^wikidata-parties] | feed:parties |
+| Jo Cals | Catholic People's Party |  | 1980-10-10 | [^wikidata-parties] | feed:parties |
+| Joop den Uyl | Labour Party |  | 2026-07-01 | [^wikidata-parties] | feed:parties |
+| Wim Kok | Labour Party |  | 2026-07-01 | [^wikidata-parties] | feed:parties |
+| Jan Peter Balkenende | Christian Democratic Appeal |  |  | [^wikidata-parties] | feed:parties |
+| Mark Rutte | People's Party for Freedom and Democracy |  |  | [^wikidata-parties] | feed:parties |
+| Rob Jetten | Democrats 66 |  |  | [^wikidata-parties] | feed:parties |
+| Louis Beel | Catholic People's Party | 1945-12-22 | 1980-10-10 | [^wikidata-parties] | feed:parties |
+| Willem Drees | Labour Party | 1946-02-09 | 1971 | [^wikidata-parties] | feed:parties |
+| Piet de Jong | Catholic People's Party | 1959 | 1980-10-11 | [^wikidata-parties] | feed:parties |
+| Ruud Lubbers | Christian Democratic Appeal | 1980-10-11 | 2018-02-14 | [^wikidata-parties] | feed:parties |
+| Dick Schoof | Independent | 2021 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Democrats 66 | centre to centre-left | [^stands-democrats-66] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -280,3 +316,5 @@ A monarchy led in practice by the prime minister.[^power]
 [^wikidata-p6]: [Wikidata: Netherlands, head of government](https://www.wikidata.org/wiki/Q55#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3058109%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of the Netherlands](https://en.wikipedia.org/wiki/Prime_Minister_of_the_Netherlands) "The prime minister is the leading political figure and holder of the de facto highest office in the Netherlands." (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Netherlands](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ271408%20wd%3AQ780144%20wd%3AQ1690781%20wd%3AQ1375247%20wd%3AQ320014%20wd%3AQ747208%20wd%3AQ663299%20wd%3AQ1397415%20wd%3AQ983186%20wd%3AQ686476%20wd%3AQ693053%20wd%3AQ951705%20wd%3AQ735519%20wd%3AQ12769%20wd%3AQ781813%20wd%3AQ719701%20wd%3AQ736026%20wd%3AQ345481%20wd%3AQ318320%20wd%3AQ159840%20wd%3AQ221411%20wd%3AQ133386%20wd%3AQ57792%20wd%3AQ22338116%20wd%3AQ28860866%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-democrats-66]: [Wikipedia: Democrats 66](https://en.wikipedia.org/wiki/Democrats_66) "positioned on the centre to centre-left of the political spectrum" (checked 2026-12-23 by agent)

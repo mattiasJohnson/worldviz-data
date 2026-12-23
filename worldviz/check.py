@@ -11,6 +11,7 @@ from .model import DATA, DELEGATES, KEYS, SERIES, TABLES, Page, refs_in
 DATE = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
 BY = re.compile(r"^(feed:[a-z0-9-]+|agent|human)$")
 LEVELS = ("national", "regional", "local")
+POSITIONS = ("far left", "left", "centre-left", "centre", "centre-right", "right", "far right")
 CERTAINTY = ("confirmed", "expected", "deadline")  # deadline: the latest day the law allows
 OPTIONAL = ("To", "Office", "Share", "World share")
 
@@ -51,7 +52,7 @@ def check_page(page: Page) -> tuple[list[str], list[str]]:
         for row in rows:
             at = f"{section}, {row.get('Name') or row.get('Election') or row.get('Party') or row.get('Group') or row.get('Fact') or row.get('Resource') or row.get('Place') or row.get('Date')}"
             for col in TABLES[section]:
-                if not row[col] and col not in OPTIONAL and not (section == "People" and col == "Year"):
+                if not row[col] and col not in OPTIONAL and (section, col) not in (("People", "Year"), ("Leaders' parties", "From")):
                     err.append(f"{at}: '{col}' is empty")
             ids = refs_in(row["Ref"])
             used.update(ids)
@@ -70,6 +71,8 @@ def check_page(page: Page) -> tuple[list[str], list[str]]:
                         err.append(f"{at}: '{col}' is in the future")
             if row.get("From") and row.get("To") and before(row["To"], row["From"]):
                 err.append(f"{at}: ends before it starts")
+            if section == "Party positions" and not set(row["Position"].split(" to ")) <= set(POSITIONS):
+                err.append(f"{at}: 'Position' must be one of {', '.join(POSITIONS)}, or a span such as 'centre to centre-right'")
             if section == "Presidential elections" and (not real_date(row["Date"]) or row["Date"] > today):
                 err.append(f"{at}: 'Date' must be a day that has passed: {row['Date']}")
             if section == "Upcoming elections":

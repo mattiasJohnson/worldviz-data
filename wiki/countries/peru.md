@@ -120,6 +120,48 @@ A republic led by a president who is both head of state and head of government.[
 | José María Balcázar | President | 2026-02-18 | 2026-07-28 | [^wikidata-p6] | feed:wikidata |
 | Keiko Fujimori | President | 2026-07-28 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Andrés Avelino Cáceres | Constitutional Party |  | 1896 | [^wikidata-parties] | feed:parties |
+| Remigio Morales Bermúdez | Constitutional Party |  | 1896 | [^wikidata-parties] | feed:parties |
+| Justiniano Borgoño | Constitutional Party |  | 1896 | [^wikidata-parties] | feed:parties |
+| Nicolás de Piérola | National Party |  |  | [^wikidata-parties] | feed:parties |
+| Eduardo López de Romaña | Civil Party |  | 1930 | [^wikidata-parties] | feed:parties |
+| Manuel Candamo | Civil Party |  | 1930 | [^wikidata-parties] | feed:parties |
+| José Pardo y Barreda | Civil Party |  | 1930 | [^wikidata-parties] | feed:parties |
+| Augusto B. Leguía | Civil Party |  | 1920 | [^wikidata-parties] | feed:parties |
+| Guillermo Billinghurst | Democratic Party |  | 1933 | [^wikidata-parties] | feed:parties |
+| Manuel Ponce Brousset | Christian Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Luis Miguel Sánchez Cerro | Revolutionary Union |  | 1945 | [^wikidata-parties] | feed:parties |
+| Manuel Prado Ugarteche | Peruvian Democratic Movement |  | 1981 | [^wikidata-parties] | feed:parties |
+| José Luis Bustamante y Rivero | National Democratic Front |  | 1948 | [^wikidata-parties] | feed:parties |
+| Zenón Noriega Agüero | Odriist National Union |  |  | [^wikidata-parties] | feed:parties |
+| Manuel A. Odría | Odriist National Union |  |  | [^wikidata-parties] | feed:parties |
+| Ricardo Pérez Godoy | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Nicolás Lindley López | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Juan Velasco Alvarado | Sistema Nacional de Apoyo a la Movilización Social |  |  | [^wikidata-parties] | feed:parties |
+| Francisco Morales Bermúdez | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Alan García | American Popular Revolutionary Alliance |  |  | [^wikidata-parties] | feed:parties |
+| Valentín Paniagua | Popular Action |  |  | [^wikidata-parties] | feed:parties |
+| Alejandro Toledo | Possible Peru |  | 2017-07-13 | [^wikidata-parties] | feed:parties |
+| Ollanta Humala | Peruvian Nationalist Party |  |  | [^wikidata-parties] | feed:parties |
+| Manuel Merino | Popular Action |  |  | [^wikidata-parties] | feed:parties |
+| Francisco Sagasti | Purple Party |  |  | [^wikidata-parties] | feed:parties |
+| Serapio Calderón | Civil Party | 1871 | 1930 | [^wikidata-parties] | feed:parties |
+| Augusto B. Leguía | Reformist Democratic Party | 1920 | 1932 | [^wikidata-parties] | feed:parties |
+| Alberto Fujimori | Cambio 90 | 1990 | 1998 | [^wikidata-parties] | feed:parties |
+| Keiko Fujimori | Popular Force | 2010 |  | [^wikidata-parties] | feed:parties |
+| Pedro Pablo Kuczynski | Peruvians for Change | 2014 | 2019 | [^wikidata-parties] | feed:parties |
+| Pedro Castillo | Free Peru | 2020 | 2022 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Popular Force | right to far right | [^stands-popular-force] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -281,6 +323,24 @@ A republic led by a president who is both head of state and head of government.[
 | Natural gas, production | 14647000000 | cubic metres a year | 0.4 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 1382000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1956-06-17 | Manuel Prado Ugarteche | [^wikidata-elections] | feed:presidents |
+| 1963-06-09 | Fernando Belaúnde | [^wikidata-elections] | feed:presidents |
+| 1980-05-18 | Fernando Belaúnde | [^wikidata-elections] | feed:presidents |
+| 1985-04-14 | Alan García | [^wikidata-elections] | feed:presidents |
+| 1990-06-10 | Alberto Fujimori | [^wikidata-elections] | feed:presidents |
+| 1995-04-09 | Alberto Fujimori | [^wikidata-elections] | feed:presidents |
+| 2000-05-28 | Alberto Fujimori | [^wikidata-elections] | feed:presidents |
+| 2001-06-03 | Alejandro Toledo | [^wikidata-elections] | feed:presidents |
+| 2006-06-04 | Alan García | [^wikidata-elections] | feed:presidents |
+| 2011-06-05 | Ollanta Humala | [^wikidata-elections] | feed:presidents |
+| 2016-06-05 | Pedro Pablo Kuczynski | [^wikidata-elections] | feed:presidents |
+| 2021-06-06 | Pedro Castillo | [^wikidata-elections] | feed:presidents |
+| 2026-06-07 | Keiko Fujimori | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -315,3 +375,6 @@ A republic led by a president who is both head of state and head of government.[
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ5708511%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Peru](https://en.wikipedia.org/wiki/President_of_Peru) "is the head of state and head of government of Peru. The president is the head of the executive branch" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Peru 5 12 Apr 2026 13 Apr 2031 5 12 Apr 2026 13 Apr 2031" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Peru](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ334715%20wd%3AQ736554%20wd%3AQ734679%20wd%3AQ170057%20wd%3AQ136596%20wd%3AQ170059%20wd%3AQ136589%20wd%3AQ136632%20wd%3AQ131010%20wd%3AQ136790%20wd%3AQ130968%20wd%3AQ128998%20wd%3AQ116718%20wd%3AQ128999%20wd%3AQ129001%20wd%3AQ129008%20wd%3AQ117002%20wd%3AQ116620%20wd%3AQ311431%20wd%3AQ116630%20wd%3AQ167211%20wd%3AQ133040%20wd%3AQ81638%20wd%3AQ207426%20wd%3AQ57254%20wd%3AQ381027%20wd%3AQ5993760%20wd%3AQ20015136%20wd%3AQ103838608%20wd%3AQ235137%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-popular-force]: [Wikipedia: Popular Force](https://en.wikipedia.org/wiki/Popular_Force) "Popular Force is considered a right-wing to far-right" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Peru](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ419%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

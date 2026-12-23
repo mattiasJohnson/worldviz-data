@@ -1,0 +1,260 @@
+---
+name: Cyprus
+map: 352
+from: 1960-08-16
+iso2: CY
+iso3: CYP
+wikidata: Q229
+factbook: europe/cy.json
+state_title: President
+government_title: President
+flag: cy
+one_office: yes
+state_office: Q841760
+government_office: Q841760
+---
+
+# Cyprus
+
+A republic led by a president who is both head of state and head of government.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 2023-02-28 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Makarios III | President | 1960-08-16 | 1968-02-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| Makarios III | President | 1968-02-28 | 1973-02-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| Makarios III | President | 1973-02-28 | 1977-08-31 | [^wikidata-p35-earlier] | feed:wikidata |
+| Nikos Sampson | President | 1974-07-15 | 1974-07-23 | [^wikidata-p35-earlier] | feed:wikidata |
+| Spyros Kyprianou | President | 1977-09-01 | 1978-02-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| Spyros Kyprianou | President | 1978-02-28 | 1983-02-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| Spyros Kyprianou | President | 1983-02-28 | 1988-02-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| George Vassiliou | President | 1988-02-28 | 1993-02-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| Glafcos Clerides | President | 1993-02-28 | 1998-02-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| Glafcos Clerides | President | 1998-02-28 | 2003-02-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| Tassos Papadopoulos | President | 2003-03-01 | 2008-02-27 | [^wikidata-p35-earlier] | feed:wikidata |
+| Demetris Christofias | President | 2008-02-28 | 2013-02-28 | [^wikidata-p35] | feed:wikidata |
+| Nicos Anastasiades | President | 2013-02-28 | 2023-02-28 | [^wikidata-p35] | feed:wikidata |
+| Nikos Christodoulides | President | 2023-02-28 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Makarios III | President | 1960-08-16 | 1968-02-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Makarios III | President | 1968-02-28 | 1973-02-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Makarios III | President | 1973-02-28 | 1977-08-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nikos Sampson | President | 1974-07-15 | 1974-07-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Spyros Kyprianou | President | 1977-09-01 | 1978-02-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Spyros Kyprianou | President | 1978-02-28 | 1983-02-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Spyros Kyprianou | President | 1983-02-28 | 1988-02-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| George Vassiliou | President | 1988-02-28 | 1993-02-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Glafcos Clerides | President | 1993-02-28 | 1998-02-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Glafcos Clerides | President | 1998-02-28 | 2003-02-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tassos Papadopoulos | President | 2003-03-01 | 2008-02-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Demetris Christofias | President | 2008-02-28 | 2013-02-28 | [^wikidata-p6] | feed:wikidata |
+| Nicos Anastasiades | President | 2013-02-28 | 2023-02-28 | [^wikidata-p6] | feed:wikidata |
+| Nikos Christodoulides | President | 2023-02-28 |  | [^wikidata-p6] | feed:wikidata |
+
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Makarios III | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Spyros Kyprianou | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Tassos Papadopoulos | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Nicos Anastasiades | Democratic Rally |  |  | [^wikidata-parties] | feed:parties |
+| Demetris Christofias | Progressive Party of Working People | 1964 | 2019-06-21 | [^wikidata-parties] | feed:parties |
+| Glafcos Clerides | Democratic Rally | 1976-07-04 | 2013-11-15 | [^wikidata-parties] | feed:parties |
+| Nikos Christodoulides | Independent | 2023 |  | [^party-nikos-christodoulides] | agent |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Democratic Rally (DISY) | 18 | 2016-05-22 | 2021-05-30 | [^ipu-2016-05-22] | feed:ipu |
+| Parliament | AKEL - Left - New Forces | 16 | 2016-05-22 | 2021-05-30 | [^ipu-2016-05-22] | feed:ipu |
+| Parliament | Democratic Party (DIKO) | 9 | 2016-05-22 | 2021-05-30 | [^ipu-2016-05-22] | feed:ipu |
+| Parliament | EDEK - Movement of Social Democrats | 3 | 2016-05-22 | 2021-05-30 | [^ipu-2016-05-22] | feed:ipu |
+| Parliament | Citizen's Alliance | 3 | 2016-05-22 | 2021-05-30 | [^ipu-2016-05-22] | feed:ipu |
+| Parliament | Solidality Movement | 3 | 2016-05-22 | 2021-05-30 | [^ipu-2016-05-22] | feed:ipu |
+| Parliament | Green Party - Citizen's Alliance | 2 | 2016-05-22 | 2021-05-30 | [^ipu-2016-05-22] | feed:ipu |
+| Parliament | National People's Front (ELAM) | 2 | 2016-05-22 | 2021-05-30 | [^ipu-2016-05-22] | feed:ipu |
+| Parliament | Democratic Rally (DISY) | 17 | 2021-05-30 | 2026-05-24 | [^ipu-2021-05-30] | feed:ipu |
+| Parliament | Progressive Party of the Working People (AKEL) | 15 | 2021-05-30 | 2026-05-24 | [^ipu-2021-05-30] | feed:ipu |
+| Parliament | Democratic Party (DIKO) | 9 | 2021-05-30 | 2026-05-24 | [^ipu-2021-05-30] | feed:ipu |
+| Parliament | National Popular Front (ELAM) | 4 | 2021-05-30 | 2026-05-24 | [^ipu-2021-05-30] | feed:ipu |
+| Parliament | Movement of Social Democrats (EDEK) | 4 | 2021-05-30 | 2026-05-24 | [^ipu-2021-05-30] | feed:ipu |
+| Parliament | Democratic Alignment (DIPA) | 4 | 2021-05-30 | 2026-05-24 | [^ipu-2021-05-30] | feed:ipu |
+| Parliament | Cyprus Green Party (KOP) | 3 | 2021-05-30 | 2026-05-24 | [^ipu-2021-05-30] | feed:ipu |
+| Parliament | Democratic Rally (DISY) | 17 | 2026-05-24 |  | [^ipu-2026-05-24] | feed:ipu |
+| Parliament | Progressive Party of the Working People (AKEL) | 15 | 2026-05-24 |  | [^ipu-2026-05-24] | feed:ipu |
+| Parliament | National Popular Front (ELAM) | 8 | 2026-05-24 |  | [^ipu-2026-05-24] | feed:ipu |
+| Parliament | Democratic Party (DIKO) | 8 | 2026-05-24 |  | [^ipu-2026-05-24] | feed:ipu |
+| Parliament | Alma - Citizens for Cyprus | 4 | 2026-05-24 |  | [^ipu-2026-05-24] | feed:ipu |
+| Parliament | Direct Democracy Cyprus | 4 | 2026-05-24 |  | [^ipu-2026-05-24] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Greek (official) | 80.9 | 2011 | [^factbook] | feed:factbook |
+| Language | Turkish (official) | 0.2 | 2011 | [^factbook] | feed:factbook |
+| Language | English | 4.1 | 2011 | [^factbook] | feed:factbook |
+| Language | Romanian | 2.9 | 2011 | [^factbook] | feed:factbook |
+| Language | Russian | 2.5 | 2011 | [^factbook] | feed:factbook |
+| Language | Bulgarian | 2.2 | 2011 | [^factbook] | feed:factbook |
+| Language | Arabic | 1.2 | 2011 | [^factbook] | feed:factbook |
+| Language | Filipino | 1.1 | 2011 | [^factbook] | feed:factbook |
+| Language | Other | 4.3 | 2011 | [^factbook] | feed:factbook |
+| Language | Unspecified | 0.6 | 2011 | [^factbook] | feed:factbook |
+| Religion | Eastern Orthodox Christian | 89.1 | 2011 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 2.9 | 2011 | [^factbook] | feed:factbook |
+| Religion | Protestant/Anglican | 2 | 2011 | [^factbook] | feed:factbook |
+| Religion | Muslim | 1.8 | 2011 | [^factbook] | feed:factbook |
+| Religion | Buddhist | 1 | 2011 | [^factbook] | feed:factbook |
+| Religion | Other (includes Maronite Catholic, Armenian Apostolic, Hindu) | 1.4 | 2011 | [^factbook] | feed:factbook |
+| Religion | Unknown | 1.1 | 2011 | [^factbook] | feed:factbook |
+| Religion | None/atheist | 0.6 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Greek | 98.8 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Other (includes Maronite, Armenian, Turkish-Cypriot) | 1 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Unspecified | 0.2 | 2011 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 1370754 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 14.93 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 16.08 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.38 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 81.82 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 43294241720 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 43880 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 43010909748 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 39941785149 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Libya | 851488928 | US dollars | 15.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Greece | 616515957 | US dollars | 11.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Israel | 403134048 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 348307496 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Lebanon | 342454290 | US dollars | 6.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 141191114 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Egypt | 136630113 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 132792740 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Seychelles | 126602897 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 125034429 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 1384244770 | US dollars | 25.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ships | 949782888 | US dollars | 17.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 559623445 | US dollars | 10.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Dairy, eggs and honey | 438493298 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 307925217 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Perfume and cosmetics | 169581787 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 164761899 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aircraft and spacecraft | 103224960 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Prepared vegetables and fruit | 83650294 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Drinks | 73662975 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Greece | 3213915669 | US dollars | 20.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | TÃ¼rkiye | 2518341354 | US dollars | 15.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 1214165197 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 1051836613 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 805639731 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Spain | 711818089 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Israel | 610227096 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 604924637 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Kingdom | 433016133 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 313357874 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 3229798614 | US dollars | 20.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Ships | 1317219562 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 1107370287 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 932136751 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 929986712 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 661401759 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 382265918 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 382212712 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Drinks | 320246131 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Furniture and lamps | 300342205 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 5910000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 5910000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 3.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 23.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 72.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Energy use per person | 1720 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 85.56 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 109.88 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1968-02-25 | Makarios III | [^wikidata-elections] | feed:presidents |
+| 1973-02-18 | Makarios III | [^wikidata-elections] | feed:presidents |
+| 1983-02-13 | Spyros Kyprianou | [^wikidata-elections] | feed:presidents |
+| 1988-02-21 | George Vassiliou | [^wikidata-elections] | feed:presidents |
+| 1993-02-14 | Glafcos Clerides | [^wikidata-elections] | feed:presidents |
+| 1998-02-15 | Glafcos Clerides | [^wikidata-elections] | feed:presidents |
+| 2003-02-16 | Tassos Papadopoulos | [^wikidata-elections] | feed:presidents |
+| 2008-02-24 | Demetris Christofias | [^wikidata-elections] | feed:presidents |
+| 2013-02-17 | Nicos Anastasiades | [^wikidata-elections] | feed:presidents |
+| 2018-02-04 | Nicos Anastasiades | [^wikidata-elections] | feed:presidents |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| President | national | 2028-02 | expected | [^election-president] | agent |
+| Parliament | national | 2031-05 | expected | [^ipu-next] | feed:ipu |
+
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Cyprus](https://github.com/factbook/factbook.json/blob/master/europe/cy.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2016-05-22]: [IPU Parline: Cyprus, election of 2016-05-22](https://data.ipu.org/parliament/CY/CY-LC01/election/CY-LC01-E20160522) (checked 2026-12-23 by feed:ipu)
+[^ipu-2021-05-30]: [IPU Parline: Cyprus, election of 2021-05-30](https://data.ipu.org/parliament/CY/CY-LC01/election/CY-LC01-E20210530) (checked 2026-12-23 by feed:ipu)
+[^ipu-2026-05-24]: [IPU Parline: Cyprus, election of 2026-05-24](https://data.ipu.org/parliament/CY/CY-LC01/election/CY-LC01-E20260524) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Cyprus, next expected election](https://data.ipu.org/parliament/CY/CY-LC01/election/CY-LC01-E20260524) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^worldbank-gdp]: [World Bank: GDP, Cyprus](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Cyprus](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Cyprus](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Cyprus](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Cyprus](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Cyprus](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Cyprus](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Cyprus](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Cyprus](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Cyprus](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Cyprus](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Cyprus](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=CY) (checked 2026-12-23 by feed:worldbank)
+[^wikidata-p35]: [Wikidata: Cyprus, head of state](https://www.wikidata.org/wiki/Q229#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ841760%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Cyprus, head of government](https://www.wikidata.org/wiki/Q229#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ841760%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: President of Cyprus](https://en.wikipedia.org/wiki/President_of_Cyprus) "is the head of state and the head of government of Cyprus" (checked 2026-12-23 by agent)
+[^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Cyprus 5 24 May 2026 May 2031 5 5 Feb 2023 Feb 2028" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Cyprus](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ229%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Cyprus](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153509%20wd%3AQ552389%20wd%3AQ317648%20wd%3AQ200776%20wd%3AQ57334%20wd%3AQ2112764%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-nikos-christodoulides]: [Wikipedia: Nikos Christodoulides](https://en.wikipedia.org/wiki/Nikos_Christodoulides) "Independent (2023–present)" (checked 2026-12-23 by agent)

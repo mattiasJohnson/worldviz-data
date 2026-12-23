@@ -47,6 +47,26 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Allen Chastanet | Prime Minister | 2016-06-07 | 2021-07-28 | [^wikidata-p6] | feed:wikidata |
 | Philip J. Pierre | Prime Minister | 2021-07-28 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| John Compton | United Workers Party |  |  | [^wikidata-parties] | feed:parties |
+| Allan Louisy | Saint Lucia Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Winston Cenac | Saint Lucia Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Michael Pilgrim | Saint Lucia Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Vaughan Lewis | United Workers Party |  |  | [^wikidata-parties] | feed:parties |
+| Kenny Anthony | Saint Lucia Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Allen Chastanet | United Workers Party |  |  | [^wikidata-parties] | feed:parties |
+| Philip J. Pierre | Saint Lucia Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Stephenson King | United Workers Party | 1982 | 2021-07-07 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Saint Lucia Labour Party | centre-left | [^stands-saint-lucia-labour-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -184,3 +204,5 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^wikidata-p6]: [Wikidata: Saint Lucia, head of government](https://www.wikidata.org/wiki/Q760#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30101433%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Saint Lucia](https://en.wikipedia.org/wiki/Politics_of_Saint_Lucia) "The actual power in St. Lucia lies with the prime minister and the cabinet" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Saint Lucia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ716020%20wd%3AQ966659%20wd%3AQ1281039%20wd%3AQ353922%20wd%3AQ353918%20wd%3AQ57750%20wd%3AQ708289%20wd%3AQ16203640%20wd%3AQ7184214%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-saint-lucia-labour-party]: [Wikipedia: Saint Lucia Labour Party](https://en.wikipedia.org/wiki/Saint_Lucia_Labour_Party) "Political position Centre-left" (checked 2026-12-23 by agent)

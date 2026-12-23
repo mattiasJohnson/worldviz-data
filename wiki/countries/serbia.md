@@ -48,6 +48,21 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 | Miloš Vučević | Prime Minister | 2024-05-02 | 2025-04-16 | [^wikidata-p6-earlier] | feed:wikidata |
 | Đuro Macut | Prime Minister | 2025-04-16 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Slavica Đukić Dejanović | Socialist Party of Serbia |  |  | [^wikidata-parties] | feed:parties |
+| Mirko Cvetković | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Đuro Macut | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Aleksandar Čupić | Independent |  |  | [^party-aleksandar-cupic] | agent |
+| Ivica Dačić | Socialist Party of Serbia | 1991 |  | [^wikidata-parties] | feed:parties |
+| Vojislav Koštunica | New Democratic Party of Serbia | 1992 |  | [^wikidata-parties] | feed:parties |
+| Miloš Vučević | Serbian Progressive Party | 2008 |  | [^wikidata-parties] | feed:parties |
+| Aleksandar Vučić | Serbian Progressive Party | 2008-10-06 |  | [^wikidata-parties] | feed:parties |
+| Tomislav Nikolić | Independent | 2012 |  | [^wikidata-parties] | feed:parties |
+| Ana Brnabić | Serbian Progressive Party | 2019 |  | [^wikidata-parties] | feed:parties |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -267,3 +282,5 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 [^election-called]: [Wikipedia: 2026 Serbian presidential election](https://en.wikipedia.org/wiki/2026_Serbian_presidential_election) "A presidential election will be held in Serbia on 27 December 2026" (checked 2026-12-23 by agent)
 [^list-lost]: [Wikipedia: 2026 Serbian parliamentary election](https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election) "Early parliamentary elections were held in Serbia on 25 October 2026" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Serbia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ403%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Serbia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1192059%20wd%3AQ57431%20wd%3AQ222031%20wd%3AQ26258815%20wd%3AQ33031%20wd%3AQ204723%20wd%3AQ57843%20wd%3AQ6860678%20wd%3AQ42478807%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-aleksandar-cupic]: [Wikipedia: Aleksandar Čupić](https://en.wikipedia.org/wiki/Aleksandar_%C4%8Cupi%C4%87) "Party Independent" (checked 2026-12-23 by agent)

@@ -39,6 +39,21 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 | Timothy Harris | Prime Minister | 2015-02-18 | 2022-08-06 | [^timothy-harris] | agent |
 | Terrance Drew | Prime Minister | 2022-08-06 |  | [^terrance-drew] | agent |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Kennedy Simmonds | People's Action Movement |  |  | [^wikidata-parties] | feed:parties |
+| Denzil Douglas | Saint Kitts and Nevis Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Terrance Drew | Saint Kitts and Nevis Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Timothy Harris | People's Labour Party | 2013-06-17 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Saint Kitts and Nevis Labour Party | centre-left | [^stands-saint-kitts-and-nevis-labour-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -176,3 +191,5 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 [^timothy-harris]: [Wikipedia: Timothy Harris](https://en.wikipedia.org/wiki/Timothy_Harris) "Prime Minister of Saint Kitts and Nevis In office 18 February 2015 – 6 August 2022" (checked 2026-12-23 by agent)
 [^terrance-drew]: [Wikipedia: Terrance Drew](https://en.wikipedia.org/wiki/Terrance_Drew) "Prime Minister of Saint Kitts and Nevis Incumbent Assumed office 6 August 2022" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Saint Kitts and Nevis](https://en.wikipedia.org/wiki/Politics_of_Saint_Kitts_and_Nevis) "acts on the advice of the prime minister, who is the majority party leader in the National Assembly, and who, with a cabinet, conducts affairs of state" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Saint Kitts and Nevis](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ953225%20wd%3AQ57738%20wd%3AQ3529064%20wd%3AQ113443525%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-saint-kitts-and-nevis-labour-party]: [Wikipedia: Saint Kitts and Nevis Labour Party](https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis_Labour_Party) "is a centre-left political party in Saint Kitts and Nevis" (checked 2026-12-23 by agent)

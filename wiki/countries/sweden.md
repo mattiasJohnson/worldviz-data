@@ -79,6 +79,42 @@ A monarchy where the elected prime minister governs. The king lost his say over 
 | Magdalena Andersson | Prime Minister | 2021-11-30 | 2022-10-18 | [^wikidata-p6] | feed:wikidata |
 | Ulf Kristersson | Prime Minister | 2022-10-18 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Johan Ramstedt | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Oscar von Sydow | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Rickard Sandler | Swedish Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Per Albin Hansson | Swedish Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Östen Undén | Swedish Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Tage Erlander | Swedish Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Olof Palme | Swedish Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Thorbjörn Fälldin | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Ola Ullsten | Folkpartiet |  | 2015-11-25 | [^wikidata-parties] | feed:parties |
+| Ingvar Carlsson | Swedish Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Carl Bildt | Moderate Party |  |  | [^wikidata-parties] | feed:parties |
+| Göran Persson | Swedish Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Fredrik Reinfeldt | Moderate Party |  |  | [^wikidata-parties] | feed:parties |
+| Stefan Löfven | Swedish Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Magdalena Andersson | Swedish Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Ulf Kristersson | Moderate Party |  |  | [^wikidata-parties] | feed:parties |
+| Gustaf Åkerhielm | Protectionist Party | 1888 | 1893 | [^wikidata-parties] | feed:parties |
+| Christian Lundeberg | Protectionist Party | 1888 | 1909 | [^wikidata-parties] | feed:parties |
+| Erik Gustaf Boström | Protectionist Party | 1894 | 1907 | [^wikidata-parties] | feed:parties |
+| Karl Staaff | Liberal Coalition Party | 1900 | 1915 | [^wikidata-parties] | feed:parties |
+| Hjalmar Branting | Swedish Social Democratic Party | 1903 | 1925 | [^wikidata-parties] | feed:parties |
+| Arvid Lindman | Protectionist Party | 1905 | 1909 | [^wikidata-parties] | feed:parties |
+| Nils Edén | Liberal Coalition Party | 1909 | 1923 | [^wikidata-parties] | feed:parties |
+| Carl Swartz | National Party | 1912 | 1926 | [^wikidata-parties] | feed:parties |
+| Ernst Trygger | National Party | 1913 | 1934 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Moderate Party | centre-right | [^stands-moderate-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -259,3 +295,5 @@ A monarchy where the elected prime minister governs. The king lost his say over 
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ687075%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^carlsson]: [Wikipedia: Carlsson I cabinet](https://en.wikipedia.org/wiki/Carlsson_I_cabinet) "was the government of Sweden from 12 March 1986 to 27 February 1990" (checked 2026-12-23 by agent)
 [^carlsson-ii]: [Wikipedia: Ingvar Carlsson](https://en.wikipedia.org/wiki/Ingvar_Carlsson) "In office 13 March 1986 – 4 October 1991" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Sweden](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ52964%20wd%3AQ52968%20wd%3AQ52972%20wd%3AQ53286%20wd%3AQ53292%20wd%3AQ53294%20wd%3AQ53305%20wd%3AQ53310%20wd%3AQ53620%20wd%3AQ53628%20wd%3AQ53633%20wd%3AQ53637%20wd%3AQ53660%20wd%3AQ298317%20wd%3AQ53707%20wd%3AQ53713%20wd%3AQ53721%20wd%3AQ53733%20wd%3AQ53740%20wd%3AQ52922%20wd%3AQ53747%20wd%3AQ52920%20wd%3AQ2740012%20wd%3AQ4935873%20wd%3AQ1780398%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-moderate-party]: [Wikipedia: List of political parties in Sweden](https://en.wikipedia.org/wiki/List_of_political_parties_in_Sweden) "Ulf Kristersson Liberal conservatism Centre-right" (checked 2026-12-23 by agent)

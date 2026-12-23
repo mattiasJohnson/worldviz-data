@@ -1,0 +1,249 @@
+---
+name: Estonia
+map: 366
+from: 1991-09-06
+iso2: EE
+iso3: EST
+wikidata: Q191
+factbook: europe/en.json
+state_title: President
+government_title: Prime Minister
+flag: ee
+state_office: Q890005
+government_office: Q737115
+---
+
+# Estonia
+
+A republic where the prime minister and cabinet govern.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2024-07-23 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Lennart Meri | President | 1992-10-06 | 2001-10-08 | [^wikidata-p35] | feed:wikidata |
+| Arnold Rüütel | President | 2001-10-08 | 2006-10-09 | [^wikidata-p35] | feed:wikidata |
+| Toomas Hendrik Ilves | President | 2006-10-09 | 2016-10-09 | [^wikidata-p35] | feed:wikidata |
+| Kersti Kaljulaid | President | 2016-10-10 | 2021-10-11 | [^wikidata-p35] | feed:wikidata |
+| Alar Karis | President | 2021-10-11 | 2026-10-12 | [^wikidata-p35] | feed:wikidata |
+| Ülle Madise | President | 2026-10-12 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Edgar Savisaar | Prime Minister | 1991-08-20 | 1992-01-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tiit Vähi | Prime Minister | 1992-01-30 | 1992-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mart Laar | Prime Minister | 1992-11-21 | 1994-11-08 | [^wikidata-p6] | feed:wikidata |
+| Andres Tarand | Prime Minister | 1994-11-08 | 1995-04-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tiit Vähi | Prime Minister | 1995-04-17 | 1997-02-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mart Siimann | Prime Minister | 1997-03-17 | 1999-03-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mart Laar | Prime Minister | 1999-03-25 | 2002-01-28 | [^wikidata-p6] | feed:wikidata |
+| Siim Kallas | Prime Minister | 2002-01-28 | 2003-04-10 | [^wikidata-p6] | feed:wikidata |
+| Juhan Parts | Prime Minister | 2003-04-10 | 2005-04-13 | [^wikidata-p6] | feed:wikidata |
+| Andrus Ansip | Prime Minister | 2005-04-12 | 2014-03-26 | [^wikidata-p6] | feed:wikidata |
+| Taavi Rõivas | Prime Minister | 2014-03-26 | 2016-11-23 | [^wikidata-p6] | feed:wikidata |
+| Jüri Ratas | Prime Minister | 2016-11-23 | 2021-01-13 | [^wikidata-p6] | feed:wikidata |
+| Kaja Kallas | Prime Minister | 2021-01-26 | 2024-07-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kristen Michal | Prime Minister | 2024-07-23 |  | [^wikidata-p6] | feed:wikidata |
+
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Lennart Meri | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Alar Karis | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ülle Madise | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Andres Tarand | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Taavi Rõivas | Estonian Reform Party |  |  | [^wikidata-parties] | feed:parties |
+| Tiit Vähi | Estonian Coalition Party | 1991 | 1999 | [^wikidata-parties] | feed:parties |
+| Mart Laar | Pro Patria National Coalition Party | 1992 | 1995 | [^wikidata-parties] | feed:parties |
+| Arnold Rüütel | People's Union of Estonia | 1994 | 2012 | [^wikidata-parties] | feed:parties |
+| Andrus Ansip | Estonian Reform Party | 1994 |  | [^wikidata-parties] | feed:parties |
+| Siim Kallas | Estonian Reform Party | 1994-11-13 |  | [^wikidata-parties] | feed:parties |
+| Mart Laar | Pro Patria Union | 1995 | 2006 | [^wikidata-parties] | feed:parties |
+| Kristen Michal | Estonian Reform Party | 1996 |  | [^wikidata-parties] | feed:parties |
+| Mart Siimann | Estonian Coalition Party | 1997 | 1999 | [^wikidata-parties] | feed:parties |
+| Toomas Hendrik Ilves | Social Democratic Party | 1999 |  | [^wikidata-parties] | feed:parties |
+| Jüri Ratas | Estonian Centre Party | 2000-08-08 | 2024-01-29 | [^wikidata-parties] | feed:parties |
+| Juhan Parts | Res Publica Party | 2002 | 2006 | [^wikidata-parties] | feed:parties |
+| Kaja Kallas | Estonian Reform Party | 2011-01-13 |  | [^wikidata-parties] | feed:parties |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Reform Party | 30 | 2015-03-01 | 2019-03-03 | [^ipu-2015-03-01] | feed:ipu |
+| Parliament | Centre Party | 27 | 2015-03-01 | 2019-03-03 | [^ipu-2015-03-01] | feed:ipu |
+| Parliament | Estonian Social Democratic Party (SDE) | 15 | 2015-03-01 | 2019-03-03 | [^ipu-2015-03-01] | feed:ipu |
+| Parliament | Pro Patria and Res Publica Union (IRL) | 14 | 2015-03-01 | 2019-03-03 | [^ipu-2015-03-01] | feed:ipu |
+| Parliament | Free Party (EV) | 8 | 2015-03-01 | 2019-03-03 | [^ipu-2015-03-01] | feed:ipu |
+| Parliament | Conservative People's Party (EKRE) | 7 | 2015-03-01 | 2019-03-03 | [^ipu-2015-03-01] | feed:ipu |
+| Parliament | Reform Party | 34 | 2019-03-03 | 2023-03-05 | [^ipu-2019-03-03] | feed:ipu |
+| Parliament | Centre Party | 26 | 2019-03-03 | 2023-03-05 | [^ipu-2019-03-03] | feed:ipu |
+| Parliament | Conservative People's Party (EKRE) | 19 | 2019-03-03 | 2023-03-05 | [^ipu-2019-03-03] | feed:ipu |
+| Parliament | Pro Patria (Isamaa Erakond) | 12 | 2019-03-03 | 2023-03-05 | [^ipu-2019-03-03] | feed:ipu |
+| Parliament | Estonian Social Democratic Party (SDE) | 10 | 2019-03-03 | 2023-03-05 | [^ipu-2019-03-03] | feed:ipu |
+| Parliament | Reform Party | 37 | 2023-03-05 |  | [^ipu-2023-03-05] | feed:ipu |
+| Parliament | Conservative People's Party (EKRE) | 17 | 2023-03-05 |  | [^ipu-2023-03-05] | feed:ipu |
+| Parliament | Centre Party | 16 | 2023-03-05 |  | [^ipu-2023-03-05] | feed:ipu |
+| Parliament | Estonia 200 (Eesti 200) | 14 | 2023-03-05 |  | [^ipu-2023-03-05] | feed:ipu |
+| Parliament | Social Democratic Party | 9 | 2023-03-05 |  | [^ipu-2023-03-05] | feed:ipu |
+| Parliament | Pro Patria (Isamaa) | 8 | 2023-03-05 |  | [^ipu-2023-03-05] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Estonian (official) | 67.2 |  | [^factbook] | feed:factbook |
+| Language | Russian | 28.5 |  | [^factbook] | feed:factbook |
+| Language | Other | 3.7 |  | [^factbook] | feed:factbook |
+| Language | Unspecified (2021est.) | 0.6 |  | [^factbook] | feed:factbook |
+| Religion | Orthodox | 16.5 | 2021 | [^factbook] | feed:factbook |
+| Religion | Protestant (Lutheran 7.7%, other Protestant 1.5%) | 9.2 | 2021 | [^factbook] | feed:factbook |
+| Religion | Other | 3 | 2021 | [^factbook] | feed:factbook |
+| Religion | None | 58.4 | 2021 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 12.9 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Estonian | 69.1 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Russian | 23.7 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Ukrainian | 2.1 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 4.6 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Unspecified | 0.5 | 2021 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 1365370 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 21.8 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 15.25 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.18 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 79.3 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 47317799796 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 34656 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 37004293415 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 36493533127 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Finland | 2625433015 | US dollars | 12.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Latvia | 1750542408 | US dollars | 8.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Lithuania | 1636051622 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Sweden | 1548691931 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 1324935328 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | USA | 1054011882 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Russian Federation | 1028253857 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 976430577 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Poland | 669712805 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Norway | 655002258 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 2989438381 | US dollars | 14.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Wood | 2111116432 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 1888074835 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 1733709530 | US dollars | 8.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 1323249767 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Furniture and lamps | 1057999315 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 812059770 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel articles | 672710570 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fats and oils | 565958001 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 478325505 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 2559381908 | US dollars | 10.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Finland | 2518514051 | US dollars | 10.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 2064335434 | US dollars | 8.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Lithuania | 1962199903 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Latvia | 1807708914 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Poland | 1692582167 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Sweden | 1482685255 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 755564133 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 699061537 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 697644338 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 3146039149 | US dollars | 12.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 2959203314 | US dollars | 12.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 2191640227 | US dollars | 9.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 2179804488 | US dollars | 8.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 879084164 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 835158880 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 731219869 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Wood | 711048969 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cocoa | 707498769 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 576260151 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 6110000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 9340000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 18.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 18.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 21.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 1.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 39.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Energy use per person | 3098 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 57.29 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 6.07 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Peat, mine production | 1100000 | tonnes | 6.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 24000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2001-08-27 | Arnold Rüütel | [^wikidata-elections] | feed:presidents |
+| 2006-09-23 | Toomas Hendrik Ilves | [^wikidata-elections] | feed:presidents |
+| 2011-08-29 | Toomas Hendrik Ilves | [^wikidata-elections] | feed:presidents |
+| 2016-10-03 | Kersti Kaljulaid | [^wikidata-elections] | feed:presidents |
+| 2021-08-30 | Alar Karis | [^wikidata-elections] | feed:presidents |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2027-03-07 | expected | [^ipu-next] | feed:ipu |
+
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^factbook]: [CIA World Factbook, final edition: Estonia](https://github.com/factbook/factbook.json/blob/master/europe/en.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2015-03-01]: [IPU Parline: Estonia, election of 2015-03-01](https://data.ipu.org/parliament/EE/EE-LC01/election/EE-LC01-E20150301) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-03-03]: [IPU Parline: Estonia, election of 2019-03-03](https://data.ipu.org/parliament/EE/EE-LC01/election/EE-LC01-E20190303) (checked 2026-12-23 by feed:ipu)
+[^ipu-2023-03-05]: [IPU Parline: Estonia, election of 2023-03-05](https://data.ipu.org/parliament/EE/EE-LC01/election/EE-LC01-E20230305) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Estonia, next expected election](https://data.ipu.org/parliament/EE/EE-LC01/election/EE-LC01-E20230305) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^worldbank-gdp]: [World Bank: GDP, Estonia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=EE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Estonia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=EE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Estonia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=EE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Estonia](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=EE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Estonia](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=EE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Estonia](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=EE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Estonia](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=EE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Estonia](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=EE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Estonia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=EE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Estonia](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=EE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Estonia](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=EE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Estonia](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=EE) (checked 2026-12-23 by feed:worldbank)
+[^wikidata-p35]: [Wikidata: Estonia, head of state](https://www.wikidata.org/wiki/Q191#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Estonia, head of government](https://www.wikidata.org/wiki/Q191#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ737115%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Politics of Estonia](https://en.wikipedia.org/wiki/Politics_of_Estonia) "Executive power is exercised by the government, which is led by the prime minister." (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Estonia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ191%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Estonia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153149%20wd%3AQ194000%20wd%3AQ57289%20wd%3AQ12358575%20wd%3AQ16407395%20wd%3AQ725427%20wd%3AQ307473%20wd%3AQ463099%20wd%3AQ470939%20wd%3AQ156469%20wd%3AQ312894%20wd%3AQ57640%20wd%3AQ3785077%20wd%3AQ2621730%20wd%3AQ11869065%20wd%3AQ1789192%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

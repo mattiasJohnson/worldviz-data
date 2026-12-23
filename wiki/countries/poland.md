@@ -108,6 +108,46 @@ A republic where the prime minister leads the government and the president also 
 | Mateusz Morawiecki | Prime Minister | 2017-12-11 | 2023-12-13 | [^wikidata-p6] | feed:wikidata |
 | Donald Tusk | Prime Minister | 2023-12-13 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Gabriel Narutowicz | Polish People's Party "Wyzwolenie" |  | 1931 | [^wikidata-parties] | feed:parties |
+| Aleksander Zawadzki | Polish United Workers' Party |  | 1990-01-30 | [^wikidata-parties] | feed:parties |
+| Wojciech Jaruzelski | Polish United Workers' Party |  | 1990-01-30 | [^wikidata-parties] | feed:parties |
+| Lech Wałęsa | Solidarity Electoral Action |  | 2001 | [^wikidata-parties] | feed:parties |
+| Aleksander Kwaśniewski | Democratic Left Alliance |  | 2021-10-09 | [^wikidata-parties] | feed:parties |
+| Bronisław Komorowski | Civic Platform |  |  | [^wikidata-parties] | feed:parties |
+| Karol Nawrocki | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ignacy Daszyński | Polish Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Ignacy Jan Paderewski | Front Morges |  |  | [^wikidata-parties] | feed:parties |
+| Antoni Ponikowski | National Democracy |  | 1947 | [^wikidata-parties] | feed:parties |
+| Aleksander Skrzyński | Stronnictwo Prawicy Narodowej |  |  | [^wikidata-parties] | feed:parties |
+| Kazimierz Świtalski | Nonpartisan Bloc for Cooperation with the Government |  | 1935-10-30 | [^wikidata-parties] | feed:parties |
+| Felicjan Sławoj Składkowski | Polish Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Piotr Jaroszewicz | Polish United Workers' Party |  | 1990-01-30 | [^wikidata-parties] | feed:parties |
+| Edward Babiuch | Polish United Workers' Party |  | 1990-01-30 | [^wikidata-parties] | feed:parties |
+| Mieczysław Rakowski | Polish United Workers' Party |  | 1990-01-30 | [^wikidata-parties] | feed:parties |
+| Czesław Kiszczak | Polish United Workers' Party |  | 1990-01-30 | [^wikidata-parties] | feed:parties |
+| Beata Szydło | Law and Justice |  |  | [^wikidata-parties] | feed:parties |
+| Mateusz Morawiecki | Law and Justice |  |  | [^wikidata-parties] | feed:parties |
+| Bolesław Bierut | Polish Workers' Party | 1942 | 1948 | [^wikidata-parties] | feed:parties |
+| Józef Cyrankiewicz | Polish Socialist Party | 1944 | 1948 | [^wikidata-parties] | feed:parties |
+| Bolesław Bierut | Polish United Workers' Party | 1948 | 1956 | [^wikidata-parties] | feed:parties |
+| Józef Oleksy | Social Democracy of the Republic of Poland | 1990 | 1999 | [^wikidata-parties] | feed:parties |
+| Jerzy Buzek | Solidarity Electoral Action | 1996 | 2001 | [^wikidata-parties] | feed:parties |
+| Grzegorz Schetyna | Civic Platform | 2001 |  | [^wikidata-parties] | feed:parties |
+| Ewa Kopacz | Civic Platform | 2001 |  | [^wikidata-parties] | feed:parties |
+| Donald Tusk | Civic Platform | 2001-01-24 | 2025-10-11 | [^wikidata-parties] | feed:parties |
+| Andrzej Duda | Independent | 2015 |  | [^wikidata-parties] | feed:parties |
+| Donald Tusk | Civic Coalition | 2025-10-11 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Civic Coalition | centre-right | [^stands-civic-coalition] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -316,3 +356,5 @@ A republic where the prime minister leads the government and the president also 
 [^strongest]: [Wikipedia: Prime Minister of Poland](https://en.wikipedia.org/wiki/Prime_Minister_of_Poland) "eliminating the ability of the president to fully disrupt the government, and further strengthening the prime minister's position" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Poland](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ36%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2025-06-01]: [Wikipedia: 2025 Polish presidential election](https://en.wikipedia.org/wiki/2025_Polish_presidential_election) "a second round was held on 1 June 2025 ... The second round was won by ... Karol Nawrocki" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Poland](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ55836%20wd%3AQ55832%20wd%3AQ712459%20wd%3AQ55834%20wd%3AQ444%20wd%3AQ55758%20wd%3AQ42939%20wd%3AQ362851%20wd%3AQ9151911%20wd%3AQ17704749%20wd%3AQ14430%20wd%3AQ191957%20wd%3AQ597958%20wd%3AQ542627%20wd%3AQ324659%20wd%3AQ1403120%20wd%3AQ434797%20wd%3AQ742189%20wd%3AQ323292%20wd%3AQ559771%20wd%3AQ455656%20wd%3AQ55924%20wd%3AQ55910%20wd%3AQ946%20wd%3AQ246216%20wd%3AQ4877021%20wd%3AQ11771436%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-civic-coalition]: [Wikipedia: Civic Coalition (party)](https://en.wikipedia.org/wiki/Civic_Coalition_%28party%29) "Political position Centre-right" (checked 2026-12-23 by agent)

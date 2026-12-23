@@ -1,0 +1,255 @@
+---
+name: Armenia
+map: 371
+from: 1991-12-26
+iso2: AM
+iso3: ARM
+wikidata: Q399
+factbook: central-asia/am.json
+state_title: President
+government_title: Prime Minister
+flag: am
+state_office: Q4283840
+government_office: Q1123764
+---
+
+# Armenia
+
+A republic where the prime minister is the most powerful office.[^power] Parliament elects the president.[^president-elected]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2018-05-08 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Levon Ter-Petrosyan | President | 1991-11-11 | 1998-02-03 | [^wikidata-p35-earlier] | feed:wikidata |
+| Robert Kocharyan | President | 1998-04-09 | 2008-04-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| Serzh Sargsyan | President | 2008-04-09 | 2018-04-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| Armen Sarkissian | President | 2018-04-09 | 2022-02-01 | [^wikidata-p35] | feed:wikidata |
+| Alen Simonyan | President | 2022-02-01 | 2022-03-13 | [^wikidata-p35-earlier] | feed:wikidata |
+| Vahagn Khachaturyan | President | 2022-03-13 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Khosrov Harutyunyan | Prime Minister | 1992-07-30 | 1993-02-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hrant Bagratyan | Prime Minister | 1993-02-02 | 1996-11-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Armen Sarkissian | Prime Minister | 1996-11-04 | 1997-03-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Robert Kocharyan | Prime Minister | 1997-03-20 | 1998-04-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Armen Darbinyan | Prime Minister | 1998-04-10 | 1999-06-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vazgen Sargsyan | Prime Minister | 1999-06-11 | 1999-10-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Aram Sargsyan | Prime Minister | 1999-11-03 | 2000-05-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Andranik Margaryan | Prime Minister | 2000-05-12 | 2007-03-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Serzh Sargsyan | Prime Minister | 2007-04-04 | 2008-04-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tigran Sargsyan | Prime Minister | 2008-04-09 | 2014-04-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hovik Abrahamyan | Prime Minister | 2014-04-13 | 2016-09-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Karen Karapetyan | Prime Minister | 2016-09-13 | 2018-04-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Serzh Sargsyan | Prime Minister | 2018-04-17 | 2018-04-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Karen Karapetyan | Prime Minister | 2018-04-23 | 2018-05-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nikol Pashinyan | Prime Minister | 2018-05-08 |  | [^wikidata-p6] | feed:wikidata |
+
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Levon Ter-Petrosyan | Armenian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Armen Sarkissian | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Alen Simonyan | Civil Contract |  |  | [^wikidata-parties] | feed:parties |
+| Khosrov Harutyunyan | Republican Party of Armenia |  |  | [^wikidata-parties] | feed:parties |
+| Hrant Bagratyan | Pan-Armenian National Movement |  | 2013-04-13 | [^wikidata-parties] | feed:parties |
+| Vazgen Sargsyan | Republican Party of Armenia |  |  | [^wikidata-parties] | feed:parties |
+| Aram Sargsyan | Hanrapetutyun Party |  |  | [^wikidata-parties] | feed:parties |
+| Andranik Margaryan | Republican Party of Armenia |  |  | [^wikidata-parties] | feed:parties |
+| Tigran Sargsyan | Republican Party of Armenia |  |  | [^wikidata-parties] | feed:parties |
+| Hovik Abrahamyan | Republican Party of Armenia |  |  | [^wikidata-parties] | feed:parties |
+| Karen Karapetyan | Republican Party of Armenia |  |  | [^wikidata-parties] | feed:parties |
+| Serzh Sargsyan | Republican Party of Armenia | 2006 |  | [^wikidata-parties] | feed:parties |
+| Nikol Pashinyan | Civil Contract | 2013 |  | [^party-nikol-pashinyan] | agent |
+| Vahagn Khachaturyan | Independent | 2022 |  | [^party-vahagn-khachaturyan] | agent |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | My Step Alliance | 88 | 2018-12-09 | 2021-06-20 | [^ipu-2018-12-09] | feed:ipu |
+| Parliament | Prosperous Armenia Party (BHK) | 26 | 2018-12-09 | 2021-06-20 | [^ipu-2018-12-09] | feed:ipu |
+| Parliament | Bright Armenia Party (LHK) | 18 | 2018-12-09 | 2021-06-20 | [^ipu-2018-12-09] | feed:ipu |
+| Parliament | Civil Contract Party | 71 | 2021-06-20 | 2026-06-07 | [^ipu-2021-06-20] | feed:ipu |
+| Parliament | Armenia Alliance | 29 | 2021-06-20 | 2026-06-07 | [^ipu-2021-06-20] | feed:ipu |
+| Parliament | I Have the Honour Alliance | 7 | 2021-06-20 | 2026-06-07 | [^ipu-2021-06-20] | feed:ipu |
+| Parliament | Civil Contract Party | 64 | 2026-06-07 |  | [^ipu-2026-06-07] | feed:ipu |
+| Parliament | "Strong Armenia" Alliance | 29 | 2026-06-07 |  | [^ipu-2026-06-07] | feed:ipu |
+| Parliament | Armenia Alliance | 12 | 2026-06-07 |  | [^ipu-2026-06-07] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Armenian | 97.2 | 2022 | [^factbook] | feed:factbook |
+| Language | Russian | 1.4 | 2022 | [^factbook] | feed:factbook |
+| Language | Ezidian | 1 | 2022 | [^factbook] | feed:factbook |
+| Language | Other (less than 1%) |  | 2022 | [^factbook] | feed:factbook |
+| Language | Unknown |  | 2022 | [^factbook] | feed:factbook |
+| Religion | Armenian Apostolic | 95.2 | 2022 | [^factbook] | feed:factbook |
+| Religion | Not stated | 1.7 | 2022 | [^factbook] | feed:factbook |
+| Religion | Catholic (less than 1%) |  | 2022 | [^factbook] | feed:factbook |
+| Religion | No religion |  | 2022 | [^factbook] | feed:factbook |
+| Religion | Evangelical |  | 2022 | [^factbook] | feed:factbook |
+| Religion | Shar-fadinian |  | 2022 | [^factbook] | feed:factbook |
+| Religion | Other |  | 2022 | [^factbook] | feed:factbook |
+| Religion | Armenian Orthodox |  | 2022 | [^factbook] | feed:factbook |
+| Religion | Jehovah's Witness |  | 2022 | [^factbook] | feed:factbook |
+| Religion | Pagan |  | 2022 | [^factbook] | feed:factbook |
+| Religion | Molokan |  | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Armenian | 98.1 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Yezidi | 1.1 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Russian (less than 1%) |  | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Other |  | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Assyrian |  | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Kurd |  | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Ukrainian |  | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Greek |  | 2022 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 3086600 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 14.44 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 18.99 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.7 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 78.32 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 29308526136 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 9495 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 14486354875 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 16548690215 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | United Arab Emirates | 5254746205 | US dollars | 39.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Russian Federation | 3135276014 | US dollars | 23.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China, Hong Kong SAR | 1787568019 | US dollars | 13.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 1097484674 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Iraq | 246143191 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Georgia | 155214502 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 135202934 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Switzerland | 121579022 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Belgium | 120465031 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Belarus | 113881465 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 8088674963 | US dollars | 60.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 1097566106 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ores | 941002142 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Tobacco | 437805323 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Drinks | 411930738 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Woven clothes | 344353930 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 260727606 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 240531200 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 140166208 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 121565322 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russian Federation | 9237566939 | US dollars | 53.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 1668071093 | US dollars | 9.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Viet Nam | 881019083 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Iran | 628513686 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 431204222 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 359989425 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | TÃ¼rkiye | 319289977 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 293023425 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 288562223 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | CuraÃ§ao | 237103927 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Gold, gems and jewellery | 7378487519 | US dollars | 42.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 1691271957 | US dollars | 9.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 1169197730 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 1056001334 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 719003839 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 355513081 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 248035924 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 239980064 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 234064215 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Woven clothes | 214439744 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 9720000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 8140000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 27 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 28 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 11 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 34.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Energy use per person | 1312 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 74.87 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 76.23 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Molybdenum, mine production | 5300 | tonnes | 2.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Perlite, production | 30000 | tonnes | 0.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Coal, production | 300 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1996-09-22 | Levon Ter-Petrosyan | [^wikidata-elections] | feed:presidents |
+| 1998-03-16 | Robert Kocharyan | [^wikidata-elections] | feed:presidents |
+| 2003-03-05 | Robert Kocharyan | [^wikidata-elections] | feed:presidents |
+| 2008-02-19 | Serzh Sargsyan | [^wikidata-elections] | feed:presidents |
+| 2013-02-18 | Serzh Sargsyan | [^wikidata-elections] | feed:presidents |
+| 2018-03-02 | Armen Sarkissian | [^wikidata-elections] | feed:presidents |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2031-06 | expected | [^ipu-next] | feed:ipu |
+
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^factbook]: [CIA World Factbook, final edition: Armenia](https://github.com/factbook/factbook.json/blob/master/central-asia/am.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2018-12-09]: [IPU Parline: Armenia, election of 2018-12-09](https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20181209) (checked 2026-12-23 by feed:ipu)
+[^ipu-2021-06-20]: [IPU Parline: Armenia, election of 2021-06-20](https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20210620) (checked 2026-12-23 by feed:ipu)
+[^ipu-2026-06-07]: [IPU Parline: Armenia, election of 2026-06-07](https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20260607) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Armenia, next expected election](https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20260607) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^worldbank-gdp]: [World Bank: GDP, Armenia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Armenia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Armenia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Armenia](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Armenia](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Armenia](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Armenia](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Armenia](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Armenia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Armenia](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Armenia](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Armenia](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=AM) (checked 2026-12-23 by feed:worldbank)
+[^wikidata-p35]: [Wikidata: Armenia, head of state](https://www.wikidata.org/wiki/Q399#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ4283840%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Armenia, head of government](https://www.wikidata.org/wiki/Q399#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1123764%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Prime Minister of Armenia](https://en.wikipedia.org/wiki/Prime_Minister_of_Armenia) "the prime minister is the most powerful and influential person in Armenian politics" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Armenia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ399%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^president-elected]: [Wikipedia: President of Armenia](https://en.wikipedia.org/wiki/President_of_Armenia) "elected to a single seven-year term by the National Assembly of Armenia" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Armenia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ612949%20wd%3AQ612803%20wd%3AQ93153%20wd%3AQ20513503%20wd%3AQ1975237%20wd%3AQ1975243%20wd%3AQ279396%20wd%3AQ501736%20wd%3AQ215782%20wd%3AQ110233%20wd%3AQ2633067%20wd%3AQ1979923%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-nikol-pashinyan]: [Wikipedia: Nikol Pashinyan](https://en.wikipedia.org/wiki/Nikol_Pashinyan) "Party Civil Contract (since 2013)" (checked 2026-12-23 by agent)
+[^party-vahagn-khachaturyan]: [Wikipedia: Vahagn Khachaturyan](https://en.wikipedia.org/wiki/Vahagn_Khachaturyan) "Party Independent Other political affiliations Armenian National Congress (2013–2022)" (checked 2026-12-23 by agent)

@@ -42,6 +42,22 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Hubert Minnis | Prime Minister | 2017-05-11 | 2021-09-17 | [^wikidata-p6] | feed:wikidata |
 | Philip Davis | Prime Minister | 2021-09-17 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Lynden Pindling | Progressive Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Hubert Ingraham | Free National Movement |  |  | [^wikidata-parties] | feed:parties |
+| Perry Christie | Progressive Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Hubert Minnis | Free National Movement |  |  | [^wikidata-parties] | feed:parties |
+| Philip Davis | Progressive Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Progressive Liberal Party | centre-left | [^stands-progressive-liberal-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -181,3 +197,5 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^wikidata-p6]: [Wikidata: Bahamas, head of government](https://www.wikidata.org/wiki/Q778#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ565424%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of the Bahamas](https://en.wikipedia.org/wiki/Politics_of_the_Bahamas) "with a Prime Minister as the Head of Government ... King Charles III is the head of state, but executive power is exercised by the cabinet." (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Bahamas](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ920953%20wd%3AQ317664%20wd%3AQ57705%20wd%3AQ16732648%20wd%3AQ7183082%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-progressive-liberal-party]: [Wikipedia: Progressive Liberal Party](https://en.wikipedia.org/wiki/Progressive_Liberal_Party) "is a populist and centre-left political party in The Bahamas" (checked 2026-12-23 by agent)

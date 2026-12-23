@@ -112,6 +112,51 @@ A federal republic led by its president.[^power]
 | Jair Bolsonaro | President | 2019-01-01 | 2023-01-01 | [^wikidata-p6] | feed:wikidata |
 | Luiz Inácio Lula da Silva | President | 2023-01-01 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Deodoro da Fonseca | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Floriano Peixoto | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Campos Sales | Paulista Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Rodrigues Alves | Paulista Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Afonso Pena | Mineiro Republican Party |  | 1930 | [^wikidata-parties] | feed:parties |
+| Nilo Peçanha | Fluminense Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Hermes da Fonseca | Conservative Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Venceslau Brás | Mineiro Republican Party |  | 1930 | [^wikidata-parties] | feed:parties |
+| Delfim Moreira | Mineiro Republican Party |  | 1930 | [^wikidata-parties] | feed:parties |
+| Epitácio Pessoa | Mineiro Republican Party |  | 1930 | [^wikidata-parties] | feed:parties |
+| Artur Bernardes | Mineiro Republican Party |  | 1930 | [^wikidata-parties] | feed:parties |
+| Washington Luís | Paulista Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| José Linhares | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Eurico Gaspar Dutra | Social Democratic Party |  | 1965-10-27 | [^wikidata-parties] | feed:parties |
+| Café Filho | Social Progressive Party |  | 1965 | [^wikidata-parties] | feed:parties |
+| Carlos Luz | Social Democratic Party |  | 1965-10-27 | [^wikidata-parties] | feed:parties |
+| Nereu Ramos | Brazilian Social Democracy Party |  |  | [^wikidata-parties] | feed:parties |
+| Juscelino Kubitschek | Social Democratic Party |  | 1965-10-27 | [^wikidata-parties] | feed:parties |
+| Jânio Quadros | Christian Democratic Party |  | 1965 | [^wikidata-parties] | feed:parties |
+| Ranieri Mazzilli | Social Democratic Party |  | 1965-10-27 | [^wikidata-parties] | feed:parties |
+| João Goulart | Brazilian Labour Party |  | 1965-10-27 | [^wikidata-parties] | feed:parties |
+| Humberto de Alencar Castelo Branco | National Renewal Alliance |  | 1979-12-20 | [^wikidata-parties] | feed:parties |
+| Artur da Costa e Silva | National Renewal Alliance |  | 1979-12-20 | [^wikidata-parties] | feed:parties |
+| Emílio Garrastazu Médici | National Renewal Alliance |  | 1979-12-20 | [^wikidata-parties] | feed:parties |
+| Ernesto Geisel | National Renewal Alliance |  | 1979-12-20 | [^wikidata-parties] | feed:parties |
+| João Figueiredo | National Renewal Alliance |  | 1979-12-20 | [^wikidata-parties] | feed:parties |
+| José Sarney | Brazilian Democratic Movement |  |  | [^wikidata-parties] | feed:parties |
+| Fernando Henrique Cardoso | Brazilian Social Democracy Party |  |  | [^wikidata-parties] | feed:parties |
+| Michel Temer | Brazilian Democratic Movement |  |  | [^wikidata-parties] | feed:parties |
+| Getúlio Vargas | Brazilian Labour Party | 1946 | 1954 | [^wikidata-parties] | feed:parties |
+| Luiz Inácio Lula da Silva | Workers' Party | 1980-02-10 |  | [^wikidata-parties] | feed:parties |
+| Jair Bolsonaro | Social Liberal Party | 2018-01 | 2019-11-12 | [^wikidata-parties] | feed:parties |
+| Jair Bolsonaro | Alliance for Brazil | 2019 | 2021 | [^wikidata-parties] | feed:parties |
+| Jair Bolsonaro | Liberal Party | 2021-11-30 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Workers' Party | centre-left | [^stands-workers-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -430,3 +475,5 @@ A federal republic led by its president.[^power]
 [^power]: [Wikipedia: Politics of Brazil](https://en.wikipedia.org/wiki/Politics_of_Brazil) "Brazil is a federal presidential constitutional republic" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Brazil](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ155%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2002-10-27]: [Wikipedia: 2002 Brazilian general election](https://en.wikipedia.org/wiki/2002_Brazilian_general_election) "General elections were held in Brazil on 6 October 2002, with a second round of the presidential election on 27 October ... In the runoff, Lula defeated Serra by a landslide" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Brazil](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ200812%20wd%3AQ238688%20wd%3AQ382919%20wd%3AQ314698%20wd%3AQ311185%20wd%3AQ314696%20wd%3AQ312874%20wd%3AQ314702%20wd%3AQ382830%20wd%3AQ311119%20wd%3AQ311121%20wd%3AQ311225%20wd%3AQ156844%20wd%3AQ316200%20wd%3AQ296679%20wd%3AQ310209%20wd%3AQ269572%20wd%3AQ319427%20wd%3AQ155824%20wd%3AQ310123%20wd%3AQ192361%20wd%3AQ34982%20wd%3AQ294430%20wd%3AQ312361%20wd%3AQ299165%20wd%3AQ294241%20wd%3AQ192377%20wd%3AQ244997%20wd%3AQ230578%20wd%3AQ37181%20wd%3AQ463533%20wd%3AQ10304982%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-workers-party]: [Wikipedia: Workers' Party (Brazil)](https://en.wikipedia.org/wiki/Workers'_Party_%28Brazil%29) "is a centre-left political party in Brazil that is currently the country's ruling party" (checked 2026-12-23 by agent)

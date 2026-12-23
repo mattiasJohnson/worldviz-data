@@ -73,6 +73,28 @@ A republic where both the president and the prime minister have power, and the p
 | Yulia Svyrydenko | Prime Minister | 2025-07-17 | 2026-07-16 | [^wikidata-p6] | feed:wikidata |
 | Serhii Koretskyi | Prime Minister | 2026-07-16 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Serhii Koretskyi | Independent |  |  | [^party-serhii-koretskyi] | agent |
+| Yevhen Marchuk | Social Democratic Party of Ukraine |  |  | [^wikidata-parties] | feed:parties |
+| Pavlo Lazarenko | Hromada |  |  | [^wikidata-parties] | feed:parties |
+| Valeriy Pustovoitenko | People's Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Mykola Azarov | Party of Regions |  | 2023-02-21 | [^wikidata-parties] | feed:parties |
+| Arseniy Yatsenyuk | People's Front |  |  | [^wikidata-parties] | feed:parties |
+| Oleksiy Honcharuk | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Denys Shmyhal | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Yulia Tymoshenko | Batkivshchyna | 1999 |  | [^wikidata-parties] | feed:parties |
+| Viktor Yanukovych | Party of Regions | 2000 | 2014 | [^wikidata-parties] | feed:parties |
+| Volodymyr Zelenskyy | Servant of the People | 2018 |  | [^party-volodymyr-zelenskyy] | agent |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Servant of the People | centre | [^stands-servant-of-the-people] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -250,3 +272,7 @@ A republic where both the president and the prime minister have power, and the p
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1145714%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Ukraine](https://en.wikipedia.org/wiki/President_of_Ukraine) "the post of president is generally thought of as the more powerful role" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Ukraine](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ212%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^stands-servant-of-the-people]: [Wikipedia: Servant of the People](https://en.wikipedia.org/wiki/Servant_of_the_People) "Political position Centre" (checked 2026-12-23 by agent)
+[^party-volodymyr-zelenskyy]: [Wikipedia: Volodymyr Zelenskyy](https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy) "Party Servant of the People (since 2018)" (checked 2026-12-23 by agent)
+[^party-serhii-koretskyi]: [Wikipedia: Serhii Koretskyi](https://en.wikipedia.org/wiki/Serhii_Koretskyi) "Party Independent" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Ukraine](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1459658%20wd%3AQ715633%20wd%3AQ559607%20wd%3AQ553216%20wd%3AQ57590%20wd%3AQ48283%20wd%3AQ471730%20wd%3AQ64486491%20wd%3AQ66094865%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

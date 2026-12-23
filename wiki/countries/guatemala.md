@@ -116,6 +116,33 @@ A republic led by a president who is both head of state and head of government.[
 | Alejandro Giammattei | President | 2020-01-14 | 2024-01-15 | [^wikidata-p6] | feed:wikidata |
 | Bernardo Arévalo | President | 2024-01-15 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Carlos Herrera | Unionist Party |  |  | [^wikidata-parties] | feed:parties |
+| Francisco Javier Arana | Anti-Communist Unification Party |  |  | [^wikidata-parties] | feed:parties |
+| Juan José Arévalo | Revolutionary Action Party |  |  | [^wikidata-parties] | feed:parties |
+| Jacobo Árbenz | Revolutionary Action Party |  |  | [^wikidata-parties] | feed:parties |
+| Elfego Hernán Monzón Aguirre | National Liberation Movement |  | 2000-02-02 | [^wikidata-parties] | feed:parties |
+| Carlos Castillo Armas | National Liberation Movement |  | 2000-02-02 | [^wikidata-parties] | feed:parties |
+| Luis Arturo González López | National Liberation Movement |  | 2000-02-02 | [^wikidata-parties] | feed:parties |
+| Miguel Ydígoras Fuentes | National Democratic Reconciliation Party |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Manuel Arana Osorio | Institutional Democratic Party |  | 1996-01-12 | [^wikidata-parties] | feed:parties |
+| Efraín Ríos Montt | Guatemalan Republican Front |  | 2015-11-28 | [^wikidata-parties] | feed:parties |
+| Vinicio Cerezo | Guatemalan Christian Democracy |  | 2008-07-28 | [^wikidata-parties] | feed:parties |
+| Gustavo Adolfo Espina Salguero | Solidarity Action Movement |  | 2000 | [^wikidata-parties] | feed:parties |
+| Álvaro Arzú | National Advancement Party |  |  | [^wikidata-parties] | feed:parties |
+| Alfonso Portillo | Guatemalan Republican Front |  | 2015-11-28 | [^wikidata-parties] | feed:parties |
+| Óscar Berger | National Solidarity Party |  | 2005-06-26 | [^wikidata-parties] | feed:parties |
+| Álvaro Colom | National Unity of Hope |  |  | [^wikidata-parties] | feed:parties |
+| Otto Pérez Molina | Patriotic Party |  | 2017-01-31 | [^wikidata-parties] | feed:parties |
+| Bernardo Arévalo | Movimiento Semilla |  | 2026-03-27 | [^wikidata-parties] | feed:parties |
+| Ramiro de León Carpio | Independent | 1989 | 1999 | [^wikidata-parties] | feed:parties |
+| Jimmy Morales | National Convergence Front | 2012 | 2024 | [^wikidata-parties] | feed:parties |
+| Alejandro Giammattei | Vamos | 2017 |  | [^wikidata-parties] | feed:parties |
+| Bernardo Arévalo | Independent | 2026 |  | [^party-bernardo-arevalo] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -278,6 +305,16 @@ A republic led by a president who is both head of state and head of government.[
 | Oil, production | 6000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Natural gas, production | 2016000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2007-09-09 | Álvaro Colom | [^wikidata-elections] | feed:presidents |
+| 2011-11-06 | Otto Pérez Molina | [^wikidata-elections] | feed:presidents |
+| 2015-05-14 | Alejandro Maldonado | [^wikidata-elections] | feed:presidents |
+| 2015-09-06 | Jimmy Morales | [^wikidata-elections] | feed:presidents |
+| 2019-08-11 | Alejandro Giammattei | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -313,3 +350,6 @@ A republic led by a president who is both head of state and head of government.[
 [^romeo-lucas-garcia]: [Wikipedia: Fernando Romeo Lucas García](https://en.wikipedia.org/wiki/Fernando_Romeo_Lucas_Garc%C3%ADa) "President of Guatemala In office July 1, 1978 ... March 23, 1982" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: President of Guatemala](https://en.wikipedia.org/wiki/President_of_Guatemala) "is the head of state and head of government of Guatemala" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2027 Guatemalan general election](https://en.wikipedia.org/wiki/2027_Guatemalan_general_election) "General elections will be held in Guatemala in June 2027 to elect the president and vice president" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Guatemala](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ436815%20wd%3AQ3177456%20wd%3AQ881158%20wd%3AQ216943%20wd%3AQ437407%20wd%3AQ468224%20wd%3AQ881015%20wd%3AQ879275%20wd%3AQ887685%20wd%3AQ467077%20wd%3AQ887617%20wd%3AQ887440%20wd%3AQ539891%20wd%3AQ250834%20wd%3AQ182441%20wd%3AQ293194%20wd%3AQ250924%20wd%3AQ57539%20wd%3AQ17995110%20wd%3AQ2134696%20wd%3AQ107254030%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-bernardo-arevalo]: [Wikipedia: Bernardo Arévalo](https://en.wikipedia.org/wiki/Bernardo_Ar%C3%A9valo) "Party Independent (2026–present)" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Guatemala](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ774%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

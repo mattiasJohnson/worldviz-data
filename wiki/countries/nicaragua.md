@@ -127,6 +127,52 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 | Daniel Ortega | President | 2007-01-10 | 2025-02-18 | [^ortega][^co-presidents] | agent |
 | Daniel Ortega and Rosario Murillo | Co-presidents | 2025-02-18 |  | [^co-presidents] | agent |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Daniel Ortega and Rosario Murillo | Sandinista National Liberation Front |  |  | [^party-daniel-ortega-and-rosario-murillo][^party-daniel-ortega-and-rosario-murillo-2] | agent |
+| Adán Cárdenas | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Evaristo Carazo | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Nicolás Osorno | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Roberto Sacasa | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Ignacio Chaves Tellería | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Salvador Machado | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Joaquín Zavala | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| José Santos Zelaya | Liberalism |  |  | [^wikidata-parties] | feed:parties |
+| José Dolores Estrada | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Luis Mena | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Juan José Estrada | Liberal |  |  | [^wikidata-parties] | feed:parties |
+| Adolfo Díaz | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Emiliano Chamorro Vargas | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Diego Manuel Chamorro | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Rosendo Chamorro | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Bartolomé Martínez | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Carlos José Solórzano | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Sebastián Uriza | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| José María Moncada | Liberalism |  |  | [^wikidata-parties] | feed:parties |
+| Juan Bautista Sacasa | Liberalism |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Alberto Brenes | Nationalist Liberal Party |  | 1979 | [^wikidata-parties] | feed:parties |
+| Anastasio Somoza García | Nationalist Liberal Party |  | 1979 | [^wikidata-parties] | feed:parties |
+| Leonardo Argüello Barreto | Nationalist Liberal Party |  | 1979 | [^wikidata-parties] | feed:parties |
+| Benjamín Lacayo Sacasa | Nationalist Liberal Party |  | 1979 | [^wikidata-parties] | feed:parties |
+| Víctor Manuel Román y Reyes | Nationalist Liberal Party |  | 1979 | [^wikidata-parties] | feed:parties |
+| Manuel Fernando Zurita | Nationalist Liberal Party |  | 1979 | [^wikidata-parties] | feed:parties |
+| Luis Somoza Debayle | Nationalist Liberal Party |  | 1979 | [^wikidata-parties] | feed:parties |
+| René Schick | Nationalist Liberal Party |  | 1979 | [^wikidata-parties] | feed:parties |
+| Orlando Montenegro Medrano | Nationalist Liberal Party |  | 1979 | [^wikidata-parties] | feed:parties |
+| Lorenzo Guerrero | Nationalist Liberal Party |  | 1979 | [^wikidata-parties] | feed:parties |
+| Anastasio Somoza Debayle | Nationalist Liberal Party |  | 1979 | [^wikidata-parties] | feed:parties |
+| Violeta Chamorro | National Opposition Union |  | 1995 | [^wikidata-parties] | feed:parties |
+| Arnoldo Alemán | Constitutionalist Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Daniel Ortega | Sandinista National Liberation Front | 1963 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Sandinista National Liberation Front | left to far left | [^stands-sandinista-national-liberation-front] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -285,3 +331,7 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 [^co-presidents]: [Wikipedia: Rosario Murillo](https://en.wikipedia.org/wiki/Rosario_Murillo) "Co-President of Nicaragua Incumbent Assumed office 18 February 2025 Serving with Daniel Ortega" (checked 2026-12-23 by agent)
 [^co-office]: [Wikipedia: President of Nicaragua](https://en.wikipedia.org/wiki/President_of_Nicaragua) "are the dual heads of state and government of Nicaragua" (checked 2026-12-23 by agent)
 [^no-elections]: [Wikipedia: 2026 Nicaraguan general election](https://en.wikipedia.org/wiki/2026_Nicaraguan_general_election) "on 20 July 2026, Co-President Daniel Ortega announced the abolition of the electoral system, saying that Nicaragua would no longer hold elections" (checked 2026-12-23 by agent)
+[^party-daniel-ortega-and-rosario-murillo]: [Wikipedia: Sandinista National Liberation Front](https://en.wikipedia.org/wiki/Sandinista_National_Liberation_Front) "continues to lead the FSLN party" (checked 2026-12-23 by agent)
+[^stands-sandinista-national-liberation-front]: [Wikipedia: Sandinista National Liberation Front](https://en.wikipedia.org/wiki/Sandinista_National_Liberation_Front) "Political position Left-wing to far-left" (checked 2026-12-23 by agent)
+[^party-daniel-ortega-and-rosario-murillo-2]: [Wikipedia: Rosario Murillo](https://en.wikipedia.org/wiki/Rosario_Murillo) "Party FSLN (1969–present)" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Nicaragua](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ380285%20wd%3AQ352550%20wd%3AQ352555%20wd%3AQ569276%20wd%3AQ888515%20wd%3AQ888696%20wd%3AQ578353%20wd%3AQ560938%20wd%3AQ17994383%20wd%3AQ536417%20wd%3AQ435386%20wd%3AQ142505%20wd%3AQ727025%20wd%3AQ887460%20wd%3AQ3647363%20wd%3AQ438858%20wd%3AQ549094%20wd%3AQ338314%20wd%3AQ727208%20wd%3AQ650211%20wd%3AQ888522%20wd%3AQ312622%20wd%3AQ888739%20wd%3AQ435184%20wd%3AQ740452%20wd%3AQ888462%20wd%3AQ529610%20wd%3AQ182848%20wd%3AQ3649027%20wd%3AQ888703%20wd%3AQ218443%20wd%3AQ57402%20wd%3AQ114142%20wd%3AQ356647%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

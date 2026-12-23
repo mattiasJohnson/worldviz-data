@@ -49,6 +49,12 @@ The `Real power` table says who really rules, which can differ from the formal o
 - Otherwise name the person.
 - Start the period no earlier than the source supports.
 
+## Parties and left or right
+
+- `Leaders' parties` comes from Wikidata. When it is wrong, add your own row for that person: Wikidata's is then left out. Use `Independent` for someone in no party. Many heads of state leave their party when they take office, so check.
+- `Party positions` says where a party of a leader in office stands today: `far left`, `left`, `centre-left`, `centre`, `centre-right`, `right`, `far right`, or a span such as `centre to centre-left`. It is a judgement, so use the source's own words and quote them. Leave it out when sources disagree, when a party rejects the scale, and where only one party is allowed.
+- `Party` must be spelled the same in both tables.
+
 ## Disputed places
 
 Say who controls a place and who claims it, and source both. Do not say who is right.
@@ -56,6 +62,14 @@ Say who controls a place and who claims it, and source both. Do not say who is r
 ## A new country
 
 Add `wiki/countries/<name>.md` with only the front matter and a `# Name` heading, copying the fields from another page. `map` is its number in `borders/names.json`. Then run `update`. Regions go in `wiki/regions/<country>/`, with shapes in `borders/regions/<country>.json`.
+
+Some countries need an extra line in the front matter:
+
+- `leave_out:` people on Wikidata who should not be listed, such as a rival who never governed.
+- `by_hand:` offices the leader feed must not fill in, such as `Head of state` where two people hold it together.
+- `one_office: yes` when one person is both head of state and head of government. Write a date instead of `yes` when that began later: `one_office: 1987-12-31`.
+- `no_elections: yes` when no national election is coming.
+- `skip:` databases that have nothing on this country, such as `trade`.
 
 ## Relations between two countries
 

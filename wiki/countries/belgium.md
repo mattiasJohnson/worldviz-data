@@ -94,6 +94,54 @@ A federal monarchy led by the prime minister.[^power]
 | Alexander De Croo | Prime Minister | 2020-10-01 | 2025-02-03 | [^wikidata-p6] | feed:wikidata |
 | Bart De Wever | Prime Minister | 2025-02-03 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Auguste Beernaert | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Jules de Burlet | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Paul de Smet de Naeyer | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Jules Vandenpeereboom | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Jules de Trooz | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Frans Schollaert | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Charles de Broqueville | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Gérard Cooreman | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Léon Delacroix | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Henry Carton de Wiart | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Georges Theunis | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Aloys Van de Vyvere | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Prosper Poullet | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Henri Jaspar | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Jules Renkin | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Paul van Zeeland | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Paul-Émile Janson | Liberal Party |  | 1961 | [^wikidata-parties] | feed:parties |
+| Hubert Pierlot | Catholic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Achille Van Acker | Belgian Socialist Party |  | 1978-10 | [^wikidata-parties] | feed:parties |
+| Camille Huysmans | Belgian Socialist Party |  | 1978-10 | [^wikidata-parties] | feed:parties |
+| Gaston Eyskens | Christian Democratic and Flemish |  |  | [^wikidata-parties] | feed:parties |
+| Jean Duvieusart | Christian Social Party |  | 1965 | [^wikidata-parties] | feed:parties |
+| Joseph Pholien | Christian Social Party |  | 1968 | [^wikidata-parties] | feed:parties |
+| Jean Van Houtte | Christian Social Party |  | 1968 | [^wikidata-parties] | feed:parties |
+| Théo Lefèvre | Christian Social Party |  | 1968 | [^wikidata-parties] | feed:parties |
+| Leo Tindemans | Christian Democratic and Flemish |  |  | [^wikidata-parties] | feed:parties |
+| Wilfried Martens | Christian Democratic and Flemish |  |  | [^wikidata-parties] | feed:parties |
+| Mark Eyskens | Christian Democratic and Flemish |  |  | [^wikidata-parties] | feed:parties |
+| Jean-Luc Dehaene | Christian Democratic and Flemish |  |  | [^wikidata-parties] | feed:parties |
+| Guy Verhofstadt | Anders |  |  | [^wikidata-parties] | feed:parties |
+| Yves Leterme | Christian Democratic and Flemish |  |  | [^wikidata-parties] | feed:parties |
+| Elio Di Rupo | Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Charles Michel | Reformist Movement |  |  | [^wikidata-parties] | feed:parties |
+| Sophie Wilmès | Reformist Movement |  |  | [^wikidata-parties] | feed:parties |
+| Alexander De Croo | Anders |  |  | [^wikidata-parties] | feed:parties |
+| Bart De Wever | New Flemish Alliance |  |  | [^wikidata-parties] | feed:parties |
+| Paul Vanden Boeynants | Les Engagés | 1972 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| New Flemish Alliance | centre-right to right | [^stands-new-flemish-alliance] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -281,3 +329,5 @@ A federal monarchy led by the prime minister.[^power]
 [^wikidata-p6]: [Wikidata: Belgium, head of government](https://www.wikidata.org/wiki/Q31#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ213107%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Belgium](https://en.wikipedia.org/wiki/Prime_Minister_of_Belgium) "the prime minister became reckoned as the country's most important political figure and de facto chief executive" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Belgium](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ202049%20wd%3AQ569138%20wd%3AQ721781%20wd%3AQ721772%20wd%3AQ721798%20wd%3AQ15956%20wd%3AQ705103%20wd%3AQ719483%20wd%3AQ14989%20wd%3AQ14990%20wd%3AQ14991%20wd%3AQ14992%20wd%3AQ14993%20wd%3AQ14994%20wd%3AQ14995%20wd%3AQ14996%20wd%3AQ665955%20wd%3AQ442578%20wd%3AQ14997%20wd%3AQ14998%20wd%3AQ14999%20wd%3AQ461753%20wd%3AQ705111%20wd%3AQ705128%20wd%3AQ221781%20wd%3AQ250021%20wd%3AQ15002%20wd%3AQ313809%20wd%3AQ349477%20wd%3AQ15056%20wd%3AQ12978%20wd%3AQ12981%20wd%3AQ15048%20wd%3AQ950958%20wd%3AQ18434995%20wd%3AQ476596%20wd%3AQ336599%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-new-flemish-alliance]: [Wikipedia: New Flemish Alliance](https://en.wikipedia.org/wiki/New_Flemish_Alliance) "Political position Centre-right to right-wing" (checked 2026-12-23 by agent)

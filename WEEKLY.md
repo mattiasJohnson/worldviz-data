@@ -16,7 +16,7 @@ This repository is public. Never write anything private in it, in a commit or in
 
 1. **Second check.** `due` lists sources without one first. Facts written by an earlier run, those in the open pull request included, get theirs now. Never give one to a fact that you wrote in this run.
 2. **Who holds office.** Compare the list from `due` with Wikipedia's [list of current heads of state and government](https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government), one page for all countries. Open the country's own sources only where the two differ. The wiki's `Real power` can differ from the formal offices on purpose.
-3. **Broken sources.** `python3 -m worldviz verify` opens every quoted source, which takes about two minutes. Error 429 means the site is busy: try that country once more with `verify <page>`. A refusal by this machine's own network is not a broken link either.
+3. **Broken sources.** `python3 -m worldviz verify` opens every quoted source, which takes several minutes: run it in the background and do the next steps meanwhile. Error 429 means the site is busy: try that country once more with `verify <page>`. A refusal by this machine's own network is not a broken link either.
 4. **Oldest sources.** Read the listed ones (at most 10). If the source still says what the row says, set the `(checked ...)` date to today.
 5. **Two pages.** Read the listed pages for facts that are out of date, elections that have passed and text that does not match the tables.
 6. **Gaps.** Fill at most 5, on those two pages or in the key countries, and only where a source says it plainly. Leave the `(checked ...)` part out.

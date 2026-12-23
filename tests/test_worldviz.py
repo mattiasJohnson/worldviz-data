@@ -14,7 +14,7 @@ from pathlib import Path
 from unittest import mock
 
 from worldviz import build, check, due, htmltext, inbox, merge, model, nightly, review, verify
-from worldviz.feeds import factbook, german_states, minerals, presidents, trade, wikidata
+from worldviz.feeds import factbook, german_states, minerals, parties, presidents, trade, wikidata
 from worldviz.model import Page, Ref, holder, load, load_all, parse, render
 
 PAGE = """---
@@ -179,6 +179,34 @@ class Feeds(unittest.TestCase):
         self.assertIsNone(wikidata.name({"label": "Some Leader is dead"}))
         self.assertEqual(wikidata.name({"title": "John Smith (politician)", "label": "x"}), "John Smith")
 
+    def test_a_term_that_ends_before_it_starts_is_left_out(self):
+        notes = []
+        found = [{"title": "Ann Back", "start": "1991-06-06", "sp": "11", "end": "1991-05-27", "ep": "11"}, {"title": "Bo Right", "start": "1992-01-01", "sp": "11"}]
+        self.assertEqual([r["Name"] for r in wikidata.tidy(found, page(), notes, "Head of state")], ["Bo Right"])
+        self.assertIn("ends before it starts", notes[0])
+
+    def offices(self, one_office, state, government):
+        """The two leader tables after a run in which Wikidata lists these (person, from, to)."""
+        p = page()
+        p.meta.update({"wikidata": "Q1", "one_office": one_office, "from": "1960"})
+        p.tables["Head of state"], p.tables["Head of government"] = [], []
+        claim = lambda who, a, z: {"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": who}}}, "qualifiers": {
+            k: [{"datavalue": {"value": {"time": f"+{d}T00:00:00Z", "precision": 11}}}] for k, d in (("P580", a), ("P582", z)) if d}}
+        claims = {"Q1": {"P35": [claim(*x) for x in state], "P6": [claim(*x) for x in government]}}
+        called = lambda people: {q: {"title": q, "label": q} for q in people}
+        with mock.patch.object(wikidata, "claims_of", return_value=claims), mock.patch.object(wikidata, "names", side_effect=called):
+            wikidata.run([p], "2026-12-23")
+        return [[(r["Name"], r["From"], r["To"]) for r in p.tables[s]] for s in ("Head of state", "Head of government")]
+
+    def test_one_office_ignores_a_prime_minister_who_does_not_lead(self):
+        state = [("Pres", "1970-01-01", "")]
+        self.assertEqual(self.offices("yes", state, [("Pm", "1970-01-01", "1980-01-01"), ("Pn", "1980-01-01", "")]), [state, state])
+
+    def test_one_office_from_a_day(self):
+        state = [("Queen", "1960-01-01", "1970-01-01"), ("Pres", "1970-01-01", "")]
+        got = self.offices("1970-01-01", state, [("Pm", "1960-01-01", "")])
+        self.assertEqual(got, [state, [("Pm", "1960-01-01", "1970-01-01"), ("Pres", "1970-01-01", "")]])
+
     def test_factbook_groups(self):
         self.assertEqual(factbook.groups("Muslim (official) 98.5%, Christian 0.7%, other <0.1% (2020 est.) note: words, more"),
                          ("2020", [("Muslim (official)", "98.5"), ("Christian", "0.7"), ("Other (less than 0.1%)", "")]))
@@ -231,6 +259,47 @@ class Presidents(unittest.TestCase):
         p = page()
         p.tables["Presidential elections"] = [{"Date": "2025-01-01", "Winner": "Bo New", "Ref": "[^w]", "By": "feed:presidents"}]
         self.assertIn("winner of a presidential election", " ".join(review.reasons(page(), p, "2026-06-01")))
+
+
+class Parties(unittest.TestCase):
+    TERM = [{"from": "2020-01-01", "to": ""}]
+
+    def m(self, party, start="", end="", best=False):
+        return {"party": party, "from": start, "to": end, "best": best}
+
+    def names(self, *member):
+        use, unclear = parties.during(self.TERM, list(member))
+        return [m["party"] for m in use], unclear
+
+    def test_only_the_time_in_office_counts(self):
+        self.assertEqual(self.names(self.m("Old", "1990", "2005"), self.m("New", "2005")), (["New"], False))
+
+    def test_changing_party_in_office_keeps_both(self):
+        self.assertEqual(self.names(self.m("A", "2001", "2022-05-01"), self.m("B", "2022-05-01")), (["A", "B"], False))
+
+    def test_two_at_once_are_left_out_unless_one_is_preferred_or_dated(self):
+        self.assertEqual(self.names(self.m("A"), self.m("B")), ([], True))
+        self.assertEqual(self.names(self.m("A"), self.m("B", best=True)), (["B"], False))
+        self.assertEqual(self.names(self.m("A"), self.m("B", "2001")), (["B"], False))
+
+    def test_a_party_may_have_a_number_in_its_name(self):
+        self.assertEqual(parties.party_name({"title": "Democrats 66"}), "Democrats 66")
+        self.assertIsNone(parties.party_name({"title": "x <b> is gay"}))
+
+    def test_a_persons_row_replaces_wikidatas(self):
+        p = page()
+        p.meta["wikidata"] = "Q1"
+        p.tables["Leaders' parties"] = [{"Name": "Bo New", "Party": "Independent", "From": "2016", "To": "", "Ref": "[^a]", "By": "agent"}]
+        with mock.patch.object(parties, "asked", return_value=({"Q2": [self.m("Q3")]}, "2026-02-02")), mock.patch.object(parties, "names", return_value={"Q3": {"title": "Greens"}}), \
+                mock.patch.object(parties, "KNOWN", mock.Mock(exists=lambda: True, read_text=lambda **k: '{"Q2": ["Bo New", "Bo New"]}')):
+            parties.run([p], "2026-02-02")
+        self.assertEqual([r["Party"] for r in p.tables["Leaders' parties"]], ["Independent"])
+
+    def test_a_position_is_one_of_the_words(self):
+        p = page()
+        for word, good in (("centre to centre-left", True), ("moderate", False)):
+            p.tables["Party positions"] = [{"Party": "A", "Position": word, "Ref": "[^a]", "By": "agent"}]
+            self.assertEqual(any("Position" in e for e in check.check_page(p)[0]), not good)
 
 
 class Inbox(unittest.TestCase):
@@ -323,6 +392,23 @@ class Building(unittest.TestCase):
 
     def test_links_only_go_to_the_web_or_this_site(self):
         self.assertNotIn("href=\"javascript", build.body(swap("Some words.", "[x](javascript:alert)")))
+
+    def test_a_data_file_gets_a_new_name_only_when_it_changes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            def names(text):
+                folder = Path(tmp) / str(len(list(Path(tmp).iterdir())))
+                (folder / "regions").mkdir(parents=True)
+                (folder / "leaders.json").write_text(text)
+                (folder / "regions/germany.json").write_text("{}")
+                found = build.name_by_content(folder)
+                for name, mark in found.items():
+                    self.assertTrue((folder / f"{name}.{mark}.json").exists(), name)
+                return found
+            first, same, other = names("1"), names("1"), names("2")
+        self.assertEqual(sorted(first), ["leaders", "regions/germany"])
+        self.assertEqual(first, same)
+        self.assertNotEqual(first["leaders"], other["leaders"])
+        self.assertEqual(first["regions/germany"], other["regions/germany"])
 
 
 class Reading(unittest.TestCase):

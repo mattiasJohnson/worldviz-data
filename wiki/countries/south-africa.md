@@ -66,6 +66,32 @@ A republic where the president is both head of state and head of government.[^po
 | Jacob Zuma | Head of government | 2009-05-09 | 2018-02-14 | [^wikidata-p6] | feed:wikidata |
 | Cyril Ramaphosa | Head of government | 2018-02-15 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| C. R. Swart | National Party |  | 1997 | [^wikidata-parties] | feed:parties |
+| Tom Naudé | National Party |  | 1997 | [^wikidata-parties] | feed:parties |
+| Jim Fouché | National Party |  | 1997 | [^wikidata-parties] | feed:parties |
+| Jan de Klerk | National Party |  | 1997 | [^wikidata-parties] | feed:parties |
+| Nico Diederichs | National Party |  | 1997 | [^wikidata-parties] | feed:parties |
+| Marais Viljoen | National Party |  | 1997 | [^wikidata-parties] | feed:parties |
+| John Vorster | National Party |  | 1997 | [^wikidata-parties] | feed:parties |
+| P. W. Botha | National Party |  | 1997 | [^wikidata-parties] | feed:parties |
+| Chris Heunis | National Party |  | 1997 | [^wikidata-parties] | feed:parties |
+| Thabo Mbeki | African National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Ivy Matsepe-Casaburri | African National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Kgalema Motlanthe | African National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Cyril Ramaphosa | African National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Jan Smuts | South African Party |  | 1934 | [^wikidata-parties] | feed:parties |
+| D. F. Malan | National Party |  | 1997 | [^wikidata-parties] | feed:parties |
+| J. G. Strijdom | National Party |  | 1997 | [^wikidata-parties] | feed:parties |
+| Hendrik Verwoerd | National Party |  | 1997 | [^wikidata-parties] | feed:parties |
+| Jan Smuts | United Party | 1934 | 1977 | [^wikidata-parties] | feed:parties |
+| Nelson Mandela | African National Congress | 1943 |  | [^wikidata-parties] | feed:parties |
+| Jacob Zuma | African National Congress | 1959 | 2024 | [^wikidata-parties] | feed:parties |
+| F. W. de Klerk | National Party | 1972 | 1997 | [^wikidata-parties] | feed:parties |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -274,3 +300,4 @@ A republic where the president is both head of state and head of government.[^po
 [^power]: [Wikipedia: President of South Africa](https://en.wikipedia.org/wiki/President_of_South_Africa) "The executive powers of the republic are vested in the president" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, South Africa](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ258%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2014-05-21]: [Wikipedia: 2014 South African presidential election](https://en.wikipedia.org/wiki/2014_South_African_presidential_election) "occurred in South Africa on 21 May 2014 ... The ANC used their majority to re-elect Jacob Zuma" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, South Africa](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ380398%20wd%3AQ726156%20wd%3AQ886942%20wd%3AQ726202%20wd%3AQ726161%20wd%3AQ359566%20wd%3AQ313903%20wd%3AQ212286%20wd%3AQ1077326%20wd%3AQ151813%20wd%3AQ8023%20wd%3AQ101547%20wd%3AQ467838%20wd%3AQ152327%20wd%3AQ57282%20wd%3AQ1148669%20wd%3AQ214321%20wd%3AQ317449%20wd%3AQ359536%20wd%3AQ297000%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

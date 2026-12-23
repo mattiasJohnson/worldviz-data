@@ -143,11 +143,20 @@
 "220": {
 "n": "France"
 },
+"221": {
+"n": "Monaco"
+},
+"223": {
+"n": "Liechtenstein"
+},
 "225": {
 "n": "Switzerland"
 },
 "230": {
 "n": "Spain"
+},
+"232": {
+"n": "Andorra"
 },
 "235": {
 "n": "Portugal"
@@ -194,6 +203,12 @@
 },
 "325": {
 "n": "Italy"
+},
+"328": {
+"n": "Vatican City"
+},
+"331": {
+"n": "San Marino"
 },
 "338": {
 "n": "Malta"
@@ -302,6 +317,9 @@
 "402": {
 "n": "Cape Verde"
 },
+"403": {
+"n": "São Tomé and Príncipe"
+},
 "404": {
 "n": "Guinea-Bissau"
 },
@@ -378,7 +396,7 @@
 "n": "Chad"
 },
 "484": {
-"n": "Congo"
+"n": "Republic of the Congo"
 },
 "490": {
 "n": "DR Congo",
@@ -482,6 +500,9 @@
 },
 "590": {
 "n": "Mauritius"
+},
+"591": {
+"n": "Seychelles"
 },
 "600": {
 "n": "Morocco"

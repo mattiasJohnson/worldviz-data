@@ -56,6 +56,29 @@ The People's Republic of China. Real power lies with the leader of the Communist
 | Li Keqiang | Premier | 2013-03-15 | 2023-03-11 | [^wikidata-p6] | feed:wikidata |
 | Li Qiang | Premier | 2023-03-11 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mao Zedong | Chinese Communist Party |  |  | [^wikidata-parties] | feed:parties |
+| Liu Shaoqi | Chinese Communist Party |  |  | [^wikidata-parties] | feed:parties |
+| Dong Biwu | Chinese Communist Party |  |  | [^wikidata-parties] | feed:parties |
+| Zhu De | Chinese Communist Party |  |  | [^wikidata-parties] | feed:parties |
+| Yang Shangkun | Chinese Communist Party |  |  | [^wikidata-parties] | feed:parties |
+| Hua Guofeng | Chinese Communist Party |  |  | [^wikidata-parties] | feed:parties |
+| Zhou Enlai | Chinese Communist Party | 1921 |  | [^wikidata-parties] | feed:parties |
+| Li Xiannian | Chinese Communist Party | 1927 |  | [^wikidata-parties] | feed:parties |
+| Ye Jianying | Chinese Communist Party | 1927-07 |  | [^wikidata-parties] | feed:parties |
+| Zhao Ziyang | Chinese Communist Party | 1938-02 |  | [^wikidata-parties] | feed:parties |
+| Li Peng | Chinese Communist Party | 1945-11 | 2019-07-22 | [^wikidata-parties] | feed:parties |
+| Jiang Zemin | Chinese Communist Party | 1946-04 | 2022-11-30 | [^wikidata-parties] | feed:parties |
+| Zhu Rongji | Chinese Communist Party | 1949-10 | 2026-08-12 | [^wikidata-parties] | feed:parties |
+| Hu Jintao | Chinese Communist Party | 1964-04 |  | [^wikidata-parties] | feed:parties |
+| Wen Jiabao | Chinese Communist Party | 1965-04 |  | [^wikidata-parties] | feed:parties |
+| Xi Jinping | Chinese Communist Party | 1974-01 |  | [^wikidata-parties] | feed:parties |
+| Li Keqiang | Chinese Communist Party | 1976-05 | 2023-10-27 | [^wikidata-parties] | feed:parties |
+| Li Qiang | Chinese Communist Party | 1983-04 |  | [^wikidata-parties] | feed:parties |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -272,3 +295,4 @@ The People's Republic of China. Real power lies with the leader of the Communist
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^hua-chairman]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "Chairman of the CCP Central Committee 7 October 1976 – 28 June 1981" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, China](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ148%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, China](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ5816%20wd%3AQ16988%20wd%3AQ968038%20wd%3AQ22513%20wd%3AQ504372%20wd%3AQ311413%20wd%3AQ377935%20wd%3AQ16597%20wd%3AQ15029%20wd%3AQ15031%20wd%3AQ17410%20wd%3AQ41570%20wd%3AQ99829%20wd%3AQ18301%20wd%3AQ18285%20wd%3AQ16628%20wd%3AQ18111%20wd%3AQ4414390%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
