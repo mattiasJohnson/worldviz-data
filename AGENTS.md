@@ -19,6 +19,8 @@ These instructions are the same for a scheduled agent, for Claude in a session a
 
 The nightly job does steps 2, 6 and 8 without an agent. What it could not publish is on the branch `waiting`, with an open issue. Only the owner answers that issue. Never comment there yourself: a comment from the owner's account can count as approval. Check the sources and tell the owner what you found.
 
+The weekly check by Claude has its own steps and limits: [WEEKLY.md](WEEKLY.md).
+
 ## Rules for facts
 
 - **No source, no fact.** An empty table is better than a guess.

@@ -13,7 +13,7 @@ from http.server import ThreadingHTTPServer
 from pathlib import Path
 from unittest import mock
 
-from worldviz import build, check, htmltext, inbox, merge, model, nightly, review, verify
+from worldviz import build, check, due, htmltext, inbox, merge, model, nightly, review, verify
 from worldviz.feeds import factbook, german_states, minerals, parties, presidents, trade, wikidata
 from worldviz.model import Page, Ref, holder, load, load_all, parse, render
 
@@ -528,6 +528,27 @@ class Nightly(unittest.TestCase):
         nightly.note(["one", "two"], [], "2026-01-01")
         nightly.note(["one", "two"], ["two"], "2026-01-20")
         self.assertEqual(nightly.silent("2026-01-20"), ["two has not answered since 2026-01-01"])
+
+
+class Due(unittest.TestCase):
+    def test_sources_without_a_second_check_come_first_and_then_the_oldest(self):
+        p = page()
+        p.refs = {i: Ref(i, i, "https://example.org/", quote, day, "agent") for i, quote, day in (("new", "q", "2026-03-01"), ("old", "q", "2026-01-01"), ("never", "q", ""), ("feed", "", ""))}
+        p.refs["feed-quoted"] = Ref("feed-quoted", "x", "https://example.org/", "q", "2025-01-01", "feed:x")
+        self.assertEqual([r.id for _, r in due.sources([p])], ["never", "old", "new"])
+
+    def test_every_page_gets_its_turn(self):
+        pages = [Page(Path(f"wiki/countries/{c}.md"), {}, []) for c in "abcde"]
+        days = [f"2026-01-{d:02}" for d in (5, 12, 19)]
+        self.assertEqual({p.slug for d in days for p in due.turn(pages, d, 2)}, set("abcde"))
+
+    def test_only_key_countries_that_still_exist_are_listed(self):
+        p = page()
+        p.path = Path("wiki/countries/testland.md")
+        self.assertIn("Head of government", [x[1] for x in due.offices([p], ["999"], "2026-01-01")])
+        self.assertEqual(due.offices([p], ["1"], "2026-01-01"), [])
+        p.meta["to"] = "1991"
+        self.assertEqual(due.offices([p], ["999"], "2026-01-01"), [])
 
 
 class Dates(unittest.TestCase):

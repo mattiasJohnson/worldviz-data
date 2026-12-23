@@ -1,4 +1,4 @@
-"""Commands: python3 -m worldviz <check|update|verify|review|nightly|build|serve|inbox>"""
+"""Commands: python3 -m worldviz <check|update|verify|review|due|nightly|build|serve|inbox>"""
 from __future__ import annotations
 
 import argparse
@@ -8,8 +8,8 @@ import importlib
 import sys
 from datetime import date
 
-from . import check, nightly, verify
-from .model import ROOT, load_all, save
+from . import check, due, nightly, verify
+from .model import ROOT, key_countries, load_all, save
 
 FEEDS = ["wikidata", "presidents", "parties", "worldbank", "ipu", "electricity", "minerals", "eurostat", "german_states", "factbook", "trade"]
 
@@ -70,6 +70,21 @@ def cmd_review(a) -> int:
     return 3 if why else 0
 
 
+def cmd_due(a) -> int:
+    pages, today = load_all(), date.today().isoformat()
+    print("Who leads the key countries, according to the wiki:")
+    for row in due.offices(pages, [k["map"] for k in key_countries()], today):
+        print("  " + " | ".join(row))
+    waiting = due.sources(pages)
+    print(f"\nSources to read again ({min(a.sources, len(waiting))} of {len(waiting)}):")
+    for slug, ref in waiting[:a.sources]:
+        print(f"  {slug} | {ref.checked or 'no second check yet'} | {ref.line()}")
+    print("\nPages to read through:")
+    for p in due.turn(pages, today, a.pages):
+        print(f"  {p.path.relative_to(ROOT)}")
+    return 0
+
+
 def cmd_nightly(a) -> int:
     if a.action == "approve":
         return nightly.approve(a.id or "")
@@ -122,6 +137,9 @@ def main() -> int:
     v.add_argument("country", nargs="?")
     r = s.add_parser("review", help="say whether a change may publish without a person")
     r.add_argument("base", nargs="?", default="origin/main")
+    d = s.add_parser("due", help="what the weekly check should look at now")
+    d.add_argument("--sources", type=int, default=10)
+    d.add_argument("--pages", type=int, default=2)
     n = s.add_parser("nightly", help="update, commit what may publish by itself, and put the rest on the branch 'waiting'")
     n.add_argument("action", nargs="?", choices=["run", "approve"], default="run")
     n.add_argument("id", nargs="?", help="the id of the waiting changes that a person approved")
