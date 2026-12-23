@@ -61,6 +61,31 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 | Yoon Suk Yeol | President | 2022-05-10 | 2025-04-04 | [^wikidata-p6] | feed:wikidata |
 | Lee Jae Myung | President | 2025-06-04 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Yun Po-sun | Democratic Party |  | 1964-01-10 | [^wikidata-parties] | feed:parties |
+| Park Chung Hee | Democratic Republican Party |  | 1980-10-27 | [^wikidata-parties] | feed:parties |
+| Choi Kyu-hah | Democratic Republican Party |  | 1980-10-27 | [^wikidata-parties] | feed:parties |
+| Chun Doo-hwan | Democratic Justice Party |  | 1990-01-22 | [^wikidata-parties] | feed:parties |
+| Roh Tae-woo | Democratic Justice Party |  | 1990-01-22 | [^wikidata-parties] | feed:parties |
+| Kim Young-sam | New Korea Party |  | 1997-11-21 | [^wikidata-parties] | feed:parties |
+| Kim Dae-jung | Democratic Party |  | 2007-06-27 | [^wikidata-parties] | feed:parties |
+| Lee Myung-bak | Liberty Korea Party |  | 2020-02-17 | [^wikidata-parties] | feed:parties |
+| Lee Jae Myung | Democratic Party of Korea |  |  | [^wikidata-parties] | feed:parties |
+| Syngman Rhee | National Association | 1946 | 1951 | [^wikidata-parties] | feed:parties |
+| Syngman Rhee | Liberal Party | 1951 | 1961 | [^wikidata-parties] | feed:parties |
+| Park Geun-hye | Liberty Korea Party | 1997-12-10 | 2017-11-03 | [^wikidata-parties] | feed:parties |
+| Moon Jae-in | Democratic Party of Korea | 2014-03-26 |  | [^wikidata-parties] | feed:parties |
+| Yoon Suk Yeol | People Power Party | 2021-07-30 | 2025-05-17 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Democratic Party of Korea | centre to centre-left | [^stands-democratic-party-of-korea] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -260,3 +285,5 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 [^election-president]: [Wikipedia: 2030 South Korean presidential election](https://en.wikipedia.org/wiki/2030_South_Korean_presidential_election) "Presidential elections are scheduled to be held in South Korea on 27 March 2030" (checked 2026-12-23 by agent)
 [^pm]: [Wikipedia: Prime Minister of South Korea](https://en.wikipedia.org/wiki/Prime_Minister_of_South_Korea) "The prime minister is appointed by the president of the Republic of Korea, with the National Assembly's approval." (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, South Korea](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ884%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, South Korea](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ171684%20wd%3AQ192049%20wd%3AQ14356%20wd%3AQ313350%20wd%3AQ14362%20wd%3AQ242651%20wd%3AQ165210%20wd%3AQ45785%20wd%3AQ14342%20wd%3AQ138048%20wd%3AQ21001%20wd%3AQ16090635%20wd%3AQ12612463%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-democratic-party-of-korea]: [Wikipedia: Democratic Party of Korea](https://en.wikipedia.org/wiki/Democratic_Party_of_Korea) "The party is seen as liberal and centre to centre-left" (checked 2026-12-23 by agent)

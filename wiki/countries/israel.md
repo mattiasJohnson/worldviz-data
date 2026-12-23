@@ -68,6 +68,39 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 | Benjamin Netanyahu | Prime Minister | 2022-12-29 | 2026-12-10 | [^wikidata-p6] | feed:wikidata |
 | Gadi Eisenkot | Prime Minister | 2026-12-10 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Chaim Weizmann | General Zionists |  | 1961-05-08 | [^wikidata-parties] | feed:parties |
+| Yosef Sprinzak | Mapai |  | 1968-01-23 | [^wikidata-parties] | feed:parties |
+| Yitzhak Ben-Zvi | Mapai |  | 1968-01-23 | [^wikidata-parties] | feed:parties |
+| Kadish Luz | Alignment |  | 1991 | [^wikidata-parties] | feed:parties |
+| Zalman Shazar | Mapai |  | 1968-01-23 | [^wikidata-parties] | feed:parties |
+| Ephraim Katzir | Israeli Labor Party |  | 2024-07-12 | [^wikidata-parties] | feed:parties |
+| Yitzhak Navon | Alignment |  | 1991 | [^wikidata-parties] | feed:parties |
+| Avraham Burg | Israeli Labor Party |  | 2024-07-12 | [^wikidata-parties] | feed:parties |
+| Moshe Katsav | Likud |  |  | [^wikidata-parties] | feed:parties |
+| Reuven Rivlin | Likud |  |  | [^wikidata-parties] | feed:parties |
+| Moshe Sharett | Mapai |  | 1968-01-23 | [^wikidata-parties] | feed:parties |
+| Yitzhak Rabin | Israeli Labor Party |  | 2024-07-12 | [^wikidata-parties] | feed:parties |
+| Benjamin Netanyahu | Likud |  |  | [^wikidata-parties] | feed:parties |
+| Yair Lapid | Yesh Atid |  |  | [^wikidata-parties] | feed:parties |
+| David Ben-Gurion | Mapai | 1930-01-05 | 1965-06 | [^wikidata-parties] | feed:parties |
+| Shimon Peres | Israeli Labor Party | 1968 | 2005 | [^wikidata-parties] | feed:parties |
+| Ariel Sharon | Likud | 1977 | 2005 | [^wikidata-parties] | feed:parties |
+| Shimon Peres | Kadima | 2005 | 2016 | [^wikidata-parties] | feed:parties |
+| Ariel Sharon | Kadima | 2005 | 2015 | [^wikidata-parties] | feed:parties |
+| Ehud Olmert | Kadima | 2006 | 2015 | [^wikidata-parties] | feed:parties |
+| Naftali Bennett | New Right | 2018-12-29 | 2022 | [^wikidata-parties] | feed:parties |
+| Gadi Eisenkot | Yashar | 2025 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Yashar | centre to centre-right | [^stands-yashar] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -299,3 +332,5 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 [^wikidata-p6]: [Wikidata: Israel, head of government](https://www.wikidata.org/wiki/Q801#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Israel](https://en.wikipedia.org/wiki/Prime_Minister_of_Israel) "the president's role is mostly ceremonial, while the prime minister is vested with de jure and de facto executive authority" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Israel](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ801%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Israel](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ37610%20wd%3AQ172183%20wd%3AQ974766%20wd%3AQ128894%20wd%3AQ1720966%20wd%3AQ299100%20wd%3AQ110330%20wd%3AQ311583%20wd%3AQ736237%20wd%3AQ181832%20wd%3AQ57410%20wd%3AQ455854%20wd%3AQ208477%20wd%3AQ34060%20wd%3AQ43723%20wd%3AQ60206%20wd%3AQ93181%20wd%3AQ39318%20wd%3AQ1396120%20wd%3AQ796885%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-yashar]: [Wikipedia: Yashar (political party)](https://en.wikipedia.org/wiki/Yashar_%28political_party%29) "is a centrist to centre-right political party in Israel led by Gadi Eisenkot" (checked 2026-12-23 by agent)

@@ -39,6 +39,21 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Baldwin Spencer | Prime Minister | 2004-03-24 | 2014-06-13 | [^wikidata-p6-earlier] | feed:wikidata |
 | Gaston Browne | Prime Minister | 2014-06-13 |  | [^wikidata-p6-earlier] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Vere Bird | Antigua and Barbuda Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Lester Bird | Antigua and Barbuda Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Baldwin Spencer | United Progressive Party |  |  | [^wikidata-parties] | feed:parties |
+| Gaston Browne | Antigua and Barbuda Labour Party |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Antigua and Barbuda Labour Party | centre-right | [^stands-antigua-and-barbuda-labour-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -181,3 +196,5 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Monarch)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ26869636%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ20682527%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Antigua and Barbuda](https://en.wikipedia.org/wiki/Politics_of_Antigua_and_Barbuda) "A prime minister is appointed by the governor-general as the head of government ... Executive power is exercised by the government." (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Antigua and Barbuda](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ561911%20wd%3AQ365451%20wd%3AQ57602%20wd%3AQ17177542%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-antigua-and-barbuda-labour-party]: [Wikipedia: Antigua and Barbuda Labour Party](https://en.wikipedia.org/wiki/Antigua_and_Barbuda_Labour_Party) "the ABLP is actually a centre-right conservative party" (checked 2026-12-23 by agent)

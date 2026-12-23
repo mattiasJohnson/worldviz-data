@@ -102,6 +102,50 @@ A republic led by a president who is both head of state and head of government.[
 | Gustavo Petro | President | 2022-08-07 | 2026-08-07 | [^wikidata-p6] | feed:wikidata |
 | Abelardo de la Espriella | President | 2026-08-07 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Abelardo de la Espriella | Defenders of the Homeland |  |  | [^party-abelardo-de-la-espriella] | agent |
+| Rafael Núñez | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Eliseo Payán | Colombian Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Manuel Antonio Sanclemente | National Party |  | 1902 | [^wikidata-parties] | feed:parties |
+| José Manuel Marroquín | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Euclídes de Angulo | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| José Vicente Concha | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Marco Fidel Suárez | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Pedro Nel Ospina Vázquez | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Miguel Abadía Méndez | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Enrique Olaya Herrera | Colombian Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Eduardo Santos Montejo | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Alfonso López Pumarejo | Colombian Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Mariano Ospina Pérez | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Laureano Gómez | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Gustavo Rojas Pinilla | National Popular Alliance |  | 2018 | [^wikidata-parties] | feed:parties |
+| Gabriel París Gordillo | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Alberto Lleras Camargo | Colombian Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Guillermo León Valencia | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Lleras Restrepo | Colombian Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Misael Pastrana Borrero | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Alfonso López Michelsen | Colombian Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Julio César Turbay Ayala | Colombian Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Belisario Betancur | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Virgilio Barco Vargas | Colombian Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| César Gaviria | Colombian Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Ernesto Samper | Colombian Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Lemos Simmonds | Colombian Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Andrés Pastrana Arango | Colombian Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Iván Duque | Democratic Centre |  |  | [^wikidata-parties] | feed:parties |
+| Álvaro Uribe | Colombia First | 2002 | 2010 | [^wikidata-parties] | feed:parties |
+| Juan Manuel Santos | Union Party for the People | 2005 |  | [^wikidata-parties] | feed:parties |
+| Gustavo Petro | Humane Colombia | 2011 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Defenders of the Homeland | right to far right | [^stands-defenders-of-the-homeland] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -294,3 +338,6 @@ A republic led by a president who is both head of state and head of government.[
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ853475%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Colombia](https://en.wikipedia.org/wiki/President_of_Colombia) "is the head of state and head of government of Colombia. The president heads the executive branch" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Colombia 4 8 Mar 2026 Mar 2030 4 31 May 2026 May 2030" (checked 2026-12-23 by agent)
+[^stands-defenders-of-the-homeland]: [Wikipedia: Defenders of the Homeland (Colombia)](https://en.wikipedia.org/wiki/Defenders_of_the_Homeland_%28Colombia%29) "Political position Right-wing to far-right" (checked 2026-12-23 by agent)
+[^party-abelardo-de-la-espriella]: [Wikipedia: Abelardo de la Espriella](https://en.wikipedia.org/wiki/Abelardo_de_la_Espriella) "He is the founder and leader of the far-right Defenders of the Homeland party" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Colombia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ683532%20wd%3AQ971339%20wd%3AQ3091549%20wd%3AQ2838418%20wd%3AQ3027388%20wd%3AQ3091554%20wd%3AQ3045986%20wd%3AQ2744236%20wd%3AQ2327452%20wd%3AQ3054701%20wd%3AQ470924%20wd%3AQ727099%20wd%3AQ559034%20wd%3AQ467701%20wd%3AQ455692%20wd%3AQ878285%20wd%3AQ12002%20wd%3AQ540146%20wd%3AQ540230%20wd%3AQ728833%20wd%3AQ356678%20wd%3AQ356957%20wd%3AQ345571%20wd%3AQ540192%20wd%3AQ332020%20wd%3AQ365427%20wd%3AQ4016455%20wd%3AQ315975%20wd%3AQ187413%20wd%3AQ57311%20wd%3AQ17478000%20wd%3AQ704022%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

@@ -75,6 +75,47 @@ A federal republic with a parliamentary government,[^republic] where the head of
 | Imran Khan | Prime Minister | 2018-08-18 | 2022-04-10 | [^wikidata-p6] | feed:wikidata |
 | Shehbaz Sharif | Prime Minister | 2022-04-11 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Iskander Mirza | Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Ayub Khan | Pakistan Muslim League |  | 1988-08-17 | [^wikidata-parties] | feed:parties |
+| Zulfikar Ali Bhutto | Pakistan People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Zia-ul-Haq | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Wasim Sajjad | Pakistan Muslim League – Quaid |  |  | [^wikidata-parties] | feed:parties |
+| Rafiq Tarar | Pakistan Muslim League – Nawaz |  |  | [^wikidata-parties] | feed:parties |
+| Pervez Musharraf | Pakistan Muslim League – Quaid |  | 2010 | [^wikidata-parties] | feed:parties |
+| Muhammad Mian Soomro | Pakistan Muslim League – Quaid |  |  | [^wikidata-parties] | feed:parties |
+| Asif Ali Zardari | Pakistan People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Mamnoon Hussain | Pakistan Muslim League – Nawaz |  |  | [^wikidata-parties] | feed:parties |
+| Liaquat Ali Khan | Muslim League |  | 1958 | [^wikidata-parties] | feed:parties |
+| Mohammad Ali Bogra | Muslim League |  | 1958 | [^wikidata-parties] | feed:parties |
+| Chaudhri Muhammad Ali | Muslim League |  | 1958 | [^wikidata-parties] | feed:parties |
+| Muhammad Khan Junejo | Pakistan Muslim League – Junejo |  |  | [^wikidata-parties] | feed:parties |
+| Benazir Bhutto | Pakistan People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Nawaz Sharif | Pakistan Muslim League – Nawaz |  |  | [^wikidata-parties] | feed:parties |
+| Shujaat Hussain | Pakistan Muslim League – Quaid |  |  | [^wikidata-parties] | feed:parties |
+| Yousaf Raza Gillani | Pakistan People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Raja Pervez Ashraf | Pakistan People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Shahid Khaqan Abbasi | Pakistan Muslim League – Nawaz |  |  | [^wikidata-parties] | feed:parties |
+| Nasirul Mulk | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Imran Khan | Pakistan Tehreek-e-Insaf |  |  | [^wikidata-parties] | feed:parties |
+| Shehbaz Sharif | Pakistan Muslim League – Nawaz |  |  | [^wikidata-parties] | feed:parties |
+| Khwaja Nazimuddin | Muslim League | 1947 | 1958 | [^wikidata-parties] | feed:parties |
+| Huseyn Suhrawardy | Awami League | 1949 | 1963 | [^wikidata-parties] | feed:parties |
+| Fazal Elahi Chaudhry | Pakistan People's Party | 1967 | 1982 | [^wikidata-parties] | feed:parties |
+| Farooq Leghari | Pakistan People's Party | 1973 | 1997-12-02 | [^wikidata-parties] | feed:parties |
+| Arif Alvi | Pakistan Tehreek-e-Insaf | 1996 |  | [^wikidata-parties] | feed:parties |
+| Shaukat Aziz | Pakistan Muslim League – Quaid | 2002 | 2007 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Pakistan Muslim League – Nawaz | centre to centre-right | [^stands-pakistan-muslim-league-nawaz] | agent |
+| Pakistan People's Party | centre to centre-left | [^stands-pakistan-people-s-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -299,3 +340,6 @@ A federal republic with a parliamentary government,[^republic] where the head of
 [^election-1993-11-13]: [Wikipedia: 1993 Pakistani presidential election](https://en.wikipedia.org/wiki/1993_Pakistani_presidential_election) "held in Pakistan on 13 November 1993 ... The election resulted in Farooq Leghari ... emerging victorious" (checked 2026-12-23 by agent)
 [^election-1997-12-31]: [Wikipedia: 1997 Pakistani presidential election](https://en.wikipedia.org/wiki/1997_Pakistani_presidential_election) "held on 31 December 1997 in Pakistan ... Muhammad Rafiq Tarar ... won the election with 374 votes" (checked 2026-12-23 by agent)
 [^election-2024-03-09]: [Wikipedia: 2024 Pakistani presidential election](https://en.wikipedia.org/wiki/2024_Pakistani_presidential_election) "held in Pakistan on 9 March 2024 ... Asif Ali Zardari of the Pakistan People's Party was elected as 14th President of Pakistan" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Pakistan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ155111%20wd%3AQ190071%20wd%3AQ131355%20wd%3AQ888063%20wd%3AQ200499%20wd%3AQ660584%20wd%3AQ334059%20wd%3AQ34935%20wd%3AQ40495%20wd%3AQ317624%20wd%3AQ57373%20wd%3AQ14257286%20wd%3AQ4790529%20wd%3AQ295713%20wd%3AQ369988%20wd%3AQ469875%20wd%3AQ284443%20wd%3AQ2046354%20wd%3AQ559952%20wd%3AQ34413%20wd%3AQ134068%20wd%3AQ2265796%20wd%3AQ223555%20wd%3AQ152052%20wd%3AQ57811%20wd%3AQ7461686%20wd%3AQ6967119%20wd%3AQ155164%20wd%3AQ2096387%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-pakistan-muslim-league-nawaz]: [Wikipedia: Pakistan Muslim League – Nawaz](https://en.wikipedia.org/wiki/Pakistan_Muslim_League_%E2%80%93_Nawaz) "is a centre to centre-right political party in Pakistan" (checked 2026-12-23 by agent)
+[^stands-pakistan-people-s-party]: [Wikipedia: Pakistan People's Party](https://en.wikipedia.org/wiki/Pakistan_People's_Party) "Political position Centre to centre-left" (checked 2026-12-23 by agent)

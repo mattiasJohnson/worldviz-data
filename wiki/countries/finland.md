@@ -115,6 +115,66 @@ A republic where the prime minister is in practice the most powerful office-hold
 | Sanna Marin | Prime Minister | 2019-12-10 | 2023-06-20 | [^wikidata-p6] | feed:wikidata |
 | Petteri Orpo | Prime Minister | 2023-06-20 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Kaarlo Juho Ståhlberg | National Progressive Party |  | 1951 | [^wikidata-parties] | feed:parties |
+| Lauri Kristian Relander | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Pehr Evind Svinhufvud | Young Finnish Party |  | 1918 | [^wikidata-parties] | feed:parties |
+| Kyösti Kallio | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Risto Ryti | National Progressive Party |  | 1951 | [^wikidata-parties] | feed:parties |
+| Carl Gustaf Emil Mannerheim | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Mauno Koivisto | Social Democratic Party of Finland |  |  | [^wikidata-parties] | feed:parties |
+| Martti Ahtisaari | Social Democratic Party of Finland |  |  | [^wikidata-parties] | feed:parties |
+| Tarja Halonen | Social Democratic Party of Finland |  |  | [^wikidata-parties] | feed:parties |
+| Lauri Ingman | National Coalition Party |  |  | [^wikidata-parties] | feed:parties |
+| Kaarlo Castrén | National Progressive Party |  | 1951 | [^wikidata-parties] | feed:parties |
+| Juho Vennola | National Progressive Party |  | 1951 | [^wikidata-parties] | feed:parties |
+| Rafael Erich | National Coalition Party |  |  | [^wikidata-parties] | feed:parties |
+| Aimo Cajander | National Progressive Party |  | 1951 | [^wikidata-parties] | feed:parties |
+| Antti Tulenheimo | National Coalition Party |  |  | [^wikidata-parties] | feed:parties |
+| Väinö Tanner | Social Democratic Party of Finland |  |  | [^wikidata-parties] | feed:parties |
+| Juho Sunila | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Oskari Mantere | National Progressive Party |  | 1951 | [^wikidata-parties] | feed:parties |
+| Toivo Mikael Kivimäki | National Progressive Party |  | 1951 | [^wikidata-parties] | feed:parties |
+| Johan Wilhelm Rangell | National Progressive Party |  | 1951 | [^wikidata-parties] | feed:parties |
+| Edwin Linkomies | National Coalition Party |  |  | [^wikidata-parties] | feed:parties |
+| Antti Hackzell | National Coalition Party |  |  | [^wikidata-parties] | feed:parties |
+| Urho Castrén | National Coalition Party |  |  | [^wikidata-parties] | feed:parties |
+| Karl-August Fagerholm | Social Democratic Party of Finland |  |  | [^wikidata-parties] | feed:parties |
+| Ralf Törngren | Swedish People's Party of Finland |  |  | [^wikidata-parties] | feed:parties |
+| V. J. Sukselainen | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Reino Kuuskoski | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Martti Miettunen | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Ahti Karjalainen | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Johannes Virolainen | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Rafael Paasio | Social Democratic Party of Finland |  |  | [^wikidata-parties] | feed:parties |
+| Teuvo Aura | Liberals |  | 2011 | [^wikidata-parties] | feed:parties |
+| Kalevi Sorsa | Social Democratic Party of Finland |  |  | [^wikidata-parties] | feed:parties |
+| Keijo Liinamaa | Social Democratic Party of Finland |  |  | [^wikidata-parties] | feed:parties |
+| Harri Holkeri | National Coalition Party |  |  | [^wikidata-parties] | feed:parties |
+| Esko Aho | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Paavo Lipponen | Social Democratic Party of Finland |  |  | [^wikidata-parties] | feed:parties |
+| Anneli Jäätteenmäki | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Matti Vanhanen | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Mari Kiviniemi | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Jyrki Katainen | National Coalition Party |  |  | [^wikidata-parties] | feed:parties |
+| Juha Sipilä | Centre Party |  |  | [^wikidata-parties] | feed:parties |
+| Antti Rinne | Social Democratic Party of Finland |  |  | [^wikidata-parties] | feed:parties |
+| Sanna Marin | Social Democratic Party of Finland |  |  | [^wikidata-parties] | feed:parties |
+| Petteri Orpo | National Coalition Party |  |  | [^wikidata-parties] | feed:parties |
+| Juho Kusti Paasikivi | National Coalition Party | 1918 |  | [^wikidata-parties] | feed:parties |
+| Urho Kekkonen | Centre Party | 1933 |  | [^wikidata-parties] | feed:parties |
+| Sakari Tuomioja | Liberal League | 1951 | 1965 | [^wikidata-parties] | feed:parties |
+| Alexander Stubb | Independent | 2024 |  | [^party-alexander-stubb] | agent |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| National Coalition Party | centre-right | [^stands-national-coalition-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -315,3 +375,6 @@ A republic where the prime minister is in practice the most powerful office-hold
 [^election-2000-02-06]: [Wikipedia: 2000 Finnish presidential election](https://en.wikipedia.org/wiki/2000_Finnish_presidential_election) "held in Finland on 16 January 2000, with a second round on 6 February ... The result was a victory for Tarja Halonen" (checked 2026-12-23 by agent)
 [^election-2006-01-29]: [Wikipedia: 2006 Finnish presidential election](https://en.wikipedia.org/wiki/2006_Finnish_presidential_election) "held in Finland on 15 and 29 January 2006 which resulted in the re-election of Tarja Halonen as President of Finland" (checked 2026-12-23 by agent)
 [^election-2012-02-05]: [Wikipedia: 2012 Finnish presidential election](https://en.wikipedia.org/wiki/2012_Finnish_presidential_election) "a second round was held on 5 February ... Niinistö won the second round with 63% of the vote" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Finland](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ214029%20wd%3AQ214009%20wd%3AQ209439%20wd%3AQ209441%20wd%3AQ209435%20wd%3AQ152306%20wd%3AQ202171%20wd%3AQ179858%20wd%3AQ29021%20wd%3AQ29230%20wd%3AQ29213%20wd%3AQ440166%20wd%3AQ471286%20wd%3AQ471237%20wd%3AQ959002%20wd%3AQ319444%20wd%3AQ609867%20wd%3AQ116190%20wd%3AQ548108%20wd%3AQ675250%20wd%3AQ455716%20wd%3AQ728861%20wd%3AQ383591%20wd%3AQ609638%20wd%3AQ1371055%20wd%3AQ471307%20wd%3AQ728501%20wd%3AQ728830%20wd%3AQ708371%20wd%3AQ708302%20wd%3AQ471269%20wd%3AQ402977%20wd%3AQ471278%20wd%3AQ449414%20wd%3AQ699071%20wd%3AQ351710%20wd%3AQ1397964%20wd%3AQ273324%20wd%3AQ29024%20wd%3AQ29110%20wd%3AQ229517%20wd%3AQ182043%20wd%3AQ105068%20wd%3AQ57638%20wd%3AQ1711532%20wd%3AQ11852228%20wd%3AQ16986436%20wd%3AQ6029546%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-national-coalition-party]: [Wikipedia: National Coalition Party](https://en.wikipedia.org/wiki/National_Coalition_Party) "a party on the centre-right, with catch-all characteristics" (checked 2026-12-23 by agent)
+[^party-alexander-stubb]: [Wikipedia: Alexander Stubb](https://en.wikipedia.org/wiki/Alexander_Stubb) "Party Independent (since 2024)" (checked 2026-12-23 by agent)

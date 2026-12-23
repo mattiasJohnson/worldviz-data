@@ -339,7 +339,7 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
         "disputed": (d := rows(disputed, "Disputed places")), "disputedSources": sources(disputed, d),
     })
     every = states + regions
-    write(dist / "data/leaders.json", {p.slug: {**(o := {**office_rows(p), "won": rows(p, "Presidential elections"), "votes": votes(p)}), "src": sources(p, [r for rs in o.values() for r in rs])} for p in every})
+    write(dist / "data/leaders.json", {p.slug: {**(o := {**office_rows(p), "won": rows(p, "Presidential elections"), "votes": votes(p), "party": rows(p, "Leaders' parties"), "stands": rows(p, "Party positions")}), "src": sources(p, [r for rs in o.values() for r in rs])} for p in every})
     for section, name in (("Parliament", "parties"), ("Resources", "resources"), ("Upcoming elections", "elections"), ("People", "groups"), ("Trade", "trade")):
         write(dist / f"data/{name}.json", {p.slug: {"rows": r, "src": sources(p, r)} for p in every if (r := rows(p, section))})
     write(dist / "data/economy.json", series(lambda n: n not in PEOPLE and not n.startswith(("energy-", "electricity-"))))

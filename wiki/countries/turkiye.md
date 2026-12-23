@@ -110,6 +110,53 @@ A republic led by its president since the office of prime minister was abolished
 | Binali Yıldırım | Head of government | 2016-05-24 | 2018-07-09 | [^wikidata-p6] | feed:wikidata |
 | Recep Tayyip Erdoğan | Head of government | 2018-06-24 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Abdülhalik Renda | Republican People's Party |  |  | [^wikidata-parties] | feed:parties |
+| İsmet İnönü | Republican People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Cemal Gürsel | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Cevdet Sunay | Republican People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Tekin Arıburun | Justice Party |  | 1981 | [^wikidata-parties] | feed:parties |
+| Fahri Korutürk | Independent |  |  | [^wikidata-parties] | feed:parties |
+| İhsan Sabri Çağlayangil | Justice Party |  | 1981 | [^wikidata-parties] | feed:parties |
+| Kenan Evren | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ahmet Necdet Sezer | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Abdullah Gül | Justice and Development Party |  |  | [^wikidata-parties] | feed:parties |
+| Fethi Okyar | Republican People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Refik Saydam | Republican People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Şükrü Saracoğlu | Republican People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Recep Peker | Republican People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Hasan Saka | Republican People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Şemsettin Günaltay | Republican People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Suat Hayri Ürgüplü | Justice Party |  | 1981 | [^wikidata-parties] | feed:parties |
+| Nihat Erim | Republican People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Sadi Irmak | Republican People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Bülend Ulusu | Nationalist Democracy Party |  |  | [^wikidata-parties] | feed:parties |
+| Ali Bozer | Nationalist Democracy Party |  |  | [^wikidata-parties] | feed:parties |
+| Yıldırım Akbulut | Motherland Party |  | 2009-10-31 | [^wikidata-parties] | feed:parties |
+| Mesut Yılmaz | Motherland Party |  | 2009-10-31 | [^wikidata-parties] | feed:parties |
+| Binali Yıldırım | Justice and Development Party |  |  | [^wikidata-parties] | feed:parties |
+| Mustafa Kemal Atatürk | Republican People's Party | 1923 | 1938 | [^wikidata-parties] | feed:parties |
+| Adnan Menderes | Democrat Party | 1946 | 1960 | [^wikidata-parties] | feed:parties |
+| Bülent Ecevit | Republican People's Party | 1954 | 1980 | [^wikidata-parties] | feed:parties |
+| Süleyman Demirel | Justice Party | 1961 | 1981 | [^wikidata-parties] | feed:parties |
+| Ferit Melen | Republican Reliance Party | 1967 | 1980 | [^wikidata-parties] | feed:parties |
+| Turgut Özal | Motherland Party | 1983 | 1989 | [^wikidata-parties] | feed:parties |
+| Süleyman Demirel | True Path Party | 1987 | 1993 | [^wikidata-parties] | feed:parties |
+| Bülent Ecevit | Democratic Left Party | 1987 | 2004 | [^wikidata-parties] | feed:parties |
+| Necmettin Erbakan | Welfare Party | 1987 | 1998 | [^wikidata-parties] | feed:parties |
+| Tansu Çiller | True Path Party | 1990 | 2002 | [^wikidata-parties] | feed:parties |
+| Recep Tayyip Erdoğan | Justice and Development Party | 2001-08-14 |  | [^wikidata-parties] | feed:parties |
+| Ahmet Davutoğlu | Justice and Development Party | 2002 | 2019-09-13 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Justice and Development Party | right | [^stands-justice-and-development-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -307,3 +354,5 @@ A republic led by its president since the office of prime minister was abolished
 [^abolished]: [Wikipedia: Prime Minister of Turkey](https://en.wikipedia.org/wiki/Prime_Minister_of_Turkey) "Abolished 9 July 2018" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Türkiye](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ43%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2023-05-28]: [Wikipedia: 2023 Turkish presidential election](https://en.wikipedia.org/wiki/2023_Turkish_presidential_election) "contested a run-off vote on 28 May ... Erdoğan would be re-elected to a third term with 52.2% of the vote in the runoff" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Türkiye](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ5152%20wd%3AQ1076524%20wd%3AQ183297%20wd%3AQ159161%20wd%3AQ158500%20wd%3AQ4544707%20wd%3AQ313357%20wd%3AQ343514%20wd%3AQ216983%20wd%3AQ180280%20wd%3AQ151729%20wd%3AQ165487%20wd%3AQ42852%20wd%3AQ39259%20wd%3AQ366292%20wd%3AQ983535%20wd%3AQ390725%20wd%3AQ728586%20wd%3AQ1588141%20wd%3AQ388771%20wd%3AQ238745%20wd%3AQ2306500%20wd%3AQ721715%20wd%3AQ1400345%20wd%3AQ192634%20wd%3AQ1397975%20wd%3AQ375687%20wd%3AQ459130%20wd%3AQ558287%20wd%3AQ366692%20wd%3AQ208377%20wd%3AQ243550%20wd%3AQ58198%20wd%3AQ863496%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-justice-and-development-party]: [Wikipedia: Justice and Development Party (Turkey)](https://en.wikipedia.org/wiki/Justice_and_Development_Party_%28Turkey%29) "The party is generally regarded as being right-wing on the political spectrum" (checked 2026-12-23 by agent)

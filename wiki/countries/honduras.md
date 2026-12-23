@@ -118,6 +118,53 @@ A republic led by a president who is both head of state and head of government.[
 | Xiomara Castro | President | 2022-01-27 | 2026-01-27 | [^wikidata-p6] | feed:wikidata |
 | Nasry Asfura | President | 2026-01-27 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Luis Bográn | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Ponciano Leiva | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Domingo Vásquez | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Policarpo Bonilla | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Terencio Sierra | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Juan Ángel Arias Boquín | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Manuel Bonilla | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Miguel Oquelí Bustillo | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Miguel R. Dávila | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Francisco Bertrand | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Salvador Aguirre | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Vicente Mejía Colindres | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Francisco Bográn | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Rafael López Gutiérrez | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Francisco Bueso | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Tiburcio Carías Andino | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Vicente Tosta | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Miguel Paz Barahona | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Juan Manuel Gálvez | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Julio Lozano Díaz | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Ramón Villeda Morales | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Oswaldo López Arellano | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Ramón Ernesto Cruz Uclés | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Juan Alberto Melgar Castro | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Policarpo Paz García | Military dictatorship |  |  | [^wikidata-parties] | feed:parties |
+| Roberto Suazo Córdova | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| José Azcona del Hoyo | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Rafael Leonardo Callejas Romero | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Roberto Reina | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Roberto Flores | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Ricardo Maduro | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Roberto Micheletti | Liberal Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Porfirio Lobo Sosa | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Juan Orlando Hernández | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Nasry Asfura | National Party of Honduras |  |  | [^wikidata-parties] | feed:parties |
+| Xiomara Castro | Liberty and Refoundation | 2011 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| National Party of Honduras | right | [^stands-national-party-of-honduras] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -277,3 +324,5 @@ A republic led by a president who is both head of state and head of government.[
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ13341442%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Honduras](https://en.wikipedia.org/wiki/President_of_Honduras) "is the head of state and head of government of Honduras" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Honduras 4 30 Nov 2025 Nov 2029 4 30 Nov 2025 Nov 2029" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Honduras](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ433809%20wd%3AQ438324%20wd%3AQ507922%20wd%3AQ433531%20wd%3AQ433553%20wd%3AQ5953737%20wd%3AQ881518%20wd%3AQ433873%20wd%3AQ881119%20wd%3AQ433525%20wd%3AQ7406380%20wd%3AQ438437%20wd%3AQ433698%20wd%3AQ178575%20wd%3AQ887587%20wd%3AQ562044%20wd%3AQ881114%20wd%3AQ881094%20wd%3AQ881133%20wd%3AQ126819%20wd%3AQ783111%20wd%3AQ371186%20wd%3AQ880586%20wd%3AQ880056%20wd%3AQ880335%20wd%3AQ881507%20wd%3AQ887424%20wd%3AQ887322%20wd%3AQ879219%20wd%3AQ654177%20wd%3AQ441393%20wd%3AQ299442%20wd%3AQ4737%20wd%3AQ5951723%20wd%3AQ8044708%20wd%3AQ16146159%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-national-party-of-honduras]: [Wikipedia: 2025 Honduran general election](https://en.wikipedia.org/wiki/2025_Honduran_general_election) "from the left-wing populism of LIBRE to the right-wing conservatism of the National Party" (checked 2026-12-23 by agent)

@@ -47,6 +47,12 @@ The `Real power` table says who really rules, which can differ from the formal o
 - Otherwise name the person.
 - Start the period no earlier than the source supports.
 
+## Parties and left or right
+
+- `Leaders' parties` comes from Wikidata. When it is wrong, add your own row for that person: Wikidata's is then left out. Use `Independent` for someone in no party. Many heads of state leave their party when they take office, so check.
+- `Party positions` says where a party of a leader in office stands today: `far left`, `left`, `centre-left`, `centre`, `centre-right`, `right`, `far right`, or a span such as `centre to centre-left`. It is a judgement, so use the source's own words and quote them. Leave it out when sources disagree, when a party rejects the scale, and where only one party is allowed.
+- `Party` must be spelled the same in both tables.
+
 ## Disputed places
 
 Say who controls a place and who claims it, and source both. Do not say who is right.

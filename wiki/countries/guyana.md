@@ -53,6 +53,27 @@ A republic where the president holds executive power, advised by a cabinet.[^pow
 | Moses Nagamootoo | Prime Minister | 2015-05-20 | 2020-08-02 | [^wikidata-p6] | feed:wikidata |
 | Mark Phillips | Prime Minister | 2020-08-02 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Desmond Hoyte | People's National Congress Reform |  |  | [^wikidata-parties] | feed:parties |
+| Sam Hinds | People's Progressive Party/Civic |  |  | [^wikidata-parties] | feed:parties |
+| Janet Jagan | People's Progressive Party/Civic |  |  | [^wikidata-parties] | feed:parties |
+| Bharrat Jagdeo | People's Progressive Party/Civic |  |  | [^wikidata-parties] | feed:parties |
+| Donald Ramotar | People's Progressive Party/Civic |  |  | [^wikidata-parties] | feed:parties |
+| David A. Granger | People's National Congress Reform |  |  | [^wikidata-parties] | feed:parties |
+| Irfaan Ali | People's Progressive Party/Civic |  |  | [^wikidata-parties] | feed:parties |
+| Moses Nagamootoo | People's Progressive Party/Civic |  |  | [^wikidata-parties] | feed:parties |
+| Mark Phillips | People's Progressive Party/Civic |  |  | [^wikidata-parties] | feed:parties |
+| Forbes Burnham | People's National Congress Reform | 1958 | 1985 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| People's Progressive Party/Civic | centre-left | [^stands-people-s-progressive-party-civic] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -210,3 +231,5 @@ A republic where the president holds executive power, advised by a cabinet.[^pow
 [^donald-ramotar]: [Wikipedia: Donald Ramotar](https://en.wikipedia.org/wiki/Donald_Ramotar) "President of Guyana In office 3 December 2011 – 16 May 2015" (checked 2026-12-23 by agent)
 [^david-a-granger]: [Wikipedia: David A. Granger](https://en.wikipedia.org/wiki/David_A._Granger) "President of Guyana In office 16 May 2015 – 2 August 2020" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Guyana](https://en.wikipedia.org/wiki/Politics_of_Guyana) "the President of Guyana is both head of state and head of government. Executive power is exercised by the president, advised by a cabinet." (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Guyana](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ718256%20wd%3AQ887418%20wd%3AQ57697%20wd%3AQ239709%20wd%3AQ212760%20wd%3AQ57422%20wd%3AQ5230470%20wd%3AQ64840184%20wd%3AQ6915896%20wd%3AQ98053664%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-people-s-progressive-party-civic]: [Wikipedia: People's Progressive Party/Civic](https://en.wikipedia.org/wiki/People's_Progressive_Party%2FCivic) "Political position Centre-left" (checked 2026-12-23 by agent)

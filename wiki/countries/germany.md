@@ -59,6 +59,42 @@ This page covers the Federal Republic, founded in 1949.
 | Olaf Scholz | Federal Chancellor | 2021-12-08 | 2025-05-06 | [^wikidata-p6] | feed:wikidata |
 | Friedrich Merz | Federal Chancellor | 2025-05-06 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Karl Arnold | Christian Democratic Union of Germany |  |  | [^wikidata-parties] | feed:parties |
+| Theodor Heuss | Free Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Roman Herzog | Christian Democratic Union of Germany |  |  | [^wikidata-parties] | feed:parties |
+| Johannes Rau | Social Democratic Party of Germany |  |  | [^wikidata-parties] | feed:parties |
+| Jens Böhrnsen | Social Democratic Party of Germany |  |  | [^wikidata-parties] | feed:parties |
+| Christian Wulff | Christian Democratic Union of Germany |  |  | [^wikidata-parties] | feed:parties |
+| Horst Seehofer | Christian Social Union in Bavaria |  |  | [^wikidata-parties] | feed:parties |
+| Ludwig Erhard | Christian Democratic Union of Germany |  |  | [^wikidata-parties] | feed:parties |
+| Helmut Kohl | Christian Democratic Union of Germany |  |  | [^wikidata-parties] | feed:parties |
+| Heinrich Lübke | Christian Democratic Union of Germany | 1945 | 1972 | [^wikidata-parties] | feed:parties |
+| Konrad Adenauer | Christian Democratic Union of Germany | 1945 | 1967-04-19 | [^wikidata-parties] | feed:parties |
+| Helmut Schmidt | Social Democratic Party of Germany | 1945 |  | [^wikidata-parties] | feed:parties |
+| Walter Scheel | Free Democratic Party | 1946 | 2016-08-24 | [^wikidata-parties] | feed:parties |
+| Willy Brandt | Social Democratic Party of Germany | 1948 | 1992 | [^wikidata-parties] | feed:parties |
+| Kurt Georg Kiesinger | Christian Democratic Union of Germany | 1949 | 1988 | [^wikidata-parties] | feed:parties |
+| Richard von Weizsäcker | Christian Democratic Union of Germany | 1954 |  | [^wikidata-parties] | feed:parties |
+| Karl Carstens | Christian Democratic Union of Germany | 1955 |  | [^wikidata-parties] | feed:parties |
+| Gustav Heinemann | Social Democratic Party of Germany | 1957 |  | [^wikidata-parties] | feed:parties |
+| Gerhard Schröder | Social Democratic Party of Germany | 1963 |  | [^wikidata-parties] | feed:parties |
+| Friedrich Merz | Christian Democratic Union of Germany | 1972 |  | [^wikidata-parties] | feed:parties |
+| Frank-Walter Steinmeier | Social Democratic Party of Germany | 1975 |  | [^wikidata-parties] | feed:parties |
+| Olaf Scholz | Social Democratic Party of Germany | 1975 |  | [^wikidata-parties] | feed:parties |
+| Horst Köhler | Christian Democratic Union of Germany | 1981 | 2025-02-01 | [^wikidata-parties] | feed:parties |
+| Angela Merkel | Christian Democratic Union of Germany | 1990 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Christian Democratic Union of Germany | centre-right | [^stands-christian-democratic-union-of-germany] | agent |
+| Social Democratic Party of Germany | centre-left | [^stands-social-democratic-party-of-germany] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -261,3 +297,6 @@ This page covers the Federal Republic, founded in 1949.
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^states]: [Wikipedia: States of Germany](https://en.wikipedia.org/wiki/States_of_Germany) "The Federal Republic of Germany is a federation consisting of sixteen states" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Germany](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ183%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Germany](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ75808%20wd%3AQ2594%20wd%3AQ2582%20wd%3AQ2573%20wd%3AQ2571%20wd%3AQ2569%20wd%3AQ2567%20wd%3AQ2563%20wd%3AQ2551%20wd%3AQ2542%20wd%3AQ61604%20wd%3AQ2540%20wd%3AQ44612%20wd%3AQ76658%20wd%3AQ2492%20wd%3AQ2496%20wd%3AQ2512%20wd%3AQ2514%20wd%3AQ2516%20wd%3AQ2518%20wd%3AQ2530%20wd%3AQ567%20wd%3AQ61053%20wd%3AQ566257%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-christian-democratic-union-of-germany]: [Wikipedia: Christian Democratic Union of Germany](https://en.wikipedia.org/wiki/Christian_Democratic_Union_of_Germany) "It is the major party of the centre-right in German politics" (checked 2026-12-23 by agent)
+[^stands-social-democratic-party-of-germany]: [Wikipedia: Social Democratic Party of Germany](https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Germany) "The SPD is regarded as a centre-left party" (checked 2026-12-23 by agent)

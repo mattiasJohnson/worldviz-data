@@ -67,6 +67,44 @@ A federal republic where the prime minister governs and the president is the nom
 | Manmohan Singh | Prime Minister | 2004-05-22 | 2014-05-26 | [^wikidata-p6] | feed:wikidata |
 | Narendra Modi | Prime Minister | 2014-05-26 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Rajendra Prasad | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Sarvepalli Radhakrishnan | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| V. V. Giri | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Fakhruddin Ali Ahmed | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| B. D. Jatti | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Zail Singh | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Ramaswamy Venkataraman | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Shankar Dayal Sharma | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| K. R. Narayanan | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Pratibha Patil | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Pranab Mukherjee | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Droupadi Murmu | Bharatiya Janata Party |  |  | [^wikidata-parties] | feed:parties |
+| Jawaharlal Nehru | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Gulzarilal Nanda | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Lal Bahadur Shastri | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Indira Gandhi | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Rajiv Gandhi | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| P. V. Narasimha Rao | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Manmohan Singh | Indian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Narendra Modi | Bharatiya Janata Party |  |  | [^wikidata-parties] | feed:parties |
+| Morarji Desai | Janata Party | 1969 | 2013 | [^wikidata-parties] | feed:parties |
+| Neelam Sanjiva Reddy | Janata Party | 1977 | 1996 | [^wikidata-parties] | feed:parties |
+| Atal Bihari Vajpayee | Bharatiya Janata Party | 1980 | 2018 | [^wikidata-parties] | feed:parties |
+| V. P. Singh | Janata Dal | 1988 | 1999 | [^wikidata-parties] | feed:parties |
+| Inder Kumar Gujral | Janata Dal | 1988 | 1998 | [^wikidata-parties] | feed:parties |
+| Chandra Shekhar | Samajwadi Janata Party | 1990 | 2007 | [^wikidata-parties] | feed:parties |
+| Ram Nath Kovind | Bharatiya Janata Party | 1991 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Bharatiya Janata Party | right to far right | [^stands-bharatiya-janata-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -387,3 +425,5 @@ A federal republic where the prime minister governs and the president is the nom
 [^power]: [Wikipedia: Prime Minister of India](https://en.wikipedia.org/wiki/Prime_Minister_of_India) "Executive authority is vested in the prime minister and the Union Council of Ministers, despite the President of India being the nominal head of state." (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, India](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ668%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2022-07-18]: [Wikipedia: 2022 Indian presidential election](https://en.wikipedia.org/wiki/2022_Indian_presidential_election) "held on 18 July 2022 to elect the president of India ... Droupadi Murmu won the election" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, India](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ197736%20wd%3AQ156349%20wd%3AQ312557%20wd%3AQ317778%20wd%3AQ555247%20wd%3AQ336913%20wd%3AQ334851%20wd%3AQ297950%20wd%3AQ332157%20wd%3AQ235454%20wd%3AQ47854%20wd%3AQ57446%20wd%3AQ16845347%20wd%3AQ19901232%20wd%3AQ1047%20wd%3AQ317769%20wd%3AQ244689%20wd%3AQ1149%20wd%3AQ218661%20wd%3AQ4593%20wd%3AQ315338%20wd%3AQ334279%20wd%3AQ275146%20wd%3AQ233289%20wd%3AQ248484%20wd%3AQ41914%20wd%3AQ1058%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-bharatiya-janata-party]: [Wikipedia: Bharatiya Janata Party](https://en.wikipedia.org/wiki/Bharatiya_Janata_Party) "sitting on the right-wing to far-right of the political spectrum" (checked 2026-12-23 by agent)

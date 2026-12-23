@@ -4,6 +4,7 @@ import json
 import shutil
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -11,10 +12,10 @@ LONGEST_WAIT = 90
 AGENT = "WorldViz-updater/1.0 (open geopolitics wiki; Python urllib)"
 
 
-def get(url: str, accept: str = "*/*", tries: int = 3) -> bytes:
+def get(url: str, accept: str = "*/*", tries: int = 3, form: dict | None = None) -> bytes:
     for n in range(tries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": accept})
+            req = urllib.request.Request(url, urllib.parse.urlencode(form).encode() if form else None, headers={"User-Agent": AGENT, "Accept": accept})
             with urllib.request.urlopen(req, timeout=45) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
@@ -34,8 +35,9 @@ def get(url: str, accept: str = "*/*", tries: int = 3) -> bytes:
     raise AssertionError("unreachable")
 
 
-def get_json(url: str, tries: int = 3):
-    return json.loads(get(url, "application/json", tries))
+def get_json(url: str, tries: int = 3, form: dict | None = None):
+    """`form` is sent along as a form, for a question too long to fit in an address."""
+    return json.loads(get(url, "application/json", tries, form))
 
 
 def save_to(url: str, path: Path) -> None:

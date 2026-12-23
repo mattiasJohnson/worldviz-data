@@ -106,6 +106,43 @@ A republic led by a president who is both head of state and head of government.[
 | Rodrigo Chaves | President | 2022-05-08 | 2026-05-08 | [^wikidata-p6] | feed:wikidata |
 | Laura Fernández | President | 2026-05-08 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| José Joaquín Rodríguez Zeledón | Constitutional Party |  |  | [^wikidata-parties] | feed:parties |
+| Ascensión Esquivel Ibarra | Civic virtue |  |  | [^wikidata-parties] | feed:parties |
+| Cleto González Víquez | National Union Party |  | 1952-10-17 | [^wikidata-parties] | feed:parties |
+| Ricardo Jiménez Oreamuno | National Republican Party |  | 1952-01-19 | [^wikidata-parties] | feed:parties |
+| Alfredo González Flores | National Republican Party |  | 1952-01-19 | [^wikidata-parties] | feed:parties |
+| Federico Tinoco Granados | Peliquista Party |  | 1919 | [^wikidata-parties] | feed:parties |
+| Francisco Aguilar Barquero | National Union Party |  | 1952-10-17 | [^wikidata-parties] | feed:parties |
+| Julio Acosta García | Constitutional Party |  |  | [^wikidata-parties] | feed:parties |
+| León Cortés Castro | National Republican Party |  | 1952-01-19 | [^wikidata-parties] | feed:parties |
+| Teodoro Picado Michalski | National Republican Party |  | 1952-01-19 | [^wikidata-parties] | feed:parties |
+| José Figueres Ferrer | National Liberation Party |  |  | [^wikidata-parties] | feed:parties |
+| Otilio Ulate Blanco | National Union Party |  | 1952-10-17 | [^wikidata-parties] | feed:parties |
+| Francisco Orlich Bolmarcich | National Liberation Party |  |  | [^wikidata-parties] | feed:parties |
+| José Joaquín Trejos Fernández | National Unification Party |  | 1995-10-30 | [^wikidata-parties] | feed:parties |
+| Daniel Oduber Quirós | National Liberation Party |  |  | [^wikidata-parties] | feed:parties |
+| Rodrigo Carazo Odio | Social Christian Unity Party |  |  | [^wikidata-parties] | feed:parties |
+| Luis Alberto Monge | National Liberation Party |  |  | [^wikidata-parties] | feed:parties |
+| Óscar Arias | National Liberation Party |  |  | [^wikidata-parties] | feed:parties |
+| Rafael Ángel Calderón Fournier | Social Christian Unity Party |  |  | [^wikidata-parties] | feed:parties |
+| José María Figueres | National Liberation Party |  |  | [^wikidata-parties] | feed:parties |
+| Miguel Ángel Rodríguez | Social Christian Unity Party |  |  | [^wikidata-parties] | feed:parties |
+| Abel Pacheco | Social Christian Unity Party |  |  | [^wikidata-parties] | feed:parties |
+| Laura Chinchilla | National Liberation Party |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Alvarado | Citizens' Action Party |  |  | [^wikidata-parties] | feed:parties |
+| Rodrigo Chaves | Social Democratic Progress Party |  |  | [^wikidata-parties] | feed:parties |
+| Laura Fernández | Sovereign People's Party |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Sovereign People's Party | right | [^stands-sovereign-people-s-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -267,3 +304,5 @@ A republic led by a president who is both head of state and head of government.[
 [^wikidata-p6]: [Wikidata: Costa Rica, head of government](https://www.wikidata.org/wiki/Q800#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ27977064%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Costa Rica](https://en.wikipedia.org/wiki/Politics_of_Costa_Rica) "the President of Costa Rica is both the head of state and head of government" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Costa Rica](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ880720%20wd%3AQ721799%20wd%3AQ732720%20wd%3AQ629991%20wd%3AQ580355%20wd%3AQ887715%20wd%3AQ880714%20wd%3AQ614736%20wd%3AQ889166%20wd%3AQ887597%20wd%3AQ311126%20wd%3AQ145952%20wd%3AQ887589%20wd%3AQ718351%20wd%3AQ574685%20wd%3AQ318298%20wd%3AQ879195%20wd%3AQ49344%20wd%3AQ887712%20wd%3AQ82593%20wd%3AQ562577%20wd%3AQ217794%20wd%3AQ57321%20wd%3AQ26996246%20wd%3AQ98017689%20wd%3AQ114705150%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-sovereign-people-s-party]: [Wikipedia: Sovereign People's Party (Costa Rica)](https://en.wikipedia.org/wiki/Sovereign_People's_Party_%28Costa_Rica%29) "Political position Right-wing" (checked 2026-12-23 by agent)

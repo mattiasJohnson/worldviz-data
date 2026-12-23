@@ -47,6 +47,23 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Keith Mitchell | Prime Minister | 2013-02-20 | 2022-06-24 | [^keith-mitchell] | agent |
 | Dickon Mitchell | Prime Minister | 2022-06-24 |  | [^dickon-mitchell] | agent |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Eric Gairy | Grenada United Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Maurice Bishop | New JEWEL Movement |  | 1983 | [^wikidata-parties] | feed:parties |
+| Nicholas Brathwaite | National Democratic Congress |  |  | [^wikidata-parties] | feed:parties |
+| Ben Jones | New National Party |  |  | [^wikidata-parties] | feed:parties |
+| Keith Mitchell | New National Party |  |  | [^wikidata-parties] | feed:parties |
+| Dickon Mitchell | National Democratic Congress |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| National Democratic Congress | centre-left | [^stands-national-democratic-congress] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -184,3 +201,5 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^keith-mitchell]: [Wikipedia: Keith Mitchell](https://en.wikipedia.org/wiki/Keith_Mitchell) "Prime Minister of Grenada In office 20 February 2013 – 24 June 2022" (checked 2026-12-23 by agent)
 [^dickon-mitchell]: [Wikipedia: Dickon Mitchell](https://en.wikipedia.org/wiki/Dickon_Mitchell) "Prime Minister of Grenada Incumbent Assumed office 24 June 2022" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Grenada](https://en.wikipedia.org/wiki/Politics_of_Grenada) "whereby the prime minister is the head of government ... Executive power is exercised by the government." (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Grenada](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ203046%20wd%3AQ468234%20wd%3AQ1984818%20wd%3AQ816529%20wd%3AQ370110%20wd%3AQ112679881%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-national-democratic-congress]: [Wikipedia: National Democratic Congress (Grenada)](https://en.wikipedia.org/wiki/National_Democratic_Congress_%28Grenada%29) "is a social democratic and centre-left political party in Grenada" (checked 2026-12-23 by agent)

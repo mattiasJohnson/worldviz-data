@@ -77,6 +77,47 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | Keir Starmer | Prime Minister | 2024-07-05 | 2026-07-20 | [^wikidata-p6] | feed:wikidata |
 | Andy Burnham | Prime Minister | 2026-07-20 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Andy Burnham | Labour Party |  |  | [^party-andy-burnham] | agent |
+| Robert Gascoyne-Cecil | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Archibald Primrose | Liberal Party |  | 1988 | [^wikidata-parties] | feed:parties |
+| Arthur Balfour | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Henry Campbell-Bannerman | Liberal Party |  | 1988 | [^wikidata-parties] | feed:parties |
+| H. H. Asquith | Liberal Party |  | 1988 | [^wikidata-parties] | feed:parties |
+| David Lloyd George | Liberal Party |  | 1988 | [^wikidata-parties] | feed:parties |
+| Bonar Law | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Stanley Baldwin | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Neville Chamberlain | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Clement Attlee | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Anthony Eden | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Harold Macmillan | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Alec Douglas-Home | Unionist Party |  | 1965 | [^wikidata-parties] | feed:parties |
+| Harold Wilson | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Edward Heath | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| James Callaghan | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Margaret Thatcher | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| John Major | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Tony Blair | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Gordon Brown | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| David Cameron | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Theresa May | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Boris Johnson | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Rishi Sunak | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Keir Starmer | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| William Ewart Gladstone | Liberal Party | 1859 | 1988 | [^wikidata-parties] | feed:parties |
+| Winston Churchill | Conservative Party | 1924 | 1964 | [^wikidata-parties] | feed:parties |
+| Ramsay MacDonald | National Labour Organisation | 1931 | 1945-06-14 | [^wikidata-parties] | feed:parties |
+| Liz Truss | Conservative Party | 1996 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Labour Party | centre-left | [^stands-labour-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -262,3 +303,6 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 [^victoria]: [Wikipedia: Queen Victoria](https://en.wikipedia.org/wiki/Queen_Victoria) "20 June 1837, William IV died at the age of 71, and Victoria became Queen of the United Kingdom" (checked 2026-12-23 by agent)
 [^edward-vii]: [Wikipedia: Edward VII](https://en.wikipedia.org/wiki/Edward_VII) "When his mother died on 22 January 1901, Edward became King of the United Kingdom" (checked 2026-12-23 by agent)
 [^george-v]: [Wikipedia: George V](https://en.wikipedia.org/wiki/George_V) "On 6 May 1910, Edward VII died, and George became king." (checked 2026-12-23 by agent)
+[^stands-labour-party]: [Wikipedia: Labour Party (UK)](https://en.wikipedia.org/wiki/Labour_Party_%28UK%29) "It sits on the centre-left of the left–right political spectrum" (checked 2026-12-23 by agent)
+[^party-andy-burnham]: [Wikipedia: Labour Party (UK)](https://en.wikipedia.org/wiki/Labour_Party_%28UK%29) "Andy Burnham became Leader of the Labour Party and Prime Minister of the United Kingdom in a 2026 leadership election" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, United Kingdom](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ243705%20wd%3AQ160852%20wd%3AQ244620%20wd%3AQ19008%20wd%3AQ106618%20wd%3AQ166714%20wd%3AQ134982%20wd%3AQ166663%20wd%3AQ166635%20wd%3AQ166646%20wd%3AQ10664%20wd%3AQ8016%20wd%3AQ129006%20wd%3AQ128995%20wd%3AQ128985%20wd%3AQ128976%20wd%3AQ128956%20wd%3AQ128967%20wd%3AQ9576%20wd%3AQ7416%20wd%3AQ9559%20wd%3AQ9545%20wd%3AQ10648%20wd%3AQ192%20wd%3AQ264766%20wd%3AQ180589%20wd%3AQ272201%20wd%3AQ20055561%20wd%3AQ6383803%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

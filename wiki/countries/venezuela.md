@@ -93,6 +93,38 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 | Nicolás Maduro | President | 2013-03-05 | 2026-01-03 | [^wikidata-p6-earlier] | feed:wikidata |
 | Delcy Rodríguez | Acting President | 2026-01-05 |  | [^rodriguez] | agent |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Joaquín Crespo | Great Liberal Party of Venezuela |  | 1899 | [^wikidata-parties] | feed:parties |
+| Hermógenes López | Great Liberal Party of Venezuela |  | 1899 | [^wikidata-parties] | feed:parties |
+| Juan Pablo Rojas Paúl | Great Liberal Party of Venezuela |  | 1899 | [^wikidata-parties] | feed:parties |
+| Guillermo Tell Villegas Pulido | Great Liberal Party of Venezuela |  | 1899 | [^wikidata-parties] | feed:parties |
+| Eleazar López Contreras | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Isaías Medina Angarita | Venezuelan Democratic Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Rómulo Betancourt | Democratic Action |  |  | [^wikidata-parties] | feed:parties |
+| Rómulo Gallegos | Democratic Action |  |  | [^wikidata-parties] | feed:parties |
+| Marcos Pérez Jiménez | Independent Electoral Front |  | 1958-01-23 | [^wikidata-parties] | feed:parties |
+| Raúl Leoni | Democratic Action |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Andrés Pérez | Democratic Action |  |  | [^wikidata-parties] | feed:parties |
+| Luis Herrera Campins | Copei |  |  | [^wikidata-parties] | feed:parties |
+| Jaime Lusinchi | Democratic Action |  |  | [^wikidata-parties] | feed:parties |
+| Octavio Lepage | Democratic Action |  |  | [^wikidata-parties] | feed:parties |
+| Ramón José Velásquez | Democratic Action |  |  | [^wikidata-parties] | feed:parties |
+| Rafael Caldera | Copei |  |  | [^wikidata-parties] | feed:parties |
+| Hugo Chávez | Fifth Republic Movement | 1997 | 2007 | [^wikidata-parties] | feed:parties |
+| Diosdado Cabello | Fifth Republic Movement | 1997 | 2008 | [^wikidata-parties] | feed:parties |
+| Hugo Chávez | United Socialist Party of Venezuela | 2007 | 2013 | [^wikidata-parties] | feed:parties |
+| Nicolás Maduro | United Socialist Party of Venezuela | 2007 |  | [^wikidata-parties] | feed:parties |
+| Delcy Rodríguez | United Socialist Party of Venezuela | 2018 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| United Socialist Party of Venezuela | left to far left | [^stands-united-socialist-party-of-venezuela] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -247,3 +279,5 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 [^guaido]: [Wikipedia: Juan Guaidó](https://en.wikipedia.org/wiki/Juan_Guaid%C3%B3) "Venezuelan presidential crisis between 2019 and 2023, when he was recognized" (checked 2026-12-23 by agent)
 [^octavio-lepage]: [Wikipedia: Octavio Lepage](https://en.wikipedia.org/wiki/Octavio_Lepage) "Acting President of Venezuela In office 21 May 1993 – 5 June 1993" (checked 2026-12-23 by agent)
 [^rodriguez]: [Wikipedia: President of Venezuela](https://en.wikipedia.org/wiki/President_of_Venezuela) "Incumbent Delcy Rodríguez Acting since 5 January 2026" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Venezuela](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ2497541%20wd%3AQ936988%20wd%3AQ2497578%20wd%3AQ2585466%20wd%3AQ878504%20wd%3AQ676987%20wd%3AQ332081%20wd%3AQ311401%20wd%3AQ459118%20wd%3AQ879003%20wd%3AQ295790%20wd%3AQ455661%20wd%3AQ727036%20wd%3AQ1064011%20wd%3AQ143499%20wd%3AQ311323%20wd%3AQ8440%20wd%3AQ1227076%20wd%3AQ58132%20wd%3AQ15081116%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-united-socialist-party-of-venezuela]: [Wikipedia: United Socialist Party of Venezuela](https://en.wikipedia.org/wiki/United_Socialist_Party_of_Venezuela) "Political position Left-wing to far-left" (checked 2026-12-23 by agent)

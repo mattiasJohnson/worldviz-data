@@ -112,6 +112,36 @@ A republic without a president since February 2026, when the transitional counci
 | Garry Conille | Prime Minister | 2024-06-03 | 2024-11-11 | [^wikidata-p6] | feed:wikidata |
 | Alix Didier Fils-Aimé | Prime Minister | 2024-11-11 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Pierre Théoma Boisrond-Canal | Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Dumarsais Estimé | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Daniel Fignolé | Movement for the Organization of the Country |  |  | [^wikidata-parties] | feed:parties |
+| François Duvalier | National Unity Party |  | 1986-02-07 | [^wikidata-parties] | feed:parties |
+| Jean-Claude Duvalier | National Unity Party |  | 1986-02-07 | [^wikidata-parties] | feed:parties |
+| Leslie Manigat | Rally of Progressive National Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Prosper Avril | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ertha Pascal-Trouillot | Independent |  |  | [^wikidata-parties] | feed:parties |
+| René Préval | Lespwa |  | 2009-11-28 | [^wikidata-parties] | feed:parties |
+| Boniface Alexandre | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Michel Martelly | Repons Peyizan |  |  | [^wikidata-parties] | feed:parties |
+| Jocelerme Privert | Inite |  | 2019-04 | [^wikidata-parties] | feed:parties |
+| Jovenel Moïse | Haitian Tèt Kale Party |  |  | [^wikidata-parties] | feed:parties |
+| Jean-Jacques Honorat | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Rosny Smarth | Struggling People's Organization |  |  | [^wikidata-parties] | feed:parties |
+| Jean Marie Chérestal | Fanmi Lavalas |  |  | [^wikidata-parties] | feed:parties |
+| Yvon Neptune | Fanmi Lavalas |  |  | [^wikidata-parties] | feed:parties |
+| Jean-Max Bellerive | Lespwa |  | 2009-11-28 | [^wikidata-parties] | feed:parties |
+| Florence Duperval Guillaume | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Evans Paul | Democratic Alliance |  |  | [^wikidata-parties] | feed:parties |
+| Fritz Jean | Inite |  | 2019-04 | [^wikidata-parties] | feed:parties |
+| Enex Jean-Charles | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Joseph Jouthe | Haitian Tèt Kale Party |  |  | [^wikidata-parties] | feed:parties |
+| Claude Joseph | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Jean-Bertrand Aristide | Fanmi Lavalas | 2003-01-31 |  | [^wikidata-parties] | feed:parties |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -264,3 +294,4 @@ A republic without a president since February 2026, when the transitional counci
 [^council]: [Wikipedia: Transitional Presidential Council](https://en.wikipedia.org/wiki/Transitional_Presidential_Council) "following the installation ceremony on 25 April 2024 ... The council dissolved on 7 February 2026, with no successor." (checked 2026-12-23 by agent)
 [^sole-leader]: [Wikipedia: Alix Didier Fils-Aimé](https://en.wikipedia.org/wiki/Alix_Didier_Fils-Aim%C3%A9) "became the country’s sole leader following the dissolution of the Transitional Presidential Council, starting on 7 February 2026" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: Next Haitian general election](https://en.wikipedia.org/wiki/Next_Haitian_general_election) "General elections are scheduled to be held in Haiti on 18 July 2027. The presidency" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Haiti](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ886456%20wd%3AQ738355%20wd%3AQ888818%20wd%3AQ187697%20wd%3AQ310775%20wd%3AQ470492%20wd%3AQ653169%20wd%3AQ461636%20wd%3AQ209617%20wd%3AQ208834%20wd%3AQ323218%20wd%3AQ57512%20wd%3AQ6207072%20wd%3AQ21294765%20wd%3AQ3166299%20wd%3AQ3045898%20wd%3AQ3045967%20wd%3AQ2143963%20wd%3AQ315427%20wd%3AQ18674649%20wd%3AQ5415948%20wd%3AQ21809321%20wd%3AQ23430047%20wd%3AQ87188650%20wd%3AQ106496152%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

@@ -82,6 +82,56 @@ A federal republic led by its chancellor.[^power]
 | Alexander Schallenberg | Federal Chancellor | 2025-01-10 | 2025-03-03 | [^wikidata-p6] | feed:wikidata |
 | Christian Stocker | Federal Chancellor | 2025-03-03 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Karl Seitz | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Wilhelm Miklas | Christian Social Party |  | 1934 | [^wikidata-parties] | feed:parties |
+| Karl Renner | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Leopold Figl | Austrian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Theodor Körner | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Adolf Schärf | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Franz Jonas | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Rudolf Kirchschläger | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Kurt Waldheim | Austrian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Thomas Klestil | Austrian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Heinz Fischer | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Michael Mayr | Christian Social Party |  | 1934 | [^wikidata-parties] | feed:parties |
+| Johannes Schober | Christian Social Party |  | 1934 | [^wikidata-parties] | feed:parties |
+| Walter Breisky | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ignaz Seipel | Christian Social Party |  | 1934 | [^wikidata-parties] | feed:parties |
+| Rudolf Ramek | Christian Social Party |  | 1934 | [^wikidata-parties] | feed:parties |
+| Otto Ender | Christian Social Party |  | 1934 | [^wikidata-parties] | feed:parties |
+| Engelbert Dollfuss | Christian Social Party |  | 1933 | [^wikidata-parties] | feed:parties |
+| Kurt Schuschnigg | Fatherland Front |  | 1938-03-13 | [^wikidata-parties] | feed:parties |
+| Arthur Seyss-Inquart | Fatherland Front |  | 1938-03-13 | [^wikidata-parties] | feed:parties |
+| Julius Raab | Austrian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Alfons Gorbach | Austrian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Josef Klaus | Austrian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Bruno Kreisky | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Fred Sinowatz | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Franz Vranitzky | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Viktor Klima | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Wolfgang Schüssel | Austrian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Alfred Gusenbauer | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Werner Faymann | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Reinhold Mitterlehner | Austrian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Christian Kern | Social Democratic Party of Austria |  |  | [^wikidata-parties] | feed:parties |
+| Sebastian Kurz | Austrian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Hartwig Löger | Austrian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Karl Nehammer | Austrian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Christian Stocker | Austrian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Engelbert Dollfuss | Fatherland Front | 1933 | 1938-03-13 | [^wikidata-parties] | feed:parties |
+| Alexander Van der Bellen | Independent | 2016 |  | [^party-alexander-van-der-bellen] | agent |
+| Alexander Schallenberg | Austrian People's Party | 2020 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Austrian People's Party | centre-right | [^stands-austrian-people-s-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -270,3 +320,6 @@ A federal republic led by its chancellor.[^power]
 [^election-president]: [Wikipedia: 2028 Austrian presidential election](https://en.wikipedia.org/wiki/2028_Austrian_presidential_election) "Presidential elections will likely be held in Austria in 2028" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Austria](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ40%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2022-10-09]: [Wikipedia: 2022 Austrian presidential election](https://en.wikipedia.org/wiki/2022_Austrian_presidential_election) "held in Austria on 9 October 2022 ... Van der Bellen was re-elected in the first round" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Austria](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ84254%20wd%3AQ84263%20wd%3AQ11726%20wd%3AQ11715%20wd%3AQ84204%20wd%3AQ72898%20wd%3AQ13014%20wd%3AQ72856%20wd%3AQ1260%20wd%3AQ78490%20wd%3AQ11753%20wd%3AQ11732%20wd%3AQ78557%20wd%3AQ15944%20wd%3AQ78720%20wd%3AQ11722%20wd%3AQ698104%20wd%3AQ11734%20wd%3AQ738635%20wd%3AQ650219%20wd%3AQ78539%20wd%3AQ29008%20wd%3AQ241131%20wd%3AQ44517%20wd%3AQ84190%20wd%3AQ158123%20wd%3AQ78538%20wd%3AQ2125645%20wd%3AQ260037%20wd%3AQ53282%20wd%3AQ89601%20wd%3AQ18135060%20wd%3AQ2262885%20wd%3AQ45808771%20wd%3AQ64168538%20wd%3AQ42860944%20wd%3AQ64576653%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-austrian-people-s-party]: [Wikipedia: Austrian People's Party](https://en.wikipedia.org/wiki/Austrian_People's_Party) "described as a catch-all party of the centre-right" (checked 2026-12-23 by agent)
+[^party-alexander-van-der-bellen]: [Wikipedia: Alexander Van der Bellen](https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen) "Party Independent (2016–present)" (checked 2026-12-23 by agent)

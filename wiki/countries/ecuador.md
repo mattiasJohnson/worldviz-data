@@ -118,6 +118,42 @@ A republic led by a president who is both head of state and head of government.[
 | Guillermo Lasso | President | 2021-05-24 | 2023-11-23 | [^wikidata-p6-earlier] | feed:wikidata |
 | Daniel Noboa | President | 2023-11-23 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Luis Cordero Crespo | Progresistas |  |  | [^wikidata-parties] | feed:parties |
+| Vicente Lucio Salazar | Conservative Party |  | 2002 | [^wikidata-parties] | feed:parties |
+| Eloy Alfaro | Ecuadorian Radical Liberal Party |  | 2011 | [^wikidata-parties] | feed:parties |
+| Leónidas Plaza | Ecuadorian Radical Liberal Party |  | 2011 | [^wikidata-parties] | feed:parties |
+| Emilio Estrada Carmona | Ecuadorian Radical Liberal Party |  | 2011 | [^wikidata-parties] | feed:parties |
+| Alfredo Baquerizo | Ecuadorian Radical Liberal Party |  | 2011 | [^wikidata-parties] | feed:parties |
+| Gonzalo Córdova | Ecuadorian Radical Liberal Party |  | 2011 | [^wikidata-parties] | feed:parties |
+| Isidro Ayora | Ecuadorian Radical Liberal Party |  | 2011 | [^wikidata-parties] | feed:parties |
+| Luis Larrea Alba | Ecuadorian Radical Liberal Party |  | 2011 | [^wikidata-parties] | feed:parties |
+| Antonio Pons | Conservative Party |  | 2002 | [^wikidata-parties] | feed:parties |
+| Carlos Alberto Arroyo del Río | Ecuadorian Radical Liberal Party |  | 2011 | [^wikidata-parties] | feed:parties |
+| Camilo Ponce Enríquez | Christian Social Party |  |  | [^wikidata-parties] | feed:parties |
+| Jamil Mahuad | Christian Democratic Union |  | 2013 | [^wikidata-parties] | feed:parties |
+| Gustavo Noboa | Christian Democratic Union |  | 2013 | [^wikidata-parties] | feed:parties |
+| Lucio Gutiérrez | Patriotic Society Party |  |  | [^wikidata-parties] | feed:parties |
+| Alfredo Palacio | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Rodrigo Borja Cevallos | Democratic Left | 1970 | 2013 | [^wikidata-parties] | feed:parties |
+| Osvaldo Hurtado | Christian Democratic Union | 1977 | 2001 | [^wikidata-parties] | feed:parties |
+| León Febres Cordero | Christian Social Party | 1978 | 2008 | [^wikidata-parties] | feed:parties |
+| Abdalá Bucaram | Ecuadorian Roldosist Party | 1983 | 2014 | [^wikidata-parties] | feed:parties |
+| Fabián Alarcón | Alfarista Radical Front | 1988 | 2007 | [^wikidata-parties] | feed:parties |
+| Lenín Moreno | Mover | 2006 | 2021 | [^wikidata-parties] | feed:parties |
+| Rafael Correa | Mover | 2006-04-03 | 2018-01-16 | [^wikidata-parties] | feed:parties |
+| Guillermo Lasso | Creating Opportunities | 2012-08-13 |  | [^wikidata-parties] | feed:parties |
+| Daniel Noboa | National Democratic Action | 2022 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| National Democratic Action | right | [^stands-national-democratic-action] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -329,3 +365,5 @@ A republic led by a president who is both head of state and head of government.[
 [^alfredo-poveda]: [Wikipedia: Alfredo Poveda](https://en.wikipedia.org/wiki/Alfredo_Poveda) "Head of the Supreme Government Council In office January 11, 1976 – August 10, 1979" (checked 2026-12-23 by agent)
 [^jamil-mahuad]: [Wikipedia: Jamil Mahuad](https://en.wikipedia.org/wiki/Jamil_Mahuad) "President of Ecuador In office 10 August 1998 – 21 January 2000" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: President of Ecuador](https://en.wikipedia.org/wiki/President_of_Ecuador) "serves as the head of state and head of government of Ecuador. It is the highest political office in the country" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Ecuador](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ889119%20wd%3AQ3510163%20wd%3AQ378158%20wd%3AQ936939%20wd%3AQ3509261%20wd%3AQ2026643%20wd%3AQ1015395%20wd%3AQ728787%20wd%3AQ3509277%20wd%3AQ440177%20wd%3AQ888866%20wd%3AQ879056%20wd%3AQ878508%20wd%3AQ471324%20wd%3AQ743354%20wd%3AQ307701%20wd%3AQ878497%20wd%3AQ471248%20wd%3AQ471291%20wd%3AQ336234%20wd%3AQ217555%20wd%3AQ19581%20wd%3AQ518626%20wd%3AQ4414537%20wd%3AQ112075625%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-national-democratic-action]: [Wikipedia: National Democratic Action (Ecuador)](https://en.wikipedia.org/wiki/National_Democratic_Action_%28Ecuador%29) "Political position Right-wing" (checked 2026-12-23 by agent)

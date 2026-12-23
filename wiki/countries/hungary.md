@@ -93,6 +93,57 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 | Viktor Orbán | Prime Minister | 2010-05-29 | 2026-05-09 | [^wikidata-p6] | feed:wikidata |
 | Péter Magyar | Prime Minister | 2026-05-09 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Árpád Göncz | Alliance of Free Democrats |  | 2013-10-30 | [^wikidata-parties] | feed:parties |
+| Pál Schmitt | Fidesz |  |  | [^wikidata-parties] | feed:parties |
+| Katalin Novák | Fidesz |  |  | [^wikidata-parties] | feed:parties |
+| Tamás Sulyok | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ágnes Forsthoffer | Tisza Party |  |  | [^wikidata-parties] | feed:parties |
+| Mihály Károlyi | Party of Independence and '48 |  | 1945-04-13 | [^wikidata-parties] | feed:parties |
+| Sándor Garbai | Social Democratic Party of Hungary |  | 1948-06-12 | [^wikidata-parties] | feed:parties |
+| Gyula Peidl | Social Democratic Party of Hungary |  | 1948-06-12 | [^wikidata-parties] | feed:parties |
+| Sándor Simonyi-Semadam | Christian National Union Party |  | 1922-02-02 | [^wikidata-parties] | feed:parties |
+| Pál Teleki | Party of Hungarian Life |  | 1945-03-17 | [^wikidata-parties] | feed:parties |
+| Kálmán Darányi | Party of Hungarian Life |  | 1945-03-17 | [^wikidata-parties] | feed:parties |
+| Béla Imrédy | Party of Hungarian Life |  | 1945-03-17 | [^wikidata-parties] | feed:parties |
+| Ferenc Keresztes-Fischer | Party of Hungarian Life |  | 1945-03-17 | [^wikidata-parties] | feed:parties |
+| Géza Lakatos | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ferenc Szálasi | Arrow Cross Party |  | 1945-05-01 | [^wikidata-parties] | feed:parties |
+| Béla Miklós | Hungarian Independence Party |  | 1990-05-02 | [^wikidata-parties] | feed:parties |
+| Zoltán Tildy | Independent Smallholders, Agrarian Workers and Civic Party |  |  | [^wikidata-parties] | feed:parties |
+| Ferenc Nagy | Independent Smallholders, Agrarian Workers and Civic Party |  |  | [^wikidata-parties] | feed:parties |
+| Lajos Dinnyés | Independent Smallholders, Agrarian Workers and Civic Party |  |  | [^wikidata-parties] | feed:parties |
+| János Kádár | Hungarian Socialist Workers' Party |  | 1989-10-07 | [^wikidata-parties] | feed:parties |
+| Gyula Kállai | Hungarian Socialist Workers' Party |  | 1989-10-07 | [^wikidata-parties] | feed:parties |
+| Jenő Fock | Hungarian Socialist Workers' Party |  | 1989-10-07 | [^wikidata-parties] | feed:parties |
+| György Lázár | Hungarian Socialist Workers' Party |  | 1989-10-07 | [^wikidata-parties] | feed:parties |
+| Károly Grósz | Hungarian Socialist Workers' Party |  | 1989-10-07 | [^wikidata-parties] | feed:parties |
+| József Antall | Hungarian Democratic Forum |  | 2011-04-08 | [^wikidata-parties] | feed:parties |
+| Péter Boross | Hungarian Democratic Forum |  | 2011-04-08 | [^wikidata-parties] | feed:parties |
+| Gordon Bajnai | Together |  | 2018-06-02 | [^wikidata-parties] | feed:parties |
+| Imre Nagy | Hungarian Working People's Party | 1948 | 1956 | [^wikidata-parties] | feed:parties |
+| András Hegedüs | Hungarian Working People's Party | 1948 | 1956 | [^wikidata-parties] | feed:parties |
+| István Dobi | Hungarian Working People's Party | 1949 | 1956-10-31 | [^wikidata-parties] | feed:parties |
+| Miklós Németh | Hungarian Socialist Workers' Party | 1968 | 1989-10 | [^wikidata-parties] | feed:parties |
+| László Kövér | Fidesz | 1988 |  | [^wikidata-parties] | feed:parties |
+| Viktor Orbán | Fidesz | 1988 |  | [^wikidata-parties] | feed:parties |
+| János Áder | Fidesz | 1988-04 |  | [^wikidata-parties] | feed:parties |
+| Mátyás Szűrös | Hungarian Socialist Party | 1989 | 2002 | [^wikidata-parties] | feed:parties |
+| László Sólyom | Independent | 1989 |  | [^wikidata-parties] | feed:parties |
+| Gyula Horn | Hungarian Socialist Party | 1989 | 2013 | [^wikidata-parties] | feed:parties |
+| Miklós Németh | Hungarian Socialist Party | 1989-10 | 2004 | [^wikidata-parties] | feed:parties |
+| Ferenc Gyurcsány | Hungarian Socialist Party | 2000 | 2011 | [^wikidata-parties] | feed:parties |
+| Péter Magyar | Tisza Party | 2024-04-10 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Tisza Party | centre-right | [^stands-tisza-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -285,3 +336,5 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 [^election-1990-08-03]: [Wikipedia: 1990 Hungarian presidential election](https://en.wikipedia.org/wiki/1990_Hungarian_presidential_election) "held in Hungary on 3 August 1990 ... Árpád Göncz was elected as president" (checked 2026-12-23 by agent)
 [^election-1995-06-19]: [Wikipedia: 1995 Hungarian presidential election](https://en.wikipedia.org/wiki/1995_Hungarian_presidential_election) "held in Hungary on 19 June 1995 ... Incumbent President Árpád Göncz was re-elected for a second term" (checked 2026-12-23 by agent)
 [^election-2026-08-11]: [Wikipedia: 2026 Hungarian presidential election](https://en.wikipedia.org/wiki/2026_Hungarian_presidential_election) "held in Hungary on 11 August 2026 ... András Baka ... was elected with a two-thirds majority" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Hungary](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ461944%20wd%3AQ102200%20wd%3AQ152335%20wd%3AQ184810%20wd%3AQ465476%20wd%3AQ57467%20wd%3AQ21995345%20wd%3AQ28599854%20wd%3AQ136408471%20wd%3AQ346703%20wd%3AQ704445%20wd%3AQ684828%20wd%3AQ378102%20wd%3AQ177610%20wd%3AQ902355%20wd%3AQ727006%20wd%3AQ597676%20wd%3AQ18798%20wd%3AQ156473%20wd%3AQ555615%20wd%3AQ219062%20wd%3AQ1075466%20wd%3AQ427738%20wd%3AQ680175%20wd%3AQ177917%20wd%3AQ516008%20wd%3AQ200850%20wd%3AQ1042495%20wd%3AQ695700%20wd%3AQ598216%20wd%3AQ1028400%20wd%3AQ355812%20wd%3AQ355907%20wd%3AQ706277%20wd%3AQ155684%20wd%3AQ57641%20wd%3AQ191337%20wd%3AQ57595%20wd%3AQ124488292%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-tisza-party]: [Wikipedia: Tisza Party](https://en.wikipedia.org/wiki/Tisza_Party) "is a conservative, centre-right, big tent, pro-European, and populist political party in Hungary" (checked 2026-12-23 by agent)

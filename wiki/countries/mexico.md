@@ -90,6 +90,40 @@ A federal republic led by its president.[^power]
 | Andrés Manuel López Obrador | President | 2018-12-01 | 2024-09-30 | [^wikidata-p6] | feed:wikidata |
 | Claudia Sheinbaum | President | 2024-10-01 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Porfirio Díaz | Liberal Party |  | 1966 | [^wikidata-parties] | feed:parties |
+| Eulalio Gutiérrez | Mexican Liberal Party |  | 1927 | [^wikidata-parties] | feed:parties |
+| Francisco S. Carvajal | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Venustiano Carranza | Liberal Constitutionalist Party |  |  | [^wikidata-parties] | feed:parties |
+| Álvaro Obregón | Laborist Party |  | 1941 | [^wikidata-parties] | feed:parties |
+| Adolfo de la Huerta | Liberal Constitutionalist Party |  |  | [^wikidata-parties] | feed:parties |
+| Emilio Portes Gil | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Pascual Ortiz Rubio | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Abelardo L. Rodríguez | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Lázaro Cárdenas | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Manuel Ávila Camacho | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Miguel Alemán Valdés | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Adolfo Ruiz Cortines | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Adolfo López Mateos | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| José López Portillo | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Miguel de la Madrid | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Salinas de Gortari | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Ernesto Zedillo | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Vicente Fox | National Action Party |  |  | [^wikidata-parties] | feed:parties |
+| Enrique Peña Nieto | Institutional Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Luis Echeverría | Institutional Revolutionary Party | 1946 | 2022 | [^wikidata-parties] | feed:parties |
+| Claudia Sheinbaum | Morena | 2013-10-11 |  | [^wikidata-parties] | feed:parties |
+| Andrés Manuel López Obrador | Morena | 2014 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Morena | centre-left to left | [^stands-morena] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -294,3 +328,5 @@ A federal republic led by its president.[^power]
 [^maximato]: [Wikipedia: Maximato](https://en.wikipedia.org/wiki/Maximato) "the Maximato was the period in which Calles continued to exercise power and exert influence without holding the presidency" (checked 2026-12-23 by agent)
 [^cardenas]: [Wikipedia: President of Mexico](https://en.wikipedia.org/wiki/President_of_Mexico) "had hoped to control things from behind the scenes as he had for the previous five years. When Cárdenas showed he would rule in name and fact" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Mexico](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ96%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Mexico](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ150688%20wd%3AQ2001442%20wd%3AQ372164%20wd%3AQ313122%20wd%3AQ217498%20wd%3AQ137865%20wd%3AQ380982%20wd%3AQ455683%20wd%3AQ115328%20wd%3AQ296718%20wd%3AQ315626%20wd%3AQ315615%20wd%3AQ327920%20wd%3AQ335533%20wd%3AQ317681%20wd%3AQ315613%20wd%3AQ296691%20wd%3AQ315633%20wd%3AQ298149%20wd%3AQ190572%20wd%3AQ296741%20wd%3AQ318508%20wd%3AQ5771800%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-morena]: [Wikipedia: Morena (political party)](https://en.wikipedia.org/wiki/Morena_%28political_party%29) "is a centre-left to left-wing political party in Mexico" (checked 2026-12-23 by agent)

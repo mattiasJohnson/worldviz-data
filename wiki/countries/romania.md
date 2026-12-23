@@ -101,6 +101,60 @@ A republic where the prime minister runs the government and the president has a 
 | Ilie Bolojan | Prime Minister | 2025-06-23 | 2026-10-20 | [^wikidata-p6] | feed:wikidata |
 | Luca Niculescu | Prime Minister | 2026-10-20 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Constantin Ion Parhon | Romanian Communist Party |  | 1989-12-22 | [^wikidata-parties] | feed:parties |
+| Petru Groza | Ploughmen's Front |  | 1953 | [^wikidata-parties] | feed:parties |
+| Ion Gheorghe Maurer | Romanian Communist Party |  | 1989-12-22 | [^wikidata-parties] | feed:parties |
+| Gheorghe Gheorghiu-Dej | Romanian Communist Party |  | 1989-12-22 | [^wikidata-parties] | feed:parties |
+| Chivu Stoica | Romanian Communist Party |  | 1989-12-22 | [^wikidata-parties] | feed:parties |
+| Ion C. Brătianu | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Theodor Rosetti | Conservative Party |  | 1918 | [^wikidata-parties] | feed:parties |
+| Lascăr Catargiu | Conservative Party |  | 1918 | [^wikidata-parties] | feed:parties |
+| Gheorghe Manu | Conservative Party |  | 1918 | [^wikidata-parties] | feed:parties |
+| Ioan Emanoil Florescu | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Dimitrie Sturdza | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Petre S. Aurelian | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Take Ionescu | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Nicolae Iorga | Democratic Nationalist Party |  | 1946 | [^wikidata-parties] | feed:parties |
+| Ion G. Duca | National Liberal Party |  | 1947 | [^wikidata-parties] | feed:parties |
+| Gheorghe Tătărescu | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Patriarch Miron | National Renaissance Front |  | 1940-09-06 | [^wikidata-parties] | feed:parties |
+| Constantin Argetoianu | National Renaissance Front |  | 1940-09-06 | [^wikidata-parties] | feed:parties |
+| Constantin Sănătescu | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Manea Mănescu | Romanian Communist Party |  | 1989-12-22 | [^wikidata-parties] | feed:parties |
+| Ilie Verdeț | Romanian Communist Party |  | 1989-12-22 | [^wikidata-parties] | feed:parties |
+| Constantin Dăscălescu | Romanian Communist Party |  | 1989-12-22 | [^wikidata-parties] | feed:parties |
+| Victor Ciorbea | Christian Democratic National Peasants' Party |  | 2012-10 | [^wikidata-parties] | feed:parties |
+| Radu Vasile | Christian Democratic National Peasants' Party |  | 2000 | [^wikidata-parties] | feed:parties |
+| Mugur Isărescu | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Victor Ponta | Social Democratic Party |  | 2017 | [^wikidata-parties] | feed:parties |
+| Dacian Cioloș | Independent |  | 2018-12 | [^wikidata-parties] | feed:parties |
+| Viorica Dăncilă | Social Democratic Party |  | 2022 | [^wikidata-parties] | feed:parties |
+| Florin Cîțu | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Luca Niculescu | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Nicolae Ceaușescu | Romanian Communist Party | 1937 | 1989 | [^wikidata-parties] | feed:parties |
+| Ion Iliescu | National Salvation Front | 1989 | 1992 | [^wikidata-parties] | feed:parties |
+| Petre Roman | National Salvation Front | 1989 | 1993 | [^wikidata-parties] | feed:parties |
+| Theodor Stolojan | National Salvation Front | 1989 | 1993 | [^wikidata-parties] | feed:parties |
+| Nicolae Văcăroiu | Democratic Front of National Salvation | 1992 | 1993 | [^wikidata-parties] | feed:parties |
+| Ilie Bolojan | National Liberal Party | 1993 |  | [^wikidata-parties] | feed:parties |
+| Nicolae Văcăroiu | Party of Social Democracy in Romania | 1993 | 2001 | [^wikidata-parties] | feed:parties |
+| Adrian Năstase | Party of Social Democracy in Romania | 1993 | 2001 | [^wikidata-parties] | feed:parties |
+| Călin Popescu-Tăriceanu | National Liberal Party | 1993 | 2014 | [^wikidata-parties] | feed:parties |
+| Ludovic Orban | National Liberal Party | 1998 | 2021-10 | [^wikidata-parties] | feed:parties |
+| Adrian Năstase | Social Democratic Party | 2001 |  | [^wikidata-parties] | feed:parties |
+| Sorin Grindeanu | Social Democratic Party | 2001 | 2017-06-29 | [^wikidata-parties] | feed:parties |
+| Mihai Tudose | Social Democratic Party | 2001 | 2019-01 | [^wikidata-parties] | feed:parties |
+| Marcel Ciolacu | Social Democratic Party | 2001 |  | [^wikidata-parties] | feed:parties |
+| Emil Boc | Democratic Liberal Party | 2007 | 2016 | [^wikidata-parties] | feed:parties |
+| Klaus Iohannis | Independent | 2014 |  | [^wikidata-parties] | feed:parties |
+| Cătălin Predoiu | National Liberal Party | 2014 | 2026 | [^wikidata-parties] | feed:parties |
+| Nicușor Dan | Independent | 2017-06-01 |  | [^wikidata-parties] | feed:parties |
+| Nicolae Ciucă | National Liberal Party | 2020 |  | [^wikidata-parties] | feed:parties |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -282,3 +336,4 @@ A republic where the prime minister runs the government and the president has a 
 [^symbolic]: [Wikipedia: Politics of Romania](https://en.wikipedia.org/wiki/Politics_of_Romania) "the President , according to the Constitution, holds a more symbolic role" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Romania](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ218%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2025-05-18]: [Wikipedia: 2025 Romanian presidential election](https://en.wikipedia.org/wiki/2025_Romanian_presidential_election) "held in Romania on 4 May 2025, with a second round on 18 May 2025 ... Nicușor Dan and George Simion were the two candidates who advanced to the second round, in which the former was victorious" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Romania](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ612177%20wd%3AQ317313%20wd%3AQ362380%20wd%3AQ294072%20wd%3AQ309993%20wd%3AQ80504%20wd%3AQ189575%20wd%3AQ701484%20wd%3AQ18538164%20wd%3AQ11163124%20wd%3AQ153047%20wd%3AQ928939%20wd%3AQ539251%20wd%3AQ538455%20wd%3AQ711113%20wd%3AQ554730%20wd%3AQ1119350%20wd%3AQ1243658%20wd%3AQ313581%20wd%3AQ1377596%20wd%3AQ1842040%20wd%3AQ2268352%20wd%3AQ1127788%20wd%3AQ368100%20wd%3AQ380909%20wd%3AQ322985%20wd%3AQ513406%20wd%3AQ316823%20wd%3AQ126660%20wd%3AQ126671%20wd%3AQ370856%20wd%3AQ357004%20wd%3AQ255022%20wd%3AQ271966%20wd%3AQ207473%20wd%3AQ267857%20wd%3AQ57692%20wd%3AQ929248%20wd%3AQ19003460%20wd%3AQ12735517%20wd%3AQ9368300%20wd%3AQ671955%20wd%3AQ28035183%20wd%3AQ28950289%20wd%3AQ21179176%20wd%3AQ1151156%20wd%3AQ121140873%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

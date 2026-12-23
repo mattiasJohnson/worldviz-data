@@ -112,6 +112,53 @@ A parliamentary republic led in practice by the prime minister.[^power]
 | Mario Draghi | Prime Minister | 2021-02-13 | 2022-10-22 | [^wikidata-p6] | feed:wikidata |
 | Giorgia Meloni | Prime Minister | 2022-10-22 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Alcide De Gasperi | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Enrico De Nicola | Italian Liberal Party |  | 1994-02-06 | [^wikidata-parties] | feed:parties |
+| Luigi Einaudi | Italian Liberal Party |  | 1994-02-06 | [^wikidata-parties] | feed:parties |
+| Giovanni Gronchi | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Antonio Segni | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Giuseppe Saragat | Italian Democratic Socialist Party |  | 1998 | [^wikidata-parties] | feed:parties |
+| Giovanni Leone | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Sandro Pertini | Italian Socialist Party |  | 1994-11-12 | [^wikidata-parties] | feed:parties |
+| Giuseppe Pella | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Amintore Fanfani | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Mario Scelba | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Adone Zoli | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Fernando Tambroni | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Aldo Moro | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Mariano Rumor | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Emilio Colombo | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Arnaldo Forlani | Christian Democracy |  | 1994 | [^wikidata-parties] | feed:parties |
+| Giovanni Spadolini | Italian Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Bettino Craxi | Italian Socialist Party |  | 1994-11-12 | [^wikidata-parties] | feed:parties |
+| Giovanni Goria | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Giuliano Amato | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Lamberto Dini | The People of Freedom |  | 2013-11-16 | [^wikidata-parties] | feed:parties |
+| Giuseppe Conte | Independent |  | 2021 | [^wikidata-parties] | feed:parties |
+| Mario Draghi | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Francesco Cossiga | Christian Democracy | 1945 | 1994-01-18 | [^wikidata-parties] | feed:parties |
+| Ciriaco De Mita | Christian Democracy | 1956 | 1994 | [^wikidata-parties] | feed:parties |
+| Silvio Berlusconi | Forza Italia | 1994-01-18 | 2009-03-27 | [^wikidata-parties] | feed:parties |
+| Massimo D'Alema | Democrats of the Left | 1998-02-14 | 2007-10-14 | [^wikidata-parties] | feed:parties |
+| Giorgio Napolitano | Independent | 2006 | 2023-09-22 | [^wikidata-parties] | feed:parties |
+| Enrico Letta | Democratic Party | 2007 |  | [^wikidata-parties] | feed:parties |
+| Matteo Renzi | Democratic Party | 2007-10-14 | 2019-09-17 | [^wikidata-parties] | feed:parties |
+| Paolo Gentiloni | Democratic Party | 2007-10-14 |  | [^wikidata-parties] | feed:parties |
+| Sergio Mattarella | Independent | 2009 |  | [^wikidata-parties] | feed:parties |
+| Silvio Berlusconi | The People of Freedom | 2009-03-29 | 2013-11-16 | [^wikidata-parties] | feed:parties |
+| Giorgia Meloni | Brothers of Italy | 2012 |  | [^wikidata-parties] | feed:parties |
+| Mario Monti | Civic Choice | 2013-01-04 | 2019-07-24 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Brothers of Italy | right to far right | [^stands-brothers-of-italy] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -290,3 +337,5 @@ A parliamentary republic led in practice by the prime minister.[^power]
 [^power]: [Wikipedia: Prime Minister of Italy](https://en.wikipedia.org/wiki/Prime_Minister_of_Italy) "In practice, the prime minister is the country's political leader and de facto chief executive." (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Italy](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ38%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2022-01-29]: [Wikipedia: 2022 Italian presidential election](https://en.wikipedia.org/wiki/2022_Italian_presidential_election) "held in Rome between 24 and 29 January 2022 ... culminating in incumbent president Sergio Mattarella being confirmed for a second term"
+[^wikidata-parties]: [Wikidata: party membership of leaders, Italy](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153832%20wd%3AQ1245%20wd%3AQ1242%20wd%3AQ1241%20wd%3AQ1240%20wd%3AQ1238%20wd%3AQ1235%20wd%3AQ1233%20wd%3AQ1230%20wd%3AQ1220%20wd%3AQ3956186%20wd%3AQ320963%20wd%3AQ273228%20wd%3AQ367342%20wd%3AQ366104%20wd%3AQ314004%20wd%3AQ171834%20wd%3AQ316288%20wd%3AQ312058%20wd%3AQ434786%20wd%3AQ332709%20wd%3AQ192818%20wd%3AQ336259%20wd%3AQ316226%20wd%3AQ202209%20wd%3AQ11860%20wd%3AQ208100%20wd%3AQ47602%20wd%3AQ47904%20wd%3AQ674957%20wd%3AQ47563%20wd%3AQ1071031%20wd%3AQ53844829%20wd%3AQ294460%20wd%3AQ451791%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-brothers-of-italy]: [Wikipedia: Brothers of Italy](https://en.wikipedia.org/wiki/Brothers_of_Italy) "have variously described FdI's political position as right-wing, radical right, as well as far-right" (checked 2026-12-23 by agent)

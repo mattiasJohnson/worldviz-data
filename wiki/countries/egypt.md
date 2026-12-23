@@ -115,6 +115,47 @@ A republic led by its president.[^power]
 | Sherif Ismail | Prime Minister | 2015-09-19 | 2018-06-05 | [^wikidata-p6-earlier] | feed:wikidata |
 | Mostafa Madbouly | Prime Minister | 2018-06-14 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mohamed Naguib | Arab Socialist Union |  | 1978-07 | [^wikidata-parties] | feed:parties |
+| Gamal Abdel Nasser | Arab Socialist Union |  | 1978-07 | [^wikidata-parties] | feed:parties |
+| Zakaria Mohieddin | Arab Socialist Union |  | 1978-07 | [^wikidata-parties] | feed:parties |
+| Sufi Abu Taleb | National Democratic Party |  | 2011-04-16 | [^wikidata-parties] | feed:parties |
+| Hosni Mubarak | National Democratic Party |  | 2011-04-16 | [^wikidata-parties] | feed:parties |
+| Mohamed Morsi | Freedom and Justice Party |  | 2014-08-09 | [^wikidata-parties] | feed:parties |
+| Mohamed Tawfik Naseem Pasha | Ittihad Party |  | 1936 | [^wikidata-parties] | feed:parties |
+| Saad Zaghloul | Wafd Party |  | 1952-07-23 | [^wikidata-parties] | feed:parties |
+| Mostafa el-Nahas | Wafd Party |  | 1952-07-23 | [^wikidata-parties] | feed:parties |
+| Mohamed Mahmoud Pasha | Wafd Party |  | 1952-07-23 | [^wikidata-parties] | feed:parties |
+| Ismail Sidky | Wafd Party |  | 1952-07-23 | [^wikidata-parties] | feed:parties |
+| Mahmoud El Nokrashy Pasha | Wafd Party |  | 1952-07-23 | [^wikidata-parties] | feed:parties |
+| Ibrahim Abdel Hady Pasha | Wafd Party |  | 1952-07-23 | [^wikidata-parties] | feed:parties |
+| Ahmed Naguib el-Hilaly | Wafd Party |  | 1952-07-23 | [^wikidata-parties] | feed:parties |
+| Kamal el-Din Hussein | Arab Socialist Union |  | 1978-07 | [^wikidata-parties] | feed:parties |
+| Ali Sabri | Arab Socialist Union |  | 1978-07 | [^wikidata-parties] | feed:parties |
+| Mohamed Sedki Sulayman | Arab Socialist Union |  | 1978-07 | [^wikidata-parties] | feed:parties |
+| Mahmoud Fawzi | Arab Socialist Union |  | 1978-07 | [^wikidata-parties] | feed:parties |
+| Aziz Sedky | Arab Socialist Union |  | 1978-07 | [^wikidata-parties] | feed:parties |
+| Abdel Aziz Mohamed Hegazy | Arab Socialist Union |  | 1978-07 | [^wikidata-parties] | feed:parties |
+| Mustafa Khalil | National Democratic Party |  | 2011-04-16 | [^wikidata-parties] | feed:parties |
+| Ahmad Fuad Mohieddin | National Democratic Party |  | 2011-04-16 | [^wikidata-parties] | feed:parties |
+| Kamal Hassan Ali | National Democratic Party |  | 2011-04-16 | [^wikidata-parties] | feed:parties |
+| Aly Lotfy Mahmoud | National Democratic Party |  | 2011-04-16 | [^wikidata-parties] | feed:parties |
+| Atef Sedky | National Democratic Party |  | 2011-04-16 | [^wikidata-parties] | feed:parties |
+| Kamal Ganzouri | National Democratic Party |  | 2011-04-16 | [^wikidata-parties] | feed:parties |
+| Atef Ebeid | National Democratic Party |  | 2011-04-16 | [^wikidata-parties] | feed:parties |
+| Ahmed Nazif | National Democratic Party |  | 2011-04-16 | [^wikidata-parties] | feed:parties |
+| Ahmed Shafik | Egyptian National Movement |  |  | [^wikidata-parties] | feed:parties |
+| Essam Sharaf | National Democratic Party |  | 2011-04-16 | [^wikidata-parties] | feed:parties |
+| Hesham Qandil | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Sherif Ismail | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Mostafa Madbouly | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Anwar Sadat | Arab Socialist Union | 1962 | 1977 | [^wikidata-parties] | feed:parties |
+| Anwar Sadat | National Democratic Party | 1977 | 1981 | [^wikidata-parties] | feed:parties |
+| Abdel Fattah el-Sisi | Independent | 2014 |  | [^wikidata-parties] | feed:parties |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -262,3 +303,4 @@ A republic led by its president.[^power]
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1571396%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Egypt](https://en.wikipedia.org/wiki/President_of_Egypt) "the president is also the Supreme Commander of the Armed Forces and head of the executive branch of the Egyptian government" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Egypt](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ79%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Egypt](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ104392%20wd%3AQ39524%20wd%3AQ144615%20wd%3AQ42013%20wd%3AQ733919%20wd%3AQ34105%20wd%3AQ4631%20wd%3AQ307871%20wd%3AQ4115732%20wd%3AQ328734%20wd%3AQ403629%20wd%3AQ3139180%20wd%3AQ2456904%20wd%3AQ1391679%20wd%3AQ4115731%20wd%3AQ4116139%20wd%3AQ3380878%20wd%3AQ446851%20wd%3AQ983586%20wd%3AQ699336%20wd%3AQ793859%20wd%3AQ224359%20wd%3AQ403740%20wd%3AQ400643%20wd%3AQ1722834%20wd%3AQ1391705%20wd%3AQ755840%20wd%3AQ365922%20wd%3AQ559232%20wd%3AQ220296%20wd%3AQ294765%20wd%3AQ57680%20wd%3AQ57728%20wd%3AQ16250142%20wd%3AQ54901515%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

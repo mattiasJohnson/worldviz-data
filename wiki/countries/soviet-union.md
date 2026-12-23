@@ -61,6 +61,32 @@ A former state, from 1922 to 1991. The person who led it did not always hold the
 | Valentin Pavlov | Premier | 1991-01-19 | 1991-08-22 | [^wikidata-p6] | feed:wikidata |
 | Ivan Silayev | Premier | 1991-09-06 | 1991-12-26 | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Nikolai Shvernik | Communist Party of the Soviet Union |  | 1991-08-29 | [^wikidata-parties] | feed:parties |
+| Konstantin Chernenko | Communist Party of the Soviet Union |  | 1991-08-29 | [^wikidata-parties] | feed:parties |
+| Alexei Rykov | Communist Party of the Soviet Union |  | 1991-08-29 | [^wikidata-parties] | feed:parties |
+| Kliment Voroshilov | Communist Party of the Soviet Union | 1903 | 1991-08-29 | [^wikidata-parties] | feed:parties |
+| Joseph Stalin | Communist Party of the Soviet Union | 1912-01-01 | 1953-03-05 | [^wikidata-parties] | feed:parties |
+| Anastas Mikoyan | Communist Party of the Soviet Union | 1915 | 1991-08-29 | [^wikidata-parties] | feed:parties |
+| Nikolai Bulganin | Communist Party of the Soviet Union | 1917 | 1975 | [^wikidata-parties] | feed:parties |
+| Mikhail Kalinin | Communist Party of the Soviet Union | 1918 | 1946 | [^wikidata-parties] | feed:parties |
+| Vladimir Lenin | Communist Party of the Soviet Union | 1918 | 1924 | [^wikidata-parties] | feed:parties |
+| Nikita Khrushchev | Communist Party of the Soviet Union | 1918 | 1991-08-29 | [^wikidata-parties] | feed:parties |
+| Vyacheslav Molotov | Communist Party of the Soviet Union | 1918-03-08 | 1962 | [^wikidata-parties] | feed:parties |
+| Georgy Malenkov | Communist Party of the Soviet Union | 1920 | 1991-08-29 | [^wikidata-parties] | feed:parties |
+| Vasily Kuznetsov | Communist Party of the Soviet Union | 1927 | 1991-08-29 | [^wikidata-parties] | feed:parties |
+| Alexei Kosygin | Communist Party of the Soviet Union | 1927 | 1980 | [^wikidata-parties] | feed:parties |
+| Nikolai Podgorny | Communist Party of the Soviet Union | 1930 | 1991-08-29 | [^wikidata-parties] | feed:parties |
+| Andrei Gromyko | Communist Party of the Soviet Union | 1931 | 1989 | [^wikidata-parties] | feed:parties |
+| Leonid Brezhnev | Communist Party of the Soviet Union | 1931-10-24 | 1982-11-10 | [^wikidata-parties] | feed:parties |
+| Yuri Andropov | Communist Party of the Soviet Union | 1939 | 1991-08-29 | [^wikidata-parties] | feed:parties |
+| Nikolai Tikhonov | Communist Party of the Soviet Union | 1940 | 1991-08-29 | [^wikidata-parties] | feed:parties |
+| Mikhail Gorbachev | Communist Party of the Soviet Union | 1950 | 1991 | [^wikidata-parties] | feed:parties |
+| Nikolai Ryzhkov | Communist Party of the Soviet Union | 1956 | 1991 | [^wikidata-parties] | feed:parties |
+
 [^wikidata-p35]: [Wikidata: Soviet Union, head of state](https://www.wikidata.org/wiki/Q15180#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Soviet Union, head of government](https://www.wikidata.org/wiki/Q15180#P6) (checked 2026-12-23 by feed:wikidata)
 [^leader-lenin]: [Wikipedia: List of leaders of the Soviet Union](https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union) "Vladimir Lenin ... 30 December 1922 ... 21 January 1924" (checked 2026-12-23 by agent)
@@ -71,3 +97,4 @@ A former state, from 1922 to 1991. The person who led it did not always hold the
 [^leader-andropov]: [Wikipedia: List of leaders of the Soviet Union](https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union) "Yuri Andropov ... 10 November 1982 ... 9 February 1984" (checked 2026-12-23 by agent)
 [^leader-chernenko]: [Wikipedia: List of leaders of the Soviet Union](https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union) "Konstantin Chernenko ... 9 February 1984 ... 10 March 1985" (checked 2026-12-23 by agent)
 [^leader-gorbachev]: [Wikipedia: List of leaders of the Soviet Union](https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union) "Mikhail Gorbachev ... 10 March 1985 ... 25 December 1991" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Soviet Union](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ229828%20wd%3AQ355639%20wd%3AQ186185%20wd%3AQ765165%20wd%3AQ152738%20wd%3AQ295781%20wd%3AQ325038%20wd%3AQ44071%20wd%3AQ127442%20wd%3AQ184267%20wd%3AQ30487%20wd%3AQ1394%20wd%3AQ294339%20wd%3AQ132899%20wd%3AQ855%20wd%3AQ180588%20wd%3AQ48093%20wd%3AQ35314%20wd%3AQ202770%20wd%3AQ315518%20wd%3AQ366524%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

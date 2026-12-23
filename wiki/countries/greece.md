@@ -171,6 +171,75 @@ A parliamentary republic where the prime minister and cabinet play the central r
 | Ioannis Sarmas | Prime Minister | 2023-05-25 | 2023-06-26 | [^sarmas] | agent |
 | Kyriakos Mitsotakis | Prime Minister | 2023-06-26 |  | [^mitsotakis][^sarmas] | agent |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Pavlos Kountouriotis | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Theodoros Pangalos | Liberal Party |  | 1961 | [^wikidata-parties] | feed:parties |
+| Michail Stasinopoulos | New Democracy |  |  | [^wikidata-parties] | feed:parties |
+| Konstantinos Karamanlis | New Democracy |  |  | [^wikidata-parties] | feed:parties |
+| Christos Sartzetakis | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Karolos Papoulias | PASOK |  |  | [^wikidata-parties] | feed:parties |
+| Prokopis Pavlopoulos | New Democracy |  |  | [^wikidata-parties] | feed:parties |
+| Katerina Sakellaropoulou | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Konstantinos Tasoulas | New Democracy |  |  | [^wikidata-parties] | feed:parties |
+| Theodoros Deligiannis | National Party |  | 1909 | [^wikidata-parties] | feed:parties |
+| Charilaos Trikoupis | New Party |  | 1910 | [^wikidata-parties] | feed:parties |
+| Nikolaos Deligiannis | National Party |  | 1909 | [^wikidata-parties] | feed:parties |
+| Georgios Theotokis | New Party |  | 1910 | [^wikidata-parties] | feed:parties |
+| Eleftherios Venizelos | Liberal Party |  | 1961 | [^wikidata-parties] | feed:parties |
+| Dimitrios Gounaris | People's Party |  | 1958 | [^wikidata-parties] | feed:parties |
+| Nikolaos Kalogeropoulos | People's Party |  | 1958 | [^wikidata-parties] | feed:parties |
+| Nikolaos Stratos | Liberal Party |  | 1961 | [^wikidata-parties] | feed:parties |
+| Petros Protopapadakis | People's Party |  | 1958 | [^wikidata-parties] | feed:parties |
+| Stylianos Gonatas | Liberal Party |  | 1961 | [^wikidata-parties] | feed:parties |
+| Themistoklis Sofoulis | Liberal Party |  | 1961 | [^wikidata-parties] | feed:parties |
+| Andreas Michalakopoulos | Liberal Party |  | 1961 | [^wikidata-parties] | feed:parties |
+| Georgios Kondylis | National Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Panagis Tsaldaris | People's Party |  | 1958 | [^wikidata-parties] | feed:parties |
+| Alexandros Othonaios | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Konstantinos Demertzis | Liberal Party |  | 1961 | [^wikidata-parties] | feed:parties |
+| Ioannis Metaxas | Freethinkers' Party |  | 1936-08-04 | [^wikidata-parties] | feed:parties |
+| Alexandros Koryzis | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Georgios Tsolakoglou | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ioannis Rallis | People's Party |  | 1958 | [^wikidata-parties] | feed:parties |
+| Georgios Papandreou | Centre Union |  | 1974 | [^wikidata-parties] | feed:parties |
+| Nikolaos Plastiras | National Progressive Center Union |  | 1961 | [^wikidata-parties] | feed:parties |
+| Petros Voulgaris | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Panagiotis Kanellopoulos | New Democracy |  |  | [^wikidata-parties] | feed:parties |
+| Panagiotis Poulitsas | Greek Rally |  | 1955 | [^wikidata-parties] | feed:parties |
+| Dimitrios Maximos | People's Party |  | 1958 | [^wikidata-parties] | feed:parties |
+| Alexandros Diomidis | Liberal Party |  | 1961 | [^wikidata-parties] | feed:parties |
+| Ioannis Theotokis | People's Party |  | 1958 | [^wikidata-parties] | feed:parties |
+| Alexandros Papagos | Greek Rally |  | 1955 | [^wikidata-parties] | feed:parties |
+| Panagiotis Pipinelis | National Radical Union |  | 1967 | [^wikidata-parties] | feed:parties |
+| Georgios Athanasiadis-Novas | Centre Union |  | 1974 | [^wikidata-parties] | feed:parties |
+| Adamantios Androutsopoulos | Greek junta |  | 1974-07-24 | [^wikidata-parties] | feed:parties |
+| Georgios Rallis | New Democracy |  |  | [^wikidata-parties] | feed:parties |
+| Andreas Papandreou | PASOK |  |  | [^wikidata-parties] | feed:parties |
+| Tzannis Tzannetakis | New Democracy |  |  | [^wikidata-parties] | feed:parties |
+| Ioannis Grivas | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Xenophon Zolotas | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Konstantinos Mitsotakis | New Democracy |  |  | [^wikidata-parties] | feed:parties |
+| Costas Simitis | PASOK |  |  | [^wikidata-parties] | feed:parties |
+| Kostas Karamanlis | New Democracy |  |  | [^wikidata-parties] | feed:parties |
+| Panayiotis Pikrammenos | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Vassiliki Thanou-Christophilou | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Kyriakos Mitsotakis | New Democracy |  |  | [^wikidata-parties] | feed:parties |
+| Georgios Kafantaris | Liberal Party | 1910 | 1928 | [^wikidata-parties] | feed:parties |
+| Panagiotis Kanellopoulos | National Unionist Party | 1935 | 1950 | [^wikidata-parties] | feed:parties |
+| Georgios Papadopoulos | Independent | 1967-04-21 | 1973-11-25 | [^wikidata-parties] | feed:parties |
+| Konstantinos Tsatsos | New Democracy | 1974 | 1987 | [^wikidata-parties] | feed:parties |
+| Antonis Samaras | New Democracy | 2004 | 2024 | [^wikidata-parties] | feed:parties |
+| Alexis Tsipras | Syriza | 2009 | 2025 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| New Democracy | centre-right to right | [^stands-new-democracy] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -366,3 +435,5 @@ A parliamentary republic where the prime minister and cabinet play the central r
 [^wikidata-elections]: [Wikidata: presidential elections, Greece](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ41%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2020-01-22]: [Wikipedia: 2020 Greek presidential election](https://en.wikipedia.org/wiki/2020_Greek_presidential_election) "22 January 2020 for the President of the Hellenic Republic ... Katerina Sakellaropoulou won the election with 261 votes" (checked 2026-12-23 by agent)
 [^election-2025-02-12]: [Wikipedia: 2025 Greek presidential election](https://en.wikipedia.org/wiki/2025_Greek_presidential_election) "The fourth round was held on 12 February 2025, where Konstantinos Tasoulas was elected as President of Greece" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Greece](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ374655%20wd%3AQ515693%20wd%3AQ156505%20wd%3AQ373532%20wd%3AQ365209%20wd%3AQ156806%20wd%3AQ344729%20wd%3AQ57303%20wd%3AQ3407316%20wd%3AQ57415743%20wd%3AQ20995518%20wd%3AQ471319%20wd%3AQ197692%20wd%3AQ387161%20wd%3AQ708300%20wd%3AQ205545%20wd%3AQ209529%20wd%3AQ548724%20wd%3AQ375380%20wd%3AQ528482%20wd%3AQ708293%20wd%3AQ1243858%20wd%3AQ545617%20wd%3AQ499601%20wd%3AQ167278%20wd%3AQ728895%20wd%3AQ959565%20wd%3AQ708377%20wd%3AQ189139%20wd%3AQ707214%20wd%3AQ471242%20wd%3AQ707184%20wd%3AQ311207%20wd%3AQ449445%20wd%3AQ1258656%20wd%3AQ708364%20wd%3AQ1392087%20wd%3AQ1225994%20wd%3AQ589978%20wd%3AQ1371479%20wd%3AQ312046%20wd%3AQ1371543%20wd%3AQ1371404%20wd%3AQ351483%20wd%3AQ252657%20wd%3AQ219256%20wd%3AQ316235%20wd%3AQ455676%20wd%3AQ318009%20wd%3AQ312013%20wd%3AQ155390%20wd%3AQ188978%20wd%3AQ318492%20wd%3AQ57806%20wd%3AQ312015%20wd%3AQ20855548%20wd%3AQ552751%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-new-democracy]: [Wikipedia: New Democracy (Greece)](https://en.wikipedia.org/wiki/New_Democracy_%28Greece%29) "New Democracy has been the main centre-right to right-wing political party of the country" (checked 2026-12-23 by agent)

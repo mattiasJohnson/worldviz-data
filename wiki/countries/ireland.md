@@ -67,6 +67,38 @@ A republic led by the taoiseach, its head of government.[^power]
 | Simon Harris | Taoiseach | 2024-04-09 | 2025-01-23 | [^wikidata-p6] | feed:wikidata |
 | Micheál Martin | Taoiseach | 2025-01-23 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Douglas Hyde | Sinn Féin |  |  | [^wikidata-parties] | feed:parties |
+| Erskine Hamilton Childers | Fianna Fáil |  |  | [^wikidata-parties] | feed:parties |
+| Cearbhall Ó Dálaigh | Fianna Fáil |  |  | [^wikidata-parties] | feed:parties |
+| Patrick Hillery | Fianna Fáil |  |  | [^wikidata-parties] | feed:parties |
+| John A. Costello | Fine Gael |  |  | [^wikidata-parties] | feed:parties |
+| Seán Lemass | Fianna Fáil |  |  | [^wikidata-parties] | feed:parties |
+| Jack Lynch | Fianna Fáil |  |  | [^wikidata-parties] | feed:parties |
+| Liam Cosgrave | Fine Gael |  |  | [^wikidata-parties] | feed:parties |
+| Charles Haughey | Fianna Fáil |  | 1999 | [^wikidata-parties] | feed:parties |
+| Garret FitzGerald | Fine Gael |  |  | [^wikidata-parties] | feed:parties |
+| Albert Reynolds | Fianna Fáil |  |  | [^wikidata-parties] | feed:parties |
+| John Bruton | Fine Gael |  |  | [^wikidata-parties] | feed:parties |
+| Bertie Ahern | Fianna Fáil |  | 2012 | [^wikidata-parties] | feed:parties |
+| Brian Cowen | Fianna Fáil |  |  | [^wikidata-parties] | feed:parties |
+| Enda Kenny | Fine Gael |  |  | [^wikidata-parties] | feed:parties |
+| Leo Varadkar | Fine Gael |  |  | [^wikidata-parties] | feed:parties |
+| Micheál Martin | Fianna Fáil |  |  | [^wikidata-parties] | feed:parties |
+| Simon Harris | Fine Gael |  |  | [^wikidata-parties] | feed:parties |
+| Seán T. O'Kelly | Fianna Fáil | 1926 |  | [^wikidata-parties] | feed:parties |
+| Éamon de Valera | Fianna Fáil | 1926 |  | [^wikidata-parties] | feed:parties |
+| Catherine Connolly | Independent | 2006 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Fianna Fáil | centre to centre-right | [^stands-fianna-fail] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -265,3 +297,5 @@ A republic led by the taoiseach, its head of government.[^power]
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Taoiseach)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ191827%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Taoiseach](https://en.wikipedia.org/wiki/Taoiseach) "The modern position of taoiseach was established by the 1937 Constitution of Ireland and is the most powerful role in Irish politics." (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Ireland](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ27%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Ireland](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ237951%20wd%3AQ327203%20wd%3AQ173347%20wd%3AQ356450%20wd%3AQ380894%20wd%3AQ310994%20wd%3AQ5052598%20wd%3AQ381690%20wd%3AQ467680%20wd%3AQ381681%20wd%3AQ381661%20wd%3AQ333735%20wd%3AQ1425313%20wd%3AQ380182%20wd%3AQ333701%20wd%3AQ154550%20wd%3AQ185272%20wd%3AQ57815%20wd%3AQ1728820%20wd%3AQ920403%20wd%3AQ7518922%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-fianna-fail]: [Wikipedia: Fianna Fáil](https://en.wikipedia.org/wiki/Fianna_F%C3%A1il) "is a centre to centre-right and conservative" (checked 2026-12-23 by agent)

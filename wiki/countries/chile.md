@@ -116,6 +116,42 @@ A republic led by a president who is both head of state and head of government.[
 | Gabriel Boric | President | 2022-03-11 | 2026-03-11 | [^wikidata-p6] | feed:wikidata |
 | José Antonio Kast | President | 2026-03-11 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Domingo Santa María | Liberal Party |  | 1966-05-11 | [^wikidata-parties] | feed:parties |
+| José Manuel Balmaceda | Liberal Party |  | 1966-05-11 | [^wikidata-parties] | feed:parties |
+| Jorge Montt | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Federico Errázuriz Echaurren | Liberal Party |  | 1966-05-11 | [^wikidata-parties] | feed:parties |
+| Aníbal Zañartu | Liberal Party |  | 1966-05-11 | [^wikidata-parties] | feed:parties |
+| Germán Riesco | Liberal Party |  | 1966-05-11 | [^wikidata-parties] | feed:parties |
+| Pedro Montt | National Party |  | 1933 | [^wikidata-parties] | feed:parties |
+| Elías Fernández Albano | National Party |  | 1933 | [^wikidata-parties] | feed:parties |
+| Emiliano Figueroa | Liberal Democratic Party |  | 1932 | [^wikidata-parties] | feed:parties |
+| Ramón Barros Luco | Liberal Party |  | 1966-05-11 | [^wikidata-parties] | feed:parties |
+| Juan Luis Sanfuentes | Liberal Democratic Party |  | 1932 | [^wikidata-parties] | feed:parties |
+| Arturo Alessandri | Liberal Party |  | 1966-05-11 | [^wikidata-parties] | feed:parties |
+| Luis Altamirano | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Emilio Bello Codesido | Liberal Democratic Party |  | 1932 | [^wikidata-parties] | feed:parties |
+| Pedro Opaso | Liberal Democratic Party |  | 1932 | [^wikidata-parties] | feed:parties |
+| Juan Esteban Montero | Radical Party of Chile |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Dávila | Socialist Party of Chile |  |  | [^wikidata-parties] | feed:parties |
+| Pedro Aguirre Cerda | Radical Party of Chile |  |  | [^wikidata-parties] | feed:parties |
+| Juan Antonio Ríos | Radical Party of Chile |  |  | [^wikidata-parties] | feed:parties |
+| Gabriel González Videla | Radical Party of Chile |  |  | [^wikidata-parties] | feed:parties |
+| Jorge Alessandri | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Eduardo Frei Montalva | Christian Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Salvador Allende | Socialist Party of Chile |  |  | [^wikidata-parties] | feed:parties |
+| Patricio Aylwin | Christian Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Eduardo Frei Ruiz-Tagle | Christian Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Michelle Bachelet | Socialist Party of Chile |  | 2018 | [^wikidata-parties] | feed:parties |
+| Ricardo Lagos | Party for Democracy | 1987 |  | [^wikidata-parties] | feed:parties |
+| Sebastián Piñera | Independent | 2010 | 2024 | [^wikidata-parties] | feed:parties |
+| Gabriel Boric | Social Convergence | 2018 | 2024 | [^wikidata-parties] | feed:parties |
+| Gabriel Boric | Frente Amplio | 2024 |  | [^wikidata-parties] | feed:parties |
+| José Antonio Kast | Independent | 2026 |  | [^wikidata-parties] | feed:parties |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -305,3 +341,4 @@ A republic led by a president who is both head of state and head of government.[
 [^pinochet]: [Wikipedia: Augusto Pinochet](https://en.wikipedia.org/wiki/Augusto_Pinochet) "President of Chile (de facto) In office 17 December 1974 – 11 March 1990" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Chile](https://en.wikipedia.org/wiki/Politics_of_Chile) "the President of Chile serves as both head of state and head of government ... Executive power is exercised by the president and their cabinet." (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Chile 4 16 Nov 2025 Nov 2029 4 16 Nov 2025 Nov 2029" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Chile](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1323%20wd%3AQ1322%20wd%3AQ1320%20wd%3AQ1319%20wd%3AQ1318%20wd%3AQ1300%20wd%3AQ1298%20wd%3AQ557128%20wd%3AQ887497%20wd%3AQ1294%20wd%3AQ857%20wd%3AQ848%20wd%3AQ520217%20wd%3AQ3724339%20wd%3AQ561586%20wd%3AQ879243%20wd%3AQ11970%20wd%3AQ845%20wd%3AQ820%20wd%3AQ815%20wd%3AQ576%20wd%3AQ475%20wd%3AQ440%20wd%3AQ335%20wd%3AQ326%20wd%3AQ331%20wd%3AQ320%20wd%3AQ306%20wd%3AQ16297876%20wd%3AQ5937916%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

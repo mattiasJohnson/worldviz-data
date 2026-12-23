@@ -48,6 +48,23 @@ A republic led by its president.[^power]
 | Joko Widodo | President | 2014-10-20 | 2024-10-20 | [^wikidata-p6] | feed:wikidata |
 | Prabowo Subianto | President | 2024-10-20 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Suharto | Golkar |  |  | [^wikidata-parties] | feed:parties |
+| B. J. Habibie | Golkar |  |  | [^wikidata-parties] | feed:parties |
+| Abdurrahman Wahid | National Awakening Party |  |  | [^wikidata-parties] | feed:parties |
+| Susilo Bambang Yudhoyono | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Joko Widodo | Indonesian Democratic Party of Struggle | 2004 | 2024 | [^wikidata-parties] | feed:parties |
+| Prabowo Subianto | Gerindra Party | 2008-02-06 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Gerindra Party | right to far right | [^stands-gerindra-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -255,3 +272,5 @@ A republic led by its president.[^power]
 [^power]: [Wikipedia: Indonesia](https://en.wikipedia.org/wiki/Indonesia) "The country is a presidential republic with an elected legislature" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Indonesia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ252%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2024-02-14]: [Wikipedia: 2024 Indonesian presidential election](https://en.wikipedia.org/wiki/2024_Indonesian_presidential_election) "held in Indonesia on 14 February 2024 ... the General Elections Commission (KPU) announced Prabowo's victory" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Indonesia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ44819%20wd%3AQ76156%20wd%3AQ76167%20wd%3AQ57405%20wd%3AQ3318231%20wd%3AQ2107268%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-gerindra-party]: [Wikipedia: Gerindra Party](https://en.wikipedia.org/wiki/Gerindra_Party) "Its political leaning has been described as right-wing to far-right or right-wing populist" (checked 2026-12-23 by agent)

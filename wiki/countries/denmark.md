@@ -76,6 +76,44 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | Lars Løkke Rasmussen | Prime Minister | 2015-06-28 | 2019-06-27 | [^wikidata-p6] | feed:wikidata |
 | Mette Frederiksen | Prime Minister | 2019-06-27 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Jacob Brønnum Scavenius Estrup | Højre |  | 1915 | [^wikidata-parties] | feed:parties |
+| Tage Reedtz-Thott | Højre |  | 1915 | [^wikidata-parties] | feed:parties |
+| Hugo Egmont Hørring | Højre |  | 1915 | [^wikidata-parties] | feed:parties |
+| Hannibal Sehested | Højre |  | 1915 | [^wikidata-parties] | feed:parties |
+| Niels Neergaard | Venstre |  |  | [^wikidata-parties] | feed:parties |
+| Ludvig Holstein-Ledreborg | Moderate Venstre |  |  | [^wikidata-parties] | feed:parties |
+| Carl Theodor Zahle | Danish Social Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Klaus Berntsen | Venstre |  |  | [^wikidata-parties] | feed:parties |
+| Thorvald Stauning | Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Thomas Madsen-Mygdal | Venstre |  |  | [^wikidata-parties] | feed:parties |
+| Vilhelm Buhl | Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Erik Scavenius | Danish Social Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Knud Kristensen | Venstre |  | 1953 | [^wikidata-parties] | feed:parties |
+| Hans Hedtoft | Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Erik Eriksen | Venstre |  |  | [^wikidata-parties] | feed:parties |
+| H. C. Hansen | Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Viggo Kampmann | Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Jens Otto Krag | Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Hilmar Baunsgaard | Danish Social Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Anker Jørgensen | Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Poul Hartling | Venstre |  |  | [^wikidata-parties] | feed:parties |
+| Poul Schlüter | Conservative People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Poul Nyrup Rasmussen | Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Anders Fogh Rasmussen | Venstre |  |  | [^wikidata-parties] | feed:parties |
+| Lars Løkke Rasmussen | Venstre |  | 2021-01-01 | [^wikidata-parties] | feed:parties |
+| Helle Thorning-Schmidt | Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Mette Frederiksen | Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Social Democrats | centre-left | [^stands-social-democrats] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -261,3 +299,5 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 [^wikidata-p35]: [Wikidata: Denmark, head of state](https://www.wikidata.org/wiki/Q35#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Denmark, head of government](https://www.wikidata.org/wiki/Q35#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Denmark](https://en.wikipedia.org/wiki/Denmark) "executive authority is exercised—formally, on behalf of the monarch—by the prime minister and other cabinet ministers" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Denmark](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1343877%20wd%3AQ1375050%20wd%3AQ1634992%20wd%3AQ1576188%20wd%3AQ1375094%20wd%3AQ1874069%20wd%3AQ1040851%20wd%3AQ264340%20wd%3AQ367557%20wd%3AQ982328%20wd%3AQ664052%20wd%3AQ731504%20wd%3AQ1335084%20wd%3AQ503087%20wd%3AQ710950%20wd%3AQ721358%20wd%3AQ918287%20wd%3AQ441330%20wd%3AQ727237%20wd%3AQ312881%20wd%3AQ348901%20wd%3AQ327190%20wd%3AQ311063%20wd%3AQ46052%20wd%3AQ182397%20wd%3AQ57652%20wd%3AQ5015%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-social-democrats]: [Wikipedia: List of political parties in Denmark](https://en.wikipedia.org/wiki/List_of_political_parties_in_Denmark) "Mette Frederiksen Social democracy Centre-left" (checked 2026-12-23 by agent)

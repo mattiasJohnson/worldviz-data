@@ -40,6 +40,22 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Ralph Gonsalves | Prime Minister | 2001-03-29 | 2025-11-28 | [^ralph-gonsalves] | agent |
 | Godwin Friday | Prime Minister | 2025-11-28 |  | [^godwin-friday] | agent |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Milton Cato | Saint Vincent Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| James Fitz-Allen Mitchell | New Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Arnhim Eustace | New Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Ralph Gonsalves | Unity Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Godwin Friday | New Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| New Democratic Party | centre-right | [^stands-new-democratic-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -179,3 +195,5 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^ralph-gonsalves]: [Wikipedia: Ralph Gonsalves](https://en.wikipedia.org/wiki/Ralph_Gonsalves) "Prime Minister of Saint Vincent and the Grenadines In office 29 March 2001 – 28 November 2025" (checked 2026-12-23 by agent)
 [^godwin-friday]: [Wikipedia: Godwin Friday](https://en.wikipedia.org/wiki/Godwin_Friday) "Prime Minister of Saint Vincent and the Grenadines Incumbent Assumed office 28 November 2025" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Saint Vincent and the Grenadines](https://en.wikipedia.org/wiki/Politics_of_Saint_Vincent_and_the_Grenadines) "acts on the advice of the prime minister and the cabinet ... the cabinet conducts affairs of state. The governor-general exercises ceremonial functions" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Saint Vincent and the Grenadines](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ165402%20wd%3AQ1281056%20wd%3AQ1268324%20wd%3AQ57800%20wd%3AQ28319076%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-new-democratic-party]: [Wikipedia: New Democratic Party (Saint Vincent and the Grenadines)](https://en.wikipedia.org/wiki/New_Democratic_Party_%28Saint_Vincent_and_the_Grenadines%29) "Political position Centre-right" (checked 2026-12-23 by agent)

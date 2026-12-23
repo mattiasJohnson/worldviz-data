@@ -112,6 +112,51 @@ A republic led by a president who is both head of state and head of government.[
 | Luis Lacalle Pou | President | 2020-03-01 | 2025-03-01 | [^wikidata-p6] | feed:wikidata |
 | Yamandú Orsi | President | 2025-03-01 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Yamandú Orsi | Broad Front |  |  | [^party-yamandu-orsi] | agent |
+| Julio Herrera y Obes | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Duncan Stewart | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| José Batlle y Ordóñez | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Feliciano Viera | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Baltasar Brum | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Alfredo Baldomir | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Juan José de Amézaga | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Tomás Berreta | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Luis Batlle Berres | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Andrés Martínez Trueba | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Alberto Fermín Zubiría | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Arturo Lezama | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Carlos Fischer | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Martín Echegoyen | National Party |  |  | [^wikidata-parties] | feed:parties |
+| Benito Nardone | National Party |  |  | [^wikidata-parties] | feed:parties |
+| Eduardo Víctor Haedo | National Party |  |  | [^wikidata-parties] | feed:parties |
+| Faustino Harrison | National Party |  |  | [^wikidata-parties] | feed:parties |
+| Daniel Fernández Crespo | National Party |  |  | [^wikidata-parties] | feed:parties |
+| Luis Giannattasio | National Party |  |  | [^wikidata-parties] | feed:parties |
+| Washington Beltrán | National Party |  |  | [^wikidata-parties] | feed:parties |
+| Alberto Héber Usher | National Party |  |  | [^wikidata-parties] | feed:parties |
+| Carlos María Penadés | National Party |  |  | [^wikidata-parties] | feed:parties |
+| Óscar Diego Gestido | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Jorge Pacheco Areco | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Juan María Bordaberry | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Alberto Demicheli | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Aparicio Méndez | National Party |  |  | [^wikidata-parties] | feed:parties |
+| Gregorio Conrado Álvarez | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Rafael Addiego Bruno | Civic Union |  |  | [^wikidata-parties] | feed:parties |
+| Julio María Sanguinetti | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Luis Alberto Lacalle | National Party |  |  | [^wikidata-parties] | feed:parties |
+| Jorge Batlle | Colorado Party |  |  | [^wikidata-parties] | feed:parties |
+| Luis Lacalle Pou | National Party |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Broad Front | centre-left to left | [^stands-broad-front] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -278,3 +323,6 @@ A republic led by a president who is both head of state and head of government.[
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ4524807%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Uruguay](https://en.wikipedia.org/wiki/President_of_Uruguay) "is the head of state and head of government of Uruguay" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Uruguay 5 27 Oct 2024 28 Oct 2029 5 27 Oct 2024 28 Oct 2029" (checked 2026-12-23 by agent)
+[^stands-broad-front]: [Wikipedia: Broad Front (Uruguay)](https://en.wikipedia.org/wiki/Broad_Front_%28Uruguay%29) "Political position Centre-left to left-wing" (checked 2026-12-23 by agent)
+[^party-yamandu-orsi]: [Wikipedia: Broad Front (Uruguay)](https://en.wikipedia.org/wiki/Broad_Front_%28Uruguay%29) "it has been the ruling party of Uruguay ... and has produced three presidents ... and Yamandú Orsi" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Uruguay](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ885858%20wd%3AQ885877%20wd%3AQ15145%20wd%3AQ744145%20wd%3AQ728478%20wd%3AQ879020%20wd%3AQ879025%20wd%3AQ879007%20wd%3AQ728925%20wd%3AQ522975%20wd%3AQ535797%20wd%3AQ2562362%20wd%3AQ885865%20wd%3AQ179136%20wd%3AQ2518653%20wd%3AQ2561833%20wd%3AQ2725121%20wd%3AQ2530099%20wd%3AQ878635%20wd%3AQ583922%20wd%3AQ2355998%20wd%3AQ8264060%20wd%3AQ293318%20wd%3AQ367083%20wd%3AQ313531%20wd%3AQ471250%20wd%3AQ471275%20wd%3AQ365334%20wd%3AQ455687%20wd%3AQ311428%20wd%3AQ336253%20wd%3AQ15147%20wd%3AQ6800406%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

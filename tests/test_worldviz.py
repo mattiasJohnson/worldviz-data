@@ -14,7 +14,7 @@ from pathlib import Path
 from unittest import mock
 
 from worldviz import build, check, htmltext, inbox, merge, model, nightly, review, verify
-from worldviz.feeds import factbook, german_states, minerals, presidents, trade, wikidata
+from worldviz.feeds import factbook, german_states, minerals, parties, presidents, trade, wikidata
 from worldviz.model import Page, Ref, holder, load, load_all, parse, render
 
 PAGE = """---
@@ -231,6 +231,47 @@ class Presidents(unittest.TestCase):
         p = page()
         p.tables["Presidential elections"] = [{"Date": "2025-01-01", "Winner": "Bo New", "Ref": "[^w]", "By": "feed:presidents"}]
         self.assertIn("winner of a presidential election", " ".join(review.reasons(page(), p, "2026-06-01")))
+
+
+class Parties(unittest.TestCase):
+    TERM = [{"from": "2020-01-01", "to": ""}]
+
+    def m(self, party, start="", end="", best=False):
+        return {"party": party, "from": start, "to": end, "best": best}
+
+    def names(self, *member):
+        use, unclear = parties.during(self.TERM, list(member))
+        return [m["party"] for m in use], unclear
+
+    def test_only_the_time_in_office_counts(self):
+        self.assertEqual(self.names(self.m("Old", "1990", "2005"), self.m("New", "2005")), (["New"], False))
+
+    def test_changing_party_in_office_keeps_both(self):
+        self.assertEqual(self.names(self.m("A", "2001", "2022-05-01"), self.m("B", "2022-05-01")), (["A", "B"], False))
+
+    def test_two_at_once_are_left_out_unless_one_is_preferred_or_dated(self):
+        self.assertEqual(self.names(self.m("A"), self.m("B")), ([], True))
+        self.assertEqual(self.names(self.m("A"), self.m("B", best=True)), (["B"], False))
+        self.assertEqual(self.names(self.m("A"), self.m("B", "2001")), (["B"], False))
+
+    def test_a_party_may_have_a_number_in_its_name(self):
+        self.assertEqual(parties.party_name({"title": "Democrats 66"}), "Democrats 66")
+        self.assertIsNone(parties.party_name({"title": "x <b> is gay"}))
+
+    def test_a_persons_row_replaces_wikidatas(self):
+        p = page()
+        p.meta["wikidata"] = "Q1"
+        p.tables["Leaders' parties"] = [{"Name": "Bo New", "Party": "Independent", "From": "2016", "To": "", "Ref": "[^a]", "By": "agent"}]
+        with mock.patch.object(parties, "asked", return_value=({"Q2": [self.m("Q3")]}, "2026-02-02")), mock.patch.object(parties, "names", return_value={"Q3": {"title": "Greens"}}), \
+                mock.patch.object(parties, "KNOWN", mock.Mock(exists=lambda: True, read_text=lambda **k: '{"Q2": ["Bo New", "Bo New"]}')):
+            parties.run([p], "2026-02-02")
+        self.assertEqual([r["Party"] for r in p.tables["Leaders' parties"]], ["Independent"])
+
+    def test_a_position_is_one_of_the_words(self):
+        p = page()
+        for word, good in (("centre to centre-left", True), ("moderate", False)):
+            p.tables["Party positions"] = [{"Party": "A", "Position": word, "Ref": "[^a]", "By": "agent"}]
+            self.assertEqual(any("Position" in e for e in check.check_page(p)[0]), not good)
 
 
 class Inbox(unittest.TestCase):

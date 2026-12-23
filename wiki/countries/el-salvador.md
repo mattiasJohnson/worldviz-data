@@ -100,6 +100,22 @@ A republic led by a president who is both head of state and head of government.[
 | Salvador Sánchez Cerén | President | 2014-06-01 | 2019-06-01 | [^wikidata-p6] | feed:wikidata |
 | Nayib Bukele | President | 2019-06-01 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Fidel Sánchez Hernández | National Coalition Party |  |  | [^wikidata-parties] | feed:parties |
+| Arturo Armando Molina | National Coalition Party |  |  | [^wikidata-parties] | feed:parties |
+| Álvaro Magaña | Nonpartisanship |  |  | [^wikidata-parties] | feed:parties |
+| José Napoleón Duarte | Christian Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Alfredo Cristiani | Nationalist Republican Alliance |  |  | [^wikidata-parties] | feed:parties |
+| Armando Calderón Sol | Nationalist Republican Alliance |  |  | [^wikidata-parties] | feed:parties |
+| Francisco Flores Pérez | Nationalist Republican Alliance |  |  | [^wikidata-parties] | feed:parties |
+| Antonio Saca | Nationalist Republican Alliance |  |  | [^wikidata-parties] | feed:parties |
+| Mauricio Funes | Farabundo Martí National Liberation Front |  |  | [^wikidata-parties] | feed:parties |
+| Salvador Sánchez Cerén | Farabundo Martí National Liberation Front |  |  | [^wikidata-parties] | feed:parties |
+| Nayib Bukele | Nuevas Ideas | 2017 |  | [^party-nayib-bukele] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -264,3 +280,5 @@ A republic led by a president who is both head of state and head of government.[
 [^junta]: [Wikipedia: Revolutionary Government Junta of El Salvador](https://en.wikipedia.org/wiki/Revolutionary_Government_Junta_of_El_Salvador) "joint civilian-military dictatorships that ruled El Salvador between 15 October 1979 and 2 May 1982" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: President of El Salvador](https://en.wikipedia.org/wiki/President_of_El_Salvador) "is the head of state and head of government of El Salvador" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2027 Salvadoran general election](https://en.wikipedia.org/wiki/2027_Salvadoran_general_election) "Presidential elections are scheduled to be held in El Salvador on 28 February 2027" (checked 2026-12-23 by agent)
+[^party-nayib-bukele]: [Wikipedia: Nayib Bukele](https://en.wikipedia.org/wiki/Nayib_Bukele) "Party Nuevas Ideas (since 2017)" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, El Salvador](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ887693%20wd%3AQ715119%20wd%3AQ250808%20wd%3AQ360283%20wd%3AQ365374%20wd%3AQ381018%20wd%3AQ381002%20wd%3AQ211000%20wd%3AQ57342%20wd%3AQ936831%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

@@ -45,6 +45,26 @@ A republic where the prime minister and cabinet govern, and the president acts o
 | Freundel Stuart | Prime Minister | 2010-10-23 | 2018-05-25 | [^wikidata-p6] | feed:wikidata |
 | Mia Mottley | Prime Minister | 2018-05-25 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Sandra Mason | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Jeffrey Bostic | Barbados Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Errol Barrow | Democratic Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Tom Adams | Barbados Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Lloyd Erskine Sandiford | Democratic Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Owen Arthur | Barbados Labour Party |  | 2014 | [^wikidata-parties] | feed:parties |
+| David Thompson | Democratic Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Freundel Stuart | Democratic Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Mia Mottley | Barbados Labour Party |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Barbados Labour Party | centre-left | [^stands-barbados-labour-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -188,3 +208,5 @@ A republic where the prime minister and cabinet govern, and the president acts o
 [^jeffrey-bostic]: [Wikipedia: Jeffrey Bostic](https://en.wikipedia.org/wiki/Jeffrey_Bostic) "President of Barbados Incumbent Assumed office 30 November 2025" (checked 2026-12-23 by agent)
 [^bernard-st-john]: [Wikipedia: Harold Bernard St. John](https://en.wikipedia.org/wiki/Harold_Bernard_St._John) "Prime Minister of Barbados In office 11 March 1985 – 29 May 1986" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Barbados](https://en.wikipedia.org/wiki/Politics_of_Barbados) "is exercised by the President on the advice of the prime minister and Cabinet, who together, form the government" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Barbados](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ9333540%20wd%3AQ107718230%20wd%3AQ1361644%20wd%3AQ259189%20wd%3AQ114622%20wd%3AQ356389%20wd%3AQ310082%20wd%3AQ57709%20wd%3AQ6827147%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-barbados-labour-party]: [Wikipedia: Barbados Labour Party](https://en.wikipedia.org/wiki/Barbados_Labour_Party) "the BLP has been broadly described as a centre-left social-democratic party" (checked 2026-12-23 by agent)

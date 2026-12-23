@@ -191,6 +191,90 @@ A republic where the president holds the leading role and appoints the prime min
 | François Bayrou | Prime Minister | 2024-12-13 | 2025-09-09 | [^wikidata-p6] | feed:wikidata |
 | Sébastien Lecornu | Prime Minister | 2025-09-09 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Jules Grévy | French Republican Left |  |  | [^wikidata-parties] | feed:parties |
+| Sadi Carnot | French Republican Left |  |  | [^wikidata-parties] | feed:parties |
+| Charles Dupuy | Moderate Republicans |  | 1901 | [^wikidata-parties] | feed:parties |
+| Jean Casimir-Perier | French Republican Left |  |  | [^wikidata-parties] | feed:parties |
+| Félix Faure | Progressive Republicans |  |  | [^wikidata-parties] | feed:parties |
+| Émile Loubet | Democratic Republican Alliance |  | 1949-01-06 | [^wikidata-parties] | feed:parties |
+| Armand Fallières | Democratic Republican Alliance |  | 1949-01-06 | [^wikidata-parties] | feed:parties |
+| Raymond Poincaré | Democratic Republican Alliance |  | 1949-01-06 | [^wikidata-parties] | feed:parties |
+| Paul Deschanel | Democratic Republican Alliance |  | 1949-01-06 | [^wikidata-parties] | feed:parties |
+| Alexandre Millerand | French Section of the Workers' International |  | 1969 | [^wikidata-parties] | feed:parties |
+| Frédéric François-Marsal | Republican Federation |  | 1940 | [^wikidata-parties] | feed:parties |
+| Gaston Doumergue | Radical Party |  |  | [^wikidata-parties] | feed:parties |
+| Paul Doumer | Radical Party |  |  | [^wikidata-parties] | feed:parties |
+| Albert Lebrun | Democratic Republican Alliance |  | 1949-01-06 | [^wikidata-parties] | feed:parties |
+| Vincent Auriol | French Section of the Workers' International |  | 1969 | [^wikidata-parties] | feed:parties |
+| Charles de Gaulle | Union of Democrats for the Republic |  | 1976-12-05 | [^wikidata-parties] | feed:parties |
+| Charles de Freycinet | Moderate Republicans |  | 1901 | [^wikidata-parties] | feed:parties |
+| René Goblet | Republican, Radical and Radical-Socialist Party |  | 1972 | [^wikidata-parties] | feed:parties |
+| Maurice Rouvier | Association nationale républicaine |  | 1903-11-01 | [^wikidata-parties] | feed:parties |
+| Alexandre Ribot | Moderate Republicans |  | 1901 | [^wikidata-parties] | feed:parties |
+| Léon Bourgeois | Republican, Radical and Radical-Socialist Party |  | 1972 | [^wikidata-parties] | feed:parties |
+| Jules Méline | Democratic Republican Alliance |  | 1949-01-06 | [^wikidata-parties] | feed:parties |
+| Pierre Waldeck-Rousseau | Moderate Republicans |  | 1901 | [^wikidata-parties] | feed:parties |
+| Émile Combes | Radical Party |  |  | [^wikidata-parties] | feed:parties |
+| Ferdinand Sarrien | Radical Party |  |  | [^wikidata-parties] | feed:parties |
+| Ernest Monis | Radical Party |  |  | [^wikidata-parties] | feed:parties |
+| Louis Barthou | Democratic Republican Alliance |  | 1949-01-06 | [^wikidata-parties] | feed:parties |
+| Paul Painlevé | Republican-Socialist Party |  | 1934 | [^wikidata-parties] | feed:parties |
+| Georges Leygues | Democratic Republican Alliance |  | 1949-01-06 | [^wikidata-parties] | feed:parties |
+| Théodore Steeg | Republican, Radical and Radical-Socialist Party |  | 1972 | [^wikidata-parties] | feed:parties |
+| Fernand Bouisson | French Section of the Workers' International |  | 1969 | [^wikidata-parties] | feed:parties |
+| Léon Blum | French Section of the Workers' International |  | 1969 | [^wikidata-parties] | feed:parties |
+| Paul Reynaud | Democratic Republican Alliance |  | 1949-01-06 | [^wikidata-parties] | feed:parties |
+| Philippe Pétain | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Henri Queuille | Republican, Radical and Radical-Socialist Party |  | 1972 | [^wikidata-parties] | feed:parties |
+| René Pleven | Democratic and Socialist Union of the Resistance |  | 1964 | [^wikidata-parties] | feed:parties |
+| Antoine Pinay | National Centre of Independents and Peasants |  |  | [^wikidata-parties] | feed:parties |
+| René Mayer | Republican, Radical and Radical-Socialist Party |  | 1972 | [^wikidata-parties] | feed:parties |
+| Joseph Laniel | Centre républicain |  |  | [^wikidata-parties] | feed:parties |
+| Maurice Bourgès-Maunoury | Republican, Radical and Radical-Socialist Party |  | 1972 | [^wikidata-parties] | feed:parties |
+| Pierre Pflimlin | Popular Republican Movement |  | 1967 | [^wikidata-parties] | feed:parties |
+| Raymond Barre | Union for French Democracy |  | 2007 | [^wikidata-parties] | feed:parties |
+| Pierre Mauroy | Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Laurent Fabius | Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Édith Cresson | Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Pierre Bérégovoy | Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Lionel Jospin | Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Jean-Marc Ayrault | Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Michel Barnier | The Republicans |  |  | [^wikidata-parties] | feed:parties |
+| Pierre-Étienne Flandin | Democratic Republican Alliance | 1914 | 1940 | [^wikidata-parties] | feed:parties |
+| Guy Mollet | French Section of the Workers' International | 1923 | 1969 | [^wikidata-parties] | feed:parties |
+| Pierre Mendès France | Republican, Radical and Radical-Socialist Party | 1924 | 1959 | [^wikidata-parties] | feed:parties |
+| Georges Pompidou | Union for the New Republic | 1958 | 1968 | [^wikidata-parties] | feed:parties |
+| Alain Poher | Democratic Centre | 1966 | 1976 | [^wikidata-parties] | feed:parties |
+| Georges Pompidou | Union of Democrats for the Republic | 1968 | 1974 | [^wikidata-parties] | feed:parties |
+| François Mitterrand | Socialist Party | 1971 | 1996 | [^wikidata-parties] | feed:parties |
+| Jacques Chirac | Union of Democrats for the Republic | 1971 | 1976 | [^wikidata-parties] | feed:parties |
+| Michel Rocard | Socialist Party | 1974 |  | [^wikidata-parties] | feed:parties |
+| Jacques Chirac | Rally for the Republic | 1976 | 2002 | [^wikidata-parties] | feed:parties |
+| Édouard Balladur | Rally for the Republic | 1976 | 2002 | [^wikidata-parties] | feed:parties |
+| François Hollande | Socialist Party | 1979 |  | [^wikidata-parties] | feed:parties |
+| Manuel Valls | Socialist Party | 1980 | 2017 | [^wikidata-parties] | feed:parties |
+| Jacques Chirac | Union for a Popular Movement | 2002 | 2007 | [^wikidata-parties] | feed:parties |
+| Nicolas Sarkozy | Union for a Popular Movement | 2002 | 2015 | [^wikidata-parties] | feed:parties |
+| Dominique de Villepin | Union for a Popular Movement | 2002 | 2011 | [^wikidata-parties] | feed:parties |
+| François Fillon | Union for a Popular Movement | 2002-11-17 | 2015-05-30 | [^wikidata-parties] | feed:parties |
+| François Bayrou | Democratic Movement | 2007 |  | [^wikidata-parties] | feed:parties |
+| Édouard Philippe | The Republicans | 2015 | 2018 | [^wikidata-parties] | feed:parties |
+| Gabriel Attal | Renaissance | 2016 |  | [^wikidata-parties] | feed:parties |
+| Emmanuel Macron | Renaissance | 2016-04 |  | [^wikidata-parties] | feed:parties |
+| Élisabeth Borne | Renaissance | 2017 |  | [^wikidata-parties] | feed:parties |
+| Sébastien Lecornu | Renaissance | 2017 |  | [^party-sebastien-lecornu] | agent |
+| Jean Castex | Renaissance | 2020 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Renaissance | centre to centre-right | [^stands-renaissance] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -427,3 +511,6 @@ A republic where the president holds the leading role and appoints the prime min
 [^jospin]: [Wikipedia: Lionel Jospin](https://en.wikipedia.org/wiki/Lionel_Jospin) "Prime Minister of France In office 2 June 1997 – 6 May 2002" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, France](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ142%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2022-04-24]: [Wikipedia: 2022 French presidential election](https://en.wikipedia.org/wiki/2022_French_presidential_election) "held in France on 10 and 24 April 2022 ... incumbent Emmanuel Macron defeated Marine Le Pen and was re-elected as President of France" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, France](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ296083%20wd%3AQ215778%20wd%3AQ356032%20wd%3AQ315656%20wd%3AQ296076%20wd%3AQ169502%20wd%3AQ296673%20wd%3AQ191974%20wd%3AQ309995%20wd%3AQ274540%20wd%3AQ459212%20wd%3AQ296064%20wd%3AQ12680%20wd%3AQ158749%20wd%3AQ158772%20wd%3AQ2042%20wd%3AQ12950%20wd%3AQ2185%20wd%3AQ2038%20wd%3AQ2105%20wd%3AQ329%20wd%3AQ157%20wd%3AQ3052772%20wd%3AQ317957%20wd%3AQ559645%20wd%3AQ471293%20wd%3AQ358387%20wd%3AQ217706%20wd%3AQ459914%20wd%3AQ358452%20wd%3AQ275020%20wd%3AQ718698%20wd%3AQ561583%20wd%3AQ271887%20wd%3AQ315434%20wd%3AQ728806%20wd%3AQ717905%20wd%3AQ471296%20wd%3AQ459510%20wd%3AQ18434%20wd%3AQ161076%20wd%3AQ5721%20wd%3AQ455655%20wd%3AQ314545%20wd%3AQ356724%20wd%3AQ382070%20wd%3AQ328240%20wd%3AQ314265%20wd%3AQ314006%20wd%3AQ380992%20wd%3AQ328504%20wd%3AQ12957%20wd%3AQ156511%20wd%3AQ217070%20wd%3AQ12946%20wd%3AQ230861%20wd%3AQ298355%20wd%3AQ12959%20wd%3AQ187099%20wd%3AQ131660%20wd%3AQ101410%20wd%3AQ7711%20wd%3AQ10287%20wd%3AQ3579995%20wd%3AQ3171170%20wd%3AQ20020731%20wd%3AQ30339350%20wd%3AQ438465%20wd%3AQ12963%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-renaissance]: [Wikipedia: Renaissance (French political party)](https://en.wikipedia.org/wiki/Renaissance_%28French_political_party%29) "typically described as liberal and centrist or centre-right" (checked 2026-12-23 by agent)
+[^party-sebastien-lecornu]: [Wikipedia: Sébastien Lecornu](https://en.wikipedia.org/wiki/S%C3%A9bastien_Lecornu) "Party Renaissance (since 2017)" (checked 2026-12-23 by agent)

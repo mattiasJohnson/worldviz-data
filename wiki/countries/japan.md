@@ -140,6 +140,67 @@ A monarchy where the prime minister holds executive power under the constitution
 | Shigeru Ishiba | Prime Minister | 2024-10-01 | 2025-10-21 | [^wikidata-p6] | feed:wikidata |
 | Sanae Takaichi | Prime Minister | 2025-10-21 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Itō Hirobumi | Rikken Seiyūkai |  | 1940-07-30 | [^wikidata-parties] | feed:parties |
+| Matsukata Masayoshi | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ōkuma Shigenobu | Rikken Dōshikai |  | 1916-10-10 | [^wikidata-parties] | feed:parties |
+| Katsura Tarō | Rikken Dōshikai |  | 1916-10-10 | [^wikidata-parties] | feed:parties |
+| Saionji Kinmochi | Rikken Seiyūkai |  | 1940-07-30 | [^wikidata-parties] | feed:parties |
+| Hara Takashi | Rikken Seiyūkai |  | 1940-07-30 | [^wikidata-parties] | feed:parties |
+| Takahashi Korekiyo | Rikken Seiyūkai |  | 1940-07-30 | [^wikidata-parties] | feed:parties |
+| Katō Takaaki | Kenseikai |  | 1927-06-27 | [^wikidata-parties] | feed:parties |
+| Tanaka Giichi | Rikken Seiyūkai |  | 1940-07-30 | [^wikidata-parties] | feed:parties |
+| Hamaguchi Osachi | Constitutional Democratic Party |  | 1940-08-16 | [^wikidata-parties] | feed:parties |
+| Inukai Tsuyoshi | Rikken Seiyūkai |  | 1940-07-30 | [^wikidata-parties] | feed:parties |
+| Kōki Hirota | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Senjūrō Hayashi | Imperial Rule Assistance Association |  | 1945-06-13 | [^wikidata-parties] | feed:parties |
+| Fumimaro Konoe | Imperial Rule Assistance Association |  | 1945-06-13 | [^wikidata-parties] | feed:parties |
+| Nobuyuki Abe | Independent |  | 1940 | [^wikidata-parties] | feed:parties |
+| Mitsumasa Yonai | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Hideki Tojo | Imperial Rule Assistance Association |  | 1945-06-13 | [^wikidata-parties] | feed:parties |
+| Kuniaki Koiso | Imperial Rule Assistance Association |  | 1945-06-13 | [^wikidata-parties] | feed:parties |
+| Kantarō Suzuki | Imperial Rule Assistance Association |  | 1945-06-13 | [^wikidata-parties] | feed:parties |
+| Ichirō Hatoyama | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Nobusuke Kishi | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Hayato Ikeda | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Eisaku Satō | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Kakuei Tanaka | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Takeo Fukuda | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Masayoshi Ōhira | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Masayoshi Ito | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Zenkō Suzuki | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Yasuhiro Nakasone | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Noboru Takeshita | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Sōsuke Uno | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Kiichi Miyazawa | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Ryutaro Hashimoto | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Keizō Obuchi | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Yoshirō Mori | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Junichiro Koizumi | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Yasuo Fukuda | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Tarō Asō | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Yoshihide Suga | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Fumio Kishida | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Sanae Takaichi | Liberal Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Wakatsuki Reijirō | Kenseikai | 1916 | 1927 | [^wikidata-parties] | feed:parties |
+| Wakatsuki Reijirō | Constitutional Democratic Party | 1927 | 1940 | [^wikidata-parties] | feed:parties |
+| Hitoshi Ashida | Democratic Party | 1947-03 | 1950-04-28 | [^wikidata-parties] | feed:parties |
+| Tomiichi Murayama | Japan Socialist Party | 1948 | 1996 | [^wikidata-parties] | feed:parties |
+| Tanzan Ishibashi | Liberal Democratic Party | 1955 | 1973 | [^wikidata-parties] | feed:parties |
+| Takeo Miki | Liberal Democratic Party | 1955 | 1988 | [^wikidata-parties] | feed:parties |
+| Morihiro Hosokawa | Japan New Party | 1992 | 1994 | [^wikidata-parties] | feed:parties |
+| Shinzo Abe | Liberal Democratic Party | 1993 |  | [^wikidata-parties] | feed:parties |
+| Shigeru Ishiba | Liberal Democratic Party | 1997-03 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Liberal Democratic Party | right | [^stands-liberal-democratic-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -337,3 +398,5 @@ A monarchy where the prime minister holds executive power under the constitution
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ274948%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Japan](https://en.wikipedia.org/wiki/Prime_Minister_of_Japan) "The modern constitution, adopted in 1947, transferred formal executive powers from the emperor to the prime minister" (checked 2026-12-23 by agent)
 [^occupation]: [Wikipedia: Occupation of Japan](https://en.wikipedia.org/wiki/Occupation_of_Japan) "It came into effect on April 28, 1952, formally ending all occupation powers of the Allied forces and restoring full sovereignty to Japan" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Japan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ174971%20wd%3AQ714039%20wd%3AQ243141%20wd%3AQ159048%20wd%3AQ297628%20wd%3AQ315553%20wd%3AQ315842%20wd%3AQ315563%20wd%3AQ335177%20wd%3AQ145416%20wd%3AQ351661%20wd%3AQ354687%20wd%3AQ351652%20wd%3AQ351665%20wd%3AQ315594%20wd%3AQ315574%20wd%3AQ715231%20wd%3AQ160847%20wd%3AQ315549%20wd%3AQ335198%20wd%3AQ315725%20wd%3AQ333589%20wd%3AQ351656%20wd%3AQ315572%20wd%3AQ299142%20wd%3AQ179871%20wd%3AQ297644%20wd%3AQ317675%20wd%3AQ315584%20wd%3AQ315568%20wd%3AQ744989%20wd%3AQ315551%20wd%3AQ250828%20wd%3AQ315561%20wd%3AQ315591%20wd%3AQ315565%20wd%3AQ315555%20wd%3AQ310126%20wd%3AQ309374%20wd%3AQ313339%20wd%3AQ233499%20wd%3AQ130852%20wd%3AQ132345%20wd%3AQ101137%20wd%3AQ132596%20wd%3AQ122465%20wd%3AQ359480%20wd%3AQ1335527%20wd%3AQ1705028%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-liberal-democratic-party]: [Wikipedia: Liberal Democratic Party (Japan)](https://en.wikipedia.org/wiki/Liberal_Democratic_Party_%28Japan%29) "being on the right-wing of the political spectrum" (checked 2026-12-23 by agent)

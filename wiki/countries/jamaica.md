@@ -47,6 +47,26 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Portia Simpson-Miller | Prime Minister | 2012-01-05 | 2016-03-03 | [^wikidata-p6-earlier] | feed:wikidata |
 | Andrew Holness | Prime Minister | 2016-03-03 |  | [^wikidata-p6-earlier] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Alexander Bustamante | Jamaica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Donald Sangster | Jamaica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Hugh Shearer | Jamaica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Michael Manley | People's National Party |  |  | [^wikidata-parties] | feed:parties |
+| Edward Seaga | Jamaica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| P. J. Patterson | People's National Party |  |  | [^wikidata-parties] | feed:parties |
+| Portia Simpson-Miller | People's National Party |  |  | [^wikidata-parties] | feed:parties |
+| Bruce Golding | Jamaica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Andrew Holness | Jamaica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Jamaica Labour Party | centre-right | [^stands-jamaica-labour-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -194,3 +214,5 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1430943%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^michael-manley]: [Wikipedia: Michael Manley](https://en.wikipedia.org/wiki/Michael_Manley) "Prime Minister of Jamaica In office 10 February 1989 – 30 March 1992" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Jamaica](https://en.wikipedia.org/wiki/Politics_of_Jamaica) "The Constitution vests executive power in the Cabinet, led by the prime minister." (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Jamaica](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ265034%20wd%3AQ1240351%20wd%3AQ982324%20wd%3AQ365395%20wd%3AQ470950%20wd%3AQ109130%20wd%3AQ57597%20wd%3AQ315662%20wd%3AQ505200%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-jamaica-labour-party]: [Wikipedia: Jamaica Labour Party](https://en.wikipedia.org/wiki/Jamaica_Labour_Party) "Political position Centre-right" (checked 2026-12-23 by agent)

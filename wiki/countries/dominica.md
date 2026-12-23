@@ -49,6 +49,30 @@ A republic where the prime minister leads the government.[^power]
 | Pierre Charles | Prime Minister | 2000-10-03 | 2004-01-06 | [^wikidata-p6] | feed:wikidata |
 | Roosevelt Skerrit | Prime Minister | 2004-01-08 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Clarence Seignoret | Dominica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Crispin Sorhaindo | Dominica Freedom Party |  |  | [^wikidata-parties] | feed:parties |
+| Vernon Shaw | United Workers' Party |  |  | [^wikidata-parties] | feed:parties |
+| Eliud Williams | Dominica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Charles Savarin | Dominica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Sylvanie Burton | Dominica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Patrick John | Dominica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Oliver Seraphin | Dominica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Eugenia Charles | Dominica Freedom Party |  |  | [^wikidata-parties] | feed:parties |
+| Edison James | United Workers' Party |  |  | [^wikidata-parties] | feed:parties |
+| Rosie Douglas | Dominica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Pierre Charles | Dominica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Roosevelt Skerrit | Dominica Labour Party |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Dominica Labour Party | centre-left | [^stands-dominica-labour-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -188,3 +212,5 @@ A republic where the prime minister leads the government.[^power]
 [^wikidata-p6]: [Wikidata: Dominica, head of government](https://www.wikidata.org/wiki/Q784#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1756747%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Dominica](https://en.wikipedia.org/wiki/Politics_of_Dominica) "the Prime Minister of Dominica is the head of government ... Executive power is exercised by the government." (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Dominica](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ2975576%20wd%3AQ4429403%20wd%3AQ887688%20wd%3AQ1707507%20wd%3AQ2960197%20wd%3AQ122208779%20wd%3AQ1281003%20wd%3AQ324474%20wd%3AQ258685%20wd%3AQ366200%20wd%3AQ1279447%20wd%3AQ1293269%20wd%3AQ57823%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-dominica-labour-party]: [Wikipedia: Dominica Labour Party](https://en.wikipedia.org/wiki/Dominica_Labour_Party) "is a centre-left and social-democratic political party in Dominica" (checked 2026-12-23 by agent)

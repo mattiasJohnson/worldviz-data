@@ -84,6 +84,56 @@ A federal monarchy where the prime minister governs.[^power]
 | Scott Morrison | Prime Minister | 2018-08-24 | 2022-05-23 | [^wikidata-p6] | feed:wikidata |
 | Anthony Albanese | Prime Minister | 2022-05-23 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| William Morrison | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| William Sidney | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Richard Casey, Baron Casey | Liberal Party of Australia |  |  | [^wikidata-parties] | feed:parties |
+| Paul Hasluck | Liberal Party of Australia |  |  | [^wikidata-parties] | feed:parties |
+| John Kerr | Australian Labor Party |  |  | [^wikidata-parties] | feed:parties |
+| Bill Hayden | Australian Labor Party |  |  | [^wikidata-parties] | feed:parties |
+| Peter Hollingworth | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Edmund Barton | Protectionist Party |  | 1909 | [^wikidata-parties] | feed:parties |
+| Alfred Deakin | Protectionist Party |  | 1909 | [^wikidata-parties] | feed:parties |
+| Chris Watson | Australian Labor Party |  |  | [^wikidata-parties] | feed:parties |
+| George Reid | Free Trade Party |  | 1909 | [^wikidata-parties] | feed:parties |
+| Andrew Fisher | Australian Labor Party |  |  | [^wikidata-parties] | feed:parties |
+| Billy Hughes | Australian Labor Party |  | 1916 | [^wikidata-parties] | feed:parties |
+| James Scullin | Australian Labor Party |  |  | [^wikidata-parties] | feed:parties |
+| Earle Page | National Party of Australia |  |  | [^wikidata-parties] | feed:parties |
+| Robert Menzies | Liberal Party of Australia |  |  | [^wikidata-parties] | feed:parties |
+| Arthur Fadden | National Party of Australia |  |  | [^wikidata-parties] | feed:parties |
+| John Curtin | Australian Labor Party |  |  | [^wikidata-parties] | feed:parties |
+| Frank Forde | Australian Labor Party |  |  | [^wikidata-parties] | feed:parties |
+| Ben Chifley | Australian Labor Party |  |  | [^wikidata-parties] | feed:parties |
+| Harold Holt | Liberal Party of Australia |  |  | [^wikidata-parties] | feed:parties |
+| John McEwen | National Party of Australia |  |  | [^wikidata-parties] | feed:parties |
+| John Gorton | Liberal Party of Australia |  |  | [^wikidata-parties] | feed:parties |
+| William McMahon | Liberal Party of Australia |  |  | [^wikidata-parties] | feed:parties |
+| Bob Hawke | Australian Labor Party |  |  | [^wikidata-parties] | feed:parties |
+| Paul Keating | Australian Labor Party |  |  | [^wikidata-parties] | feed:parties |
+| Julia Gillard | Australian Labor Party |  |  | [^wikidata-parties] | feed:parties |
+| Tony Abbott | Liberal Party of Australia |  |  | [^wikidata-parties] | feed:parties |
+| Malcolm Turnbull | Liberal Party of Australia |  |  | [^wikidata-parties] | feed:parties |
+| Scott Morrison | Liberal Party of Australia |  |  | [^wikidata-parties] | feed:parties |
+| Anthony Albanese | Australian Labor Party |  |  | [^wikidata-parties] | feed:parties |
+| Billy Hughes | National Labor Party | 1916 | 1917 | [^wikidata-parties] | feed:parties |
+| Billy Hughes | Nationalist Party | 1917 | 1929 | [^wikidata-parties] | feed:parties |
+| Joseph Lyons | United Australia Party | 1931 | 1939 | [^wikidata-parties] | feed:parties |
+| William McKell | New South Wales Labor Party | 1936-02 |  | [^wikidata-parties] | feed:parties |
+| Gough Whitlam | Australian Labor Party | 1945-08-08 |  | [^wikidata-parties] | feed:parties |
+| Malcolm Fraser | Liberal Party of Australia | 1954 | 2009 | [^wikidata-parties] | feed:parties |
+| John Howard | Liberal Party of Australia | 1957 |  | [^wikidata-parties] | feed:parties |
+| Kevin Rudd | Australian Labor Party | 1972 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Australian Labor Party | centre-left | [^stands-australian-labor-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -288,3 +338,5 @@ A federal monarchy where the prime minister governs.[^power]
 [^wikidata-p35]: [Wikidata: Australia, head of state](https://www.wikidata.org/wiki/Q408#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Australia, head of government](https://www.wikidata.org/wiki/Q408#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Government of Australia](https://en.wikipedia.org/wiki/Government_of_Australia) "The prime minister is the head of the federal government and is a role which exists by constitutional convention, rather than by law." (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Australia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ735387%20wd%3AQ335323%20wd%3AQ333824%20wd%3AQ335310%20wd%3AQ1382174%20wd%3AQ1354851%20wd%3AQ250087%20wd%3AQ1354229%20wd%3AQ23342%20wd%3AQ313805%20wd%3AQ23347%20wd%3AQ23352%20wd%3AQ314016%20wd%3AQ152666%20wd%3AQ23362%20wd%3AQ370966%20wd%3AQ370926%20wd%3AQ214438%20wd%3AQ23369%20wd%3AQ23375%20wd%3AQ459146%20wd%3AQ23379%20wd%3AQ312722%20wd%3AQ23386%20wd%3AQ356411%20wd%3AQ356261%20wd%3AQ23333%20wd%3AQ315979%20wd%3AQ269372%20wd%3AQ242654%20wd%3AQ51330%20wd%3AQ43135%20wd%3AQ41563%20wd%3AQ348577%20wd%3AQ927550%20wd%3AQ7436908%20wd%3AQ335697%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-australian-labor-party]: [Wikipedia: Australian Labor Party](https://en.wikipedia.org/wiki/Australian_Labor_Party) "Sitting on the centre-left of the political spectrum" (checked 2026-12-23 by agent)

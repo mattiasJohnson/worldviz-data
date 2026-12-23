@@ -56,6 +56,25 @@ A republic led by a president who is both head of state and head of government.[
 | Chan Santokhi | President | 2020-07-16 | 2025-07-06 | [^wikidata-p6-earlier] | feed:wikidata |
 | Jennifer Geerlings-Simons | President | 2025-07-16 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Johan Ferrier | National Party of Suriname |  |  | [^wikidata-parties] | feed:parties |
+| Fred Ramdat Misier | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ramsewak Shankar | Progressive Reform Party |  |  | [^wikidata-parties] | feed:parties |
+| Johan Kraag | National Party of Suriname |  |  | [^wikidata-parties] | feed:parties |
+| Ronald Venetiaan | National Party of Suriname |  |  | [^wikidata-parties] | feed:parties |
+| Chan Santokhi | Progressive Reform Party |  |  | [^wikidata-parties] | feed:parties |
+| Jennifer Geerlings-Simons | National Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Jules Wijdenbosch | National Democratic Party | 1987 | 2000 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| National Democratic Party | centre-left | [^stands-national-democratic-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -225,3 +244,5 @@ A republic led by a president who is both head of state and head of government.[
 [^wikidata-p6]: [Wikidata: Suriname, head of government](https://www.wikidata.org/wiki/Q730#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ878254%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Suriname](https://en.wikipedia.org/wiki/President_of_Suriname) "the head of state and head of government of Suriname" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Suriname](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ333129%20wd%3AQ887828%20wd%3AQ730036%20wd%3AQ739964%20wd%3AQ299020%20wd%3AQ380734%20wd%3AQ333135%20wd%3AQ440403%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-national-democratic-party]: [Wikipedia: National Democratic Party (Suriname)](https://en.wikipedia.org/wiki/National_Democratic_Party_%28Suriname%29) "Political position Centre-left" (checked 2026-12-23 by agent)

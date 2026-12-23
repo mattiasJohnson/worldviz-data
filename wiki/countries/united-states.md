@@ -84,6 +84,41 @@ A federal republic where the president is both head of state and head of governm
 | Joe Biden | President | 2021-01-20 | 2025-01-20 | [^wikidata-p6] | feed:wikidata |
 | Donald Trump | President | 2025-01-20 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Grover Cleveland | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Benjamin Harrison | Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| William McKinley | Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| William Howard Taft | Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Woodrow Wilson | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Warren G. Harding | Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Calvin Coolidge | Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Herbert Hoover | Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Franklin D. Roosevelt | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Harry S. Truman | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Dwight D. Eisenhower | Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| John F. Kennedy | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Lyndon B. Johnson | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Richard Nixon | Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Gerald Ford | Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Jimmy Carter | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| George H. W. Bush | Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Bill Clinton | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| George W. Bush | Republican Party |  |  | [^wikidata-parties] | feed:parties |
+| Barack Obama | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Joe Biden | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Theodore Roosevelt | Republican Party | 1880 | 1912 | [^wikidata-parties] | feed:parties |
+| Ronald Reagan | Republican Party | 1962 | 2004 | [^wikidata-parties] | feed:parties |
+| Donald Trump | Republican Party | 2012-04 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Republican Party | right to far right | [^stands-republican-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -334,3 +369,5 @@ A federal republic where the president is both head of state and head of governm
 [^roosevelt]: [Wikipedia: President of the United States](https://en.wikipedia.org/wiki/President_of_the_United_States) "Historians believe Roosevelt permanently changed the political system by strengthening the presidency" (checked 2026-12-23 by agent)
 [^roosevelt-start]: [Wikipedia: Theodore Roosevelt](https://en.wikipedia.org/wiki/Theodore_Roosevelt) "In office September 14, 1901 – March 4, 1909" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, United States](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ30%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, United States](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ35171%20wd%3AQ35678%20wd%3AQ35041%20wd%3AQ33866%20wd%3AQ35648%20wd%3AQ34296%20wd%3AQ35286%20wd%3AQ36023%20wd%3AQ35236%20wd%3AQ8007%20wd%3AQ11613%20wd%3AQ9916%20wd%3AQ9696%20wd%3AQ9640%20wd%3AQ9588%20wd%3AQ9582%20wd%3AQ23685%20wd%3AQ9960%20wd%3AQ23505%20wd%3AQ1124%20wd%3AQ207%20wd%3AQ76%20wd%3AQ22686%20wd%3AQ6279%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-republican-party]: [Wikipedia: Republican Party (United States)](https://en.wikipedia.org/wiki/Republican_Party_%28United_States%29) "sitting on the right-wing to far-right of the political spectrum" (checked 2026-12-23 by agent)
