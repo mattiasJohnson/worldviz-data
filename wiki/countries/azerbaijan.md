@@ -50,6 +50,24 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 | Novruz Mammadov | Prime Minister | 2018-04-21 | 2019-10-08 | [^novruz-mammadov] | agent |
 | Ali Asadov | Prime Minister | 2019-10-08 |  | [^ali-asadov] | agent |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Ilham Aliyev | New Azerbaijan Party |  |  | [^wikidata-parties] | feed:parties |
+| Fuad Guliyev | New Azerbaijan Party |  |  | [^wikidata-parties] | feed:parties |
+| Artur Rasizade | New Azerbaijan Party |  |  | [^wikidata-parties] | feed:parties |
+| Abulfaz Elchibey | Popular Front of Azerbaijan | 1989-07-16 | 1995 | [^wikidata-parties] | feed:parties |
+| Heydar Aliyev | New Azerbaijan Party | 1992-11-21 | 2003-12-12 | [^wikidata-parties] | feed:parties |
+| Ali Asadov | New Azerbaijan Party | 1993 |  | [^wikidata-parties] | feed:parties |
+| Novruz Mammadov | New Azerbaijan Party | 1995 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| New Azerbaijan Party | centre-right | [^stands-new-azerbaijan-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -260,3 +278,5 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 [^power]: [Wikipedia: Politics of Azerbaijan](https://en.wikipedia.org/wiki/Politics_of_Azerbaijan) "take place within an authoritarian system ... have since 1969 been dominated by the Aliyev family ... the President of the Republic of Azerbaijan is the head of state and possesses executive power" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Azerbaijan 5 1 Sep 2024 4 Nov 2029 7 7 Feb 2024 7 Feb 2031" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Azerbaijan](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ227%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Azerbaijan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ319912%20wd%3AQ157451%20wd%3AQ57371%20wd%3AQ4449096%20wd%3AQ57618%20wd%3AQ7065106%20wd%3AQ12850075%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-new-azerbaijan-party]: [Wikipedia: New Azerbaijan Party](https://en.wikipedia.org/wiki/New_Azerbaijan_Party) "Political position Centre-right" (checked 2026-12-23 by agent)

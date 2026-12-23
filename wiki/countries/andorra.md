@@ -43,6 +43,24 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 | Antoni Martí | Head of Government | 2011-05-12 | 2019-05-16 | [^wikidata-p6] | feed:wikidata |
 | Xavier Espot Zamora | Head of Government | 2019-05-16 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Josep Pintat Solans | Conservative Party |  |  | [^wikidata-parties] | feed:parties |
+| Albert Pintat | Liberals of Andorra |  |  | [^wikidata-parties] | feed:parties |
+| Xavier Espot Zamora | Democrats for Andorra |  |  | [^wikidata-parties] | feed:parties |
+| Marc Forné Molné | Liberals of Andorra | 1992 | 2022 | [^wikidata-parties] | feed:parties |
+| Òscar Ribas Reig | National Democratic Group | 1993 | 2001 | [^wikidata-parties] | feed:parties |
+| Jaume Bartumeu | Social Democratic Party | 2000 | 2013-04-19 | [^wikidata-parties] | feed:parties |
+| Antoni Martí | Democrats for Andorra | 2011 | 2019-12-20 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Democrats for Andorra | centre-right | [^stands-democrats-for-andorra] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -167,3 +185,5 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 [^co-princes]: [Wikipedia: Politics of Andorra](https://en.wikipedia.org/wiki/Politics_of_Andorra) "retains the Bishop of Urgell and president of France as co-princes and heads of state" (checked 2026-12-23 by agent)
 [^macron]: [Wikipedia: Co-princes of Andorra](https://en.wikipedia.org/wiki/Co-princes_of_Andorra) "Incumbents Josep-Lluís Serrano Pentinat since 31 May 2025 Emmanuel Macron since 14 May 2017" (checked 2026-12-23 by agent)
 [^vives]: [Wikipedia: Josep-Lluís Serrano Pentinat](https://en.wikipedia.org/wiki/Josep-Llu%C3%ADs_Serrano_Pentinat) "Co-Prince of Andorra Reign 31 May 2025 – present Predecessor Joan Enric Vives i Sicília Co-Prince Emmanuel Macron" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Andorra](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ292884%20wd%3AQ72546%20wd%3AQ365542%20wd%3AQ312785%20wd%3AQ217598%20wd%3AQ24801%20wd%3AQ21001195%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-democrats-for-andorra]: [Wikipedia: Democrats for Andorra](https://en.wikipedia.org/wiki/Democrats_for_Andorra) "is a centre-right, liberal-conservative political party currently in government in Andorra" (checked 2026-12-23 by agent)

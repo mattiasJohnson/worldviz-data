@@ -139,6 +139,55 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Andrey Gyurov | Caretaker Prime Minister | 2026-02-19 | 2026-05-08 | [^andrey-gyurov] | agent |
 | Rumen Radev | Prime Minister | 2026-05-08 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Simeon II | National Movement for Stability and Progress |  |  | [^wikidata-parties] | feed:parties |
+| Petar Stoyanov | Union of Democratic Forces |  |  | [^wikidata-parties] | feed:parties |
+| Kliment of Tarnovo | Conservative Party |  | 1902 | [^wikidata-parties] | feed:parties |
+| Vasil Radoslavov | Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Stefan Stambolov | People's Liberal Party |  | 1920 | [^wikidata-parties] | feed:parties |
+| Stoyan Danev | Progressive Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Dimitar Petkov | People's Liberal Party |  | 1920 | [^wikidata-parties] | feed:parties |
+| Petar Gudev | People's Liberal Party |  | 1920 | [^wikidata-parties] | feed:parties |
+| Aleksandar Malinov | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Ivan Evstratiev Geshov | People's Party |  | 1920 | [^wikidata-parties] | feed:parties |
+| Teodor Teodorov | People's Party |  | 1920 | [^wikidata-parties] | feed:parties |
+| Aleksandar Stamboliyski | Bulgarian Agrarian National Union |  |  | [^wikidata-parties] | feed:parties |
+| Nikola Mushanov | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Pencho Zlatev | Zveno |  | 1949 | [^wikidata-parties] | feed:parties |
+| Andrey Toshev | Zveno |  | 1949 | [^wikidata-parties] | feed:parties |
+| Bogdan Filov | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Petar Gabrovski | Ratniks |  | 1944-09 | [^wikidata-parties] | feed:parties |
+| Dobri Bozhilov | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Konstantin Muraviev | Bulgarian Agrarian National Union |  |  | [^wikidata-parties] | feed:parties |
+| Andrey Lukanov | Bulgarian Communist Party |  | 1990-04-03 | [^wikidata-parties] | feed:parties |
+| Dimitar Iliev Popov | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Philip Dimitrov | United Democratic Forces |  | 2009 | [^wikidata-parties] | feed:parties |
+| Georgi Bliznashki | Bulgarian Socialist Party |  |  | [^wikidata-parties] | feed:parties |
+| Ognyan Gerdzhikov | National Movement for Stability and Progress |  |  | [^wikidata-parties] | feed:parties |
+| Galab Donev | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Nikolai Denkov | We Continue the Change |  |  | [^wikidata-parties] | feed:parties |
+| Rosen Zhelyazkov | GERB |  |  | [^wikidata-parties] | feed:parties |
+| Dimitar Grekov | People's Liberal Party | 1886 | 1901 | [^wikidata-parties] | feed:parties |
+| Stefan Sofiyanski | Union of Democratic Forces | 1989 | 2001 | [^wikidata-parties] | feed:parties |
+| Rumen Radev | Independent | 1990 | 2026 | [^wikidata-parties] | feed:parties |
+| Zhan Videnov | Bulgarian Socialist Party | 1990 | 2009 | [^wikidata-parties] | feed:parties |
+| Iliana Iotova | Bulgarian Socialist Party | 1997 |  | [^wikidata-parties] | feed:parties |
+| Sergey Stanishev | Bulgarian Socialist Party | 2001 |  | [^wikidata-parties] | feed:parties |
+| Boyko Borisov | GERB | 2006 |  | [^wikidata-parties] | feed:parties |
+| Kiril Petkov | We Continue the Change | 2021 |  | [^wikidata-parties] | feed:parties |
+| Dimitar Glavchev | Independent | 2023 |  | [^wikidata-parties] | feed:parties |
+| Rumen Radev | Progressive Bulgaria | 2026 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Progressive Bulgaria | centre-left to left | [^stands-progressive-bulgaria] | agent |
+| Bulgarian Socialist Party | centre-left | [^stands-bulgarian-socialist-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -383,3 +432,6 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^power]: [Wikipedia: Politics of Bulgaria](https://en.wikipedia.org/wiki/Politics_of_Bulgaria) "the prime minister is the head of government ... Executive power is exercised by the government. ... resigned from the mostly ceremonial role of presidency" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Bulgaria 4 19 Apr 2026 30 Jun 2030 4 25 Oct 2026 Oct 2031" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Bulgaria](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ219%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Bulgaria](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1060355%20wd%3AQ81215%20wd%3AQ26257557%20wd%3AQ433338%20wd%3AQ940032%20wd%3AQ454661%20wd%3AQ313833%20wd%3AQ956477%20wd%3AQ713517%20wd%3AQ939763%20wd%3AQ920732%20wd%3AQ459632%20wd%3AQ523393%20wd%3AQ720881%20wd%3AQ313535%20wd%3AQ1337846%20wd%3AQ939873%20wd%3AQ502607%20wd%3AQ463311%20wd%3AQ668121%20wd%3AQ704409%20wd%3AQ704422%20wd%3AQ502248%20wd%3AQ675887%20wd%3AQ473526%20wd%3AQ511954%20wd%3AQ713537%20wd%3AQ202117%20wd%3AQ57775%20wd%3AQ5547113%20wd%3AQ12289150%20wd%3AQ106928258%20wd%3AQ31192182%20wd%3AQ28536878%20wd%3AQ12278288%20wd%3AQ59978016%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-progressive-bulgaria]: [Wikipedia: Progressive Bulgaria](https://en.wikipedia.org/wiki/Progressive_Bulgaria) "Political position Centre-left to left-wing" (checked 2026-12-23 by agent)
+[^stands-bulgarian-socialist-party]: [Wikipedia: Bulgarian Socialist Party](https://en.wikipedia.org/wiki/Bulgarian_Socialist_Party) "is a centre-left, social democratic political party in Bulgaria" (checked 2026-12-23 by agent)

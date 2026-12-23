@@ -46,6 +46,17 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 | Roman Golovchenko | Prime Minister | 2020-06-04 | 2025-03-10 | [^wikidata-p6] | feed:wikidata |
 | Alexander Turchin | Prime Minister | 2025-03-10 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mikhail Chyhir | United Civic Party |  | 2023-08 | [^wikidata-parties] | feed:parties |
+| Andrei Kobyakov | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Syarhey Rumas | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Roman Golovchenko | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Alexander Turchin | Independent |  |  | [^party-alexander-turchin] | agent |
+| Alexander Lukashenko | Independent | 1992 |  | [^wikidata-parties] | feed:parties |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -226,3 +237,5 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 [^authoritarian]: [Wikipedia: President of Belarus](https://en.wikipedia.org/wiki/President_of_Belarus) "Lukashenko heads an authoritarian government" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Belarus 4 25 Feb 2024 22 Mar 2028 5 26 Jan 2025 25 Mar 2030" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Belarus](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ184%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Belarus](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ2866%20wd%3AQ983965%20wd%3AQ502864%20wd%3AQ3813861%20wd%3AQ27043179%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-alexander-turchin]: [Wikipedia: Aleksandr Turchin](https://en.wikipedia.org/wiki/Aleksandr_Turchin) "Party Independent" (checked 2026-12-23 by agent)

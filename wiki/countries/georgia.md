@@ -64,6 +64,31 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 | Irakli Garibashvili | Prime Minister | 2021-02-22 | 2024-01-29 | [^wikidata-p6] | feed:wikidata |
 | Irakli Kobakhidze | Prime Minister | 2024-02-08 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Zviad Gamsakhurdia | Round Table—Free Georgia |  |  | [^wikidata-parties] | feed:parties |
+| Eduard Shevardnadze | Union of Citizens of Georgia |  | 2003 | [^wikidata-parties] | feed:parties |
+| Nino Burjanadze | Democratic Movement – United Georgia |  |  | [^wikidata-parties] | feed:parties |
+| Zurab Zhvania | United National Movement |  |  | [^wikidata-parties] | feed:parties |
+| Giorgi Baramidze | United National Movement |  |  | [^wikidata-parties] | feed:parties |
+| Vano Merabishvili | United National Movement |  |  | [^wikidata-parties] | feed:parties |
+| Bidzina Ivanishvili | Georgian Dream |  |  | [^wikidata-parties] | feed:parties |
+| Irakli Garibashvili | Georgian Dream |  |  | [^wikidata-parties] | feed:parties |
+| Giorgi Kvirikashvili | Georgian Dream |  |  | [^wikidata-parties] | feed:parties |
+| Mamuka Bakhtadze | Georgian Dream |  |  | [^wikidata-parties] | feed:parties |
+| Giorgi Gakharia | Georgian Dream |  |  | [^wikidata-parties] | feed:parties |
+| Maya Tskitishvili | Georgian Dream |  |  | [^wikidata-parties] | feed:parties |
+| Irakli Kobakhidze | Georgian Dream |  |  | [^wikidata-parties] | feed:parties |
+| Mikheil Kavelashvili | People's Power | 2022 |  | [^party-mikheil-kavelashvili] | agent |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| People's Power | right to far right | [^stands-people-s-power] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -246,3 +271,6 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 [^disputed]: [Wikipedia: Mikheil Kavelashvili](https://en.wikipedia.org/wiki/Mikheil_Kavelashvili) "His election ... was disputed by the Georgian opposition" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Georgia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ230%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^prime-minister]: [Wikipedia: Politics of Georgia (country)](https://en.wikipedia.org/wiki/Politics_of_Georgia_%28country%29) "the Prime Minister of Georgia is the head of government" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Georgia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ218435%20wd%3AQ151929%20wd%3AQ229493%20wd%3AQ711893%20wd%3AQ312493%20wd%3AQ1010588%20wd%3AQ380730%20wd%3AQ57794%20wd%3AQ6066533%20wd%3AQ15277881%20wd%3AQ54982996%20wd%3AQ43287680%20wd%3AQ60361123%20wd%3AQ27885302%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-people-s-power]: [Wikipedia: People's Power (Georgia)](https://en.wikipedia.org/wiki/People's_Power_%28Georgia%29) "Political position Right-wing to far-right" (checked 2026-12-23 by agent)
+[^party-mikheil-kavelashvili]: [Wikipedia: Mikheil Kavelashvili](https://en.wikipedia.org/wiki/Mikheil_Kavelashvili) "Party People's Power (2022–present) Other political affiliations Georgian Dream (2016–2022)" (checked 2026-12-23 by agent)
