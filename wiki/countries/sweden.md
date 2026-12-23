@@ -20,7 +20,8 @@ A monarchy where the elected prime minister governs. The king lost his say over 
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 1917 |  | [^power-pm] | agent |
+| = Head of state |  | 1886 | 1917-10-19 | [^power-pm][^power-king] | agent |
+| = Head of government |  | 1917-10-19 |  | [^power-pm][^power-king] | agent |
 
 ## Head of state
 

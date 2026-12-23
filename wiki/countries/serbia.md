@@ -21,6 +21,9 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| = Head of government |  | 2006-11-08 | 2008-07-07 | [^chief-executive][^constitution-2006] | agent |
+| Aleksandar Vučić | First Deputy Prime Minister and leader of the largest party | 2012-07-27 | 2014-04-27 | [^vucic-deputy] | agent |
+| Aleksandar Vučić | Prime Minister | 2014-04-27 | 2017-05-31 | [^vucic-pm][^vucic-pm-dates] | agent |
 | Aleksandar Vučić | President until 27 September 2026 | 2017-05-31 | 2026-10-25 | [^power][^power-real][^resigned][^list-lost] | agent |
 
 ## Head of state
@@ -284,3 +287,8 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 [^wikidata-elections]: [Wikidata: presidential elections, Serbia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ403%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Serbia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1192059%20wd%3AQ57431%20wd%3AQ222031%20wd%3AQ26258815%20wd%3AQ33031%20wd%3AQ204723%20wd%3AQ57843%20wd%3AQ6860678%20wd%3AQ42478807%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-aleksandar-cupic]: [Wikipedia: Aleksandar Čupić](https://en.wikipedia.org/wiki/Aleksandar_%C4%8Cupi%C4%87) "Party Independent" (checked 2026-12-23 by agent)
+[^vucic-deputy]: [Wikipedia: Aleksandar Vučić](https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87) "He served as first deputy prime minister from 2012 to 2014 ... Although he was not prime minister, Vučić was regarded as the most powerful figure in the government as leader of its largest party." (checked 2026-12-23 by agent)
+[^vucic-pm]: [Wikipedia: Aleksandar Vučić](https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87) "Vučić became prime minister in 2014 , leading to the establishment of a dominant-party system" (checked 2026-12-23 by agent)
+[^chief-executive]: [Wikipedia: President of Serbia](https://en.wikipedia.org/wiki/President_of_Serbia) "The Constitution sets up a parliamentary system , with the president being part of the executive branch, although with limited executive powers since the Government acts as the chief executive body." (checked 2026-12-23 by agent)
+[^constitution-2006]: [Wikipedia: Constitution of Serbia](https://en.wikipedia.org/wiki/Constitution_of_Serbia) "it was officially adopted on 8 November 2006" (checked 2026-12-23 by agent)
+[^vucic-pm-dates]: [Wikipedia: Aleksandar Vučić](https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87) "27 April 2014 – 31 May 2017" (checked 2026-12-23 by agent)

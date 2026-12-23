@@ -22,6 +22,7 @@ A principality where the prince and an elected parliament share power, and the p
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| = Head of state |  | 1886 | 2004-08-15 | [^prince-powers] | agent |
 | Alois | Hereditary Prince and regent | 2004-08-15 |  | [^regent][^prince-powers] | agent |
 
 ## Head of state

@@ -1,7 +1,7 @@
 ---
 name: Latvia
 map: 367
-from: 1991-09-06
+from: 1918-11-18
 iso2: LV
 iso3: LVA
 wikidata: Q211
@@ -21,12 +21,19 @@ A republic where the prime minister and cabinet govern, while the president's ro
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2026-05-28 |  | [^power] | agent |
+| = Head of government |  | 1922-11-07 | 1934-05-15 | [^constitution-1922] | agent |
+| Kārlis Ulmanis | Prime Minister, from 1936 also President | 1934-05-15 | 1940-06-17 | [^ulmanis][^ulmanis-dates] | agent |
+| = Head of government |  | 1993-07-06 |  | [^power][^restored] | agent |
 
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Jānis Čakste | President | 1922-11-14 | 1927-03-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| Pauls Kalniņš | President | 1927-03-14 | 1927-04-08 | [^wikidata-p35-earlier] | feed:wikidata |
+| Gustavs Zemgals | President | 1927-04-08 | 1930-09-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Alberts Kviesis | President | 1930-04-09 | 1936-04-11 | [^wikidata-p35-earlier] | feed:wikidata |
+| Kārlis Ulmanis | President | 1936-04-11 | 1940-07-21 | [^wikidata-p35-earlier] | feed:wikidata |
 | Guntis Ulmanis | President | 1993-07-07 | 1999-07-07 | [^wikidata-p35-earlier] | feed:wikidata |
 | Vaira Vīķe-Freiberga | President | 1999-07-08 | 2007-07-08 | [^wikidata-p35-earlier] | feed:wikidata |
 | Valdis Zatlers | President | 2007-07-08 | 2011-07-08 | [^wikidata-p35-earlier] | feed:wikidata |
@@ -39,6 +46,22 @@ A republic where the prime minister and cabinet govern, while the president's ro
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Kārlis Ulmanis | Prime Minister | 1918-11-19 | 1921-06-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Zigfrīds Anna Meierovics | Prime Minister | 1921-06-19 | 1923-01-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jānis Pauļuks | Prime Minister | 1923-01-27 | 1923-06-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Zigfrīds Anna Meierovics | Prime Minister | 1923-06-28 | 1924-01-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Voldemārs Zāmuēls | Prime Minister | 1924-01-25 | 1924-12-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hugo Celmiņš | Prime Minister | 1924-12-19 | 1925-12-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kārlis Ulmanis | Prime Minister | 1925-12-24 | 1926-05-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Arturs Alberings | Prime Minister | 1926-05-07 | 1926-12-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Marģers Skujenieks | Prime Minister | 1926-12-19 | 1928-01-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Pēteris Juraševskis | Prime Minister | 1928-01-24 | 1928-11-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hugo Celmiņš | Prime Minister | 1928-12-01 | 1931-03-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kārlis Ulmanis | Prime Minister | 1931-03-27 | 1931-12-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Marģers Skujenieks | Prime Minister | 1931-12-06 | 1933-03-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ādolfs Bļodnieks | Prime Minister | 1933-03-24 | 1934-03-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kārlis Ulmanis | Prime Minister | 1934-03-17 | 1940-06-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Augusts Kirhenšteins | Prime Minister | 1940-06-20 | 1940-08-25 | [^wikidata-p6-earlier] | feed:wikidata |
 | Ivars Godmanis | Prime Minister | 1990-05-07 | 1993-08-03 | [^wikidata-p6-earlier] | feed:wikidata |
 | Valdis Birkavs | Prime Minister | 1993-08-03 | 1994-09-15 | [^wikidata-p6-earlier] | feed:wikidata |
 | Māris Gailis | Prime Minister | 1994-09-15 | 1995-12-12 | [^wikidata-p6-earlier] | feed:wikidata |
@@ -268,3 +291,7 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^wikidata-parties]: [Wikidata: party membership of leaders, Latvia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ182673%20wd%3AQ2416022%20wd%3AQ210822%20wd%3AQ710198%20wd%3AQ511905%20wd%3AQ523755%20wd%3AQ471678%20wd%3AQ540255%20wd%3AQ210715%20wd%3AQ57630%20wd%3AQ3089345%20wd%3AQ6112509%20wd%3AQ3736499%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-edgars-rinkevics]: [Wikipedia: Edgars Rinkēvičs](https://en.wikipedia.org/wiki/Edgars_Rink%C4%93vi%C4%8Ds) "Party Independent (2023–present)" (checked 2026-12-23 by agent)
 [^party-andris-kulbergs]: [Wikipedia: Andris Kulbergs](https://en.wikipedia.org/wiki/Andris_Kulbergs) "Party Independent Other political affiliations United List" (checked 2026-12-23 by agent)
+[^ulmanis]: [Wikipedia: Kārlis Ulmanis](https://en.wikipedia.org/wiki/K%C4%81rlis_Ulmanis) "On the night of 15–16 May 1934, with the support of Minister of War Jānis Balodis , Ulmanis proclaimed a state of war and dissolved all political parties and the Saeima (parliament)." (checked 2026-12-23 by agent)
+[^ulmanis-dates]: [Wikipedia: Kārlis Ulmanis](https://en.wikipedia.org/wiki/K%C4%81rlis_Ulmanis) "In office 17 March 1934 – 17 June 1940 ... The Ulmanis regime was unique among other European dictatorships of the interwar period." (checked 2026-12-23 by agent)
+[^constitution-1922]: [Wikipedia: Constitution of Latvia](https://en.wikipedia.org/wiki/Constitution_of_Latvia) "Date effective 7 November 1922 System Constitutional parliamentary republic" (checked 2026-12-23 by agent)
+[^restored]: [Wikipedia: Constitution of Latvia](https://en.wikipedia.org/wiki/Constitution_of_Latvia) "the constitution was fully reinforced by 5th Saeima on 6 July 1993" (checked 2026-12-23 by agent)

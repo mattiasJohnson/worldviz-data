@@ -21,7 +21,14 @@ A republic where the prime minister and cabinet govern, while the president's ro
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2026-05-08 |  | [^power] | agent |
+| Ferdinand I | Prince, from 1908 Tsar | 1894-05 | 1918-10-03 | [^ferdinand][^stambolov][^ferdinand-dates] | agent |
+| = Head of government |  | 1919-10-14 | 1934-05-19 | [^stamboliyski][^stamboliyski-dates][^until-1934] | agent |
+| Kimon Georgiev | Prime Minister, after a coup by the Zveno group | 1934-05-19 | 1935-01-22 | [^zveno][^georgiev] | agent |
+| Boris III | Tsar | 1935-01-22 | 1943-08-28 | [^boris] | agent |
+| Georgi Dimitrov | Prime Minister and General Secretary of the Communist Party | 1946-11-23 | 1949-07-02 | [^dimitrov][^dimitrov-dates] | agent |
+| Valko Chervenkov | Prime Minister, until 1954 also party leader, then sharing power with Todor Zhivkov | 1950-01-23 | 1956-04-18 | [^chervenkov][^chervenkov-dates][^shared-1954][^kept-powers] | agent |
+| Todor Zhivkov | First Secretary of the Communist Party | 1956-04-18 | 1989-11-10 | [^zhivkov][^zhivkov-dates][^zhivkov-1956][^shared-1954] | agent |
+| = Head of government |  | 1991-07-12 |  | [^power][^constitution-1991] | agent |
 
 ## Head of state
 
@@ -435,3 +442,22 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^wikidata-parties]: [Wikidata: party membership of leaders, Bulgaria](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1060355%20wd%3AQ81215%20wd%3AQ26257557%20wd%3AQ433338%20wd%3AQ940032%20wd%3AQ454661%20wd%3AQ313833%20wd%3AQ956477%20wd%3AQ713517%20wd%3AQ939763%20wd%3AQ920732%20wd%3AQ459632%20wd%3AQ523393%20wd%3AQ720881%20wd%3AQ313535%20wd%3AQ1337846%20wd%3AQ939873%20wd%3AQ502607%20wd%3AQ463311%20wd%3AQ668121%20wd%3AQ704409%20wd%3AQ704422%20wd%3AQ502248%20wd%3AQ675887%20wd%3AQ473526%20wd%3AQ511954%20wd%3AQ713537%20wd%3AQ202117%20wd%3AQ57775%20wd%3AQ5547113%20wd%3AQ12289150%20wd%3AQ106928258%20wd%3AQ31192182%20wd%3AQ28536878%20wd%3AQ12278288%20wd%3AQ59978016%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-progressive-bulgaria]: [Wikipedia: Progressive Bulgaria](https://en.wikipedia.org/wiki/Progressive_Bulgaria) "Political position Centre-left to left-wing" (checked 2026-12-23 by agent)
 [^stands-bulgarian-socialist-party]: [Wikipedia: Bulgarian Socialist Party](https://en.wikipedia.org/wiki/Bulgarian_Socialist_Party) "is a centre-left, social democratic political party in Bulgaria" (checked 2026-12-23 by agent)
+[^boris]: [Wikipedia: Boris III](https://en.wikipedia.org/wiki/Boris_III) "Boris opposed the Zveno government and overthrew them in 1935 ... For the remainder of his reign, Boris would rule as a de facto absolute monarch" (checked 2026-12-23 by agent)
+[^dimitrov]: [Wikipedia: Georgi Dimitrov](https://en.wikipedia.org/wiki/Georgi_Dimitrov) "the first leader of the Communist People's Republic of Bulgaria from 1946 to 1949" (checked 2026-12-23 by agent)
+[^dimitrov-dates]: [Wikipedia: Georgi Dimitrov](https://en.wikipedia.org/wiki/Georgi_Dimitrov) "General Secretary of the Bulgarian Communist Party In office 1933 – 2 July 1949 ... Chairman of the Council of Ministers of Bulgaria In office 23 November 1946 – 2 July 1949" (checked 2026-12-23 by agent)
+[^chervenkov]: [Wikipedia: Valko Chervenkov](https://en.wikipedia.org/wiki/Valko_Chervenkov) "At that time, Chervenkov became prime minister as well and once again combined the two most powerful posts in Bulgaria" (checked 2026-12-23 by agent)
+[^chervenkov-dates]: [Wikipedia: Valko Chervenkov](https://en.wikipedia.org/wiki/Valko_Chervenkov) "In office 15 July 1949 – 26 January 1954 ... In 1954, Chervenkov accepted the Soviet model of collective leadership and handed over his post as party leader to Todor Zhivkov" (checked 2026-12-23 by agent)
+[^zhivkov]: [Wikipedia: Todor Zhivkov](https://en.wikipedia.org/wiki/Todor_Zhivkov) "De facto leader of the PRB (In role with Valko Chervenkov between 1954 and 1956)" (checked 2026-12-23 by agent)
+[^zhivkov-dates]: [Wikipedia: Todor Zhivkov](https://en.wikipedia.org/wiki/Todor_Zhivkov) "In office 4 March 1954 – 10 November 1989" (checked 2026-12-23 by agent)
+[^constitution-1991]: [Wikipedia: Constitution of Bulgaria](https://en.wikipedia.org/wiki/Constitution_of_Bulgaria) "The current constitution was adopted on 12 July 1991 ... a parliamentary form of government, in which executive power is rested upon the Government of Bulgaria" (checked 2026-12-23 by agent)
+[^ferdinand]: [Wikipedia: Kingdom of Bulgaria](https://en.wikipedia.org/wiki/Kingdom_of_Bulgaria) "a sufficiently cunning monarch could still potentially seize control of the government machinery. This proved to be the case with Tsar Ferdinand" (checked 2026-12-23 by agent)
+[^stambolov]: [Wikipedia: Ferdinand I of Bulgaria](https://en.wikipedia.org/wiki/Ferdinand_I_of_Bulgaria) "Bulgaria's domestic political life was dominated during the early years of Ferdinand's reign by liberal party leader Stefan Stambolov ... Stambolov's fall (May 1894)" (checked 2026-12-23 by agent)
+[^ferdinand-dates]: [Wikipedia: Ferdinand I of Bulgaria](https://en.wikipedia.org/wiki/Ferdinand_I_of_Bulgaria) "Tsar of Bulgaria Reign 5 October 1908 – 3 October 1918" (checked 2026-12-23 by agent)
+[^stamboliyski]: [Wikipedia: Kingdom of Bulgaria](https://en.wikipedia.org/wiki/Kingdom_of_Bulgaria) "Parliament came to dominate after Boris appointed Aleksandar Stamboliyski as prime minister." (checked 2026-12-23 by agent)
+[^stamboliyski-dates]: [Wikipedia: Aleksandar Stamboliyski](https://en.wikipedia.org/wiki/Aleksandar_Stamboliyski) "In office 14 October 1919 – 9 June 1923" (checked 2026-12-23 by agent)
+[^zveno]: [Wikipedia: Boris III](https://en.wikipedia.org/wiki/Boris_III) "In the coup on 19 May 1934 , the Zveno military organisation established a dictatorship, abolished political parties, and reduced Boris to a puppet figurehead" (checked 2026-12-23 by agent)
+[^georgiev]: [Wikipedia: Kimon Georgiev](https://en.wikipedia.org/wiki/Kimon_Georgiev) "In office 19 May 1934 – 22 January 1935" (checked 2026-12-23 by agent)
+[^until-1934]: [Wikipedia: Boris III](https://en.wikipedia.org/wiki/Boris_III) "Tsankov was removed from power in 1926, and a series of prime ministers followed until 1934" (checked 2026-12-23 by agent)
+[^shared-1954]: [Wikipedia: Valko Chervenkov](https://en.wikipedia.org/wiki/Valko_Chervenkov) "34th Prime Minister of Bulgaria In office 23 January 1950 – 18 April 1956" (checked 2026-12-23 by agent)
+[^zhivkov-1956]: [Wikipedia: Todor Zhivkov](https://en.wikipedia.org/wiki/Todor_Zhivkov) "Leader of Bulgaria from 1956 to 1989" (checked 2026-12-23 by agent)
+[^kept-powers]: [Wikipedia: Todor Zhivkov](https://en.wikipedia.org/wiki/Todor_Zhivkov) "Zhivkov took his place, but Chervenkov retained most of his powers as prime minister" (checked 2026-12-23 by agent)

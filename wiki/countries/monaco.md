@@ -22,7 +22,7 @@ A principality where the prince holds most of the power to govern.[^power] The m
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of state |  | 2005-04-06 |  | [^power] | agent |
+| = Head of state |  | 1886 |  | [^autocrats][^power] | agent |
 
 ## Head of state
 
@@ -159,3 +159,4 @@ A principality where the prince holds most of the power to govern.[^power] The m
 [^minister-of-state]: [Wikipedia: Minister of State (Monaco)](https://en.wikipedia.org/wiki/Minister_of_State_%28Monaco%29) "is the head of government of Monaco, appointed by and subordinate to the Prince of Monaco" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Monaco](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ7298954%20wd%3AQ1398687%20wd%3AQ3588689%20wd%3AQ4392628%20wd%3AQ4148820%20wd%3AQ1685665%20wd%3AQ19924352%20wd%3AQ3479546%20wd%3AQ3027038%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-christophe-mirmand]: [Wikipedia: Christophe Mirmand](https://en.wikipedia.org/wiki/Christophe_Mirmand) "Party Independent" (checked 2026-12-23 by agent)
+[^autocrats]: [Wikipedia: Politics of Monaco](https://en.wikipedia.org/wiki/Politics_of_Monaco) "the princes of the ruling House of Grimaldi were autocrats of an absolute monarchy until the first Constitution of Monaco was adopted in 1911" (checked 2026-12-23 by agent)

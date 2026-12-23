@@ -20,7 +20,9 @@ A republic where both the president and the prime minister have power, and the p
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of state |  | 2019-05-20 |  | [^power] | agent |
+| = Head of state |  | 1996-06-28 | 2006-01-01 | [^power][^constitution-1996][^shared-power] | agent |
+| = Head of state |  | 2010-10 | 2014-02-21 | [^power][^shared-power][^reinstated] | agent |
+| = Head of state |  | 2019-05-20 |  | [^power][^zelenskyy] | agent |
 
 ## Head of state
 
@@ -276,3 +278,7 @@ A republic where both the president and the prime minister have power, and the p
 [^party-volodymyr-zelenskyy]: [Wikipedia: Volodymyr Zelenskyy](https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy) "Party Servant of the People (since 2018)" (checked 2026-12-23 by agent)
 [^party-serhii-koretskyi]: [Wikipedia: Serhii Koretskyi](https://en.wikipedia.org/wiki/Serhii_Koretskyi) "Party Independent" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Ukraine](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1459658%20wd%3AQ715633%20wd%3AQ559607%20wd%3AQ553216%20wd%3AQ57590%20wd%3AQ48283%20wd%3AQ471730%20wd%3AQ64486491%20wd%3AQ66094865%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^constitution-1996]: [Wikipedia: Politics of Ukraine](https://en.wikipedia.org/wiki/Politics_of_Ukraine) "A new, democratic constitution was adopted on 28 June 1996" (checked 2026-12-23 by agent)
+[^shared-power]: [Wikipedia: Politics of Ukraine](https://en.wikipedia.org/wiki/Politics_of_Ukraine) "the president of Ukraine had to cohabit with a powerful prime minister . The Constitutional Amendments took force between January and May 2006. The Constitutional Court of Ukraine in October 2010 overturned the 2004 amendments" (checked 2026-12-23 by agent)
+[^reinstated]: [Wikipedia: Politics of Ukraine](https://en.wikipedia.org/wiki/Politics_of_Ukraine) "On 21 February 2014, the parliament passed a law that reinstated the 8 December 2004 amendments of the constitution" (checked 2026-12-23 by agent)
+[^zelenskyy]: [Wikipedia: President of Ukraine](https://en.wikipedia.org/wiki/President_of_Ukraine) "the post of president is generally thought of as the more powerful role. The current president is Volodymyr Zelenskyy , who took the oath of office on 20 May 2019" (checked 2026-12-23 by agent)

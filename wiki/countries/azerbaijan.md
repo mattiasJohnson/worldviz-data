@@ -21,6 +21,7 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Heydar Aliyev | President | 1993-06-24 | 2003-10-31 | [^aliyev][^power] | agent |
 | = Head of state |  | 2003-10-31 |  | [^power] | agent |
 
 ## Head of state
@@ -280,3 +281,4 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 [^wikidata-elections]: [Wikidata: presidential elections, Azerbaijan](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ227%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Azerbaijan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ319912%20wd%3AQ157451%20wd%3AQ57371%20wd%3AQ4449096%20wd%3AQ57618%20wd%3AQ7065106%20wd%3AQ12850075%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-new-azerbaijan-party]: [Wikipedia: New Azerbaijan Party](https://en.wikipedia.org/wiki/New_Azerbaijan_Party) "Political position Centre-right" (checked 2026-12-23 by agent)
+[^aliyev]: [Wikipedia: Heydar Aliyev](https://en.wikipedia.org/wiki/Heydar_Aliyev) "3rd President of Azerbaijan In office 24 June 1993 – 31 October 2003" (checked 2026-12-23 by agent)

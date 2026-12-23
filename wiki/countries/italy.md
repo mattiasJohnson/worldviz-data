@@ -9,7 +9,8 @@ factbook: europe/it.json
 state_title: Head of state
 government_title: Prime Minister
 flag: it
-government_office: Q796897
+government_office: Q796897 Q25160174
+state_office: Q271148
 ---
 
 # Italy
@@ -20,12 +21,17 @@ A parliamentary republic led in practice by the prime minister.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2022-10-22 |  | [^power] | agent |
+| = Head of government |  | 1886 | 1922-10-31 | [^kingdom] | agent |
+| Benito Mussolini | Prime Minister and Duce | 1922-10-31 | 1943-07-25 | [^mussolini][^mussolini-dates] | agent |
+| = Head of government |  | 1947 |  | [^power][^allied-control] | agent |
 
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Umberto I | Head of state | 1878-01-09 | 1900-07-29 | [^wikidata-p35-earlier] | feed:wikidata |
+| Victor Emmanuel III | Head of state | 1900-07-29 | 1946-05-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| Umberto II | Head of state | 1946-05-09 | 1946-06-13 | [^wikidata-p35-earlier] | feed:wikidata |
 | Alcide De Gasperi | Head of state | 1946-06-13 | 1946-06-30 | [^wikidata-p35] | feed:wikidata |
 | Enrico De Nicola | Head of state | 1946-07-01 | 1948-05-12 | [^wikidata-p35] | feed:wikidata |
 | Luigi Einaudi | Head of state | 1948-05-12 | 1955-05-11 | [^wikidata-p35] | feed:wikidata |
@@ -44,6 +50,35 @@ A parliamentary republic led in practice by the prime minister.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Agostino Depretis | Prime Minister | 1881-05-29 | 1887-07-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francesco Crispi | Prime Minister | 1887-07-29 | 1891-02-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antonio Starabba, Marchese di Rudinì | Prime Minister | 1891-02-06 | 1892-05-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Giovanni Giolitti | Prime Minister | 1892-05-15 | 1893-12-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francesco Crispi | Prime Minister | 1893-12-15 | 1896-03-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antonio Starabba, Marchese di Rudinì | Prime Minister | 1896-03-10 | 1898-06-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Luigi Pelloux | Prime Minister | 1898-06-29 | 1900-06-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Giuseppe Saracco | Prime Minister | 1900-06-24 | 1901-02-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Giuseppe Zanardelli | Prime Minister | 1901-02-15 | 1903-11-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Giovanni Giolitti | Prime Minister | 1903-11-03 | 1905-03-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tommaso Tittoni | Prime Minister | 1905-03-12 | 1905-03-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alessandro Fortis | Prime Minister | 1905-03-28 | 1906-02-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sidney Sonnino | Prime Minister | 1906-02-08 | 1906-05-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Giovanni Giolitti | Prime Minister | 1906-05-29 | 1909-12-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sidney Sonnino | Prime Minister | 1909-12-11 | 1910-03-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Luigi Luzzatti | Prime Minister | 1910-03-31 | 1911-03-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Giovanni Giolitti | Prime Minister | 1911-03-30 | 1914-03-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antonio Salandra | Prime Minister | 1914-03-21 | 1916-06-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Paolo Boselli | Prime Minister | 1916-06-18 | 1917-10-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vittorio Emanuele Orlando | Prime Minister | 1917-10-29 | 1919-06-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francesco Saverio Nitti | Prime Minister | 1919-06-23 | 1920-06-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Giovanni Giolitti | Prime Minister | 1920-06-15 | 1921-07-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ivanoe Bonomi | Prime Minister | 1921-07-04 | 1922-02-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Luigi Facta | Prime Minister | 1922-02-26 | 1922-10-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Benito Mussolini | Prime Minister | 1922-10-31 | 1943-07-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Pietro Badoglio | Prime Minister | 1943-07-25 | 1944-06-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ivanoe Bonomi | Prime Minister | 1944-06-17 | 1945-06-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ferruccio Parri | Prime Minister | 1945-06-21 | 1945-12-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alcide De Gasperi | Prime Minister | 1945-12-10 | 1946-06-13 | [^wikidata-p6-earlier] | feed:wikidata |
 | Alcide De Gasperi | Prime Minister | 1946-07-14 | 1947-02-02 | [^wikidata-p6] | feed:wikidata |
 | Alcide De Gasperi | Prime Minister | 1947-02-02 | 1947-06-01 | [^wikidata-p6] | feed:wikidata |
 | Alcide De Gasperi | Prime Minister | 1947-06-01 | 1948-05-24 | [^wikidata-p6] | feed:wikidata |
@@ -339,3 +374,9 @@ A parliamentary republic led in practice by the prime minister.[^power]
 [^election-2022-01-29]: [Wikipedia: 2022 Italian presidential election](https://en.wikipedia.org/wiki/2022_Italian_presidential_election) "held in Rome between 24 and 29 January 2022 ... culminating in incumbent president Sergio Mattarella being confirmed for a second term"
 [^wikidata-parties]: [Wikidata: party membership of leaders, Italy](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153832%20wd%3AQ1245%20wd%3AQ1242%20wd%3AQ1241%20wd%3AQ1240%20wd%3AQ1238%20wd%3AQ1235%20wd%3AQ1233%20wd%3AQ1230%20wd%3AQ1220%20wd%3AQ3956186%20wd%3AQ320963%20wd%3AQ273228%20wd%3AQ367342%20wd%3AQ366104%20wd%3AQ314004%20wd%3AQ171834%20wd%3AQ316288%20wd%3AQ312058%20wd%3AQ434786%20wd%3AQ332709%20wd%3AQ192818%20wd%3AQ336259%20wd%3AQ316226%20wd%3AQ202209%20wd%3AQ11860%20wd%3AQ208100%20wd%3AQ47602%20wd%3AQ47904%20wd%3AQ674957%20wd%3AQ47563%20wd%3AQ1071031%20wd%3AQ53844829%20wd%3AQ294460%20wd%3AQ451791%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-brothers-of-italy]: [Wikipedia: Brothers of Italy](https://en.wikipedia.org/wiki/Brothers_of_Italy) "have variously described FdI's political position as right-wing, radical right, as well as far-right" (checked 2026-12-23 by agent)
+[^kingdom]: [Wikipedia: Kingdom of Italy](https://en.wikipedia.org/wiki/Kingdom_of_Italy) "The King of Italy was formally the holder of state power, but he could only exercise the right of legislation in conjunction with the national parliament, and the government was de facto responsible to parliament." (checked 2026-12-23 by agent)
+[^mussolini]: [Wikipedia: Prime Minister of Italy](https://en.wikipedia.org/wiki/Prime_Minister_of_Italy) "From 1925 to 1943 during the Italian fascist regime, the position was transformed into the dictatorial position ... held by Benito Mussolini" (checked 2026-12-23 by agent)
+[^mussolini-dates]: [Wikipedia: Benito Mussolini](https://en.wikipedia.org/wiki/Benito_Mussolini) "Prime Minister of Italy In office 31 October 1922 – 25 July 1943" (checked 2026-12-23 by agent)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ271148%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ796897%20wd%3AQ25160174%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^allied-control]: [Wikipedia: Italian Civil War](https://en.wikipedia.org/wiki/Italian_Civil_War) "The Italian Republic remained under the control of Allied Military Government of Occupied Territories until the Treaty of Peace with Italy in 1947" (checked 2026-12-23 by agent)

@@ -23,7 +23,7 @@ A city state ruled by the pope, who holds supreme legislative, executive and jud
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of state |  | 2025-05-08 |  | [^power] | agent |
+| = Head of state |  | 1929-06-07 |  | [^power] | agent |
 
 ## Head of state
 

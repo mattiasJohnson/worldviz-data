@@ -21,7 +21,9 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| Bidzina Ivanishvili | Founder of Georgian Dream, the ruling party | 2013 |  | [^ivanishvili][^ivanishvili-party] | agent |
+| = Head of state |  | 1991-09-06 | 1992-01-06 | [^executive-president][^ousted] | agent |
+| = Head of state |  | 1992-03-10 | 2012-10-25 | [^head-of-state][^most-powers][^presidential] | agent |
+| Bidzina Ivanishvili | Prime Minister, then founder and patron of the ruling Georgian Dream party | 2012-10-25 |  | [^ivanishvili][^ivanishvili-pm] | agent |
 
 ## Head of state
 
@@ -274,3 +276,9 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 [^wikidata-parties]: [Wikidata: party membership of leaders, Georgia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ218435%20wd%3AQ151929%20wd%3AQ229493%20wd%3AQ312493%20wd%3AQ1010588%20wd%3AQ380730%20wd%3AQ57794%20wd%3AQ6066533%20wd%3AQ15277881%20wd%3AQ54982996%20wd%3AQ43287680%20wd%3AQ60361123%20wd%3AQ27885302%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-people-s-power]: [Wikipedia: People's Power (Georgia)](https://en.wikipedia.org/wiki/People's_Power_%28Georgia%29) "Political position Right-wing to far-right" (checked 2026-12-23 by agent)
 [^party-mikheil-kavelashvili]: [Wikipedia: Mikheil Kavelashvili](https://en.wikipedia.org/wiki/Mikheil_Kavelashvili) "Party People's Power (2022–present) Other political affiliations Georgian Dream (2016–2022)" (checked 2026-12-23 by agent)
+[^executive-president]: [Wikipedia: President of Georgia](https://en.wikipedia.org/wiki/President_of_Georgia) "the Supreme Council voted, on 14 April, to create the post of executive president" (checked 2026-12-23 by agent)
+[^head-of-state]: [Wikipedia: President of Georgia](https://en.wikipedia.org/wiki/President_of_Georgia) "a position of the head of state was introduced for Georgia's new leader Eduard Shevardnadze on 10 March 1992" (checked 2026-12-23 by agent)
+[^ivanishvili-pm]: [Wikipedia: Bidzina Ivanishvili](https://en.wikipedia.org/wiki/Bidzina_Ivanishvili) "After briefly serving as the country's prime minister in 2012–2013, Ivanishvili has been the de facto leader of Georgia since then through his informal influence." (checked 2026-12-23 by agent)
+[^ousted]: [Wikipedia: President of Georgia](https://en.wikipedia.org/wiki/President_of_Georgia) "Gamsakhurdia was ousted in a military coup d'état on 6 January 1992" (checked 2026-12-23 by agent)
+[^most-powers]: [Wikipedia: Prime Minister of Georgia](https://en.wikipedia.org/wiki/Prime_Minister_of_Georgia) "throughout the presidency of Mikheil Saakashvili , the prime minister was appointed by the president and served as his chief adviser, while the President exercised most of the executive powers" (checked 2026-12-23 by agent)
+[^presidential]: [Wikipedia: Politics of Georgia (country)](https://en.wikipedia.org/wiki/Politics_of_Georgia_%28country%29) "after amending the original proposal to create a presidential system of governance instead of the previously envisioned semi-presidential republic. The adoption of the Constitution was followed by presidential and parliamentary elections in late 1995 that reelected Eduard Shevardnadze" (checked 2026-12-23 by agent)

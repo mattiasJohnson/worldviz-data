@@ -22,7 +22,18 @@ A republic where the prime minister leads the government and the president also 
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2023-12-13 |  | [^power][^strongest] | agent |
+| Józef Piłsudski | Chief of State | 1918-11-22 | 1922-12-14 | [^chief][^chief-dates] | agent |
+| = Head of government |  | 1922-12-14 | 1926-05-14 | [^symbolic-presidency] | agent |
+| Józef Piłsudski | Marshal, mostly as Minister of Military Affairs | 1926-05-14 | 1935-05-12 | [^pilsudski][^pilsudski-dates] | agent |
+| Ignacy Mościcki and Edward Śmigły-Rydz | President and marshal, who shared power | 1935-12 | 1939-09 | [^rydz][^rydz-power] | agent |
+| Hans Frank | German Governor-General of central Poland (the General Government) | 1939-10-26 | 1945-01-19 | [^frank][^frank-dates][^general-government] | agent |
+| Bolesław Bierut | President, then party leader | 1948 | 1956-03-12 | [^bierut] | agent |
+| Edward Ochab | First Secretary of the Polish United Workers' Party | 1956-03-20 | 1956-10-21 | [^ochab][^party-rule] | agent |
+| Władysław Gomułka | First Secretary of the Polish United Workers' Party | 1956-10-21 | 1970-12-20 | [^gomulka][^gomulka-dates] | agent |
+| Edward Gierek | First Secretary of the Polish United Workers' Party | 1970-12-20 | 1980-09-06 | [^gierek][^gierek-dates] | agent |
+| Stanisław Kania | First Secretary of the Polish United Workers' Party | 1980-09-06 | 1981-10-18 | [^kania][^kania-leader] | agent |
+| Wojciech Jaruzelski | First Secretary of the Polish United Workers' Party | 1981-10-18 | 1989-07-29 | [^jaruzelski][^jaruzelski-dates] | agent |
+| = Head of government |  | 1997-10-17 |  | [^power][^strongest][^constitution-1997][^effective-1997] | agent |
 
 ## Head of state
 
@@ -358,3 +369,26 @@ A republic where the prime minister leads the government and the president also 
 [^election-2025-06-01]: [Wikipedia: 2025 Polish presidential election](https://en.wikipedia.org/wiki/2025_Polish_presidential_election) "a second round was held on 1 June 2025 ... The second round was won by ... Karol Nawrocki" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Poland](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ55836%20wd%3AQ55832%20wd%3AQ712459%20wd%3AQ55834%20wd%3AQ444%20wd%3AQ55758%20wd%3AQ42939%20wd%3AQ362851%20wd%3AQ9151911%20wd%3AQ17704749%20wd%3AQ14430%20wd%3AQ191957%20wd%3AQ597958%20wd%3AQ542627%20wd%3AQ324659%20wd%3AQ1403120%20wd%3AQ434797%20wd%3AQ742189%20wd%3AQ323292%20wd%3AQ559771%20wd%3AQ455656%20wd%3AQ55924%20wd%3AQ55910%20wd%3AQ946%20wd%3AQ246216%20wd%3AQ4877021%20wd%3AQ11771436%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-civic-coalition]: [Wikipedia: Civic Coalition (party)](https://en.wikipedia.org/wiki/Civic_Coalition_%28party%29) "Political position Centre-right" (checked 2026-12-23 by agent)
+[^chief]: [Wikipedia: Prime Minister of Poland](https://en.wikipedia.org/wiki/Prime_Minister_of_Poland) "Despite outlining a parliamentary system , the Small Constitution vested many executive powers into Piłsudski's position as Chief of State." (checked 2026-12-23 by agent)
+[^chief-dates]: [Wikipedia: Józef Piłsudski](https://en.wikipedia.org/wiki/J%C3%B3zef_Pi%C5%82sudski) "Chief of State of Poland In office 22 November 1918 – 14 December 1922" (checked 2026-12-23 by agent)
+[^symbolic-presidency]: [Wikipedia: Prime Minister of Poland](https://en.wikipedia.org/wiki/Prime_Minister_of_Poland) "The newly created presidency , on the other hand, became a symbolic office devoid of any major authority" (checked 2026-12-23 by agent)
+[^pilsudski]: [Wikipedia: Józef Piłsudski](https://en.wikipedia.org/wiki/J%C3%B3zef_Pi%C5%82sudski) "was considered de facto leader (1926–1935) of the Second Republic as the Minister of Military Affairs" (checked 2026-12-23 by agent)
+[^pilsudski-dates]: [Wikipedia: May Coup (Poland)](https://en.wikipedia.org/wiki/May_Coup_%28Poland%29) "Date 12–14 May 1926 ... Józef Piłsudski becomes de facto ruler ... Piłsudski remained the dominant politician in Poland until his death in 1935." (checked 2026-12-23 by agent)
+[^rydz]: [Wikipedia: Edward Śmigły-Rydz](https://en.wikipedia.org/wiki/Edward_%C5%9Amig%C5%82y-Rydz) "Mościcki would conclude a power-sharing agreement with Śmigły-Rydz" (checked 2026-12-23 by agent)
+[^frank]: [Wikipedia: Hans Frank](https://en.wikipedia.org/wiki/Hans_Frank) "After the German invasion of Poland in 1939, Frank was appointed Governor-General of the occupied Polish territories." (checked 2026-12-23 by agent)
+[^frank-dates]: [Wikipedia: Hans Frank](https://en.wikipedia.org/wiki/Hans_Frank) "Governor-General of the General Government In office 26 October 1939 – 19 January 1945" (checked 2026-12-23 by agent)
+[^bierut]: [Wikipedia: Bolesław Bierut](https://en.wikipedia.org/wiki/Boles%C5%82aw_Bierut) "was the leader of communist-ruled Poland from 1948 until 1956 ... Bierut died of a heart attack on 12 March 1956" (checked 2026-12-23 by agent)
+[^ochab]: [Wikipedia: Edward Ochab](https://en.wikipedia.org/wiki/Edward_Ochab) "became First Secretary of the Polish United Workers' Party and served in that capacity between 20 March and 21 October 1956" (checked 2026-12-23 by agent)
+[^party-rule]: [Wikipedia: Edward Gierek](https://en.wikipedia.org/wiki/Edward_Gierek) "First Secretary of the ruling Polish United Workers' Party" (checked 2026-12-23 by agent)
+[^gomulka]: [Wikipedia: Władysław Gomułka](https://en.wikipedia.org/wiki/W%C5%82adys%C5%82aw_Gomu%C5%82ka) "He was the de facto leader of the Polish People's Republic from 1956 to 1970." (checked 2026-12-23 by agent)
+[^gomulka-dates]: [Wikipedia: Władysław Gomułka](https://en.wikipedia.org/wiki/W%C5%82adys%C5%82aw_Gomu%C5%82ka) "First Secretary of the Polish United Workers' Party In office 21 October 1956 – 20 December 1970" (checked 2026-12-23 by agent)
+[^gierek]: [Wikipedia: Edward Gierek](https://en.wikipedia.org/wiki/Edward_Gierek) "Gierek replaced Władysław Gomułka as the First Secretary of the ruling Polish United Workers' Party" (checked 2026-12-23 by agent)
+[^gierek-dates]: [Wikipedia: Edward Gierek](https://en.wikipedia.org/wiki/Edward_Gierek) "First Secretary of the Polish United Workers' Party In office 20 December 1970 – 6 September 1980" (checked 2026-12-23 by agent)
+[^kania]: [Wikipedia: Stanisław Kania](https://en.wikipedia.org/wiki/Stanis%C5%82aw_Kania) "First Secretary of the Polish United Workers' Party In office 6 September 1980 – 18 October 1981" (checked 2026-12-23 by agent)
+[^jaruzelski]: [Wikipedia: Wojciech Jaruzelski](https://en.wikipedia.org/wiki/Wojciech_Jaruzelski) "Jaruzelski became the First Secretary of the Polish United Workers' Party and leader of Poland after the brief one-year term of Stanisław Kania" (checked 2026-12-23 by agent)
+[^jaruzelski-dates]: [Wikipedia: Wojciech Jaruzelski](https://en.wikipedia.org/wiki/Wojciech_Jaruzelski) "First Secretary of the Polish United Workers' Party In office 18 October 1981 – 29 July 1989" (checked 2026-12-23 by agent)
+[^kania-leader]: [Wikipedia: Wojciech Jaruzelski](https://en.wikipedia.org/wiki/Wojciech_Jaruzelski) "leader of Poland after the brief one-year term of Stanisław Kania" (checked 2026-12-23 by agent)
+[^constitution-1997]: [Wikipedia: Prime Minister of Poland](https://en.wikipedia.org/wiki/Prime_Minister_of_Poland) "strengthening and centralising the prime minister's prerogatives. These reforms would form the basis of the current 1997 Constitution" (checked 2026-12-23 by agent)
+[^effective-1997]: [Wikipedia: Constitution of Poland](https://en.wikipedia.org/wiki/Constitution_of_Poland) "Date effective 17 October 1997 System Unitary parliamentary constitutional representative democratic republic" (checked 2026-12-23 by agent)
+[^rydz-power]: [Wikipedia: Edward Śmigły-Rydz](https://en.wikipedia.org/wiki/Edward_%C5%9Amig%C5%82y-Rydz) "saw Sławek marginalised as a serious political player by the end of the year. As a result of this agreement, Śmigły-Rydz was to become the de facto leader of Poland until the outbreak of the war, whereas Mościcki remained influential by continuing as president" (checked 2026-12-23 by agent)
+[^general-government]: [Wikipedia: Hans Frank](https://en.wikipedia.org/wiki/Hans_Frank) "overseeing the General Government , the area of Poland not directly incorporated into Germany" (checked 2026-12-23 by agent)

@@ -10,7 +10,7 @@ state_title: Head of state
 government_title: Prime Minister
 flag: es
 state_office: Q3847454
-government_office: Q844587
+government_office: Q844587 Q16020745
 ---
 
 # Spain
@@ -21,7 +21,11 @@ A monarchy governed by the prime minister.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2018-06-02 |  | [^power] | agent |
+| Alfonso XIII | King, who made and unmade the governments | 1902-05-17 | 1923-09-13 | [^king-decides][^alfonso] | agent |
+| Miguel Primo de Rivera | Prime Minister and dictator | 1923-09-13 | 1930-01-28 | [^primo][^primo-dates] | agent |
+| = Head of government |  | 1931-12-09 | 1936-07-17 | [^executive][^constitution-1931][^divided][^war-start] | agent |
+| Francisco Franco | Caudillo | 1939-04-01 | 1975-11-20 | [^franco][^franco-dates] | agent |
+| = Head of government |  | 1978-12-29 |  | [^power][^constitution-1978] | agent |
 
 ## Head of state
 
@@ -36,10 +40,74 @@ A monarchy governed by the prime minister.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Práxedes Mateo Sagasta | Prime Minister | 1885-11-27 | 1888-12-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Práxedes Mateo Sagasta | Prime Minister | 1888-12-11 | 1890-01-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Práxedes Mateo Sagasta | Prime Minister | 1890-01-21 | 1890-07-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antonio Cánovas del Castillo | Prime Minister | 1890-07-05 | 1891-11-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antonio Cánovas del Castillo | Prime Minister | 1891-11-23 | 1892-12-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Práxedes Mateo Sagasta | Prime Minister | 1892-12-11 | 1895-03-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antonio Cánovas del Castillo | Prime Minister | 1895-03-23 | 1897-08-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Marcelo Azcárraga | Prime Minister | 1897-08-08 | 1897-08-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Marcelo Azcárraga | Prime Minister | 1897-08-21 | 1897-10-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Práxedes Mateo Sagasta | Prime Minister | 1897-10-04 | 1899-03-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francisco Silvela | Prime Minister | 1899-03-04 | 1900-10-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Marcelo Azcárraga | Prime Minister | 1900-10-23 | 1901-03-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Práxedes Mateo Sagasta | Prime Minister | 1901-03-06 | 1902-03-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Práxedes Mateo Sagasta | Prime Minister | 1902-03-19 | 1902-05-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Práxedes Mateo Sagasta | Prime Minister | 1902-05-17 | 1902-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Práxedes Mateo Sagasta | Prime Minister | 1902-11-15 | 1902-12-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francisco Silvela | Prime Minister | 1902-12-06 | 1903-07-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Raimundo Fernández-Villaverde | Prime Minister | 1903-07-20 | 1903-12-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antonio Maura | Prime Minister | 1903-12-05 | 1904-12-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Marcelo Azcárraga | Prime Minister | 1904-12-16 | 1905-01-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Raimundo Fernández-Villaverde | Prime Minister | 1905-01-27 | 1905-06-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eugenio Montero Ríos | Prime Minister | 1905-06-23 | 1905-12-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Segismundo Moret | Prime Minister | 1905-12-01 | 1906-07-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| José López Domínguez | Prime Minister | 1906-07-06 | 1906-11-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Segismundo Moret | Prime Minister | 1906-11-30 | 1906-12-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antonio Maura | Prime Minister | 1907-01-25 | 1909-10-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Segismundo Moret | Prime Minister | 1909-10-21 | 1910-02-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Canalejas y Méndez | Prime Minister | 1910-02-09 | 1912-11-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel García Prieto, Marquis of Alhucemas | Prime Minister | 1912-11-12 | 1912-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Álvaro de Figueroa | Prime Minister | 1912-11-14 | 1913-10-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eduardo Dato | Prime Minister | 1913-10-27 | 1915-12-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Álvaro de Figueroa | Prime Minister | 1915-12-09 | 1917-04-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel García Prieto, Marquis of Alhucemas | Prime Minister | 1917-04-20 | 1917-06-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eduardo Dato | Prime Minister | 1917-06-11 | 1917-11-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel García Prieto, Marquis of Alhucemas | Prime Minister | 1917-11-03 | 1918-03-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antonio Maura | Prime Minister | 1918-03-22 | 1918-11-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel García Prieto, Marquis of Alhucemas | Prime Minister | 1918-11-09 | 1918-12-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Álvaro de Figueroa | Prime Minister | 1918-12-05 | 1919-04-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antonio Maura | Prime Minister | 1919-04-15 | 1919-07-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Joaquín Sánchez de Toca | Prime Minister | 1919-07-20 | 1919-12-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel Allendesalazar | Prime Minister | 1919-12-12 | 1920-05-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eduardo Dato | Prime Minister | 1920-05-05 | 1921-03-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gabino Bugallal Araújo | Prime Minister | 1921-03-08 | 1921-03-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel Allendesalazar | Prime Minister | 1921-03-13 | 1921-08-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antonio Maura | Prime Minister | 1921-08-14 | 1922-03-08 | [^wikidata-p6-earlier] | feed:wikidata |
 | José Sánchez-Guerra y Martínez | Prime Minister | 1922-03-08 | 1922-12-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel García Prieto, Marquis of Alhucemas | Prime Minister | 1922-12-07 | 1923-09-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Miguel Primo de Rivera | Prime Minister | 1925-12-04 | 1928-11-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dámaso Berenguer | Prime Minister | 1930-01-30 | 1931-02-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juan Bautista Aznar-Cabañas | Prime Minister | 1931-02-18 | 1931-04-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Niceto Alcalá-Zamora | Prime Minister | 1931-04-14 | 1931-10-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel Azaña | Prime Minister | 1931-10-14 | 1933-09-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alejandro Lerroux | Prime Minister | 1933-09-12 | 1933-10-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Diego Martínez Barrio | Prime Minister | 1933-10-08 | 1933-12-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alejandro Lerroux | Prime Minister | 1933-12-16 | 1934-04-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ricardo Samper | Prime Minister | 1934-04-28 | 1934-10-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alejandro Lerroux | Prime Minister | 1934-10-04 | 1935-09-25 | [^wikidata-p6-earlier] | feed:wikidata |
 | Joaquín Chapaprieta | Prime Minister | 1935-09-25 | 1935-12-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel Portela Valladares | Prime Minister | 1935-12-14 | 1936-02-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel Azaña | Prime Minister | 1936-02-19 | 1936-05-10 | [^wikidata-p6-earlier] | feed:wikidata |
 | Augusto Barcia Trelles | Prime Minister | 1936-05-10 | 1936-05-13 | [^wikidata-p6-earlier] | feed:wikidata |
 | Santiago Casares Quiroga | Prime Minister | 1936-05-10 | 1936-07-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Diego Martínez Barrio | Prime Minister | 1936-07-18 | 1936-07-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Giral | Prime Minister | 1936-07-19 | 1936-09-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francisco Largo Caballero | Prime Minister | 1936-09-04 | 1937-05-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juan Negrín | Prime Minister | 1937-05-17 | 1939-03-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Panteleimon Ponomarenko | Prime Minister | 1946-03-15 | 1948-03-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Rodolfo Llopis | Prime Minister | 1947-02 | 1947-08 | [^wikidata-p6-earlier] | feed:wikidata |
 | Luis Carrero Blanco | Prime Minister | 1973-06-09 | 1973-12-20 | [^wikidata-p6-earlier] | feed:wikidata |
 | Torcuato Fernández-Miranda | Prime Minister | 1973-12-20 | 1973-12-31 | [^wikidata-p6-earlier] | feed:wikidata |
 | Carlos Arias Navarro | Prime Minister | 1973-12-31 | 1976-07-01 | [^wikidata-p6-earlier] | feed:wikidata |
@@ -287,7 +355,18 @@ A monarchy governed by the prime minister.[^power]
 [^wikidata-p35]: [Wikidata: Spain, head of state](https://www.wikidata.org/wiki/Q29#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3847454%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Spain, head of government](https://www.wikidata.org/wiki/Q29#P6) (checked 2026-12-23 by feed:wikidata)
-[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ844587%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ844587%20wd%3AQ16020745%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Spain](https://en.wikipedia.org/wiki/Prime_Minister_of_Spain) "As chief executive, the prime minister also advises the monarch on the exercise of their royal prerogatives." (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Spain](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ29179%20wd%3AQ313117%20wd%3AQ645325%20wd%3AQ365172%20wd%3AQ547426%20wd%3AQ273129%20wd%3AQ156799%20wd%3AQ55637%20wd%3AQ41395%20wd%3AQ10819%20wd%3AQ6070218%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-spanish-socialist-workers-party]: [Wikipedia: Spanish Socialist Workers' Party](https://en.wikipedia.org/wiki/Spanish_Socialist_Workers'_Party) "is a centre-left and social democratic political party in Spain" (checked 2026-12-23 by agent)
+[^primo]: [Wikipedia: Miguel Primo de Rivera](https://en.wikipedia.org/wiki/Miguel_Primo_de_Rivera) "staged a military coup d'état on 13 September 1923 ... His dictatorial rule" (checked 2026-12-23 by agent)
+[^primo-dates]: [Wikipedia: Miguel Primo de Rivera](https://en.wikipedia.org/wiki/Miguel_Primo_de_Rivera) "Prime Minister of Spain In office 15 September 1923 – 28 January 1930" (checked 2026-12-23 by agent)
+[^franco]: [Wikipedia: Spanish transition to democracy](https://en.wikipedia.org/wiki/Spanish_transition_to_democracy) "General Francisco Franco came to power in 1939, following the Spanish Civil War (1936–1939), and ruled as a dictator until his death in 1975" (checked 2026-12-23 by agent)
+[^franco-dates]: [Wikipedia: Francisco Franco](https://en.wikipedia.org/wiki/Francisco_Franco) "Caudillo of Spain In office 1 October 1936 – 20 November 1975" (checked 2026-12-23 by agent)
+[^constitution-1978]: [Wikipedia: Prime Minister of Spain](https://en.wikipedia.org/wiki/Prime_Minister_of_Spain) "1978 Constitution , which describes the prime minister's constitutional role and powers" (checked 2026-12-23 by agent)
+[^king-decides]: [Wikipedia: Reign of Alfonso XIII](https://en.wikipedia.org/wiki/Reign_of_Alfonso_XIII) "he did not limit himself to playing a symbolic role but actively intervened in political life, especially in military matters, thanks to the relatively broad powers held by the Crown" (checked 2026-12-23 by agent)
+[^alfonso]: [Wikipedia: Alfonso XIII](https://en.wikipedia.org/wiki/Alfonso_XIII) "he assumed full powers on his sixteenth birthday in 1902 ... Like other European monarchs of his time he played a political role, entailing a controversial use of his constitutional executive powers" (checked 2026-12-23 by agent)
+[^constitution-1931]: [Wikipedia: Spanish Constitution of 1931](https://en.wikipedia.org/wiki/Spanish_Constitution_of_1931) "Ratified 9 December 1931 Repealed 1 April 1939 (end of the Spanish Civil War" (checked 2026-12-23 by agent)
+[^executive]: [Wikipedia: Spanish Constitution of 1931](https://en.wikipedia.org/wiki/Spanish_Constitution_of_1931) "The executive branch was headed by the President of the Council of Ministers" (checked 2026-12-23 by agent)
+[^divided]: [Wikipedia: Spanish Civil War](https://en.wikipedia.org/wiki/Spanish_Civil_War) "leaving Spain militarily and politically divided" (checked 2026-12-23 by agent)
+[^war-start]: [Wikipedia: Spanish Civil War](https://en.wikipedia.org/wiki/Spanish_Civil_War) "Date 17 July 1936 – 1 April 1939" (checked 2026-12-23 by agent)

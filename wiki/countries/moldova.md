@@ -21,7 +21,8 @@ A republic where the government holds executive power. The president has an impo
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2026-07-22 |  | [^power] | agent |
+| Vladimir Plahotniuc | Chairman of the Democratic Party, behind the government | 2016-12-24 | 2019-06 | [^plahotniuc][^plahotniuc-dates] | agent |
+| = Head of government |  | 2019-06 |  | [^power] | agent |
 
 ## Head of state
 
@@ -278,3 +279,5 @@ A republic where the government holds executive power. The president has an impo
 [^wikidata-elections]: [Wikidata: presidential elections, Moldova](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ217%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Moldova](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ347679%20wd%3AQ355874%20wd%3AQ189435%20wd%3AQ294473%20wd%3AQ312340%20wd%3AQ4164146%20wd%3AQ2143400%20wd%3AQ1265040%20wd%3AQ58087%20wd%3AQ6968023%20wd%3AQ7911417%20wd%3AQ15715802%20wd%3AQ7155601%20wd%3AQ75020865%20wd%3AQ105193792%20wd%3AQ136489383%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-maia-sandu]: [Wikipedia: Maia Sandu](https://en.wikipedia.org/wiki/Maia_Sandu) "Party Independent (2020–present) Other political affiliations Liberal Democratic Party (2014–2015) Party of Action and Solidarity (2016–2020)" (checked 2026-12-23 by agent)
+[^plahotniuc]: [Wikipedia: Vladimir Plahotniuc](https://en.wikipedia.org/wiki/Vladimir_Plahotniuc) "Until leaving the territory of the Republic of Moldova in 2019, he was considered to be the powerhouse of Moldovan politics in matters of influence, controlling Moldova's government and parliamentary majority." (checked 2026-12-23 by agent)
+[^plahotniuc-dates]: [Wikipedia: Vladimir Plahotniuc](https://en.wikipedia.org/wiki/Vladimir_Plahotniuc) "He was the chairman of the Democratic Party of Moldova (24 December 2016 – 24 June 2019) ... From his flight from Moldova in June 2019" (checked 2026-12-23 by agent)

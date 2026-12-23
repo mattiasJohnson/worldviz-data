@@ -1,7 +1,7 @@
 ---
 name: Lithuania
 map: 368
-from: 1991-09-06
+from: 1918-02-16
 iso2: LT
 iso3: LTU
 wikidata: Q37
@@ -21,11 +21,21 @@ A republic where the president and the government share executive power. The pri
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| = Head of government |  | 1920-06-10 | 1926-12-17 | [^interwar] | agent |
+| Antanas Smetona | President, ruling by decree after a coup | 1926-12-19 | 1940-06-15 | [^smetona][^smetona-dates] | agent |
 
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Antanas Smetona | President | 1919-04-04 | 1920-04-19 | [^wikidata-p35-earlier] | feed:wikidata |
+| Aleksandras Stulginskis | President | 1920-06-19 | 1926-06-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Kazys Grinius | President | 1926-06-07 | 1926-12-17 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jonas Staugaitis | President | 1926-12-18 | 1926-12-19 | [^wikidata-p35-earlier] | feed:wikidata |
+| Antanas Smetona | President | 1926-12-19 | 1940-06-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Antanas Merkys | President | 1940-06-15 | 1940-06-17 | [^wikidata-p35-earlier] | feed:wikidata |
+| Justas Paleckis | President | 1940-06-17 | 1940-08-24 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jonas Žemaitis | President | 1949-02-16 | 1954-11-26 | [^wikidata-p35-earlier] | feed:wikidata |
 | Algirdas Brazauskas | President | 1993-02-14 | 1998-02-26 | [^wikidata-p35] | feed:wikidata |
 | Valdas Adamkus | President | 1998-02-26 | 2003-02-26 | [^wikidata-p35] | feed:wikidata |
 | Rolandas Paksas | President | 2003-02-26 | 2004-04-06 | [^wikidata-p35-earlier] | feed:wikidata |
@@ -38,6 +48,24 @@ A republic where the president and the government share executive power. The pri
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Augustinas Voldemaras | Prime Minister | 1918-11-11 | 1918-12-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mykolas Sleževičius | Prime Minister | 1918-12-26 | 1919-03-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Pranas Dovydaitis | Prime Minister | 1919-03-12 | 1919-04-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mykolas Sleževičius | Prime Minister | 1919-04-12 | 1919-10-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ernestas Galvanauskas | Prime Minister | 1919-10-07 | 1920-06-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kazys Grinius | Prime Minister | 1920-06-19 | 1922-02-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ernestas Galvanauskas | Prime Minister | 1922-02-02 | 1924-06-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antanas Tumėnas | Prime Minister | 1924-06-18 | 1925-01-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vytautas Petrulis | Prime Minister | 1925-02-04 | 1925-09-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Leonas Bistras | Prime Minister | 1925-09-25 | 1926-05-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mykolas Sleževičius | Prime Minister | 1926-06-15 | 1926-12-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Augustinas Voldemaras | Prime Minister | 1926-12-17 | 1929-09-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juozas Tūbelis | Prime Minister | 1929-09-23 | 1938-03-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vladas Mironas | Prime Minister | 1938-03-24 | 1939-03-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jonas Černius | Prime Minister | 1939-03-28 | 1939-11-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antanas Merkys | Prime Minister | 1939-11-21 | 1940-06-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kazimira Prunskienė | Prime Minister | 1990-03-17 | 1991-01-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Albertas Šimėnas | Prime Minister | 1991-01-10 | 1991-01-13 | [^wikidata-p6-earlier] | feed:wikidata |
 | Gediminas Vagnorius | Prime Minister | 1991-01-13 | 1992-07-21 | [^wikidata-p6-earlier] | feed:wikidata |
 | Aleksandras Abišala | Prime Minister | 1992-07-21 | 1992-12-02 | [^wikidata-p6-earlier] | feed:wikidata |
 | Bronislovas Lubys | Prime Minister | 1992-12-02 | 1993-03-10 | [^wikidata-p6-earlier] | feed:wikidata |
@@ -292,3 +320,6 @@ A republic where the president and the government share executive power. The pri
 [^wikidata-elections]: [Wikidata: presidential elections, Lithuania](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ37%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Lithuania](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ212751%20wd%3AQ296956%20wd%3AQ356704%20wd%3AQ9268379%20wd%3AQ2001278%20wd%3AQ734808%20wd%3AQ364965%20wd%3AQ1376624%20wd%3AQ270360%20wd%3AQ57663%20wd%3AQ204847%20wd%3AQ117150%20wd%3AQ118937%20wd%3AQ394006%20wd%3AQ1797508%20wd%3AQ437096%20wd%3AQ12655545%20wd%3AQ1563291%20wd%3AQ124516173%20wd%3AQ1936326%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-social-democratic-party-of-lithuania]: [Wikipedia: Social Democratic Party of Lithuania](https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Lithuania) "is a centre-left and social democratic political party in Lithuania" (checked 2026-12-23 by agent)
+[^interwar]: [Wikipedia: Constitution of Lithuania](https://en.wikipedia.org/wiki/Constitution_of_Lithuania) "the Constituent Assembly adopted another temporary constitutional act on 10 June 1920, confirming Lithuania as a parliamentary republic" (checked 2026-12-23 by agent)
+[^smetona]: [Wikipedia: 1926 Lithuanian coup d'état](https://en.wikipedia.org/wiki/1926_Lithuanian_coup_d%27%C3%A9tat) "The 1926 Lithuanian coup d'état ... replaced the democratically elected government with an authoritarian regime led by Antanas Smetona" (checked 2026-12-23 by agent)
+[^smetona-dates]: [Wikipedia: Antanas Smetona](https://en.wikipedia.org/wiki/Antanas_Smetona) "In office 19 December 1926 – 15 June 1940" (checked 2026-12-23 by agent)

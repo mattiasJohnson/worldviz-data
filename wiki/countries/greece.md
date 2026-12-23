@@ -21,7 +21,18 @@ A parliamentary republic where the prime minister and cabinet play the central r
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2019-07-08 |  | [^power][^mitsotakis] | agent |
+| = Head of government |  | 1886 | 1915-10 | [^confidence][^schism][^venizelos-out] | agent |
+| Constantine I | King; from 1916 a rival government held the north | 1915-10 | 1917-06-11 | [^schism][^abdicated][^venizelos-out][^rival] | agent |
+| = Head of government |  | 1917-06-11 | 1922-09 | [^confidence] | agent |
+| Nikolaos Plastiras | Leader of the military revolution | 1922-09 | 1924-01 | [^plastiras][^revolution-1922] | agent |
+| = Head of government |  | 1924-01 | 1925-06-24 | [^confidence][^plastiras] | agent |
+| Theodoros Pangalos | General, ruling as dictator | 1925-06-24 | 1926-08-22 | [^pangalos] | agent |
+| = Head of government |  | 1926-08-22 | 1936-08-04 | [^confidence] | agent |
+| Ioannis Metaxas | Prime Minister, ruling as dictator | 1936-08-04 | 1941-01-29 | [^metaxas][^metaxas-dates] | agent |
+| = Head of government |  | 1950 | 1967-04-21 | [^post-war][^confidence] | agent |
+| Georgios Papadopoulos | Head of the military junta | 1967-04-21 | 1973-11-25 | [^junta][^junta-coup] | agent |
+| Dimitrios Ioannidis | Head of the military police | 1973-11-25 | 1974-07-24 | [^junta-fall][^ioannidis] | agent |
+| = Head of government |  | 1974-07-24 |  | [^power][^mitsotakis][^junta-fall] | agent |
 
 ## Head of state
 
@@ -60,6 +71,7 @@ A parliamentary republic where the prime minister and cabinet play the central r
 | Theodoros Deligiannis | Prime Minister | 1895-05-31 | 1897-04-18 | [^wikidata-p6-earlier] | feed:wikidata |
 | Dimitrios Rallis | Prime Minister | 1897-04-18 | 1897-09-21 | [^wikidata-p6-earlier] | feed:wikidata |
 | Georgios Theotokis | Prime Minister | 1899-04-02 | 1901-11-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandros Zaimis | Prime Minister | 1901-11-12 | 1902-11-18 | [^zaimis-1901] | agent |
 | Theodoros Deligiannis | Prime Minister | 1902-11-24 | 1903-06-14 | [^wikidata-p6-earlier] | feed:wikidata |
 | Georgios Theotokis | Prime Minister | 1903-06-14 | 1903-06-28 | [^wikidata-p6-earlier] | feed:wikidata |
 | Dimitrios Rallis | Prime Minister | 1903-06-28 | 1903-12-06 | [^wikidata-p6-earlier] | feed:wikidata |
@@ -437,3 +449,19 @@ A parliamentary republic where the prime minister and cabinet play the central r
 [^election-2025-02-12]: [Wikipedia: 2025 Greek presidential election](https://en.wikipedia.org/wiki/2025_Greek_presidential_election) "The fourth round was held on 12 February 2025, where Konstantinos Tasoulas was elected as President of Greece" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Greece](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ374655%20wd%3AQ515693%20wd%3AQ156505%20wd%3AQ373532%20wd%3AQ365209%20wd%3AQ156806%20wd%3AQ344729%20wd%3AQ57303%20wd%3AQ3407316%20wd%3AQ57415743%20wd%3AQ20995518%20wd%3AQ471319%20wd%3AQ197692%20wd%3AQ387161%20wd%3AQ708300%20wd%3AQ205545%20wd%3AQ209529%20wd%3AQ548724%20wd%3AQ375380%20wd%3AQ528482%20wd%3AQ708293%20wd%3AQ1243858%20wd%3AQ545617%20wd%3AQ499601%20wd%3AQ167278%20wd%3AQ728895%20wd%3AQ959565%20wd%3AQ708377%20wd%3AQ189139%20wd%3AQ707214%20wd%3AQ471242%20wd%3AQ707184%20wd%3AQ311207%20wd%3AQ449445%20wd%3AQ1258656%20wd%3AQ708364%20wd%3AQ1392087%20wd%3AQ1225994%20wd%3AQ589978%20wd%3AQ1371479%20wd%3AQ312046%20wd%3AQ1371543%20wd%3AQ1371404%20wd%3AQ351483%20wd%3AQ252657%20wd%3AQ219256%20wd%3AQ316235%20wd%3AQ455676%20wd%3AQ318009%20wd%3AQ312013%20wd%3AQ155390%20wd%3AQ188978%20wd%3AQ318492%20wd%3AQ57806%20wd%3AQ312015%20wd%3AQ20855548%20wd%3AQ552751%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-new-democracy]: [Wikipedia: New Democracy (Greece)](https://en.wikipedia.org/wiki/New_Democracy_%28Greece%29) "New Democracy has been the main centre-right to right-wing political party of the country" (checked 2026-12-23 by agent)
+[^confidence]: [Wikipedia: Charilaos Trikoupis](https://en.wikipedia.org/wiki/Charilaos_Trikoupis) "obliging the King to appoint the leader of the party with the majority of parliamentary votes as the Prime Minister ... Initially observed by convention, the dedilomeni has been incorporated into all subsequent Greek constitutions and ushered Greece into modern parliamentary politics" (checked 2026-12-23 by agent)
+[^metaxas]: [Wikipedia: Kingdom of Greece](https://en.wikipedia.org/wiki/Kingdom_of_Greece) "Prime Minister Ioannis Metaxas initiated a self-coup with the support of King George on 4 August 1936 and established the 4th of August Regime , a Metaxist and ultranationalist dictatorship with Metaxas wielding absolute power." (checked 2026-12-23 by agent)
+[^metaxas-dates]: [Wikipedia: Ioannis Metaxas](https://en.wikipedia.org/wiki/Ioannis_Metaxas) "Prime Minister of Greece In office 13 April 1936 – 29 January 1941" (checked 2026-12-23 by agent)
+[^junta]: [Wikipedia: Greek junta](https://en.wikipedia.org/wiki/Greek_junta) "It was ruled by Georgios Papadopoulos from 1967 to 1973" (checked 2026-12-23 by agent)
+[^junta-coup]: [Wikipedia: Dimitrios Ioannidis](https://en.wikipedia.org/wiki/Dimitrios_Ioannidis) "the coup d'état of 21 April 1967 ... On the night of 25 November 1973, Ioannidis overthrew Papadopoulos in a successful and bloodless coup." (checked 2026-12-23 by agent)
+[^junta-fall]: [Wikipedia: Greek junta](https://en.wikipedia.org/wiki/Greek_junta) "Ioannidis ruled until it fell on 24 July 1974 ... to democracy" (checked 2026-12-23 by agent)
+[^ioannidis]: [Wikipedia: Dimitrios Ioannidis](https://en.wikipedia.org/wiki/Dimitrios_Ioannidis) "Ioannidis proceeded to install his friend Phaedon Gizikis as figurehead President of Greece , although total power belonged to him." (checked 2026-12-23 by agent)
+[^schism]: [Wikipedia: Constantine I of Greece](https://en.wikipedia.org/wiki/Constantine_I_of_Greece) "Constantine unconstitutionally dismissed his Prime Minister, causing the National Schism" (checked 2026-12-23 by agent)
+[^abdicated]: [Wikipedia: National Schism](https://en.wikipedia.org/wiki/National_Schism) "King Constantine abdicated on 11 June 1917" (checked 2026-12-23 by agent)
+[^pangalos]: [Wikipedia: Theodoros Pangalos (general)](https://en.wikipedia.org/wiki/Theodoros_Pangalos_%28general%29) "dictator, who ruled Greece from 24 June 1925 to 22 August 1926" (checked 2026-12-23 by agent)
+[^post-war]: [Wikipedia: Kingdom of Greece](https://en.wikipedia.org/wiki/Kingdom_of_Greece) "Spearheaded by Prime Ministers Alexandros Papagos and Konstantinos Karamanlis" (checked 2026-12-23 by agent)
+[^venizelos-out]: [Wikipedia: Eleftherios Venizelos](https://en.wikipedia.org/wiki/Eleftherios_Venizelos) "In office 23 August 1915 – 7 October 1915" (checked 2026-12-23 by agent)
+[^rival]: [Wikipedia: National Schism](https://en.wikipedia.org/wiki/National_Schism) "followers of Venizelos set up the Provisional Government of" (checked 2026-12-23 by agent)
+[^plastiras]: [Wikipedia: Nikolaos Plastiras](https://en.wikipedia.org/wiki/Nikolaos_Plastiras) "The military-led government ruled until January 1924, when power was handed over to an elected National Assembly" (checked 2026-12-23 by agent)
+[^revolution-1922]: [Wikipedia: Nikolaos Plastiras](https://en.wikipedia.org/wiki/Nikolaos_Plastiras) "he launched the 11 September 1922 Revolution that deposed King Constantine I of Greece and his government" (checked 2026-12-23 by agent)
+[^zaimis-1901]: [Wikipedia: Alexandros Zaimis](https://en.wikipedia.org/wiki/Alexandros_Zaimis) "In office 12 November 1901 – 18 November 1902" (checked 2026-12-23 by agent)

@@ -21,7 +21,11 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2013-09-11 |  | [^power] | agent |
+| Zog I | President, then king | 1925-01-31 | 1939-04-09 | [^zog][^zog-dates] | agent |
+| Francesco Jacomoni | Viceroy for Italy, which occupied Albania | 1939-04-22 | 1943-03-18 | [^jacomoni][^jacomoni-start][^jacomoni-dates] | agent |
+| Enver Hoxha | First Secretary of the Party of Labour | 1944-10-20 | 1985-04-11 | [^hoxha][^hoxha-dates] | agent |
+| Ramiz Alia | First Secretary of the Party of Labour | 1985-04-13 | 1991-04-30 | [^alia][^alia-power] | agent |
+| = Head of government |  | 1998-11-28 |  | [^power][^constitution-1998] | agent |
 
 ## Head of state
 
@@ -84,6 +88,7 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 | Ilir Meta | Prime Minister | 1999-10-29 | 2002-02-22 | [^wikidata-p6-earlier] | feed:wikidata |
 | Pandeli Majko | Prime Minister | 2002-02-22 | 2002-07-25 | [^wikidata-p6-earlier] | feed:wikidata |
 | Fatos Nano | Prime Minister | 2002-07-31 | 2005-09-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sali Berisha | Prime Minister | 2005-09-11 | 2013-09-11 | [^berisha-pm] | agent |
 | Edi Rama | Prime Minister | 2013-09-11 |  | [^edi-rama] | agent |
 
 ## Leaders' parties
@@ -303,3 +308,14 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 [^president-role]: [Wikipedia: Albania](https://en.wikipedia.org/wiki/Albania) "the president as the ceremonial head of state and the prime minister as the functional head of government" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Albania](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ60699%20wd%3AQ560630%20wd%3AQ212666%20wd%3AQ1722312%20wd%3AQ733779%20wd%3AQ57625%20wd%3AQ3108905%20wd%3AQ294250%20wd%3AQ190889%20wd%3AQ57300%20wd%3AQ57526%20wd%3AQ727132%20wd%3AQ107422711%20wd%3AQ366796%20wd%3AQ897430%20wd%3AQ463851%20wd%3AQ223435%20wd%3AQ984363%20wd%3AQ897707%20wd%3AQ779006%20wd%3AQ836500%20wd%3AQ897703%20wd%3AQ834937%20wd%3AQ172213%20wd%3AQ357219%20wd%3AQ311596%20wd%3AQ779674%20wd%3AQ1441888%20wd%3AQ809978%20wd%3AQ381214%20wd%3AQ316901%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-socialist-party-of-albania]: [Wikipedia: Socialist Party of Albania](https://en.wikipedia.org/wiki/Socialist_Party_of_Albania) "is a social-democratic centre-left political party in Albania" (checked 2026-12-23 by agent)
+[^zog]: [Wikipedia: Zog I](https://en.wikipedia.org/wiki/Zog_I) "A new constitution vested Zogu with sweeping executive and legislative powers, to the point that he was effectively a dictator." (checked 2026-12-23 by agent)
+[^zog-dates]: [Wikipedia: Zog I](https://en.wikipedia.org/wiki/Zog_I) "King of Albania Reign 1 September 1928 – 9 April 1939 ... President of Albania In office 31 January 1925 – 1 September 1928" (checked 2026-12-23 by agent)
+[^jacomoni]: [Wikipedia: Francesco Jacomoni](https://en.wikipedia.org/wiki/Francesco_Jacomoni) "Jacomoni retained this post, which made him the country's effective governor, during much of the Italian occupation" (checked 2026-12-23 by agent)
+[^hoxha]: [Wikipedia: Enver Hoxha](https://en.wikipedia.org/wiki/Enver_Hoxha) "As First Secretary of the party, Hoxha was de facto head of state and as a result, he was the most powerful man in the country." (checked 2026-12-23 by agent)
+[^hoxha-dates]: [Wikipedia: Enver Hoxha](https://en.wikipedia.org/wiki/Enver_Hoxha) "First Secretary of the Party of Labour of Albania In office 8 November 1941 – 11 April 1985 ... Prime Minister of Albania In office 20 October 1944 – 19 July 1954" (checked 2026-12-23 by agent)
+[^alia]: [Wikipedia: Ramiz Alia](https://en.wikipedia.org/wiki/Ramiz_Alia) "First Secretary of the Party of Labour of Albania In office 13 April 1985 – 30 April 1991 ... President of Albania In office 30 April 1991 – 3 April 1992" (checked 2026-12-23 by agent)
+[^constitution-1998]: [Wikipedia: Politics of Albania](https://en.wikipedia.org/wiki/Politics_of_Albania) "The Parliament adopted the current constitution on 28 November 1998." (checked 2026-12-23 by agent)
+[^jacomoni-dates]: [Wikipedia: Francesco Jacomoni](https://en.wikipedia.org/wiki/Francesco_Jacomoni) "He was replaced with General Alberto Pariani on 18 March 1943" (checked 2026-12-23 by agent)
+[^jacomoni-start]: [Wikipedia: Francesco Jacomoni](https://en.wikipedia.org/wiki/Francesco_Jacomoni) "on 22 April he became the country's Viceroy" (checked 2026-12-23 by agent)
+[^alia-power]: [Wikipedia: Ramiz Alia](https://en.wikipedia.org/wiki/Ramiz_Alia) "second and last leader of the People's Socialist Republic of Albania from 1985 to 1991" (checked 2026-12-23 by agent)
+[^berisha-pm]: [Wikipedia: Sali Berisha](https://en.wikipedia.org/wiki/Sali_Berisha) "32nd Prime Minister of Albania In office 8 September 2005 – 11 September 2013" (checked 2026-12-23 by agent)

@@ -22,7 +22,7 @@ A republic led by a president who is both head of state and head of government.[
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of state |  | 2023-02-28 |  | [^power] | agent |
+| = Head of state |  | 1960-08-16 |  | [^power][^since-1960] | agent |
 
 ## Head of state
 
@@ -258,3 +258,4 @@ A republic led by a president who is both head of state and head of government.[
 [^wikidata-elections]: [Wikidata: presidential elections, Cyprus](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ229%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Cyprus](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153509%20wd%3AQ552389%20wd%3AQ317648%20wd%3AQ200776%20wd%3AQ57334%20wd%3AQ2112764%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-nikos-christodoulides]: [Wikipedia: Nikos Christodoulides](https://en.wikipedia.org/wiki/Nikos_Christodoulides) "Independent (2023–present)" (checked 2026-12-23 by agent)
+[^since-1960]: [Wikipedia: President of Cyprus](https://en.wikipedia.org/wiki/President_of_Cyprus) "The office was established by the Constitution of 1960 , after Cyprus gained its independence from the United Kingdom" (checked 2026-12-23 by agent)

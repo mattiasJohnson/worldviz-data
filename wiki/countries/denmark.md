@@ -19,7 +19,8 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2019-06-27 |  | [^power] | agent |
+| = Head of government |  | 1901-07-24 | 1943-08-29 | [^since-1901][^military-rule][^deuntzer] | agent |
+| = Head of government |  | 1945-05-05 |  | [^power][^since-1901] | agent |
 
 ## Head of state
 
@@ -301,3 +302,6 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 [^power]: [Wikipedia: Denmark](https://en.wikipedia.org/wiki/Denmark) "executive authority is exercised—formally, on behalf of the monarch—by the prime minister and other cabinet ministers" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Denmark](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1343877%20wd%3AQ1375050%20wd%3AQ1634992%20wd%3AQ1576188%20wd%3AQ1375094%20wd%3AQ1874069%20wd%3AQ1040851%20wd%3AQ264340%20wd%3AQ367557%20wd%3AQ982328%20wd%3AQ664052%20wd%3AQ731504%20wd%3AQ1335084%20wd%3AQ503087%20wd%3AQ710950%20wd%3AQ721358%20wd%3AQ918287%20wd%3AQ441330%20wd%3AQ727237%20wd%3AQ312881%20wd%3AQ348901%20wd%3AQ327190%20wd%3AQ311063%20wd%3AQ46052%20wd%3AQ182397%20wd%3AQ57652%20wd%3AQ5015%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-social-democrats]: [Wikipedia: List of political parties in Denmark](https://en.wikipedia.org/wiki/List_of_political_parties_in_Denmark) "Mette Frederiksen Social democracy Centre-left" (checked 2026-12-23 by agent)
+[^since-1901]: [Wikipedia: Monarchy of Denmark](https://en.wikipedia.org/wiki/Monarchy_of_Denmark) "Denmark had been operating as a parliamentary democracy since the Cabinet of Deuntzer in 1901" (checked 2026-12-23 by agent)
+[^military-rule]: [Wikipedia: Denmark in World War II](https://en.wikipedia.org/wiki/Denmark_in_World_War_II) "on 29 August 1943, Germany declared martial law and placed Denmark under direct military occupation" (checked 2026-12-23 by agent)
+[^deuntzer]: [Wikipedia: Cabinet of Deuntzer](https://en.wikipedia.org/wiki/Cabinet_of_Deuntzer) "The new cabinet was officially announced after about a week on 24 July 1901" (checked 2026-12-23 by agent)

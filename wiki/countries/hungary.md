@@ -9,7 +9,7 @@ factbook: europe/hu.json
 state_title: Head of state
 government_title: Prime Minister
 flag: hu
-state_office: Q520765
+state_office: Q520765 Q16931742
 government_office: Q3315094
 ---
 
@@ -21,12 +21,21 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2026-05-09 |  | [^power] | agent |
+| Mihály Károlyi | President | 1918-11-16 | 1919-03-21 | [^karolyi][^karolyi-dates] | agent |
+| Béla Kun | Leader of the Hungarian Soviet Republic | 1919-03-21 | 1919-08-01 | [^kun][^kun-dates] | agent |
+| Miklós Horthy | Regent | 1920-03-01 | 1944-03 | [^horthy][^horthy-dates][^german-control] | agent |
+| Ferenc Szálasi | Leader of the Nation, installed by Germany | 1944-10-16 | 1945-03-28 | [^szalasi][^szalasi-dates] | agent |
+| Mátyás Rákosi | Leader of the Hungarian Working People's Party | 1949 | 1956-07-18 | [^rakosi][^rakosi-dates] | agent |
+| János Kádár | General Secretary of the Hungarian Socialist Workers' Party | 1956-11-04 | 1988-05-22 | [^kadar][^kadar-dates] | agent |
+| Károly Grósz | General Secretary of the Hungarian Socialist Workers' Party | 1988-05-22 | 1989-06-26 | [^grosz][^grosz-dates][^collective] | agent |
+| = Head of government |  | 1989-10-23 |  | [^power][^since-1989] | agent |
 
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Archduke Joseph August of Austria | Head of state | 1919-08-06 | 1919-08-23 | [^wikidata-p35-earlier] | feed:wikidata |
+| Miklós Horthy | Head of state | 1920-03-01 | 1944-10-15 | [^wikidata-p35-earlier] | feed:wikidata |
 | Mátyás Szűrös | Head of state | 1989-10-23 | 1990-05-01 | [^wikidata-p35] | feed:wikidata |
 | Árpád Göncz | Head of state | 1990-05-02 | 1990-08-02 | [^wikidata-p35] | feed:wikidata |
 | Árpád Göncz | Head of state | 1990-08-03 | 2000-08-03 | [^wikidata-p35] | feed:wikidata |
@@ -330,7 +339,7 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 [^wikidata-p35]: [Wikidata: Hungary, head of state](https://www.wikidata.org/wiki/Q28#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Hungary, head of government](https://www.wikidata.org/wiki/Q28#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3315094%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
-[^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ520765%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ520765%20wd%3AQ16931742%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Hungary](https://en.wikipedia.org/wiki/Politics_of_Hungary) "the president is the head of state and holds a largely ceremonial position" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Hungary](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ28%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-1990-08-03]: [Wikipedia: 1990 Hungarian presidential election](https://en.wikipedia.org/wiki/1990_Hungarian_presidential_election) "held in Hungary on 3 August 1990 ... Árpád Göncz was elected as president" (checked 2026-12-23 by agent)
@@ -338,3 +347,20 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 [^election-2026-08-11]: [Wikipedia: 2026 Hungarian presidential election](https://en.wikipedia.org/wiki/2026_Hungarian_presidential_election) "held in Hungary on 11 August 2026 ... András Baka ... was elected with a two-thirds majority" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Hungary](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ461944%20wd%3AQ102200%20wd%3AQ152335%20wd%3AQ184810%20wd%3AQ465476%20wd%3AQ57467%20wd%3AQ21995345%20wd%3AQ28599854%20wd%3AQ136408471%20wd%3AQ346703%20wd%3AQ704445%20wd%3AQ684828%20wd%3AQ378102%20wd%3AQ177610%20wd%3AQ902355%20wd%3AQ727006%20wd%3AQ597676%20wd%3AQ18798%20wd%3AQ156473%20wd%3AQ555615%20wd%3AQ219062%20wd%3AQ1075466%20wd%3AQ427738%20wd%3AQ680175%20wd%3AQ177917%20wd%3AQ516008%20wd%3AQ200850%20wd%3AQ1042495%20wd%3AQ695700%20wd%3AQ598216%20wd%3AQ1028400%20wd%3AQ355812%20wd%3AQ355907%20wd%3AQ706277%20wd%3AQ155684%20wd%3AQ57641%20wd%3AQ191337%20wd%3AQ57595%20wd%3AQ124488292%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-tisza-party]: [Wikipedia: Tisza Party](https://en.wikipedia.org/wiki/Tisza_Party) "is a conservative, centre-right, big tent, pro-European, and populist political party in Hungary" (checked 2026-12-23 by agent)
+[^karolyi]: [Wikipedia: Mihály Károlyi](https://en.wikipedia.org/wiki/Mih%C3%A1ly_K%C3%A1rolyi) "leader of the short-lived and unrecognized First Hungarian Republic from 1918 to 1919" (checked 2026-12-23 by agent)
+[^kun]: [Wikipedia: Hungarian Soviet Republic](https://en.wikipedia.org/wiki/Hungarian_Soviet_Republic) "The nominal head of government was Sándor Garbai , but the de facto leader was Béla Kun" (checked 2026-12-23 by agent)
+[^kun-dates]: [Wikipedia: Hungarian Soviet Republic](https://en.wikipedia.org/wiki/Hungarian_Soviet_Republic) "Soviet Republic of Hungary Magyar Tanácsköztársaság 21 March – 1 August 1919" (checked 2026-12-23 by agent)
+[^horthy]: [Wikipedia: Kingdom of Hungary (1920–1946)](https://en.wikipedia.org/wiki/Kingdom_of_Hungary_%281920%E2%80%931946%29) "existed as a country from 1920 to 1946 under the rule of Miklós Horthy , Regent of Hungary" (checked 2026-12-23 by agent)
+[^horthy-dates]: [Wikipedia: Miklós Horthy](https://en.wikipedia.org/wiki/Mikl%C3%B3s_Horthy) "Regent of the Kingdom of Hungary In office 1 March 1920 – 15 October 1944" (checked 2026-12-23 by agent)
+[^szalasi]: [Wikipedia: Government of National Unity (Hungary)](https://en.wikipedia.org/wiki/Government_of_National_Unity_%28Hungary%29) "installed Ferenc Szálasi as the prime minister of the Government of National Unity and as the Leader of the Nation , the head of state of Hungary" (checked 2026-12-23 by agent)
+[^szalasi-dates]: [Wikipedia: Arrow Cross Party](https://en.wikipedia.org/wiki/Arrow_Cross_Party) "They were in power from 15 October 1944 to 28 March 1945." (checked 2026-12-23 by agent)
+[^rakosi]: [Wikipedia: Mátyás Rákosi](https://en.wikipedia.org/wiki/M%C3%A1ty%C3%A1s_R%C3%A1kosi) "in 1949 the country was proclaimed a people's republic with Rákosi as its absolute ruler" (checked 2026-12-23 by agent)
+[^kadar]: [Wikipedia: János Kádár](https://en.wikipedia.org/wiki/J%C3%A1nos_K%C3%A1d%C3%A1r) "Kádár was succeeded by Károly Grósz as General Secretary on 22 May 1988 ... During his time as leader of Hungary" (checked 2026-12-23 by agent)
+[^kadar-dates]: [Wikipedia: János Kádár](https://en.wikipedia.org/wiki/J%C3%A1nos_K%C3%A1d%C3%A1r) "In office 25 October 1956 – 22 May 1988 ... In office 4 November 1956 – 28 January 1958" (checked 2026-12-23 by agent)
+[^grosz]: [Wikipedia: Károly Grósz](https://en.wikipedia.org/wiki/K%C3%A1roly_Gr%C3%B3sz) "the second most powerful position after that of General Secretary" (checked 2026-12-23 by agent)
+[^grosz-dates]: [Wikipedia: Károly Grósz](https://en.wikipedia.org/wiki/K%C3%A1roly_Gr%C3%B3sz) "General Secretary of the Hungarian Socialist Workers' Party In office 22 May 1988 – 7 October 1989" (checked 2026-12-23 by agent)
+[^since-1989]: [Wikipedia: Politics of Hungary](https://en.wikipedia.org/wiki/Politics_of_Hungary) "Hungary is an independent state which has been a parliamentary republic since 1989" (checked 2026-12-23 by agent)
+[^rakosi-dates]: [Wikipedia: Mátyás Rákosi](https://en.wikipedia.org/wiki/M%C3%A1ty%C3%A1s_R%C3%A1kosi) "First Secretary of the Hungarian Working People's Party In office 23 February 1945 – 18 July 1956" (checked 2026-12-23 by agent)
+[^karolyi-dates]: [Wikipedia: Mihály Károlyi](https://en.wikipedia.org/wiki/Mih%C3%A1ly_K%C3%A1rolyi) "as president between 16 November 1918 and 21 March 1919" (checked 2026-12-23 by agent)
+[^german-control]: [Wikipedia: Miklós Horthy](https://en.wikipedia.org/wiki/Mikl%C3%B3s_Horthy) "leading the Germans to invade and take control of the country in March 1944" (checked 2026-12-23 by agent)
+[^collective]: [Wikipedia: Károly Grósz](https://en.wikipedia.org/wiki/K%C3%A1roly_Gr%C3%B3sz) "On 26 June 1989, following an extraordinary party congress, he became a member of a four-man collective presidency chaired by Nyers." (checked 2026-12-23 by agent)

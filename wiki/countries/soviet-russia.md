@@ -1,0 +1,31 @@
+---
+name: Soviet Russia
+map: 365
+from: 1917-11-07
+to: 1922-12-30
+wikidata: Q2184
+state_title: Head of state
+government_title: Chairman of Sovnarkom
+government_office: Q56919889
+---
+
+# Soviet Russia
+
+The Russian state the Bolsheviks set up, before it joined the Soviet Union on 30 December 1922.[^about]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Vladimir Lenin | Chairman of Sovnarkom | 1917-11-09 | 1922-12-30 | [^lenin][^lenin-start] | agent |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Vladimir Lenin | Chairman of Sovnarkom | 1917-10-27 | 1924-01-21 | [^wikidata-p6-earlier] | feed:wikidata |
+
+[^lenin]: [Wikipedia: Vladimir Lenin](https://en.wikipedia.org/wiki/Vladimir_Lenin) "Lenin was the most significant figure in this governance structure, being Chairman of Sovnarkom" (checked 2026-12-23 by agent)
+[^lenin-start]: [Wikipedia: Vladimir Lenin](https://en.wikipedia.org/wiki/Vladimir_Lenin) "Chairman of the Council of People's Commissars of the Russian SFSR In office 9 November 1917 – 21 January 1924" (checked 2026-12-23 by agent)
+[^about]: [Wikipedia: Russian Soviet Federative Socialist Republic](https://en.wikipedia.org/wiki/Russian_Soviet_Federative_Socialist_Republic) "On 30 December 1922, with the treaty on the creation of the Soviet Union , Russia (the RSFSR), alongside the Transcaucasian SFSR, the Ukrainian SSR and the Byelorussian SSR, formed the Union of Soviet Socialist Republics." (checked 2026-12-23 by agent)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Chairman of Sovnarkom)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ56919889%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)

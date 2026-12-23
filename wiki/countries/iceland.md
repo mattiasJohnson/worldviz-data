@@ -21,7 +21,7 @@ A republic where the prime minister and cabinet govern, while the president's ro
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2024-12-21 |  | [^power] | agent |
+| = Head of government |  | 1944-06-17 |  | [^power][^republic] | agent |
 
 ## Head of state
 
@@ -295,3 +295,4 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^wikidata-elections]: [Wikidata: presidential elections, Iceland](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ189%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Iceland](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ310396%20wd%3AQ189797%20wd%3AQ24494577%20wd%3AQ177712%20wd%3AQ293025%20wd%3AQ962257%20wd%3AQ962138%20wd%3AQ165477%20wd%3AQ631523%20wd%3AQ984026%20wd%3AQ292994%20wd%3AQ962090%20wd%3AQ712686%20wd%3AQ984037%20wd%3AQ358173%20wd%3AQ335707%20wd%3AQ298030%20wd%3AQ208879%20wd%3AQ202032%20wd%3AQ57772%20wd%3AQ463588%20wd%3AQ201075%20wd%3AQ467464%20wd%3AQ108856371%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-social-democratic-alliance]: [Wikipedia: Social Democratic Alliance](https://en.wikipedia.org/wiki/Social_Democratic_Alliance) "Political position Centre-left" (checked 2026-12-23 by agent)
+[^republic]: [Wikipedia: Constitution of Iceland](https://en.wikipedia.org/wiki/Constitution_of_Iceland) "The current constitution was first instituted on 17 June 1944 when Iceland became a republic ... Iceland is a Republic with a parliamentary government" (checked 2026-12-23 by agent)

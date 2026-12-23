@@ -21,7 +21,13 @@ A republic led in practice by the prime minister.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2024-04-02 |  | [^power] | agent |
+| = Head of government |  | 1911-08-21 | 1917-12-08 | [^first-republic][^constitution-1911] | agent |
+| Sidónio Pais | President, ruling by decree | 1917-12-08 | 1918-12-14 | [^pais][^pais-dates] | agent |
+| = Head of government |  | 1918-12-23 | 1926-05-28 | [^first-republic] | agent |
+| Óscar Carmona | President, ruling as dictator | 1926-07-09 | 1932-07-05 | [^carmona][^salazar-dates] | agent |
+| António de Oliveira Salazar | Prime Minister and dictator | 1932-07-05 | 1968-09-27 | [^salazar][^salazar-dates] | agent |
+| Marcelo Caetano | Prime Minister, heir to the Salazar regime | 1968-09-27 | 1974-04-25 | [^caetano][^caetano-dictator] | agent |
+| = Head of government |  | 1976-07-23 |  | [^power][^constitution-1976] | agent |
 
 ## Head of state
 
@@ -59,10 +65,12 @@ A republic led in practice by the prime minister.[^power]
 | Augusto de Vasconcelos | Prime Minister | 1911-11-12 | 1912-06-16 | [^wikidata-p6-earlier] | feed:wikidata |
 | Duarte Leite | Prime Minister | 1912-06-16 | 1913-01-09 | [^wikidata-p6-earlier] | feed:wikidata |
 | Afonso Costa | Prime Minister | 1913-01-09 | 1914-02-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Bernardino Machado | Prime Minister | 1914-02-09 | 1914-12-12 | [^machado-1914] | agent |
 | Victor Hugo de Azevedo Coutinho | Prime Minister | 1914-12-12 | 1915-01-25 | [^wikidata-p6-earlier] | feed:wikidata |
 | Joaquim Pimenta de Castro | Prime Minister | 1915-01-25 | 1915-05-14 | [^wikidata-p6-earlier] | feed:wikidata |
 | José de Castro | Prime Minister | 1915-05-29 | 1915-11-30 | [^wikidata-p6-earlier] | feed:wikidata |
 | Afonso Costa | Prime Minister | 1915-11-29 | 1916-03-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| António José de Almeida | Prime Minister | 1916-03-16 | 1917-04-25 | [^almeida-pm] | agent |
 | Afonso Costa | Prime Minister | 1917-04-25 | 1917-12-11 | [^wikidata-p6-earlier] | feed:wikidata |
 | Sidónio Pais | Prime Minister | 1917-12-05 | 1918-12-14 | [^wikidata-p6-earlier] | feed:wikidata |
 | João Tamagnini Barbosa | Prime Minister | 1918-12-23 | 1919-01-27 | [^wikidata-p6-earlier] | feed:wikidata |
@@ -399,3 +407,15 @@ A republic led in practice by the prime minister.[^power]
 [^wikidata-parties]: [Wikidata: party membership of leaders, Portugal](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ345926%20wd%3AQ356691%20wd%3AQ878572%20wd%3AQ878532%20wd%3AQ470926%20wd%3AQ470961%20wd%3AQ314022%20wd%3AQ359362%20wd%3AQ371840%20wd%3AQ336884%20wd%3AQ348880%20wd%3AQ60114%20wd%3AQ156781%20wd%3AQ156780%20wd%3AQ57398%20wd%3AQ6756617%20wd%3AQ1580316%20wd%3AQ331394%20wd%3AQ580523%20wd%3AQ719020%20wd%3AQ226023%20wd%3AQ1237519%20wd%3AQ343470%20wd%3AQ331414%20wd%3AQ611175%20wd%3AQ251430%20wd%3AQ281702%20wd%3AQ1245887%20wd%3AQ357489%20wd%3AQ357343%20wd%3AQ1392602%20wd%3AQ741496%20wd%3AQ982204%20wd%3AQ714463%20wd%3AQ727082%20wd%3AQ310870%20wd%3AQ355202%20wd%3AQ712532%20wd%3AQ722270%20wd%3AQ720915%20wd%3AQ388965%20wd%3AQ367010%20wd%3AQ438868%20wd%3AQ381029%20wd%3AQ311440%20wd%3AQ15849%20wd%3AQ239248%20wd%3AQ182367%20wd%3AQ57615%20wd%3AQ610788%20wd%3AQ11764394%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-social-democratic-party]: [Wikipedia: Social Democratic Party (Portugal)](https://en.wikipedia.org/wiki/Social_Democratic_Party_%28Portugal%29) "A party of the centre-right, the PSD is one of the three major parties" (checked 2026-12-23 by agent)
 [^stands-socialist-party]: [Wikipedia: Socialist Party (Portugal)](https://en.wikipedia.org/wiki/Socialist_Party_%28Portugal%29) "A party of the centre-left, the PS is one of the three major parties" (checked 2026-12-23 by agent)
+[^first-republic]: [Wikipedia: First Portuguese Republic](https://en.wikipedia.org/wiki/First_Portuguese_Republic) "a republican constitution was approved in 1911, inaugurating a parliamentary regime with little power in the hands of the president" (checked 2026-12-23 by agent)
+[^pais]: [Wikipedia: Sidónio Pais](https://en.wikipedia.org/wiki/Sid%C3%B3nio_Pais) "the Head of State was placed in a position of power that had known no parallel in Portuguese history since the end of absolutism" (checked 2026-12-23 by agent)
+[^pais-dates]: [Wikipedia: Sidónio Pais](https://en.wikipedia.org/wiki/Sid%C3%B3nio_Pais) "President of the Revolutionary Junta In office 8 December 1917 – 11 December 1917 ... Prime Minister of Portugal In office 11 December 1917 – 14 December 1918" (checked 2026-12-23 by agent)
+[^salazar]: [Wikipedia: António de Oliveira Salazar](https://en.wikipedia.org/wiki/Ant%C3%B3nio_de_Oliveira_Salazar) "he reframed the regime as the corporatist Estado Novo ("New State"), with himself as dictator" (checked 2026-12-23 by agent)
+[^salazar-dates]: [Wikipedia: António de Oliveira Salazar](https://en.wikipedia.org/wiki/Ant%C3%B3nio_de_Oliveira_Salazar) "Prime Minister of Portugal In office 5 July 1932 – 27 September 1968" (checked 2026-12-23 by agent)
+[^caetano]: [Wikipedia: Marcelo Caetano](https://en.wikipedia.org/wiki/Marcelo_Caetano) "Prime Minister of Portugal In office 27 September 1968 – 25 April 1974 ... when he was overthrown during the Carnation Revolution" (checked 2026-12-23 by agent)
+[^constitution-1976]: [Wikipedia: Constitution of Portugal](https://en.wikipedia.org/wiki/Constitution_of_Portugal) "Approved on 2 April 1976 and becoming effective on 25 April of the same year" (checked 2026-12-23 by agent)
+[^carmona]: [Wikipedia: Óscar Carmona](https://en.wikipedia.org/wiki/%C3%93scar_Carmona) "On 9 July, he led a countercoup together with general João José Sinel de Cordes , named himself both President and Prime Minister, and immediately assumed dictatorial powers." (checked 2026-12-23 by agent)
+[^constitution-1911]: [Wikipedia: First Portuguese Republic](https://en.wikipedia.org/wiki/First_Portuguese_Republic) "Constitution 21 August 1911" (checked 2026-12-23 by agent)
+[^caetano-dictator]: [Wikipedia: Marcelo Caetano](https://en.wikipedia.org/wiki/Marcelo_Caetano) "He was the second and last dictator of the Estado Novo after succeeding António de Oliveira Salazar" (checked 2026-12-23 by agent)
+[^machado-1914]: [Wikipedia: Bernardino Machado](https://en.wikipedia.org/wiki/Bernardino_Machado) "In office 9 February 1914 – 12 December 1914" (checked 2026-12-23 by agent)
+[^almeida-pm]: [Wikipedia: António José de Almeida](https://en.wikipedia.org/wiki/Ant%C3%B3nio_Jos%C3%A9_de_Almeida) "Prime Minister of Portugal In office 16 March 1916 – 25 April 1917" (checked 2026-12-23 by agent)

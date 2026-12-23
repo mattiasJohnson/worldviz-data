@@ -21,7 +21,7 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2019-05-16 |  | [^power] | agent |
+| = Head of government |  | 1993-04-28 |  | [^power][^in-force] | agent |
 
 ## Head of state
 
@@ -187,3 +187,4 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 [^vives]: [Wikipedia: Josep-Lluís Serrano Pentinat](https://en.wikipedia.org/wiki/Josep-Llu%C3%ADs_Serrano_Pentinat) "Co-Prince of Andorra Reign 31 May 2025 – present Predecessor Joan Enric Vives i Sicília Co-Prince Emmanuel Macron" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Andorra](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ292884%20wd%3AQ72546%20wd%3AQ365542%20wd%3AQ312785%20wd%3AQ217598%20wd%3AQ24801%20wd%3AQ21001195%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-democrats-for-andorra]: [Wikipedia: Democrats for Andorra](https://en.wikipedia.org/wiki/Democrats_for_Andorra) "is a centre-right, liberal-conservative political party currently in government in Andorra" (checked 2026-12-23 by agent)
+[^in-force]: [Wikipedia: Constitution of Andorra](https://en.wikipedia.org/wiki/Constitution_of_Andorra) "it was to enter into force on the day of its publication in the Butlletí Oficial del Principat d'Andorra , which occurred on 28 April 1993" (checked 2026-12-23 by agent)

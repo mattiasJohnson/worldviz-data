@@ -10,7 +10,7 @@ state_title: Head of state
 government_title: Taoiseach
 flag: ie
 state_office: Q213702
-government_office: Q191827
+government_office: Q191827 Q4376681
 ---
 
 # Ireland
@@ -21,6 +21,7 @@ A republic led by the taoiseach, its head of government.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| = Head of government |  | 1922-12-06 | 1937-12-29 | [^free-state] | agent |
 | = Head of government |  | 1937-12-29 |  | [^power] | agent |
 
 ## Head of state
@@ -42,6 +43,8 @@ A republic led by the taoiseach, its head of government.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| W. T. Cosgrave | Taoiseach | 1922-12-06 | 1932-03-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Éamon de Valera | Taoiseach | 1932-03-09 | 1937-12-29 | [^wikidata-p6-earlier] | feed:wikidata |
 | Éamon de Valera | Taoiseach | 1937-12-29 | 1948-02-18 | [^wikidata-p6-earlier] | feed:wikidata |
 | John A. Costello | Taoiseach | 1948-02-18 | 1951-06-13 | [^wikidata-p6-earlier] | feed:wikidata |
 | Éamon de Valera | Taoiseach | 1951-06-13 | 1954-06-02 | [^wikidata-p6-earlier] | feed:wikidata |
@@ -294,8 +297,9 @@ A republic led by the taoiseach, its head of government.[^power]
 [^wikidata-p35]: [Wikidata: Ireland, head of state](https://www.wikidata.org/wiki/Q27#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ213702%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Ireland, head of government](https://www.wikidata.org/wiki/Q27#P6) (checked 2026-12-23 by feed:wikidata)
-[^wikidata-p6-earlier]: [Wikidata: people who held this office (Taoiseach)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ191827%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Taoiseach)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ191827%20wd%3AQ4376681%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Taoiseach](https://en.wikipedia.org/wiki/Taoiseach) "The modern position of taoiseach was established by the 1937 Constitution of Ireland and is the most powerful role in Irish politics." (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Ireland](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ27%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Ireland](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ237951%20wd%3AQ327203%20wd%3AQ173347%20wd%3AQ356450%20wd%3AQ380894%20wd%3AQ310994%20wd%3AQ5052598%20wd%3AQ381690%20wd%3AQ467680%20wd%3AQ381681%20wd%3AQ381661%20wd%3AQ333735%20wd%3AQ1425313%20wd%3AQ380182%20wd%3AQ333701%20wd%3AQ154550%20wd%3AQ185272%20wd%3AQ57815%20wd%3AQ1728820%20wd%3AQ920403%20wd%3AQ7518922%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-fianna-fail]: [Wikipedia: Fianna Fáil](https://en.wikipedia.org/wiki/Fianna_F%C3%A1il) "is a centre to centre-right and conservative" (checked 2026-12-23 by agent)
+[^free-state]: [Wikipedia: President of the Executive Council of the Irish Free State](https://en.wikipedia.org/wiki/President_of_the_Executive_Council_of_the_Irish_Free_State) "was the head of government or prime minister of the Irish Free State which existed from 1922 to 1937 ... making its President the Free State's de facto political leader" (checked 2026-12-23 by agent)

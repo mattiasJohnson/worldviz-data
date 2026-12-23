@@ -21,6 +21,16 @@ A republic led by its president since the office of prime minister was abolished
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Mustafa Kemal Atatürk | President | 1923-10-29 | 1938-11-10 | [^ataturk][^ataturk-dates] | agent |
+| İsmet İnönü | President and National Chief | 1938-11-11 | 1950-05-22 | [^inonu][^inonu-dates] | agent |
+| = Head of government |  | 1950-05-22 | 1960-05-27 | [^dominant] | agent |
+| Cemal Gürsel | Head of the military junta | 1960-05-27 | 1961-10-27 | [^gursel][^gursel-dates] | agent |
+| = Head of government |  | 1961-11-20 | 1980-09-12 | [^dominant-1961][^inonu-1961] | agent |
+| Kenan Evren | Head of the military junta | 1980-09-12 | 1983-12-07 | [^evren][^evren-dates] | agent |
+| = Head of government |  | 1983-12-13 | 1989-11-09 | [^broad-powers][^ozal-start] | agent |
+| Turgut Özal | President | 1989-11-09 | 1991-06-23 | [^ozal][^akbulut-dates] | agent |
+| = Head of government |  | 1991-06-23 | 2003-03-14 | [^broad-powers] | agent |
+| Recep Tayyip Erdoğan | Prime Minister, from 2014 President | 2003-03-14 | 2018-07-09 | [^erdogan][^erdogan-dates] | agent |
 | = Head of state |  | 2018-07-09 |  | [^power][^abolished] | agent |
 
 ## Head of state
@@ -356,3 +366,20 @@ A republic led by its president since the office of prime minister was abolished
 [^election-2023-05-28]: [Wikipedia: 2023 Turkish presidential election](https://en.wikipedia.org/wiki/2023_Turkish_presidential_election) "contested a run-off vote on 28 May ... Erdoğan would be re-elected to a third term with 52.2% of the vote in the runoff" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Türkiye](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ5152%20wd%3AQ1076524%20wd%3AQ183297%20wd%3AQ159161%20wd%3AQ158500%20wd%3AQ4544707%20wd%3AQ313357%20wd%3AQ343514%20wd%3AQ216983%20wd%3AQ180280%20wd%3AQ151729%20wd%3AQ165487%20wd%3AQ42852%20wd%3AQ39259%20wd%3AQ366292%20wd%3AQ983535%20wd%3AQ390725%20wd%3AQ728586%20wd%3AQ1588141%20wd%3AQ388771%20wd%3AQ238745%20wd%3AQ2306500%20wd%3AQ721715%20wd%3AQ1400345%20wd%3AQ192634%20wd%3AQ1397975%20wd%3AQ375687%20wd%3AQ459130%20wd%3AQ558287%20wd%3AQ366692%20wd%3AQ208377%20wd%3AQ243550%20wd%3AQ58198%20wd%3AQ863496%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-justice-and-development-party]: [Wikipedia: Justice and Development Party (Turkey)](https://en.wikipedia.org/wiki/Justice_and_Development_Party_%28Turkey%29) "The party is generally regarded as being right-wing on the political spectrum" (checked 2026-12-23 by agent)
+[^ataturk]: [Wikipedia: Mustafa Kemal Atatürk](https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk) "By the mid-1920s, opponents to Atatürk's rule were suppressed as a one-party regime was cemented around him." (checked 2026-12-23 by agent)
+[^ataturk-dates]: [Wikipedia: Mustafa Kemal Atatürk](https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk) "1st President of Turkey In office 29 October 1923 – 10 November 1938" (checked 2026-12-23 by agent)
+[^inonu]: [Wikipedia: İsmet İnönü](https://en.wikipedia.org/wiki/%C4%B0smet_%C4%B0n%C3%B6n%C3%BC) "As president and chairman of the Republican People's Party (CHP), İnönü initially continued Turkey's one party state ... 1950 saw a peaceful transfer of power to the Democrats" (checked 2026-12-23 by agent)
+[^inonu-dates]: [Wikipedia: İsmet İnönü](https://en.wikipedia.org/wiki/%C4%B0smet_%C4%B0n%C3%B6n%C3%BC) "11 November 1938 – 22 May 1950" (checked 2026-12-23 by agent)
+[^gursel]: [Wikipedia: 1960 Turkish coup d'état](https://en.wikipedia.org/wiki/1960_Turkish_coup_d%27%C3%A9tat) "the officers brought in General Cemal Gürsel as their leader" (checked 2026-12-23 by agent)
+[^gursel-dates]: [Wikipedia: Cemal Gürsel](https://en.wikipedia.org/wiki/Cemal_G%C3%BCrsel) "Prime Minister of Turkey In office 27 May 1960 – 27 October 1961" (checked 2026-12-23 by agent)
+[^evren]: [Wikipedia: Kenan Evren](https://en.wikipedia.org/wiki/Kenan_Evren) "Kenan Evren's junta regime" (checked 2026-12-23 by agent)
+[^evren-dates]: [Wikipedia: Kenan Evren](https://en.wikipedia.org/wiki/Kenan_Evren) "In office 12 September 1980 – 9 November 1989 ... he remained the Chairman of the National Security Council until 7 December 1983" (checked 2026-12-23 by agent)
+[^erdogan]: [Wikipedia: Recep Tayyip Erdoğan](https://en.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan) "Erdoğan has been Turkey's de facto leader since 2003" (checked 2026-12-23 by agent)
+[^erdogan-dates]: [Wikipedia: Recep Tayyip Erdoğan](https://en.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan) "Erdoğan became prime minister in March 2003 after the Gül government ended his political ban." (checked 2026-12-23 by agent)
+[^dominant]: [Wikipedia: Prime Minister of Turkey](https://en.wikipedia.org/wiki/Prime_Minister_of_Turkey) "These amendments resulted in the prime minister becoming the dominant figure in Turkish politics , sharply diminishing the role of the president" (checked 2026-12-23 by agent)
+[^dominant-1961]: [Wikipedia: Prime Minister of Turkey](https://en.wikipedia.org/wiki/Prime_Minister_of_Turkey) "the holder of the premiership was generally the dominant figure in Turkish politics, outweighing the president" (checked 2026-12-23 by agent)
+[^broad-powers]: [Wikipedia: Prime Minister of Turkey](https://en.wikipedia.org/wiki/Prime_Minister_of_Turkey) "broad executive powers being vested in the post of the prime minister" (checked 2026-12-23 by agent)
+[^ozal]: [Wikipedia: Yıldırım Akbulut](https://en.wikipedia.org/wiki/Y%C4%B1ld%C4%B1r%C4%B1m_Akbulut) "He was widely regarded as a 'puppet' of President Özal, who was accused despite his ceremonial and impartial position of calling the shots for the government" (checked 2026-12-23 by agent)
+[^akbulut-dates]: [Wikipedia: Yıldırım Akbulut](https://en.wikipedia.org/wiki/Y%C4%B1ld%C4%B1r%C4%B1m_Akbulut) "20th Prime Minister of Turkey In office 9 November 1989 – 23 June 1991" (checked 2026-12-23 by agent)
+[^inonu-1961]: [Wikipedia: İsmet İnönü](https://en.wikipedia.org/wiki/%C4%B0smet_%C4%B0n%C3%B6n%C3%BC) "1st Prime Minister of Turkey In office 20 November 1961 – 20 February 1965" (checked 2026-12-23 by agent)
+[^ozal-start]: [Wikipedia: Turgut Özal](https://en.wikipedia.org/wiki/Turgut_%C3%96zal) "he formed the government to become the 19th Prime minister on 13 December 1983" (checked 2026-12-23 by agent)

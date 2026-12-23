@@ -19,7 +19,7 @@ A parliamentary republic where the government, led by the prime minister, has mo
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2025-12-09 |  | [^power] | agent |
+| = Head of government |  | 1993-01-01 |  | [^power][^since-1993] | agent |
 
 ## Head of state
 
@@ -253,3 +253,4 @@ A parliamentary republic where the government, led by the prime minister, has mo
 [^election-1993-01-26]: [Wikipedia: 1993 Czech presidential election](https://en.wikipedia.org/wiki/1993_Czech_presidential_election) "held in the Czech Republic on 26 January 1993 ... with Václav Havel emerging as the winner" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Czechia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57434%20wd%3AQ29032%20wd%3AQ2080040%20wd%3AQ32777%20wd%3AQ348896%20wd%3AQ161671%20wd%3AQ155880%20wd%3AQ35786%20wd%3AQ12025475%20wd%3AQ890971%20wd%3AQ10819807%20wd%3AQ3377548%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-ano-2011]: [Wikipedia: ANO 2011](https://en.wikipedia.org/wiki/ANO_2011) "Political position Right-wing" (checked 2026-12-23 by agent)
+[^since-1993]: [Wikipedia: Prime Minister of the Czech Republic](https://en.wikipedia.org/wiki/Prime_Minister_of_the_Czech_Republic) "Formation 1 January 1993 ... the de facto leader and most powerful member of the executive branch" (checked 2026-12-23 by agent)

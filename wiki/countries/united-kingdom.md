@@ -20,7 +20,7 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2026-07-20 |  | [^power] | agent |
+| = Head of government |  | 1900 |  | [^power][^premiership] | agent |
 
 ## Head of state
 
@@ -306,3 +306,4 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 [^stands-labour-party]: [Wikipedia: Labour Party (UK)](https://en.wikipedia.org/wiki/Labour_Party_%28UK%29) "It sits on the centre-left of the left–right political spectrum" (checked 2026-12-23 by agent)
 [^party-andy-burnham]: [Wikipedia: Labour Party (UK)](https://en.wikipedia.org/wiki/Labour_Party_%28UK%29) "Andy Burnham became Leader of the Labour Party and Prime Minister of the United Kingdom in a 2026 leadership election" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, United Kingdom](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ243705%20wd%3AQ160852%20wd%3AQ244620%20wd%3AQ19008%20wd%3AQ106618%20wd%3AQ166714%20wd%3AQ134982%20wd%3AQ166663%20wd%3AQ166635%20wd%3AQ166646%20wd%3AQ10664%20wd%3AQ8016%20wd%3AQ129006%20wd%3AQ128995%20wd%3AQ128985%20wd%3AQ128976%20wd%3AQ128956%20wd%3AQ128967%20wd%3AQ9576%20wd%3AQ7416%20wd%3AQ9559%20wd%3AQ9545%20wd%3AQ10648%20wd%3AQ192%20wd%3AQ264766%20wd%3AQ180589%20wd%3AQ272201%20wd%3AQ20055561%20wd%3AQ6383803%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^premiership]: [Wikipedia: Prime Minister of the United Kingdom](https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom) "Prime ministerial power evolved gradually alongside the office itself, and the prime minister has played an increasingly prominent role in British politics since the early 20th century." (checked 2026-12-23 by agent)
