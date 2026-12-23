@@ -1,0 +1,195 @@
+---
+name: Eswatini
+map: 572
+from: 1968-09-06
+iso2: SZ
+iso3: SWZ
+wikidata: Q1050
+factbook: africa/wz.json
+state_title: King
+government_title: Prime Minister
+flag: sz
+state_office: Q29570674
+government_office: Q30101440
+---
+
+# Eswatini
+
+An absolute monarchy where the king holds executive authority over all branches of government.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 1986-04-25 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Sobhuza II | King | 1899-12-10 | 1982-08-21 | [^wikidata-p35-earlier] | feed:wikidata |
+| Mswati III | King | 1986-04-25 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Makhosini Dlamini | Prime Minister | 1967-05-16 | 1976-03-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Maphevu Dlamini | Prime Minister | 1976-03-17 | 1979-10-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mabandla Dlamini | Prime Minister | 1980-11-23 | 1983-03-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Obed Dlamini | Prime Minister | 1989-07-12 | 1993-10-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Andreas Fakudze | Prime Minister | 1993-10-25 | 1993-11-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sishayi Nxumalo | Prime Minister | 1996-05-08 | 1996-07-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Barnabas Sibusiso Dlamini | Prime Minister | 1996-07-26 | 2003-09-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Paul Shabangu | Prime Minister | 2003-09-29 | 2003-11-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Themba Dlamini | Prime Minister | 2003-11-26 | 2008-09-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Bheki Dlamini | Prime Minister | 2008-09-18 | 2008-10-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Barnabas Sibusiso Dlamini | Prime Minister | 2008-10-23 | 2018-09-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vincent Mhlanga | Prime Minister | 2018-09-05 | 2018-10-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ambrose Mandvulo Dlamini | Prime Minister | 2018-10-27 | 2020-12-13 | [^wikidata-p6] | feed:wikidata |
+| Themba Masuku | Prime Minister | 2020-12-13 | 2021-07-19 | [^wikidata-p6] | feed:wikidata |
+| Cleopas Dlamini | Prime Minister | 2021-07-19 | 2023-09-28 | [^wikidata-p6] | feed:wikidata |
+| Mgwagwa Gamedze | Prime Minister | 2023-09-28 | 2023-11-04 | [^wikidata-p6] | feed:wikidata |
+| Russell Dlamini | Prime Minister | 2023-11-04 |  | [^wikidata-p6] | feed:wikidata |
+
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Barnabas Sibusiso Dlamini | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ambrose Mandvulo Dlamini | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Themba Masuku | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Cleopas Dlamini | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Russell Dlamini | Independent |  |  | [^party-russell-dlamini] | agent |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | English (official, used for government business) |  |  | [^factbook] | feed:factbook |
+| Language | SiSwati (official) |  |  | [^factbook] | feed:factbook |
+| Religion | Christian | 90 | 2015 | [^factbook] | feed:factbook |
+| Religion | Muslim | 2 | 2015 | [^factbook] | feed:factbook |
+| Religion | Other (includes Baha'i, Buddhist, Hindu, indigenous, Jewish) | 8 | 2015 | [^factbook] | feed:factbook |
+| Ethnic group | Predominantly Swazi |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Smaller populations of other African ethnic groups |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Including the Zulu |  |  | [^factbook] | feed:factbook |
+| Ethnic group | As well as people of European ancestry |  |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 1256174 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 4.35 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 33 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 2.72 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 64.26 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 5400996516 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 4300 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 2885473081 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 2925441954 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | South Africa | 1494124301 | US dollars | 68.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Kenya | 93429716 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Nigeria | 85723858 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Mozambique | 60359167 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Zimbabwe | 51413581 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Tanzania | 42919980 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Uganda | 38805836 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 32979634 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Zambia | 29318603 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Namibia | 27859989 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Perfume and cosmetics | 633531463 | US dollars | 29.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Sugar | 432205438 | US dollars | 19.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Other chemicals | 271975873 | US dollars | 12.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Woven clothes | 155884347 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Wood | 142276942 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 93859811 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Knitted clothes | 50523786 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Baked goods and cereal foods | 45075699 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Prepared vegetables and fruit | 38984888 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 37412428 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Africa | 1689392802 | US dollars | 86.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 50511898 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 42206826 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 20479564 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 19365924 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Mozambique | 19011634 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 13905289 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Nigeria | 10670353 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Egypt | 8108836 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Other Asia, nes | 7877301 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 347013903 | US dollars | 17.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 120787492 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 120628520 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cereals | 95481582 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 87254996 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 83962627 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Drinks | 59076160 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 49800813 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Paper | 49198024 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Perfume and cosmetics | 44708524 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 610000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 1650000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 57.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 4.9 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 34.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 3.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Energy use per person | 977.31 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 27.56 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 17.29 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Coal, production | 253000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2028-09 | expected | [^ipu-next] | feed:ipu |
+
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Eswatini](https://github.com/factbook/factbook.json/blob/master/africa/wz.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-next]: [IPU Parline: Eswatini, next expected election](https://data.ipu.org/parliament/SZ/SZ-LC01/election/SZ-LC01-E20230929) (checked 2026-12-23 by feed:ipu)
+[^worldbank-gdp]: [World Bank: GDP, Eswatini](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Eswatini](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Eswatini](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Eswatini](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Eswatini](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Eswatini](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Eswatini](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Eswatini](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Eswatini](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Eswatini](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Eswatini](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Eswatini](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=SZ) (checked 2026-12-23 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Eswatini, head of state](https://www.wikidata.org/wiki/Q1050#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (King)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ29570674%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Eswatini, head of government](https://www.wikidata.org/wiki/Q1050#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30101440%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Mswati III](https://en.wikipedia.org/wiki/Mswati_III) "He is the head of an absolute monarchy, holding executive authority over all branches of government" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Eswatini](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57715%20wd%3AQ57973856%20wd%3AQ16973942%20wd%3AQ107600891%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-russell-dlamini]: [Wikipedia: Russell Dlamini](https://en.wikipedia.org/wiki/Russell_Dlamini) "Party Independent" (checked 2026-12-23 by agent)

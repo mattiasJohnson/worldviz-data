@@ -1,0 +1,188 @@
+---
+name: United Arab Emirates
+map: 696
+from: 1971-12-02
+iso2: AE
+iso3: ARE
+wikidata: Q878
+factbook: middle-east/ae.json
+state_title: President
+government_title: Prime Minister
+flag: ae
+state_office: Q955006
+government_office: Q30101519
+---
+
+# United Arab Emirates
+
+A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin Zayed has been president and ruler of Abu Dhabi since 2022.[^power] He was already the de facto leader from 2014.[^before-president]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mohamed bin Zayed Al Nahyan | De facto leader | 2014 | 2022-05-14 | [^before-president][^ruler-2022] | agent |
+| = Head of state |  | 2022-05-14 |  | [^power][^before-president][^ruler-2022] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Zayed bin Sultan Al Nahyan | President | 1971-12-02 | 2004-11-02 | [^wikidata-p35] | feed:wikidata |
+| Maktoum bin Rashid Al Maktoum | President | 2004-11-02 | 2004-11-03 | [^wikidata-p35-earlier] | feed:wikidata |
+| Khalifa bin Zayed Al Nahyan | President | 2004-11-03 | 2022-05-13 | [^wikidata-p35] | feed:wikidata |
+| Mohammed bin Rashid Al Maktoum | President | 2022-05-13 | 2022-05-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| Mohamed bin Zayed Al Nahyan | President | 2022-05-14 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Rashid bin Saeed Al Maktoum | Prime Minister | 1979-04-25 | 1990-10-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Maktoum bin Rashid Al Maktoum | Prime Minister | 1990-10-07 | 2006-01-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mohammed bin Rashid Al Maktoum | Prime Minister | 2006-02-11 |  | [^wikidata-p6-earlier] | feed:wikidata |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Arabic (official) |  |  | [^factbook] | feed:factbook |
+| Language | English |  |  | [^factbook] | feed:factbook |
+| Language | Hindi |  |  | [^factbook] | feed:factbook |
+| Language | Malayalam |  |  | [^factbook] | feed:factbook |
+| Language | Urdu |  |  | [^factbook] | feed:factbook |
+| Language | Pashto |  |  | [^factbook] | feed:factbook |
+| Language | Tagalog |  |  | [^factbook] | feed:factbook |
+| Language | Persian |  |  | [^factbook] | feed:factbook |
+| Religion | Muslim (official) (Sunni 63.3%, Shia 6.7%, other 4.4%) | 74.5 | 2020 | [^factbook] | feed:factbook |
+| Religion | Christian | 12.9 | 2020 | [^factbook] | feed:factbook |
+| Religion | Hindu | 6.2 | 2020 | [^factbook] | feed:factbook |
+| Religion | Buddhist | 3.2 | 2020 | [^factbook] | feed:factbook |
+| Religion | Agnostic | 1.3 | 2020 | [^factbook] | feed:factbook |
+| Religion | Other | 1.9 | 2020 | [^factbook] | feed:factbook |
+| Ethnic group | Emirati | 11.6 | 2015 | [^factbook] | feed:factbook |
+| Ethnic group | South Asian (includes Indian 38.2%, Bangladeshi 9.5%, Pakistani 9.4%, other 2.3%) | 59.4 | 2015 | [^factbook] | feed:factbook |
+| Ethnic group | Egyptian | 10.2 | 2015 | [^factbook] | feed:factbook |
+| Ethnic group | Filipino | 6.1 | 2015 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 12.8 | 2015 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 11513149 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 1.79 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 15.98 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.21 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 83.07 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 614398363861 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 53365 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 752256255332 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 627046970728 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | India | 55733794960 | US dollars | 18.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Japan | 36814443601 | US dollars | 11.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 36275898865 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China, Hong Kong SAR | 19745134876 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Rep. of Korea | 17930839369 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Thailand | 17361834942 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Switzerland | 13121439455 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Singapore | 12837207039 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Saudi Arabia | 12429546515 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | TÃ¼rkiye | 7361508759 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 176676705387 | US dollars | 57.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 75281980349 | US dollars | 24.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 8532512765 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 7490885487 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 4069943985 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Copper | 3968277283 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 3743987476 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel articles | 3161902792 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Salt, stone and cement | 2616249024 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aircraft and spacecraft | 2381483714 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 64659214838 | US dollars | 21.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 37101727898 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 22172582563 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Saudi Arabia | 18691552986 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China, Hong Kong SAR | 14517143813 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Kingdom | 12226752952 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Switzerland | 11259304844 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 10260901176 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 8410671577 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | TÃ¼rkiye | 8214743430 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Gold, gems and jewellery | 61496185740 | US dollars | 20.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 46523110208 | US dollars | 15.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 36961002641 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 29460924096 | US dollars | 9.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 14055060340 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Ships | 6721171740 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 6555206312 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 5863609617 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 5180142646 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 5093699080 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 177260000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 177020000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 22.9 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 8.6 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 68.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Energy use per person | 8838 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 87.84 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | -139.64 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Sulfur, production, all forms | 6300000 | tonnes | 7.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Aluminum, smelter production | 2700000 | tonnes | 3.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Alumina, alumina, refinery production | 2300000 | tonnes, dry | 1.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 4146000 | barrels a day | 4.2 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 55800000000 | cubic metres a year | 1.3 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2027-10 | expected | [^ipu-next] | feed:ipu |
+
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^factbook]: [CIA World Factbook, final edition: United Arab Emirates](https://github.com/factbook/factbook.json/blob/master/middle-east/ae.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-next]: [IPU Parline: United Arab Emirates, next expected election](https://data.ipu.org/parliament/AE/AE-LC01/election/AE-LC01-E20231007) (checked 2026-12-23 by feed:ipu)
+[^worldbank-gdp]: [World Bank: GDP, United Arab Emirates](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, United Arab Emirates](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, United Arab Emirates](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, United Arab Emirates](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, United Arab Emirates](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, United Arab Emirates](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, United Arab Emirates](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, United Arab Emirates](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, United Arab Emirates](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, United Arab Emirates](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, United Arab Emirates](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, United Arab Emirates](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=AE) (checked 2026-12-23 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: United Arab Emirates, head of state](https://www.wikidata.org/wiki/Q878#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ955006%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30101519%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Mohamed bin Zayed Al Nahyan](https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan) "third president of the United Arab Emirates and the ruler of Abu Dhabi since 2022" (checked 2026-12-23 by agent)
+[^emirates]: [Wikipedia: Politics of the United Arab Emirates](https://en.wikipedia.org/wiki/Politics_of_the_United_Arab_Emirates) "the UAE is a federation of seven emirates, each with its own ruler" (checked 2026-12-23 by agent)
+[^before-president]: [Wikipedia: Mohamed bin Zayed Al Nahyan](https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan) "He was the de facto leader of the United Arab Emirates from 2014 to 2022" (checked 2026-12-23 by agent)
+[^ruler-2022]: [Wikipedia: Mohamed bin Zayed Al Nahyan](https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan) "On 13 May 2022, he became the ruler of Abu Dhabi, following the death of his brother Khalifa. On 14 May 2022, he was elected as president of the United Arab Emirates" (checked 2026-12-23 by agent)

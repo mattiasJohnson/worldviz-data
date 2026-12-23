@@ -179,6 +179,34 @@ class Feeds(unittest.TestCase):
         self.assertIsNone(wikidata.name({"label": "Some Leader is dead"}))
         self.assertEqual(wikidata.name({"title": "John Smith (politician)", "label": "x"}), "John Smith")
 
+    def test_a_term_that_ends_before_it_starts_is_left_out(self):
+        notes = []
+        found = [{"title": "Ann Back", "start": "1991-06-06", "sp": "11", "end": "1991-05-27", "ep": "11"}, {"title": "Bo Right", "start": "1992-01-01", "sp": "11"}]
+        self.assertEqual([r["Name"] for r in wikidata.tidy(found, page(), notes, "Head of state")], ["Bo Right"])
+        self.assertIn("ends before it starts", notes[0])
+
+    def offices(self, one_office, state, government):
+        """The two leader tables after a run in which Wikidata lists these (person, from, to)."""
+        p = page()
+        p.meta.update({"wikidata": "Q1", "one_office": one_office, "from": "1960"})
+        p.tables["Head of state"], p.tables["Head of government"] = [], []
+        claim = lambda who, a, z: {"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": who}}}, "qualifiers": {
+            k: [{"datavalue": {"value": {"time": f"+{d}T00:00:00Z", "precision": 11}}}] for k, d in (("P580", a), ("P582", z)) if d}}
+        claims = {"Q1": {"P35": [claim(*x) for x in state], "P6": [claim(*x) for x in government]}}
+        called = lambda people: {q: {"title": q, "label": q} for q in people}
+        with mock.patch.object(wikidata, "claims_of", return_value=claims), mock.patch.object(wikidata, "names", side_effect=called):
+            wikidata.run([p], "2026-12-23")
+        return [[(r["Name"], r["From"], r["To"]) for r in p.tables[s]] for s in ("Head of state", "Head of government")]
+
+    def test_one_office_ignores_a_prime_minister_who_does_not_lead(self):
+        state = [("Pres", "1970-01-01", "")]
+        self.assertEqual(self.offices("yes", state, [("Pm", "1970-01-01", "1980-01-01"), ("Pn", "1980-01-01", "")]), [state, state])
+
+    def test_one_office_from_a_day(self):
+        state = [("Queen", "1960-01-01", "1970-01-01"), ("Pres", "1970-01-01", "")]
+        got = self.offices("1970-01-01", state, [("Pm", "1960-01-01", "")])
+        self.assertEqual(got, [state, [("Pm", "1960-01-01", "1970-01-01"), ("Pres", "1970-01-01", "")]])
+
     def test_factbook_groups(self):
         self.assertEqual(factbook.groups("Muslim (official) 98.5%, Christian 0.7%, other <0.1% (2020 est.) note: words, more"),
                          ("2020", [("Muslim (official)", "98.5"), ("Christian", "0.7"), ("Other (less than 0.1%)", "")]))

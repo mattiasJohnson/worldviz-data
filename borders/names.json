@@ -317,6 +317,9 @@
 "402": {
 "n": "Cape Verde"
 },
+"403": {
+"n": "São Tomé and Príncipe"
+},
 "404": {
 "n": "Guinea-Bissau"
 },
@@ -393,7 +396,7 @@
 "n": "Chad"
 },
 "484": {
-"n": "Congo"
+"n": "Republic of the Congo"
 },
 "490": {
 "n": "DR Congo",
@@ -497,6 +500,9 @@
 },
 "590": {
 "n": "Mauritius"
+},
+"591": {
+"n": "Seychelles"
 },
 "600": {
 "n": "Morocco"

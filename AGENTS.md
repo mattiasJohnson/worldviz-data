@@ -65,7 +65,7 @@ Some countries need an extra line in the front matter:
 
 - `leave_out:` people on Wikidata who should not be listed, such as a rival who never governed.
 - `by_hand:` offices the leader feed must not fill in, such as `Head of state` where two people hold it together.
-- `one_office: yes` when one person is both head of state and head of government.
+- `one_office: yes` when one person is both head of state and head of government. Write a date instead of `yes` when that began later: `one_office: 1987-12-31`.
 - `no_elections: yes` when no national election is coming.
 - `skip:` databases that have nothing on this country, such as `trade`.
 
