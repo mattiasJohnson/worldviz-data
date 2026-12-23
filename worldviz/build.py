@@ -7,10 +7,11 @@ import json
 import os
 import re
 import shutil
+import unicodedata
 from datetime import date
 from pathlib import Path
 
-from .model import DATA, DELEGATES, ROOT, TABLES, Page, cells, key_countries, load_all, refs_in
+from .model import DATA, DELEGATES, LEADER, ROOT, TABLES, Page, cells, key_countries, load_all, refs_in
 
 # The website's own files live in a repository of their own, which normally sits beside this one.
 VIEW = Path(os.environ.get("WORLDVIZ_VIEW") or next((p for n in ("WorldViz", "worldviz") if (p := ROOT.parent / n / "view").is_dir()), ROOT.parent / "WorldViz" / "view"))
@@ -75,25 +76,101 @@ def series(wanted) -> dict:
 
 # ---- wiki pages as HTML
 
-def inline(text: str, numbers: dict) -> str:
+LONG = 12  # rows a table shows before "Show all"
+# The map numbers follow the Gleditsch and Ward list of states, which counts through the world part by part.
+AREAS = ((21, "North America"), (66, "Caribbean"), (95, "Mexico and Central America"), (199, "South America"), (399, "Europe"), (626, "Africa"), (899, "Asia"), (999, "Oceania"))
+MOVED = {371: "Asia", 372: "Asia", 373: "Asia", 651: "Africa"}
+ORDER = ("Europe", "Asia", "Africa", "North America", "Mexico and Central America", "Caribbean", "South America", "Oceania", "Former states", "Elsewhere")
+MARK = re.compile(r"(?:\[\^[a-z0-9-]+\])+")
+
+
+def area(page: Page) -> str:
+    if page.meta.get("to"):
+        return "Former states"
+    n = str(page.meta.get("map", ""))
+    return page.meta.get("area") or (MOVED.get(int(n)) or next((a for last, a in AREAS if int(n) <= last), "Elsewhere") if n.isdigit() else "Elsewhere")
+
+
+def anchor(text: str) -> str:
+    plain = "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", "-", plain.lower()).strip("-")
+
+
+def mark(ids: list[str], by: str = "") -> str:
+    """The small sign that opens the sources of one fact. Without scripts it leads to the list at the end of the page."""
+    if not ids:
+        return ""
+    who = f' data-by="{esc(by)}"' if by else ""
+    return f'<a class="s" href="#src-{esc(ids[0])}" data-src="{esc(" ".join(ids))}"{who} aria-label="Source">i</a>'
+
+
+def inline(text: str) -> str:
     s = esc(text)
-    s = re.sub(r"\[\^([a-z0-9-]+)\]", lambda m: f'<sup><a href="#src-{m[1]}">[{numbers.get(m[1], "?")}]</a></sup>', s)
+    s = MARK.sub(lambda m: mark(refs_in(m[0])), s)
     s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+|/[^)\s]*|[a-z0-9./_-]+)\)", r'<a href="\2">\1</a>', s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     return re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
 
 
+def short(n: int) -> str:
+    """676540484618 as 676.5 billion. The page's markdown keeps every digit."""
+    for size, word in ((10**12, "trillion"), (10**9, "billion"), (10**6, "million")):
+        if n >= size:
+            return f"{n / size:,.1f} {word}"
+    return f"{n:,}"
+
+
+def table(page: Page, section: str, head: list[str], found: list[list[str]]) -> str:
+    """A table for readers: newest first, no empty columns, and the sources behind one small sign in each row."""
+    if section not in TABLES:
+        return ('<div class="scroll"><table><thead><tr>' + "".join(f"<th>{esc(h)}</th>" for h in head) + "</tr></thead><tbody>"
+                + "".join("<tr>" + "".join(f"<td>{inline(v)}</td>" for v in vals) + "</tr>" for vals in found) + "</tbody></table></div>")
+    facts = [dict(zip(head, vals)) for vals in found]
+    if "From" in head:
+        facts.sort(key=lambda r: r["From"], reverse=True)
+    ongoing = TABLES[section] is LEADER
+    shown = [h for h in head if h not in ("Ref", "By", "Unit") and (any(r[h] for r in facts) or h == "To" and ongoing)]
+
+    caption = ""
+    if ongoing and len(offices := {r["Office"] for r in facts}) == 1 and "Office" in shown:
+        caption = f"<caption>{esc(offices.pop())}</caption>"
+        shown.remove("Office")
+
+    def cell(r: dict, h: str) -> str:
+        v = r[h]
+        exact = ""
+        if h in ("Value", "Seats") and v.isdigit():
+            exact, v = f"{int(v):,}", short(int(v))
+        if h == "Value" and r.get("Unit"):
+            v = f"{v} {r['Unit']}"
+        if h in ("Share", "World share") and v:
+            v = f"{v}%"
+        if v in DELEGATES:
+            now = next((o["Name"] for o in reversed(page.tables.get(DELEGATES[v], [])) if not o["To"] and trusted(page, o)), "") if not r["To"] else ""
+            v = f"Whoever is {DELEGATES[v].lower()}" + (f", now {now}" if now else "")
+        if h == "To" and ongoing and not v:
+            v = "now"
+        return f"<td{' class=d' if DAY.fullmatch(v) else ''}{f' title={chr(34)}{exact}{chr(34)}' if exact and exact not in v else ''}>{inline(v)}</td>"
+
+    trs, used = [], set()
+    for n, r in enumerate(facts):
+        id = f"{anchor(section)}-{anchor(r[shown[0]])}"
+        id = "" if id in used else (used.add(id) or f' id="{id}"')
+        kind = " ".join(filter(None, ("wait" if not trusted(page, r) else "", "more" if n >= LONG else "")))
+        trs.append(f"<tr{id}{f' class={chr(34)}{kind}{chr(34)}' if kind else ''}>" + "".join(cell(r, h) for h in shown) + f'<td class="i">{mark(refs_in(r["Ref"]), r["By"])}</td></tr>')
+    return (f'<div class="scroll"><table>{caption}<thead><tr>' + "".join(f"<th>{esc(h)}</th>" for h in shown) + "<th></th></tr></thead><tbody>" + "".join(trs) + "</tbody></table></div>")
+
+
 def body(page: Page) -> str:
-    numbers = {i: n for n, i in enumerate(page.refs, 1)}
     lines, out, para, items, section = page.lines, [], [], [], None
     start = lines.index("---", 1) + 1 if lines[0] == "---" else 0
 
     def flush():
         if para:
-            out.append(f"<p>{inline(' '.join(para), numbers)}</p>")
+            out.append(f"<p>{inline(' '.join(para))}</p>")
             para.clear()
         if items:
-            out.append("<ul>" + "".join(f"<li>{inline(i, numbers)}</li>" for i in items) + "</ul>")
+            out.append("<ul>" + "".join(f"<li>{inline(i)}</li>" for i in items) + "</ul>")
             items.clear()
 
     i = start
@@ -104,21 +181,14 @@ def body(page: Page) -> str:
         elif m := re.match(r"(#{1,4}) (.*)", ln):
             flush()
             section = m[2].strip()
-            out.append(f"<h{len(m[1])}>{inline(m[2], numbers)}</h{len(m[1])}>")
+            out.append(f'<h{len(m[1])} id="{anchor(section)}">{inline(m[2])}</h{len(m[1])}>')
         elif ln.startswith("|"):
             flush()
-            head, i = cells(ln), i + 2
-            trs = []
+            head, i, found = cells(ln), i + 2, []
             while i < len(lines) and lines[i].startswith("|"):
-                vals = cells(lines[i])
-                wait = ""
-                if section in TABLES and not trusted(page, dict(zip(head, vals))):
-                    wait = ' class="wait"'
-                shown = [f"{int(v):,}" if h in ("Value", "Seats") and v.isdigit() else v for h, v in zip(head, vals)]
-                trs.append(f"<tr{wait}>" + "".join(f"<td{' class=d' if DAY.fullmatch(v) else ''}>{inline(v, numbers)}</td>" for v in shown) + "</tr>")
+                found.append(cells(lines[i]))
                 i += 1
-            out.append('<div class="scroll"><table><thead><tr>' + "".join(f"<th>{esc(h)}</th>" for h in head)
-                       + "</tr></thead><tbody>" + "".join(trs) + "</tbody></table></div>")
+            out.append(table(page, section, head, found))
             continue
         elif ln.startswith("- "):
             if para:
@@ -132,14 +202,77 @@ def body(page: Page) -> str:
             para.append(ln.strip())
         i += 1
     flush()
-    if page.refs:
-        out.append('<h2>Sources</h2><ol class="src">')
-        for r in page.refs.values():
-            quote = f"<q>{esc(r.quote)}</q>" if r.quote else ""
-            state = f"Checked {esc(r.checked)} by {esc(r.by)}." if r.checked else "<b>Waiting for its second check, so not on the map.</b>"
-            out.append(f'<li id="src-{esc(r.id)}"><a href="{esc(r.url)}">{esc(r.title)}</a> {quote} <small>{state}</small></li>')
-        out.append("</ol>")
     return "\n".join(out)
+
+
+def footnotes(page: Page) -> str:
+    if not page.refs:
+        return ""
+    out = [f'<details id="sources"><summary>All sources and checks ({len(page.refs)})</summary><ol class="src">']
+    for r in page.refs.values():
+        quote = f"<q>{esc(r.quote)}</q>" if r.quote else ""
+        state = f"Checked {esc(r.checked)} {checker(r.by)}." if r.checked else "<b>Waiting for its second check, so not on the map.</b>"
+        out.append(f'<li id="src-{esc(r.id)}"><a href="{esc(r.url)}">{esc(r.title)}</a> {quote} <small>{state}</small></li>')
+    return "\n".join(out) + "</ol></details>"
+
+
+def checker(by: str) -> str:
+    return "when it was fetched from the database" if by.startswith("feed:") else f"by {'an agent' if by == 'agent' else 'a person' if by == 'human' else esc(by)}"
+
+
+def article(page: Page, cfg: dict, states: list[Page], regions: list[Page]) -> str:
+    """A wiki page: where you are, the ways on, and then the facts."""
+    inner = body(page)
+    title, _, rest = inner.partition("</h1>")
+    parts = re.findall(r'<h2 id="([^"]+)">([^<]+)', rest)
+    inside = [r for r in regions if r.meta.get("country") == page.slug]
+    home = next((p for p in states if p.slug == page.meta.get("country")), None)
+    wiki = esc(cfg["wiki_url"])
+    crumbs = f'<a href="{wiki}">Wiki</a>' + (f' › <a href="{wiki}{home.slug}/">{esc(home.name)}</a>' if home else f' › <a href="{wiki}#{anchor(area(page))}">{area(page)}</a>' if page.kind == "country" else "")
+    if inside:
+        parts.append(("regions", "Regions"))
+        rest += '<h2 id="regions">Regions</h2>' + listing(inside, cfg)
+    on_map = f'<a class="go" href="{esc(cfg["map_url"])}#{page.slug}">See it on the map</a>' if page.kind == "country" else ""
+    jump = '<div class="jump">' + "".join(f'<a href="#{i}">{t}</a>' for i, t in parts) + "</div>" if len(parts) > 2 else ""
+    return f'<p class="crumbs">{crumbs}</p><header>{picture(page, cfg)}{title}</h1>{on_map}</header>{jump}{rest}{footnotes(page)}{history(page, cfg)}'
+
+
+def listing(pages: list[Page], cfg: dict) -> str:
+    flag = lambda p: f'<img src="{esc(cfg["files"])}flags/{esc(p.meta["flag"])}.svg" alt="" loading="lazy">' if p.meta.get("flag") else ""
+    return '<ul class="list">' + "".join(f'<li><a href="{esc(cfg["wiki_url"])}{p.slug}/">{flag(p)}{esc(p.name)}</a></li>' for p in sorted(pages, key=lambda p: anchor(p.name))) + "</ul>"
+
+
+def front(states: list[Page], regions: list[Page], pairs: list[Page], other: list[Page], cfg: dict) -> str:
+    groups = [(a, [p for p in states if area(p) == a]) for a in ORDER]
+    groups += [(f"Regions of {p.name}", [r for r in regions if r.meta.get("country") == p.slug]) for p in states]
+    groups = [g for g in [*groups, ("Relations between countries", pairs), ("Other", other)] if g[1]]
+    return ("<h1>Wiki</h1><p>Search above for a country, a leader, a party, a language or a resource. Or choose a page.</p>"
+            + '<div class="jump">' + "".join(f'<a href="#{anchor(t)}">{esc(t)}</a>' for t, _ in groups) + "</div>"
+            + "".join(f'<h2 id="{anchor(t)}">{esc(t)}</h2>{listing(ps, cfg)}' for t, ps in groups))
+
+
+def index(pages: list[Page], cfg: dict) -> dict:
+    """What the search looks through. `facts` holds [page, words, what it is, where on the page]."""
+    kinds = {"country": "Country", "region": "Region", "relation": "Relations"}
+    names = {p.slug: p.name for p in pages}
+    facts = []
+    for n, p in enumerate(pages):
+        seen: dict[tuple, dict] = {}
+        for section in ("Head of government", "Head of state", "Real power"):
+            for r in reversed(p.tables.get(section, [])):
+                if r["Name"] not in DELEGATES:
+                    s = seen.setdefault((r["Name"],), {"office": r["Office"] or section, "from": r["From"], "to": r["To"] or "now", "section": section})
+                    s["from"] = min(s["from"], r["From"])
+        facts += [[n, name, f"{s['office']}, {s['from'][:4]}–{s['to'][:4]}", f"{anchor(s['section'])}-{anchor(name)}"] for (name,), s in seen.items()]
+        seats = p.tables.get("Parliament", [])
+        last = {r["Chamber"]: r["From"] for r in seats}
+        facts += [[n, r["Party"], f"{r['Seats']} seat{'' if r['Seats'] == '1' else 's'}, {r['Chamber']}", f"parliament-{anchor(r['Chamber'])}"] for r in seats if r["From"] == last[r["Chamber"]]]
+        facts += [[n, r["Group"], r["Topic"] + (f", {r['Share']}%" if r["Share"] else ""), "people"] for r in p.tables.get("People", [])]
+        facts += [[n, r["Resource"], "Resource" + (f", {r['World share']}% of the world" if r["World share"] else ""), "resources-" + anchor(r["Resource"])] for r in p.tables.get("Resources", [])]
+        facts += [[n, r["Place"], "Disputed place", "disputed-places-" + anchor(r["Place"])] for r in p.tables.get("Disputed places", [])]
+    return {"wiki": cfg["wiki_url"], "files": cfg["files"],
+            "pages": [[p.slug, p.name, f"Region of {names.get(p.meta['country'], '')}" if p.kind == "region" else kinds.get(p.kind, "Page"), p.meta.get("flag", "")] for p in pages],
+            "relations": [p.slug for p in pages if p.kind == "relation"], "facts": facts}
 
 
 def history(page: Page, cfg: dict) -> str:
@@ -147,16 +280,19 @@ def history(page: Page, cfg: dict) -> str:
         return ""
     f = (Path(cfg["source_folder"]) / page.path.relative_to(ROOT)).as_posix()
     base = cfg["source_url"].rstrip("/")
-    return f'<p><a href="{esc(base)}/blob/main/{f}">Markdown file</a> · <a href="{esc(base)}/commits/main/{f}">Every change to this page</a></p>'
+    return f'<p class="more-about"><a href="{esc(base)}/blob/main/{f}">Markdown file</a> · <a href="{esc(base)}/commits/main/{f}">Every change to this page</a></p>'
 
 
 def shell(title: str, inner: str, cfg: dict, slug: str = "") -> str:
-    script = f'<script src="{esc(cfg["files"])}wiki.js" data-page="{esc(slug)}" data-inbox="{esc(cfg["inbox_url"])}" defer></script>' if slug and cfg["inbox_url"] else ""
+    files = esc(cfg["files"])
+    script = f'<script src="{files}wiki.js" defer></script>'
+    if slug and cfg["inbox_url"]:
+        script += f'<script src="{files}flag.js" data-page="{esc(slug)}" data-inbox="{esc(cfg["inbox_url"])}" defer></script>'
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>{esc(title)} · {esc(cfg['title'])}</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="{esc(cfg['files'])}favicon.svg"><link rel="stylesheet" href="{esc(cfg['files'])}wiki.css">{script}</head>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="{files}favicon.svg"><link rel="stylesheet" href="{files}wiki.css">{script}</head>
 <body><nav><a href="{esc(cfg['map_url'])}"><b>{esc(cfg['title'])}</b> map</a><a href="{esc(cfg['wiki_url'])}">All pages</a></nav><main>{inner}</main>
-<footer>Facts carry their own sources. Borders come from CShapes 2.0 and party seats from the Inter-Parliamentary Union, both under
+<footer>Tap <span class="s">i</span> beside a fact to see its source. Borders come from CShapes 2.0 and party seats from the Inter-Parliamentary Union, both under
 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. This site is free and carries no ads.</footer></body></html>
 """
 
@@ -180,7 +316,7 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
     cfg["files"] = "/" if apart else cfg["wiki_url"]  # where a wiki page finds its style, flags and icon
     pages = pages or load_all()
     shutil.rmtree(dist, ignore_errors=True)
-    shutil.copytree(view, dist, ignore=shutil.ignore_patterns("wiki.css", "wiki.js", "config.json"))
+    shutil.copytree(view, dist, ignore=shutil.ignore_patterns("wiki.css", "wiki.js", "flag.js", "config.json"))
     shutil.copytree(DATA / "borders", dist / "data", ignore=shutil.ignore_patterns("*.md"))
 
     states, regions, pairs = ([p for p in pages if p.kind == k] for k in ("country", "region", "relation"))
@@ -203,12 +339,10 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
 
     wiki = dist / "wiki"
     for p in pages:
-        write(wiki / p.slug / "index.html", shell(p.name, picture(p, cfg) + body(p) + history(p, cfg), cfg, p.slug))
-    group = lambda title, ps: f"<h2>{title}</h2><ul>" + "".join(f'<li><a href="{esc(cfg["wiki_url"])}{p.slug}/">{esc(p.name)}</a></li>' for p in ps) + "</ul>" if ps else ""
-    write(wiki / "index.html", shell("Wiki", "<h1>Wiki</h1><p>Every page is a text file with sourced tables. The map reads the same tables.</p>"
-          + group("Countries", states) + group("Regions", regions) + group("Relations between countries", pairs) + group("Other", [disputed]), cfg))
-    write(wiki / "pages.json", {"wiki": cfg["wiki_url"], "countries": {p.slug: p.name for p in states}, "relations": {p.slug: p.name for p in pairs}})
-    for f in ("wiki.css", "wiki.js", "favicon.svg"):
+        write(wiki / p.slug / "index.html", shell(p.name, article(p, cfg, states, regions), cfg, p.slug))
+    write(wiki / "index.html", shell("Wiki", front(states, regions, pairs, [disputed], cfg), cfg))
+    write(wiki / "pages.json", index([*states, *regions, *pairs, disputed], cfg))
+    for f in ("wiki.css", "wiki.js", "flag.js", "favicon.svg"):
         shutil.copy(view / f, wiki / f)
     shutil.copytree(view / "flags", wiki / "flags")
     lost = shell("Not found", "<h1>There is no such page</h1><p>Try the map, or the list of all pages.</p>", cfg)
@@ -216,7 +350,9 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
     if apart:
         write(wiki / "404.html", lost)
         shutil.copy(view / "_headers", wiki / "_headers")
-        shutil.copy(view / "wiki.css", dist / "wiki.css")  # for the map's own 404 page
+        for f in ("wiki.css", "wiki.js"):  # for the map's own 404 page
+            shutil.copy(view / f, dist / f)
+        shutil.copy(wiki / "pages.json", dist / "pages.json")
         write(dist / ".assetsignore", "wiki\n")  # the map's website leaves the wiki out
         write(dist / "_redirects", f"/wiki {cfg['wiki_url']} 301\n/wiki/* {cfg['wiki_url']}:splat 301\n")
 

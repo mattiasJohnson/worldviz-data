@@ -2,6 +2,7 @@ import contextlib
 import io
 import json
 import os
+import re
 import shutil
 import tempfile
 import threading
@@ -284,6 +285,38 @@ class Building(unittest.TestCase):
 
     def test_links_only_go_to_the_web_or_this_site(self):
         self.assertNotIn("href=\"javascript", build.body(swap("Some words.", "[x](javascript:alert)")))
+
+
+class Reading(unittest.TestCase):
+    """What a visitor sees on a wiki page."""
+
+    def test_sources_are_behind_one_sign_and_the_newest_comes_first(self):
+        out = build.body(page())
+        self.assertNotIn("<th>Ref</th>", out)
+        self.assertNotIn("feed:wikidata</td>", out)
+        self.assertIn('data-src="w" data-by="feed:wikidata"', out)
+        self.assertLess(out.index("Bo New</td>"), out.index("Ann Old</td>"))
+        self.assertIn("Whoever is head of government, now Bo New", out)
+
+    def test_every_sign_leads_to_a_source_on_the_page(self):
+        cfg = {"wiki_url": "/wiki/", "map_url": "/", "files": "/wiki/", "source_url": ""}
+        for p in load_all():
+            html = build.article(p, cfg, [], [])
+            ids = set(re.findall(r'id="([^"]+)"', html))
+            self.assertLessEqual({f"src-{i}" for s in re.findall(r'data-src="([^"]+)"', html) for i in s.split()}, ids, p.slug)
+
+    def test_what_the_search_finds_is_on_the_page_it_leads_to(self):
+        pages = load_all()
+        found = build.index(pages, {"wiki_url": "/wiki/", "files": "/wiki/"})
+        ids = [set(re.findall(r'id="([^"]+)"', build.body(p))) for p in pages]
+        self.assertGreater(len(found["facts"]), 1000)
+        self.assertEqual([f for f in found["facts"] if f[3] not in ids[f[0]]], [])
+
+    def test_countries_are_sorted_into_parts_of_the_world(self):
+        part = lambda **meta: build.area(Page(Path("wiki/countries/x.md"), {"name": "X", **meta}, []))
+        self.assertEqual([part(map=n) for n in ("2", "55", "70", "140", "380", "651", "640", "920")],
+                         ["North America", "Caribbean", "Mexico and Central America", "South America", "Europe", "Africa", "Asia", "Oceania"])
+        self.assertEqual(part(map="365", to="1991-12-26"), "Former states")
 
 
 class Order(unittest.TestCase):
