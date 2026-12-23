@@ -100,6 +100,27 @@ class Rules(unittest.TestCase):
         self.assertEqual(build.rows(p, "Real power"), [])
         self.assertIn("second check", " ".join(check.check_page(p)[1]))
 
+    def test_a_territory_says_who_governs_it_now(self):
+        text = """---
+name: Isle
+map: 998
+from: 1950
+---
+
+# Isle
+
+## Governed by
+
+| Country | Status | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Testland | Colony | 1950 |  | [^a] | agent |
+
+[^a]: [A book](https://example.org/a) "Isle is a colony of Testland since 1950" (checked 2026-01-01 by agent)
+"""
+        isle = lambda t: page(t, "wiki/territories/isle.md")
+        self.assertEqual((isle(text).kind, check.check_page(isle(text))[0]), ("territory", []))
+        self.assertIn("still in force", " ".join(check.check_page(isle(text.replace("| 1950 |  |", "| 1950 | 1990 |")))[0]))
+
     def test_the_whole_wiki_passes(self):
         self.assertEqual(check.check_all(load_all())[0], [])
 

@@ -1,0 +1,83 @@
+---
+name: French Polynesia
+map: 960
+from: 1842-09-09
+iso2: PF
+iso3: PYF
+flag: pf
+factbook: australia-oceania/fp.json
+---
+
+# French Polynesia
+
+## Governed by
+
+| Country | Status | From | To | Ref | By |
+|---|---|---|---|---|---|
+| France | Overseas collectivity, with wide self-rule | 1842-09-09 |  | [^governed] | agent |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | French (official) | 73.5 | 2017 | [^factbook] | feed:factbook |
+| Language | Tahitian | 20.1 | 2017 | [^factbook] | feed:factbook |
+| Language | Marquesan | 2.6 | 2017 | [^factbook] | feed:factbook |
+| Language | Austral languages | 1.2 | 2017 | [^factbook] | feed:factbook |
+| Language | Paumotu | 1 | 2017 | [^factbook] | feed:factbook |
+| Language | Other | 1.6 | 2017 | [^factbook] | feed:factbook |
+| Religion | Protestant | 54 |  | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 30 |  | [^factbook] | feed:factbook |
+| Religion | Other | 10 |  | [^factbook] | feed:factbook |
+| Religion | No religion | 6 |  | [^factbook] | feed:factbook |
+| Ethnic group | Polynesian | 78 |  | [^factbook] | feed:factbook |
+| Ethnic group | Chinese | 12 |  | [^factbook] | feed:factbook |
+| Ethnic group | Local French | 6 |  | [^factbook] | feed:factbook |
+| Ethnic group | Metropolitan French | 4 |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 282465 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 11.95 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 18.45 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.49 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 84.19 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 6888999319 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 24389 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 1192090654 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 3000063326 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 720000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 720000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 26.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 8.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 65.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
+
+[^governed]: [Wikipedia: French Polynesia](https://en.wikipedia.org/wiki/French_Polynesia) "Protectorate proclaimed 9 September 1842 ... is an overseas collectivity of France ... a status of expanded autonomy for French Polynesia in 2004 ... The local government of French Polynesia retains control over primary and secondary education, health, town planning, and the environment" (checked 2026-12-23 by agent)
+[^worldbank-gdp]: [World Bank: GDP, French Polynesia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, French Polynesia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=PF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, French Polynesia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=PF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, French Polynesia](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=PF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, French Polynesia](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=PF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, French Polynesia](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=PF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, French Polynesia](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=PF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, French Polynesia](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=PF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, French Polynesia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=PF) (checked 2026-12-23 by feed:worldbank)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: French Polynesia](https://github.com/factbook/factbook.json/blob/master/australia-oceania/fp.json) (checked 2026-12-23 by feed:factbook)

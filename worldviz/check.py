@@ -42,6 +42,8 @@ def check_page(page: Page) -> tuple[list[str], list[str]]:
         for k in ("from", "to"):
             if page.meta.get(k) and not real_date(page.meta[k]):
                 err.append(f"front matter '{k}' is not a date")
+    if page.kind == "territory" and not any(not r["To"] for r in page.tables.get("Governed by", [])):
+        err.append("a territory needs a row in 'Governed by' that is still in force")
     today = date.today().isoformat()
     used: set[str] = set()
     for ln in page.lines:
@@ -50,7 +52,7 @@ def check_page(page: Page) -> tuple[list[str], list[str]]:
     for section, rows in page.tables.items():
         seen = set()
         for row in rows:
-            at = f"{section}, {row.get('Name') or row.get('Election') or row.get('Party') or row.get('Group') or row.get('Fact') or row.get('Resource') or row.get('Place') or row.get('Date')}"
+            at = f"{section}, {row.get('Name') or row.get('Election') or row.get('Party') or row.get('Group') or row.get('Fact') or row.get('Resource') or row.get('Place') or row.get('Date') or row.get('Country')}"
             for col in TABLES[section]:
                 if not row[col] and col not in OPTIONAL and (section, col) not in (("People", "Year"), ("Leaders' parties", "From")):
                     err.append(f"{at}: '{col}' is empty")
@@ -93,14 +95,15 @@ def check_page(page: Page) -> tuple[list[str], list[str]]:
             if key in seen:
                 err.append(f"{at}: two rows for {' '.join(key)}")
             seen.add(key)
-        if section in ("Real power", "Head of state", "Head of government"):
+        if section in ("Real power", "Head of state", "Head of government", "Governed by"):
+            who = "Country" if section == "Governed by" else "Name"
             for a, b in zip(rows, rows[1:]):
                 if before(b["From"], a["From"]):
-                    err.append(f"{section}: rows are not in date order at {b['Name']}")
+                    err.append(f"{section}: rows are not in date order at {b[who]}")
                 elif not a["To"]:
-                    err.append(f"{section}: {a['Name']} has no end date but {b['Name']} follows")
+                    err.append(f"{section}: {a[who]} has no end date but {b[who]} follows")
                 elif before(b["From"], a["To"]):
-                    warn.append(f"{section}: {a['Name']} and {b['Name']} overlap")
+                    warn.append(f"{section}: {a[who]} and {b[who]} overlap")
     for ref in page.refs.values():
         u = urlparse(ref.url)
         if u.scheme != "https" or not u.netloc:

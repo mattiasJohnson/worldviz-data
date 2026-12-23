@@ -7,6 +7,7 @@ The facts behind [WorldViz](https://worldviz.mattias.tech): who leads each count
 | Folder | What it holds |
 |---|---|
 | `wiki/countries/` | One page per country, former states included |
+| `wiki/territories/` | Places that another country governs, such as Greenland |
 | `wiki/regions/` | Regions inside a country, such as the German states |
 | `wiki/disputed.md` | Places that more than one state claims |
 | `wiki/relations/` | Pages about two countries, written only after the owner accepts a request |

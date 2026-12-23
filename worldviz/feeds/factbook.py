@@ -72,7 +72,7 @@ def groups(text: str) -> tuple[str, list[tuple[str, str]]]:
             if not exact:   # "95-98%" and "less than 1%" are kept in words
                 name = f"{name} ({re.sub('^< ?', 'less than ', shares[0].strip())})"
         if len(name) > 90:   # never drop a group for a long explanation
-            name = re.sub(r"\s+", " ", outer.replace(shares[0], " ", 1) if shares else outer).strip(" ,:")[:90]
+            name = re.sub(r"\s+", " ", outer.replace(shares[0], " ", 1) if shares else outer).strip(" ,:")[:90].rstrip()
         name = name.removeprefix("and ")
         if name and name.lower() not in seen:
             seen.add(name.lower())

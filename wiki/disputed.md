@@ -34,6 +34,9 @@ These places are marked on the map with stripes. For each one the table says who
 | Paracel Islands | China | China; Taiwan; Vietnam | 1974-01 |  | [^paracel-islands] | agent |
 | Senkaku Islands | Japan | Japan; China; Taiwan | 1972 |  | [^senkaku-islands][^senkaku-claims] | agent |
 | Liancourt Rocks | South Korea | South Korea; Japan | 1952 |  | [^liancourt-rocks][^liancourt-since] | agent |
+| Falkland Islands | United Kingdom | United Kingdom; Argentina | 1833-01-03 |  | [^falkland-islands] | agent |
+| Gibraltar | United Kingdom | United Kingdom; Spain | 1713 |  | [^gibraltar] | agent |
+| Mayotte | France | France; Comoros | 1975-07-06 |  | [^mayotte][^mayotte-since] | agent |
 
 [^crimea-control]: [Wikipedia: Annexation of Crimea by the Russian Federation](https://en.wikipedia.org/wiki/Annexation_of_Crimea_by_the_Russian_Federation) "Russia controlled Crimea from 27 February 2014" (checked 2026-12-23 by agent)
 [^crimea-claim]: [Wikipedia: Crimea](https://en.wikipedia.org/wiki/Crimea) "In 2014, the peninsula was occupied by Russian forces and annexed by Russia, but most countries recognise Crimea as Ukrainian territory." (checked 2026-12-23 by agent)
@@ -77,3 +80,7 @@ These places are marked on the map with stripes. For each one the table says who
 [^senkaku-claims]: [Wikipedia: Senkaku Islands dispute](https://en.wikipedia.org/wiki/Senkaku_Islands_dispute) "Both China and Taiwan claim sovereignty over the islands ... In 1972, the United States ended its occupation of Okinawa and the Ryukyu Island chain, which included the Senkaku Islands" (checked 2026-12-23 by agent)
 [^liancourt-rocks]: [Wikipedia: Liancourt Rocks](https://en.wikipedia.org/wiki/Liancourt_Rocks) "South Korea exercises sovereignty over the islets, while Japan claims sovereignty over them" (checked 2026-12-23 by agent)
 [^liancourt-since]: [Wikipedia: Liancourt Rocks dispute](https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute) "The Liancourt Rocks have been administered by South Korea since 1952" (checked 2026-12-23 by agent)
+[^falkland-islands]: [Wikipedia: Falkland Islands](https://en.wikipedia.org/wiki/Falkland_Islands) "British rule reasserted 3 January 1833 ... Argentina maintains its claim to the islands" (checked 2026-12-23 by agent)
+[^gibraltar]: [Wikipedia: Gibraltar](https://en.wikipedia.org/wiki/Gibraltar) "it was ceded to Great Britain in perpetuity under the Treaty of Utrecht in 1713 ... Spain asserts a claim to the territory" (checked 2026-12-23 by agent)
+[^mayotte]: [Wikipedia: Mayotte](https://en.wikipedia.org/wiki/Mayotte) "Mayotte became an overseas department of France ... Comoros continues to claim the island" (checked 2026-12-23 by agent)
+[^mayotte-since]: [Wikipedia: Comoros](https://en.wikipedia.org/wiki/Comoros) "Comoros proclaimed its independence from France on 6 July 1975" (checked 2026-12-23 by agent)

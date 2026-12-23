@@ -18,6 +18,7 @@ DATA = ROOT
 
 LEADER = ["Name", "Office", "From", "To", "Ref", "By"]
 TABLES = {
+    "Governed by": ["Country", "Status", "From", "To", "Ref", "By"],
     "Real power": LEADER,
     "Head of state": LEADER,
     "Head of government": LEADER,
@@ -38,6 +39,7 @@ TABLES = {
 SERIES = ["country", "year", "value", "source", "retrieved"]  # columns of the files in series/
 # What makes a row "the same row" when a feed updates it.
 KEYS = {
+    "Governed by": ("From",),
     "Real power": ("From",),
     "Head of state": ("Name", "From"),
     "Head of government": ("Name", "From"),
@@ -102,9 +104,10 @@ class Page:
 
     @property
     def kind(self) -> str:
-        """country, region, relation or other (such as the disputed places page)."""
-        if self.path.parent.name in ("countries", "relations"):
-            return {"countries": "country", "relations": "relation"}[self.path.parent.name]
+        """country, territory, region, relation or other (such as the disputed places page)."""
+        kinds = {"countries": "country", "territories": "territory", "relations": "relation"}
+        if self.path.parent.name in kinds:
+            return kinds[self.path.parent.name]
         return "region" if self.path.parent.parent.name == "regions" else "other"
 
     @property
@@ -174,7 +177,7 @@ def load(path: Path) -> Page:
 
 
 def load_all(wiki: Path = WIKI) -> list[Page]:
-    files = [*sorted((wiki / "countries").glob("*.md")), *sorted((wiki / "regions").glob("*/*.md")),
+    files = [*sorted((wiki / "countries").glob("*.md")), *sorted((wiki / "territories").glob("*.md")), *sorted((wiki / "regions").glob("*/*.md")),
              *sorted((wiki / "relations").glob("*.md")), wiki / "disputed.md"]
     return [load(p) for p in files]
 
