@@ -1,0 +1,299 @@
+import json
+import tempfile
+import threading
+import unittest
+import urllib.error
+import urllib.request
+from http.server import ThreadingHTTPServer
+from pathlib import Path
+
+from worldviz import build, check, htmltext, inbox, merge, review, verify
+from worldviz.feeds import factbook, german_states, minerals, trade, wikidata
+from worldviz.model import Page, Ref, holder, load_all, parse, render
+
+PAGE = """---
+name: Testland
+map: 999
+from: 1950
+---
+
+# Testland
+
+Some words.[^a]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 1950 |  | [^a] | agent |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Ann Old | Premier | 1950 | 1990-05-01 | [^w] | feed:wikidata |
+| Bo New | Premier | 1990-05-01 |  | [^w] | feed:wikidata |
+
+[^a]: [A book](https://example.org/a) "The premier \\"governs\\"" (checked 2026-01-01 by agent)
+[^w]: [Wikidata](https://example.org/w) (checked 2026-01-01 by feed:wikidata)
+"""
+
+
+def page(text=PAGE, path="wiki/countries/testland.md") -> Page:
+    return parse(text, Path(path))
+
+
+def swap(old, new):
+    assert old in PAGE
+    return page(PAGE.replace(old, new))
+
+
+class Pages(unittest.TestCase):
+    def test_writing_back_changes_nothing(self):
+        self.assertEqual(render(page()), PAGE)
+
+    def test_every_real_page_survives_a_round_trip(self):
+        for p in load_all():
+            self.assertEqual(render(p), p.path.read_text(encoding="utf-8"), p.slug)
+
+    def test_new_sections_take_their_fixed_place(self):
+        p = page()
+        p.tables["Head of state"] = [{"Name": "C", "Office": "", "From": "1950", "To": "", "Ref": "[^a]", "By": "agent"}]
+        t = render(p)
+        self.assertLess(t.index("## Real power"), t.index("## Head of state"))
+        self.assertLess(t.index("## Head of state"), t.index("## Head of government"))
+
+    def test_real_power_follows_the_office(self):
+        self.assertEqual(holder(page(), "Real power", "1980-01-01")["Name"], "Ann Old")
+        self.assertEqual(holder(page(), "Real power", "2000-01-01")["Name"], "Bo New")
+
+
+class Rules(unittest.TestCase):
+    def errors(self, p):
+        return " ".join(check.check_page(p)[0])
+
+    def test_good_page_passes(self):
+        self.assertEqual(check.check_page(page()), ([], []))
+
+    def test_a_fact_without_a_source_is_an_error(self):
+        self.assertIn("no source", self.errors(swap("| 1990-05-01 |  | [^w] |", "| 1990-05-01 |  | trust me |")))
+
+    def test_an_undefined_source_is_an_error(self):
+        self.assertIn("not defined", self.errors(swap("| 1990-05-01 |  | [^w] |", "| 1990-05-01 |  | [^zz] |")))
+
+    def test_an_agent_source_needs_a_quote(self):
+        self.assertIn("needs a quote", self.errors(swap(' "The premier \\"governs\\""', "")))
+
+    def test_bad_dates_and_links(self):
+        self.assertIn("not a date", self.errors(swap("| Bo New | Premier | 1990-05-01 |", "| Bo New | Premier | 1990-13-01 |")))
+        self.assertIn("in the future", self.errors(swap("| Bo New | Premier | 1990-05-01 |", "| Bo New | Premier | 2999-01-01 |")))
+        self.assertIn("https", self.errors(swap("https://example.org/a", "http://example.org/a")))
+
+    def test_unchecked_facts_stay_off_the_map(self):
+        p = swap(" (checked 2026-01-01 by agent)", "")
+        self.assertEqual(build.rows(p, "Real power"), [])
+        self.assertIn("second check", " ".join(check.check_page(p)[1]))
+
+    def test_the_whole_wiki_passes(self):
+        self.assertEqual(check.check_all(load_all())[0], [])
+
+
+class Merging(unittest.TestCase):
+    ref = Ref("w", "Wikidata", "https://example.org/w", "", "2026-02-02", "feed:wikidata")
+
+    def row(self, name, start, end=""):
+        return {"Name": name, "Office": "Premier", "From": start, "To": end, "Ref": "[^w]"}
+
+    def test_a_feed_replaces_its_own_rows(self):
+        p = page()
+        self.assertEqual(merge.merge(p, "Head of government", "wikidata", [self.row("Cy Next", "1950")], [self.ref]), [])
+        self.assertEqual([r["Name"] for r in p.tables["Head of government"]], ["Cy Next"])
+
+    def test_a_feed_never_touches_a_persons_row(self):
+        p = swap("| Bo New | Premier | 1990-05-01 |  | [^w] | feed:wikidata |", "| Bo New | Premier | 1990-05-01 |  | [^a] | human |")
+        said = merge.merge(p, "Head of government", "wikidata", [self.row("Ann Old", "1950", "1990-05-01"), self.row("Wrong", "1991")], [self.ref])
+        self.assertEqual([r["Name"] for r in p.tables["Head of government"]], ["Ann Old", "Bo New"])
+        self.assertIn("Wrong", said[0])
+
+    def test_an_empty_answer_deletes_nothing(self):
+        p = page()
+        merge.merge(p, "Head of government", "wikidata", [], [])
+        self.assertEqual(len(p.tables["Head of government"]), 2)
+
+
+class Review(unittest.TestCase):
+    def why(self, new):
+        return " ".join(review.reasons(page(), new, "2026-06-01"))
+
+    def test_no_change_may_publish(self):
+        self.assertEqual(self.why(page()), "")
+
+    def test_a_new_leader_waits(self):
+        self.assertIn("Bo New to Eve", self.why(swap("Bo New", "Eve")))
+
+    def test_an_old_date_may_publish(self):
+        self.assertEqual(self.why(swap("| 1950 | 1990-05-01 |", "| 1950 | 1990-04-30 |")), "")
+
+    def test_agent_rows_wait(self):
+        self.assertIn("agent or a person", self.why(swap("| = Head of government |  | 1950 |", "| = Head of government |  | 1951 |")))
+
+    def test_new_and_removed_pages_wait(self):
+        self.assertTrue(review.reasons(None, page(), "2026-06-01"))
+        self.assertTrue(review.reasons(page(), None, "2026-06-01"))
+
+
+class Quotes(unittest.TestCase):
+    body = '<p>The <a data-x="a>b">premier</a><sup>[1]</sup> is\nthe <b>head</b> of the government&nbsp;today.</p><script>king rules</script>'
+
+    def found(self, quote):
+        return verify.found(Ref("a", "t", "u", quote), self.body)
+
+    def test_quotes(self):
+        self.assertTrue(self.found("The premier is the head of the government"))
+        self.assertTrue(self.found("The premier ... today."))
+        self.assertFalse(self.found("The king is the head"))
+        self.assertFalse(self.found("king rules"))
+        self.assertFalse(self.found("..."))
+
+
+class Feeds(unittest.TestCase):
+    def test_tables(self):
+        t = '<table><tr><th>State</th><th colspan="2">Party</th></tr><tr><td>X</td><td title="a>b"></td><td>Y<br/>Z</td></tr></table>'
+        self.assertEqual(htmltext.table_with(t, "State", "Party"), [{"State": "X", "Party": "Y Z"}])
+        with self.assertRaises(ValueError):
+            htmltext.table_with(t, "Missing")
+
+    def test_seats_must_add_up(self):
+        row = {**{k: "-" for k in german_states.FULL}, "Seats (Majority)": "10 (6)", "SPD": "6", "AfD": "3", "Others": "1 (Ind.)"}
+        self.assertEqual(german_states.seats(row, "X")[0], ("Social Democratic Party (SPD)", 6))
+        with self.assertRaises(ValueError):
+            german_states.seats({**row, "SPD": "7"}, "X")
+
+    def test_vandalised_names_are_refused(self):
+        self.assertIsNone(wikidata.name({"label": "Some Leader is dead"}))
+        self.assertEqual(wikidata.name({"title": "John Smith (politician)", "label": "x"}), "John Smith")
+
+    def test_factbook_groups(self):
+        self.assertEqual(factbook.groups("Muslim (official) 98.5%, Christian 0.7%, other <0.1% (2020 est.) note: words, more"),
+                         ("2020", [("Muslim (official)", "98.5"), ("Christian", "0.7"), ("Other (less than 0.1%)", "")]))
+
+    def test_mineral_share(self):
+        r = {"commodity": "Copper", "table": "T", "measure": "Production", "detail": "Mine production", "unit": "thousand metric tons", "year": "2025"}
+        got = minerals.pick([{**r, "country": "A", "value": "10"}, {**r, "country": "World total", "detail": "Mine production: rounded", "value": "40"}])
+        self.assertEqual((got["A"][0]["Value"], got["A"][0]["World share"]), ("10000", "25.0"))
+
+    def test_trade_sums(self):
+        got = trade.add_up(["2024,1,2, 10110,5.0,1\n", "2024,1,3,010120,2.5,\n", "2024,8,9,010120,99,1\n"], {"1"})
+        self.assertEqual(dict(got["1", "Exports", "partner"]), {"2": 5.0, "3": 2.5})
+        self.assertEqual(dict(got["1", "Exports", "product"]), {"01": 7.5})
+        self.assertNotIn(("8", "Exports", "partner"), got)
+
+
+class Inbox(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        pages = [parse(PAGE, Path(f"wiki/countries/{s}.md")) for s in ("aland", "bland")]
+        self.box = inbox.Box(Path(self.tmp.name) / "items.json", pages)
+        self.token = "a-long-enough-token"
+        self.server = ThreadingHTTPServer(("127.0.0.1", 0), inbox.handler(self.box, self.token, False))
+        threading.Thread(target=self.server.serve_forever, daemon=True).start()
+        self.url = f"http://127.0.0.1:{self.server.server_port}/inbox/"
+
+    def tearDown(self):
+        self.server.shutdown()
+        self.server.server_close()
+        self.tmp.cleanup()
+
+    def post(self, what, data, kind="application/json", **headers):
+        body = json.dumps(data).encode() if kind == "application/json" else data.encode()
+
+        class Stay(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, *a):
+                return None
+        try:
+            with urllib.request.build_opener(Stay).open(urllib.request.Request(self.url + what, body, {"Content-Type": kind, **headers})) as r:
+                return r.status, r.headers
+        except urllib.error.HTTPError as e:
+            e.close()
+            return e.code, e.headers
+
+    def test_flag_is_kept(self):
+        self.assertEqual(self.post("flag", {"page": "aland", "what": "GDP", "why": "wrong year"})[0], 200)
+        self.assertEqual([(i["page"], i["state"]) for i in self.box.items()], [("aland", "new")])
+
+    def test_nonsense_is_refused(self):
+        self.assertEqual(self.post("flag", {"page": "../etc", "what": "", "why": "hello there"})[0], 400)
+        self.assertEqual(self.post("flag", ["x"])[0], 400)
+        self.assertEqual(self.post("flag", {"page": "aland", "what": "", "why": "x" * 5000})[0], 413)
+        self.assertEqual(self.post("flag", "page=aland", "application/x-www-form-urlencoded")[0], 415)
+        self.assertEqual(self.post("relation", {"a": "aland", "b": "aland"})[0], 400)
+        self.assertEqual(self.box.items(), [])
+
+    def test_bots_fill_the_hidden_field(self):
+        self.assertEqual(self.post("flag", {"page": "aland", "what": "", "why": "buy now", "website": "spam"})[0], 200)
+        self.assertEqual(self.box.items(), [])
+
+    def test_the_same_pair_is_one_item(self):
+        self.post("relation", {"a": "aland", "b": "bland"})
+        self.post("relation", {"a": "bland", "b": "aland"})
+        self.assertEqual([(i["a"], i["b"], i["count"]) for i in self.box.items()], [("aland", "bland", 2)])
+
+    def test_limit_for_one_visitor(self):
+        codes = [self.post("flag", {"page": "aland", "what": "", "why": f"reason {n}"})[0] for n in range(inbox.PER_HOUR + 1)]
+        self.assertEqual(codes[-2:], [200, 429])
+
+    def test_only_the_owner_sees_and_decides(self):
+        self.post("flag", {"page": "aland", "what": "<b>x</b>", "why": "<script>alert(1)</script>"})
+        with urllib.request.urlopen(self.url) as r:
+            self.assertIn("Password", r.read().decode())
+        id = self.box.items()[0]["id"]
+        form = "application/x-www-form-urlencoded"
+        self.assertEqual(self.post("act", f"id={id}&state=accepted", form)[0], 403)
+        self.assertEqual(self.post("login", "token=wrong", form)[0], 403)
+        code, headers = self.post("login", f"token={self.token}", form)
+        self.assertEqual(code, 303)
+        cookie = {"Cookie": headers["Set-Cookie"].split(";")[0]}
+        with urllib.request.urlopen(urllib.request.Request(self.url, headers=cookie)) as r:
+            text = r.read().decode()
+        self.assertNotIn("<script>", text)
+        key = text.split('name="key" value="')[1].split('"')[0]
+        self.assertEqual(self.post("act", f"id={id}&state=accepted", form, **cookie)[0], 403)  # a form from elsewhere lacks the key
+        self.assertEqual(self.post("act", f"id={id}&state=accepted&key={key}", form, **cookie)[0], 303)
+        self.assertEqual(self.box.items()[0]["state"], "accepted")
+
+
+class Building(unittest.TestCase):
+    def test_visitors_text_and_page_text_are_escaped(self):
+        self.assertIn("&lt;script&gt;", build.body(swap("Some words.", "<script>x</script>")))
+
+    def test_links_only_go_to_the_web_or_this_site(self):
+        self.assertNotIn("href=\"javascript", build.body(swap("Some words.", "[x](javascript:alert)")))
+
+
+class Order(unittest.TestCase):
+    def test_a_run_without_news_changes_nothing_when_feeds_share_a_table(self):
+        p = page()
+        ref = lambda f: Ref(f, f, "https://example.org/", "", "2026-01-01", f"feed:{f}")
+        row = lambda n, f: {"Resource": n, "Value": "1", "Unit": "t", "World share": "", "Year": "2025", "Ref": f"[^{f}]"}
+        for f in ("one", "two"):
+            merge.merge(p, "Resources", f, [row(f + "-a", f), row(f + "-b", f)], [ref(f)])
+        before = render(p)
+        merge.merge(p, "Resources", "one", [row("one-a", "one"), row("one-b", "one")], [ref("one")])
+        self.assertEqual(render(p), before)
+
+
+class FactbookGroups(unittest.TestCase):
+    def test_every_group_is_kept(self):
+        from worldviz.feeds.factbook import groups
+        long = "Christian 80.8% (overwhelmingly Roman Catholic with very small groups of Jehovah's Witnesses and Protestants and others), Muslim 4.9% (2020 est.)"
+        self.assertEqual(groups(long), ("2020", [("Christian", "80.8"), ("Muslim", "4.9")]))
+        self.assertEqual(groups("Orthodox (includes " + "one (A), " * 20 + "two (B)), Roman Catholic")[1][0], ("Orthodox", ""))
+
+    def test_only_an_exact_share_of_the_whole_is_a_number(self):
+        from worldviz.feeds.factbook import groups
+        self.assertEqual(groups("Muslim 95-98% (Shia 61-64%), folk .06%, Jewish <1%")[1], [("Muslim (Shia 61-64%) (95-98%)", ""), ("Folk", "0.06"), ("Jewish (less than 1%)", "")])
+        self.assertEqual(groups("Muslim (official; 90% Sunni)")[1], [("Muslim (official; 90% Sunni)", "")])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,268 @@
+---
+name: Canada
+map: 20
+from: 1886
+iso2: CA
+iso3: CAN
+wikidata: Q16
+factbook: north-america/ca.json
+state_title: Monarch
+government_title: Prime Minister
+flag: ca
+---
+
+# Canada
+
+A federal monarchy where the prime minister governs.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2025-03-14 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Queen Victoria | Monarch | 1867-07-01 | 1901-01-22 | [^wikidata-p35] | feed:wikidata |
+| Edward VII | Monarch | 1901-01-22 | 1910-05-06 | [^wikidata-p35] | feed:wikidata |
+| George V | Monarch | 1910-05-06 | 1936-01-20 | [^wikidata-p35] | feed:wikidata |
+| Edward VIII | Monarch | 1936-01-20 | 1936-12-11 | [^wikidata-p35] | feed:wikidata |
+| George VI | Monarch | 1936-12-11 | 1952-02-06 | [^wikidata-p35] | feed:wikidata |
+| Elizabeth II | Monarch | 1952-02-06 | 2022-09-08 | [^wikidata-p35] | feed:wikidata |
+| Charles III | Monarch | 2022-09-08 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| John A. Macdonald | Prime Minister | 1878-10-17 | 1891-06-06 | [^wikidata-p6] | feed:wikidata |
+| John Abbott | Prime Minister | 1891-06-16 | 1892-11-24 | [^wikidata-p6] | feed:wikidata |
+| John Sparrow David Thompson | Prime Minister | 1892-12-05 | 1894-12-12 | [^wikidata-p6] | feed:wikidata |
+| Mackenzie Bowell | Prime Minister | 1894-12-21 | 1896-04-27 | [^wikidata-p6] | feed:wikidata |
+| Charles Tupper | Prime Minister | 1896-05-01 | 1896-07-08 | [^wikidata-p6] | feed:wikidata |
+| Wilfrid Laurier | Prime Minister | 1896-07-11 | 1911-10-06 | [^wikidata-p6] | feed:wikidata |
+| Robert Borden | Prime Minister | 1911-10-10 | 1920-07-10 | [^wikidata-p6] | feed:wikidata |
+| Arthur Meighen | Prime Minister | 1920-07-10 | 1921-12-29 | [^wikidata-p6] | feed:wikidata |
+| William Lyon Mackenzie King | Prime Minister | 1921-12-29 | 1926-06-28 | [^wikidata-p6] | feed:wikidata |
+| Arthur Meighen | Prime Minister | 1926-06-29 | 1926-09-25 | [^wikidata-p6] | feed:wikidata |
+| William Lyon Mackenzie King | Prime Minister | 1926-09-25 | 1930-08-07 | [^wikidata-p6] | feed:wikidata |
+| R. B. Bennett | Prime Minister | 1930-08-07 | 1935-10-23 | [^wikidata-p6] | feed:wikidata |
+| William Lyon Mackenzie King | Prime Minister | 1935-10-23 | 1948-11-15 | [^wikidata-p6] | feed:wikidata |
+| Louis St. Laurent | Prime Minister | 1948-11-15 | 1957-06-21 | [^wikidata-p6] | feed:wikidata |
+| John Diefenbaker | Prime Minister | 1957-06-21 | 1963-04-22 | [^wikidata-p6] | feed:wikidata |
+| Lester B. Pearson | Prime Minister | 1963-04-22 | 1968-04-20 | [^wikidata-p6] | feed:wikidata |
+| Pierre Trudeau | Prime Minister | 1968-04-20 | 1979-06-04 | [^wikidata-p6] | feed:wikidata |
+| Joe Clark | Prime Minister | 1979-06-04 | 1980-03-03 | [^wikidata-p6] | feed:wikidata |
+| Pierre Trudeau | Prime Minister | 1980-03-03 | 1984-06-30 | [^wikidata-p6] | feed:wikidata |
+| John Turner | Prime Minister | 1984-06-30 | 1984-09-17 | [^wikidata-p6] | feed:wikidata |
+| Brian Mulroney | Prime Minister | 1984-09-17 | 1993-06-25 | [^wikidata-p6] | feed:wikidata |
+| Kim Campbell | Prime Minister | 1993-06-25 | 1993-11-04 | [^wikidata-p6] | feed:wikidata |
+| Jean Chrétien | Prime Minister | 1993-11-04 | 2003-12-12 | [^wikidata-p6] | feed:wikidata |
+| Paul Martin | Prime Minister | 2003-12-12 | 2006-02-06 | [^wikidata-p6] | feed:wikidata |
+| Stephen Harper | Prime Minister | 2006-02-06 | 2015-11-03 | [^wikidata-p6] | feed:wikidata |
+| Justin Trudeau | Prime Minister | 2015-11-04 | 2025-03-13 | [^wikidata-p6] | feed:wikidata |
+| Mark Carney | Prime Minister | 2025-03-14 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Liberal Party | 157 | 2019-10-21 | 2021-09-20 | [^ipu-2019-10-21] | feed:ipu |
+| Parliament | Conservative Party | 121 | 2019-10-21 | 2021-09-20 | [^ipu-2019-10-21] | feed:ipu |
+| Parliament | Bloc Québécois (BQ) | 32 | 2019-10-21 | 2021-09-20 | [^ipu-2019-10-21] | feed:ipu |
+| Parliament | New Democratic Party (NDP) | 24 | 2019-10-21 | 2021-09-20 | [^ipu-2019-10-21] | feed:ipu |
+| Parliament | Green Party | 3 | 2019-10-21 | 2021-09-20 | [^ipu-2019-10-21] | feed:ipu |
+| Parliament | Independents | 1 | 2019-10-21 | 2021-09-20 | [^ipu-2019-10-21] | feed:ipu |
+| Parliament | Liberal Party | 160 | 2021-09-20 | 2025-04-28 | [^ipu-2021-09-20] | feed:ipu |
+| Parliament | Conservative Party | 119 | 2021-09-20 | 2025-04-28 | [^ipu-2021-09-20] | feed:ipu |
+| Parliament | Bloc Québécois (BQ) | 32 | 2021-09-20 | 2025-04-28 | [^ipu-2021-09-20] | feed:ipu |
+| Parliament | NDP-New Democratic Party (NDP) | 25 | 2021-09-20 | 2025-04-28 | [^ipu-2021-09-20] | feed:ipu |
+| Parliament | Green Party | 2 | 2021-09-20 | 2025-04-28 | [^ipu-2021-09-20] | feed:ipu |
+| Parliament | Liberal Party | 169 | 2025-04-28 |  | [^ipu-2025-04-28] | feed:ipu |
+| Parliament | Conservative Party | 144 | 2025-04-28 |  | [^ipu-2025-04-28] | feed:ipu |
+| Parliament | Bloc Québécois (BQ) | 22 | 2025-04-28 |  | [^ipu-2025-04-28] | feed:ipu |
+| Parliament | NDP-New Democratic Party (NDP) | 7 | 2025-04-28 |  | [^ipu-2025-04-28] | feed:ipu |
+| Parliament | Green Party | 1 | 2025-04-28 |  | [^ipu-2025-04-28] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | English (official) | 87.1 | 2022 | [^factbook] | feed:factbook |
+| Language | French (official) | 29.1 | 2022 | [^factbook] | feed:factbook |
+| Language | Chinese languages | 4.2 | 2022 | [^factbook] | feed:factbook |
+| Language | Spanish | 3.2 | 2022 | [^factbook] | feed:factbook |
+| Language | Punjabi | 2.6 | 2022 | [^factbook] | feed:factbook |
+| Language | Arabic | 2.4 | 2022 | [^factbook] | feed:factbook |
+| Language | Tagalog | 2.3 | 2022 | [^factbook] | feed:factbook |
+| Language | Italian | 1.5 | 2022 | [^factbook] | feed:factbook |
+| Religion | Christian | 53.3 | 2021 | [^factbook] | feed:factbook |
+| Religion | Muslim | 4.9 | 2021 | [^factbook] | feed:factbook |
+| Religion | Hindu | 2.3 | 2021 | [^factbook] | feed:factbook |
+| Religion | Sikh | 2.1 | 2021 | [^factbook] | feed:factbook |
+| Religion | Buddhist | 1 | 2021 | [^factbook] | feed:factbook |
+| Religion | Jewish | 0.9 | 2021 | [^factbook] | feed:factbook |
+| Religion | Traditional (North American Indigenous) | 0.2 | 2021 | [^factbook] | feed:factbook |
+| Religion | Other religions and traditional spirituality | 0.6 | 2021 | [^factbook] | feed:factbook |
+| Religion | None | 34.6 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Canadian | 15.6 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | English | 14.7 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Scottish | 12.1 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | French | 11 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Irish | 12.1 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | German | 8.1 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Chinese | 4.7 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Italian | 4.3 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | First Nations | 1.7 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Indian | 3.7 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Ukrainian | 3.5 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Metis | 1.5 | 2021 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 41651653 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 20.26 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 14.98 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.25 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 82.11 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 2321181506742 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 55728 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 726884977185 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 747481417673 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | United States | 400582505653 | US dollars | 69.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 39612037496 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 26020942531 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Japan | 11480332996 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Switzerland | 8554766132 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Mexico | 7012879171 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 6274004166 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 5443000854 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 5228352681 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 5179987758 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 147383823484 | US dollars | 25.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 57942443498 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 56215230254 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 41218870472 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 16721173594 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 16060974594 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aircraft and spacecraft | 14293145949 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Wood | 13390775138 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 12662033928 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ores | 12178600720 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 275763995092 | US dollars | 51.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 60880885307 | US dollars | 11.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Mexico | 32365005859 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 14545170893 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 13983720484 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 11053122041 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Viet Nam | 10351380767 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Kingdom | 7359224389 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 7212429324 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 6454465861 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 87578371067 | US dollars | 16.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 80736104299 | US dollars | 15.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 52088816825 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 36028210660 | US dollars | 6.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 19331837081 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Gold, gems and jewellery | 19085248926 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 17222586751 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 15060946061 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 11840247771 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Furniture and lamps | 9678902647 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 7119 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 76.63 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | -95.02 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 652440000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 645640000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 13.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 52.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 7.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 1.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 17.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 4.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 1.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Potash, mine production | 15000000 | tonnes | 30.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gemstones, mine production | 13000000 | carats | 18.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Peat, mine production | 2000000 | tonnes | 11.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gold, mine production | 200 | tonnes | 6.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sulfur, production, all forms | 5000000 | tonnes | 6.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cadmium, refinery production | 1300 | tonnes | 5.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Niobium (Columbium), mine production | 6000 | tonnes | 5.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Salt, mine production | 13000000 | tonnes | 4.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Aluminum, smelter production | 3300000 | tonnes | 4.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Indium, refinery production | 40 | tonnes | 3.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nickel, mine production | 140000 | tonnes | 3.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Wollastonite, mine production | 30000 | tonnes | 3.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Selenium, refinery production | 130 | tonnes | 3.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Helium, Production | 6000000 | cubic metres | 3.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tellurium, refinery production | 28 | tonnes | 2.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nitrogen (Fixed)—Ammonia, plant production | 3800000 | tonnes | 2.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, mine production | 500000 | tonnes | 2.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gypsum, mine production | 3600000 | tonnes | 2.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lithium, mine production | 5600 | tonnes | 1.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silver, mine production | 400 | tonnes | 1.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cobalt, mine production | 3500 | tonnes | 1.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, refinery production | 320000 | tonnes | 1.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Compounds, mine production | 230000 | tonnes | 1.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Alumina, alumina, refinery production | 1500000 | tonnes, dry | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sand And Gravel (Industrial), mine production | 3800000 | tonnes | 0.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Molybdenum, mine production | 2200 | tonnes | 0.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silicon, metal, production | 34000 | tonnes | 0.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silicon, ferrosilicon, production | 23000 | tonnes | 0.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 5688000 | barrels a day | 5.7 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 194105000000 | cubic metres a year | 4.7 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 50687000 | tonnes a year | 0.5 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2029-10-15 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Canada](https://github.com/factbook/factbook.json/blob/master/north-america/ca.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Canada](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Canada](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Canada](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Canada](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Canada](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Canada](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Canada](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Canada](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Canada](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Canada](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Canada](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Canada](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=CA) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2019-10-21]: [IPU Parline: Canada, election of 2019-10-21](https://data.ipu.org/parliament/CA/CA-LC01/election/CA-LC01-E20191021) (checked 2026-12-23 by feed:ipu)
+[^ipu-2021-09-20]: [IPU Parline: Canada, election of 2021-09-20](https://data.ipu.org/parliament/CA/CA-LC01/election/CA-LC01-E20210920) (checked 2026-12-23 by feed:ipu)
+[^ipu-2025-04-28]: [IPU Parline: Canada, election of 2025-04-28](https://data.ipu.org/parliament/CA/CA-LC01/election/CA-LC01-E20250428) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Canada, next expected election](https://data.ipu.org/parliament/CA/CA-LC01/election/CA-LC01-E20250428) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Canada, head of state](https://www.wikidata.org/wiki/Q16#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Canada, head of government](https://www.wikidata.org/wiki/Q16#P6) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Prime Minister of Canada](https://en.wikipedia.org/wiki/Prime_Minister_of_Canada) "meaning the prime minister effectively carries out those duties ascribed to the sovereign or governor general, leaving the latter to act in predominantly ceremonial fashions" (checked 2026-12-23 by agent)

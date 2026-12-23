@@ -1,0 +1,300 @@
+---
+name: Poland
+map: 290
+from: 1918-11-11
+iso2: PL
+iso3: POL
+wikidata: Q36
+factbook: europe/pl.json
+state_title: President
+government_title: Prime Minister
+flag: pl
+state_office: Q1054799
+government_office: Q3259469
+leave_out: Tomasz Arciszewski; Tadeusz Bór-Komorowski; Tadeusz Tomaszewski; Roman Odzierzyński; Stanisław Mackiewicz; Hugon Hanke; Aleksander Zawisza; Zygmunt Muchniewski; Kazimierz Sabbat; Ryszard Kaczorowski
+---
+
+# Poland
+
+A republic where the prime minister leads the government and the president also has executive power.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2023-12-13 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Gabriel Narutowicz | President | 1922-12-11 | 1922-12-16 | [^wikidata-p35-earlier] | feed:wikidata |
+| Maciej Rataj | President | 1922-12-16 | 1922-12-22 | [^wikidata-p35-earlier] | feed:wikidata |
+| Stanisław Wojciechowski | President | 1922-12-22 | 1926-05-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| Maciej Rataj | President | 1926-05-15 | 1926-06-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ignacy Mościcki | President | 1926-06-04 | 1939-09-30 | [^wikidata-p35-earlier] | feed:wikidata |
+| Władysław Raczkiewicz | President | 1939-09-30 | 1947-06-05 | [^wikidata-p35-earlier] | feed:wikidata |
+| Bolesław Bierut | President | 1944-12-31 | 1947-02-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Bolesław Bierut | President | 1947-02-05 | 1952-11-21 | [^wikidata-p35-earlier] | feed:wikidata |
+| Aleksander Zawadzki | President | 1952-11-20 | 1964-08-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| Wojciech Jaruzelski | President | 1989-07-19 | 1990-12-22 | [^wikidata-p35] | feed:wikidata |
+| Lech Wałęsa | President | 1990-12-22 | 1995-12-22 | [^wikidata-p35] | feed:wikidata |
+| Aleksander Kwaśniewski | President | 1995-12-23 | 2005-12-23 | [^wikidata-p35] | feed:wikidata |
+| Lech Kaczyński | President | 2005-12-23 | 2010-04-10 | [^wikidata-p35] | feed:wikidata |
+| Bronisław Komorowski | President | 2010-04-10 | 2010-07-08 | [^wikidata-p35] | feed:wikidata |
+| Bogdan Borusewicz | President | 2010-07-08 | 2010-07-08 | [^wikidata-p35] | feed:wikidata |
+| Grzegorz Schetyna | President | 2010-07-08 | 2010-08-06 | [^wikidata-p35] | feed:wikidata |
+| Bronisław Komorowski | President | 2010-08-06 | 2015-08-06 | [^wikidata-p35] | feed:wikidata |
+| Andrzej Duda | President | 2015-08-06 | 2025-08-06 | [^wikidata-p35] | feed:wikidata |
+| Karol Nawrocki | President | 2025-08-06 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Ignacy Daszyński | Prime Minister | 1918-11-06 | 1918-11-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jędrzej Moraczewski | Prime Minister | 1918-11-18 | 1919-01-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ignacy Jan Paderewski | Prime Minister | 1919-01-18 | 1919-11-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Leopold Skulski | Prime Minister | 1919-12-13 | 1920-06-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Władysław Grabski | Prime Minister | 1920-06-27 | 1920-07-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Wincenty Witos | Prime Minister | 1920-07-24 | 1921-09-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antoni Ponikowski | Prime Minister | 1921-09-19 | 1922-06-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Artur Śliwiński | Prime Minister | 1922-06-28 | 1922-07-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Julian Nowak | Prime Minister | 1922-07-31 | 1922-12-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Władysław Sikorski | Prime Minister | 1922-12-16 | 1923-05-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Wincenty Witos | Prime Minister | 1923-05-28 | 1923-12-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Władysław Grabski | Prime Minister | 1923-12-19 | 1925-11-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Aleksander Skrzyński | Prime Minister | 1925-11-20 | 1926-05-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Wincenty Witos | Prime Minister | 1926-05-10 | 1926-05-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kazimierz Bartel | Prime Minister | 1926-05-15 | 1926-09-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Józef Piłsudski | Prime Minister | 1926-10-02 | 1928-06-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kazimierz Bartel | Prime Minister | 1928-06-27 | 1929-04-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kazimierz Świtalski | Prime Minister | 1929-04-14 | 1929-12-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kazimierz Bartel | Prime Minister | 1929-12-29 | 1930-03-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Walery Sławek | Prime Minister | 1930-03-29 | 1930-08-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Józef Piłsudski | Prime Minister | 1930-08-15 | 1930-12-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Walery Sławek | Prime Minister | 1930-12-04 | 1931-05-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Aleksander Prystor | Prime Minister | 1931-05-27 | 1933-05-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Janusz Jędrzejewicz | Prime Minister | 1933-05-10 | 1934-05-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Walery Sławek | Prime Minister | 1935-03-28 | 1935-10-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Marian Zyndram-Kościałkowski | Prime Minister | 1935-10-13 | 1936-05-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Felicjan Sławoj Składkowski | Prime Minister | 1936-05-15 | 1939-09-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Władysław Sikorski | Prime Minister | 1939-09-30 | 1943-07-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Stanisław Mikołajczyk | Prime Minister | 1943-07-14 | 1944-11-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Józef Cyrankiewicz | Prime Minister | 1947-02-06 | 1952-11-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Bolesław Bierut | Prime Minister | 1952-11-21 | 1954-03-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Józef Cyrankiewicz | Prime Minister | 1954-03-18 | 1970-12-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Piotr Jaroszewicz | Prime Minister | 1970-12-23 | 1980-02-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Edward Babiuch | Prime Minister | 1980-02-18 | 1980-08-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Wojciech Jaruzelski | Prime Minister | 1981-02-11 | 1985-11-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mieczysław Rakowski | Prime Minister | 1988-09-27 | 1989-08-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Czesław Kiszczak | Prime Minister | 1989-08-02 | 1989-08-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tadeusz Mazowiecki | Prime Minister | 1989-08-24 | 1991-01-04 | [^wikidata-p6] | feed:wikidata |
+| Jan Krzysztof Bielecki | Prime Minister | 1991-01-04 | 1991-12-06 | [^wikidata-p6] | feed:wikidata |
+| Jan Olszewski | Prime Minister | 1991-12-06 | 1992-06-05 | [^wikidata-p6] | feed:wikidata |
+| Waldemar Pawlak | Prime Minister | 1992-06-05 | 1992-07-10 | [^wikidata-p6] | feed:wikidata |
+| Hanna Suchocka | Prime Minister | 1992-07-10 | 1993-10-26 | [^wikidata-p6] | feed:wikidata |
+| Waldemar Pawlak | Prime Minister | 1993-10-26 | 1995-03-07 | [^wikidata-p6] | feed:wikidata |
+| Józef Oleksy | Prime Minister | 1995-03-07 | 1996-02-07 | [^wikidata-p6] | feed:wikidata |
+| Włodzimierz Cimoszewicz | Prime Minister | 1996-02-07 | 1997-10-31 | [^wikidata-p6] | feed:wikidata |
+| Jerzy Buzek | Prime Minister | 1997-10-31 | 2001-10-19 | [^wikidata-p6] | feed:wikidata |
+| Leszek Miller | Prime Minister | 2001-10-19 | 2004-05-02 | [^wikidata-p6] | feed:wikidata |
+| Marek Belka | Prime Minister | 2004-05-02 | 2005-10-31 | [^wikidata-p6] | feed:wikidata |
+| Kazimierz Marcinkiewicz | Prime Minister | 2005-10-31 | 2006-07-14 | [^wikidata-p6] | feed:wikidata |
+| Jarosław Kaczyński | Prime Minister | 2006-07-14 | 2007-11-16 | [^wikidata-p6] | feed:wikidata |
+| Donald Tusk | Prime Minister | 2007-11-16 | 2014-09-22 | [^wikidata-p6] | feed:wikidata |
+| Ewa Kopacz | Prime Minister | 2014-09-22 | 2015-11-16 | [^wikidata-p6] | feed:wikidata |
+| Beata Szydło | Prime Minister | 2015-11-16 | 2017-12-11 | [^wikidata-p6] | feed:wikidata |
+| Mateusz Morawiecki | Prime Minister | 2017-12-11 | 2023-12-13 | [^wikidata-p6] | feed:wikidata |
+| Donald Tusk | Prime Minister | 2023-12-13 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Law and Justice (PiS) | 235 | 2015-10-25 | 2019-10-13 | [^ipu-2015-10-25] | feed:ipu |
+| Parliament | Civic Platform (PO) | 138 | 2015-10-25 | 2019-10-13 | [^ipu-2015-10-25] | feed:ipu |
+| Parliament | Kukiz'15 | 42 | 2015-10-25 | 2019-10-13 | [^ipu-2015-10-25] | feed:ipu |
+| Parliament | Nowoczesna (Modern) | 28 | 2015-10-25 | 2019-10-13 | [^ipu-2015-10-25] | feed:ipu |
+| Parliament | Polish Peasant Party (PSL) | 16 | 2015-10-25 | 2019-10-13 | [^ipu-2015-10-25] | feed:ipu |
+| Parliament | German Minority | 1 | 2015-10-25 | 2019-10-13 | [^ipu-2015-10-25] | feed:ipu |
+| Parliament | Law and Justice (PiS) | 235 | 2019-10-13 | 2023-10-15 | [^ipu-2019-10-13] | feed:ipu |
+| Parliament | Civic Coalition (KO) | 134 | 2019-10-13 | 2023-10-15 | [^ipu-2019-10-13] | feed:ipu |
+| Parliament | The Left (Lewica) | 49 | 2019-10-13 | 2023-10-15 | [^ipu-2019-10-13] | feed:ipu |
+| Parliament | Polish Coalition (PSL) | 30 | 2019-10-13 | 2023-10-15 | [^ipu-2019-10-13] | feed:ipu |
+| Parliament | Confederation Liberty and Independence (KWiN) | 11 | 2019-10-13 | 2023-10-15 | [^ipu-2019-10-13] | feed:ipu |
+| Parliament | German Minority | 1 | 2019-10-13 | 2023-10-15 | [^ipu-2019-10-13] | feed:ipu |
+| Parliament | Law and Justice (PiS) | 194 | 2023-10-15 |  | [^ipu-2023-10-15] | feed:ipu |
+| Parliament | Civic Coalition (KO) | 157 | 2023-10-15 |  | [^ipu-2023-10-15] | feed:ipu |
+| Parliament | The Third Way | 65 | 2023-10-15 |  | [^ipu-2023-10-15] | feed:ipu |
+| Parliament | The New Left (Nowa Lewica) | 26 | 2023-10-15 |  | [^ipu-2023-10-15] | feed:ipu |
+| Parliament | Confederation Liberty and Independence (KWiN) | 18 | 2023-10-15 |  | [^ipu-2023-10-15] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Polish (official) | 98.2 | 2011 | [^factbook] | feed:factbook |
+| Language | Silesian | 1.4 | 2011 | [^factbook] | feed:factbook |
+| Language | Other | 1.1 | 2011 | [^factbook] | feed:factbook |
+| Language | Unspecified | 1.2 | 2011 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 70.7 | 2021 | [^factbook] | feed:factbook |
+| Religion | Refused to answer | 20.9 | 2021 | [^factbook] | feed:factbook |
+| Religion | No religion | 6.9 | 2021 | [^factbook] | feed:factbook |
+| Religion | Less than 1 percent: Orthodox |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Jehovah Witness |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Evangelic of Augsburg |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Greek Catholic |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Pentecostal |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Other Protestant |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Not stated |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Old Catholic Mariavite Church |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Other Christians |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Islam |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Buddhist |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Polish Catholic Church |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Other |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Baptist Union of Poland |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Pagan |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Seventh Day Adventist |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Hindu |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Other Catholic |  | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Polish | 96.9 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Silesian | 1.1 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | German | 0.2 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Ukrainian | 0.1 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Other and unspecified | 1.7 | 2011 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 36415130 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 20.75 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 14.46 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.14 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 78.41 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 1041178199053 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 28592 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 520553466362 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 492129635576 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Germany | 94588852776 | US dollars | 25.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Czechia | 22894021580 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 20921964835 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 20157231165 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 16590532500 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 15912111848 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 13376534385 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Ukraine | 12207736698 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Spain | 10168930900 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Slovakia | 10091911659 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 49343547460 | US dollars | 13.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 42593939015 | US dollars | 11.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 42538441004 | US dollars | 11.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Furniture and lamps | 16932636637 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 16519949866 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel articles | 10710595468 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 8987684098 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Meat | 8722806722 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 7846233565 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Rubber | 6672660252 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 90984868279 | US dollars | 22.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 50979843125 | US dollars | 12.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 20125270309 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 16946737212 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Czechia | 16226231591 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 15932601699 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 14744117853 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Spain | 10266064271 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Belgium | 9800801341 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Norway | 9590537431 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 49902379533 | US dollars | 12.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 49501419261 | US dollars | 12.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 44115150477 | US dollars | 11.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 31677616233 | US dollars | 7.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 19574603655 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 12445098422 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 11985904331 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Woven clothes | 10889164727 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Knitted clothes | 10488249942 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 9340018300 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 2622 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 84.06 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 46.78 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 173260000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 174310000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 14.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 11.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 14.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 50.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 3.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Rhenium, mine production | 10000 | kilograms | 12.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Peat, mine production | 890000 | tonnes | 5.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silver, mine production | 1300 | tonnes | 5.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, refinery production | 560000 | tonnes | 1.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, mine production | 410000 | tonnes | 1.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Selenium, refinery production | 67 | tonnes | 1.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cadmium, refinery production | 400 | tonnes | 1.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Helium, Production | 3000000 | cubic metres | 1.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Salt, mine production | 4100000 | tonnes | 1.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sand And Gravel (Industrial), mine production | 5900000 | tonnes | 1.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sulfur, production, all forms | 1100000 | tonnes | 1.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nitrogen (Fixed)—Ammonia, plant production | 1700000 | tonnes | 1.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 24000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 5345000000 | cubic metres a year | 0.1 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 96720000 | tonnes a year | 1.0 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2027-10 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Poland](https://github.com/factbook/factbook.json/blob/master/europe/pl.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Poland](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Poland](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Poland](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Poland](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Poland](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Poland](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Poland](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Poland](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Poland](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Poland](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Poland](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Poland](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=PL) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2015-10-25]: [IPU Parline: Poland, election of 2015-10-25](https://data.ipu.org/parliament/PL/PL-LC01/election/PL-LC01-E20151025) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-10-13]: [IPU Parline: Poland, election of 2019-10-13](https://data.ipu.org/parliament/PL/PL-LC01/election/PL-LC01-E20191013) (checked 2026-12-23 by feed:ipu)
+[^ipu-2023-10-15]: [IPU Parline: Poland, election of 2023-10-15](https://data.ipu.org/parliament/PL/PL-LC01/election/PL-LC01-E20231015) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Poland, next expected election](https://data.ipu.org/parliament/PL/PL-LC01/election/PL-LC01-E20231015) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Poland, head of state](https://www.wikidata.org/wiki/Q36#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1054799%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Poland, head of government](https://www.wikidata.org/wiki/Q36#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3259469%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Politics of Poland](https://en.wikipedia.org/wiki/Politics_of_Poland) "Executive power is exercised, within the framework of a multi-party system, by the president and the Government, which consists of the Council of Ministers led by the prime minister." (checked 2026-12-23 by agent)

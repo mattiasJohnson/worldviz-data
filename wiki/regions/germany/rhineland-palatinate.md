@@ -1,0 +1,55 @@
+---
+name: Rhineland-Palatinate
+country: germany
+map: DE-RP
+from: 1949
+nuts: DEB
+government_title: Minister-President
+parliament: Landtag
+---
+
+# Rhineland-Palatinate
+
+A state of the Federal Republic of Germany since 1949. Its capital is Mainz.[^state]
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Gordon Schnieder | Minister-President (CDU) | 2026-05-18 |  | [^head-2026-05-18] | feed:german-states |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Landtag | Christian Democratic Union (CDU) | 39 | 2026 |  | [^seats-2026] | feed:german-states |
+| Landtag | Social Democratic Party (SPD) | 32 | 2026 |  | [^seats-2026] | feed:german-states |
+| Landtag | Alternative for Germany (AfD) | 24 | 2026 |  | [^seats-2026] | feed:german-states |
+| Landtag | Alliance 90/The Greens | 10 | 2026 |  | [^seats-2026] | feed:german-states |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 4129569 | people | 2025 | [^eurostat-population] | feed:eurostat |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 184881600000 | euro | 2024 | [^eurostat-gdp-euro] | feed:eurostat |
+| GDP per person | 44800 | euro | 2024 | [^eurostat-gdp-per-person-euro] | feed:eurostat |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Landtag election | regional | 2031 | expected | [^next-election] | feed:german-states |
+
+[^state]: [Wikipedia: States of Germany](https://en.wikipedia.org/wiki/States_of_Germany) "Rhineland-Palatinate (Rheinland-Pfalz) RP 1949 Mainz" (checked 2026-12-23 by agent)
+[^head-2026-05-18]: [Wikipedia: Minister-president (Germany)](https://en.wikipedia.org/wiki/Minister-president_%28Germany%29) "Rhineland-Palatinate ... Gordon Schnieder ... CDU ... 18 May 2026" (checked 2026-12-23 by feed:german-states)
+[^seats-2026]: [Wikipedia: Composition of the German state parliaments](https://en.wikipedia.org/wiki/Composition_of_the_German_state_parliaments) "Rhineland-Palatinate 105 (53) 39 32 24 10 - - - - - 2026 2031" (checked 2026-12-23 by feed:german-states)
+[^next-election]: [Wikipedia: Composition of the German state parliaments](https://en.wikipedia.org/wiki/Composition_of_the_German_state_parliaments) "Rhineland-Palatinate 105 (53) 39 32 24 10 - - - - - 2026 2031" (checked 2026-12-23 by feed:german-states)
+[^eurostat-gdp-euro]: [Eurostat, nama_10r_2gdp: Rhineland-Palatinate (DEB)](https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table) (checked 2026-12-23 by feed:eurostat)
+[^eurostat-gdp-per-person-euro]: [Eurostat, nama_10r_2gdp: Rhineland-Palatinate (DEB)](https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table) (checked 2026-12-23 by feed:eurostat)
+[^eurostat-population]: [Eurostat, demo_r_d2jan: Rhineland-Palatinate (DEB)](https://ec.europa.eu/eurostat/databrowser/view/demo_r_d2jan/default/table) (checked 2026-12-23 by feed:eurostat)

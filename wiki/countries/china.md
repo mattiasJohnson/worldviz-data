@@ -1,0 +1,263 @@
+---
+name: China
+map: 710
+from: 1949-10-01
+iso2: CN
+iso3: CHN
+wikidata: Q148
+factbook: east-n-southeast-asia/ch.json
+state_title: President
+government_title: Premier
+flag: cn
+---
+
+# China
+
+The People's Republic of China. Real power lies with the leader of the Communist Party, which has not always been the person holding the state's highest office.[^leader-xi]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mao Zedong | Chairman of the Communist Party | 1949-10-01 | 1976-09-09 | [^leader-mao] | agent |
+| Hua Guofeng | Chairman of the Communist Party | 1976-09-09 | 1978-12-18 | [^leader-hua] | agent |
+| Deng Xiaoping | Chairman of the Central Military Commission from 1981 | 1978-12-18 | 1989-06-24 | [^leader-deng] | agent |
+| Jiang Zemin | General Secretary of the Communist Party | 1989-06-24 | 2002-11-15 | [^leader-jiang] | agent |
+| Hu Jintao | General Secretary of the Communist Party | 2002-11-15 | 2012-11-15 | [^leader-hu] | agent |
+| Xi Jinping | General Secretary of the Communist Party | 2012-11-15 |  | [^leader-xi] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mao Zedong | President | 1949-10-01 | 1959-04-27 | [^wikidata-p35] | feed:wikidata |
+| Liu Shaoqi | President | 1959-04-27 | 1968-10-31 | [^wikidata-p35] | feed:wikidata |
+| Dong Biwu | President | 1968-10-31 | 1975-01-17 | [^wikidata-p35] | feed:wikidata |
+| Soong Ching-ling | President | 1968-10-31 | 1975-01-17 | [^wikidata-p35] | feed:wikidata |
+| Zhu De | President | 1975-01-17 | 1976-07-06 | [^wikidata-p35] | feed:wikidata |
+| Soong Ching-ling | President | 1976-07-06 | 1978-03-05 | [^wikidata-p35] | feed:wikidata |
+| Ye Jianying | President | 1978-03-05 | 1983-06-18 | [^wikidata-p35] | feed:wikidata |
+| Li Xiannian | President | 1983-06-18 | 1988-04-08 | [^wikidata-p35] | feed:wikidata |
+| Yang Shangkun | President | 1988-04-08 | 1993-03-27 | [^wikidata-p35] | feed:wikidata |
+| Jiang Zemin | President | 1993-03-27 | 2003-03-15 | [^wikidata-p35] | feed:wikidata |
+| Hu Jintao | President | 2003-03-15 | 2013-03-14 | [^wikidata-p35] | feed:wikidata |
+| Xi Jinping | President | 2013-03-14 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Zhou Enlai | Premier | 1949-10-01 | 1976-01-08 | [^wikidata-p6] | feed:wikidata |
+| Hua Guofeng | Premier | 1976-02-04 | 1980-09-10 | [^wikidata-p6] | feed:wikidata |
+| Zhao Ziyang | Premier | 1980-09-10 | 1987-11-24 | [^wikidata-p6] | feed:wikidata |
+| Li Peng | Premier | 1987-11-24 | 1998-03-17 | [^wikidata-p6] | feed:wikidata |
+| Zhu Rongji | Premier | 1998-03-17 | 2003-03-16 | [^wikidata-p6] | feed:wikidata |
+| Wen Jiabao | Premier | 2003-03-16 | 2013-03-15 | [^wikidata-p6] | feed:wikidata |
+| Li Keqiang | Premier | 2013-03-15 | 2023-03-11 | [^wikidata-p6] | feed:wikidata |
+| Li Qiang | Premier | 2023-03-11 |  | [^wikidata-p6] | feed:wikidata |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Standard Chinese or Mandarin (official; Putonghua, based on the Beijing dialect) |  |  | [^factbook] | feed:factbook |
+| Language | Yue (Cantonese) |  |  | [^factbook] | feed:factbook |
+| Language | Wu (Shanghainese) |  |  | [^factbook] | feed:factbook |
+| Language | Minbei (Fuzhou) |  |  | [^factbook] | feed:factbook |
+| Language | Minnan (Hokkien-Taiwanese) |  |  | [^factbook] | feed:factbook |
+| Language | Xiang |  |  | [^factbook] | feed:factbook |
+| Language | Gan |  |  | [^factbook] | feed:factbook |
+| Language | Hakka dialects |  |  | [^factbook] | feed:factbook |
+| Language | Minority languages |  |  | [^factbook] | feed:factbook |
+| Religion | Folk religion | 21.9 | 2021 | [^factbook] | feed:factbook |
+| Religion | Buddhist | 18.2 | 2021 | [^factbook] | feed:factbook |
+| Religion | Christian | 5.1 | 2021 | [^factbook] | feed:factbook |
+| Religion | Muslim | 1.8 | 2021 | [^factbook] | feed:factbook |
+| Religion | Hindu (less than 0.1%) |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Jewish (less than 0.1%) |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Other (includes Daoist (Taoist)) | 0.7 | 2021 | [^factbook] | feed:factbook |
+| Religion | Unaffiliated | 52.1 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Han Chinese | 91.1 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Ethnic minorities | 8.9 | 2021 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 1406585000 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 14.91 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 15.41 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.01 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 78.02 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 19498039388043 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 13862 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 4108470555121 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 3292280901130 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | United States | 455362147978 | US dollars | 12.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China, Hong Kong SAR | 279178192649 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Japan | 161705205151 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Viet Nam | 158769089340 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 149480011357 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 138865135438 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 122730539723 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Russia | 113868811719 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Mexico | 107509954777 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 92902414394 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 1057904764588 | US dollars | 29.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 626008009128 | US dollars | 17.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 212085395717 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 137143335928 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Furniture and lamps | 107011529384 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel articles | 102338521137 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Organic chemicals | 92012647390 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Toys and sports goods | 87881831442 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 83176894034 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Knitted clothes | 73282639411 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 143942109802 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 136024403509 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 129580478960 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Australia | 125381052025 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 124174046699 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 104628118464 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 95639289252 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Viet Nam | 94032779790 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 90179531116 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Malaysia | 87803472800 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 489635701194 | US dollars | 23.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 322897036400 | US dollars | 15.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Ores | 223359471687 | US dollars | 10.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 176593252574 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Gold, gems and jewellery | 77884794717 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Copper | 64780261510 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 58953874513 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 57946797784 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 56380378632 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil seeds and grains | 55376344717 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 2947 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 86.27 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 24.02 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 10583360000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 10563900000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 4.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 13.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 10.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 11.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 3.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 54.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 0.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Gallium, primary production | 900000 | kilograms | 100.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Mercury, mine production | 200 | tonnes | 95.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Bismuth, refinery production | 14000 | tonnes | 87.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silicon, metal, production | 4000000 | tonnes | 87.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Metal, smelter production | 950000 | tonnes | 86.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tellurium, refinery production | 800 | tonnes | 80.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tungsten, mine production | 67000 | tonnes | 78.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Graphite (Natural), mine production | 1400000 | tonnes | 77.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Vanadium, mine production | 82000 | tonnes | 74.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lime, production | 310000000 | tonnes | 73.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Titanium Sponge Metal, production | 260000 | tonnes | 70.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silicon, ferrosilicon, production | 3500000 | tonnes | 70.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Wollastonite, mine production | 600000 | tonnes | 69.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Rare Earths, mine production | 270000 | tonnes | 69.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Indium, refinery production | 760 | tonnes | 69.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, pig iron, production | 830000000 | tonnes | 63.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Alumina, alumina, refinery production | 93000000 | tonnes, dry | 62.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Aluminum, smelter production | 45000000 | tonnes | 60.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Compounds, mine production | 12700000 | tonnes | 60.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Fluorspar, mine production | 6000000 | tonnes | 60.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Selenium, refinery production | 2000 | tonnes | 52.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, raw steel, production | 980000000 | tonnes | 51.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, refinery production | 14000000 | tonnes | 48.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cement, production | 1700000000 | tonnes | 44.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Phosphate Rock, mine production | 110000000 | tonnes | 44.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lead, mine production | 1900000 | tonnes | 42.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cadmium, refinery production | 9500 | tonnes | 41.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Arsenic, production (arsenic trioxide, gross weight) | 24000 | tonnes | 39.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Garnet (Industrial), mine production | 280000 | tonnes | 38.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Molybdenum, mine production | 97000 | tonnes | 37.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Antimony, mine production | 40000 | tonnes | 36.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Perlite, production | 1500000 | tonnes | 32.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zinc, mine production | 4100000 | tonnes | 31.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nitrogen (Fixed)—Ammonia, plant production | 49000000 | tonnes | 30.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Asbestos, mine production | 250000 | tonnes | 26.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Barite, mine production | 2200000 | tonnes | 25.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Rhenium, mine production | 20000 | kilograms | 24.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tin, mine production | 71000 | tonnes | 24.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sulfur, production, all forms | 19000000 | tonnes | 22.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lithium, mine production | 62000 | tonnes | 21.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sand And Gravel (Industrial), mine production | 92000000 | tonnes | 21.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Bromine, production | 90000 | tonnes | 20.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Salt, mine production | 56000000 | tonnes | 20.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Bauxite, bauxite, mine production | 87000000 | tonnes, dry | 19.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Beryllium, mine production | 77 | tonnes | 17.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Strontium, mine production | 80000 | tonnes | 17.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silver, mine production | 3400 | tonnes | 13.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Potash, mine production | 6300000 | tonnes | 12.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Feldspar And Nepheline Syenite, mine production | 3700000 | tonnes | 11.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gold, mine production | 380 | tonnes | 11.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zeolites (Natural), mine production | 150000 | tonnes | 11.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Vermiculite, mine production | 40000 | tonnes | 8.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zirconium, mineral concentrates, mine production (thousand metric tons, gross weight) | 100000 | tonnes | 8.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, mine production | 1800000 | tonnes | 7.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gypsum, mine production | 12000000 | tonnes | 7.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Diatomite, mine production | 140000 | tonnes | 5.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Manganese, mine production | 700000 | tonnes | 3.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tantalum, mine production | 80 | tonnes | 3.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nickel, mine production | 120000 | tonnes | 3.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Helium, Production | 3000000 | cubic metres | 1.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cobalt, mine production | 2000 | tonnes | 0.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 4984000 | barrels a day | 5.0 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 239402000000 | cubic metres a year | 5.8 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 4805000000 | tonnes a year | 51.3 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2028-03-05 | expected | [^ipu-next] | feed:ipu |
+
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^factbook]: [CIA World Factbook, final edition: China](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/ch.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-gdp]: [World Bank: GDP, China](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, China](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, China](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, China](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, China](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, China](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, China](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, China](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, China](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^ipu-next]: [IPU Parline: China, next expected election](https://data.ipu.org/parliament/CN/CN-LC01/election/CN-LC01-E20230305) (checked 2026-12-23 by feed:ipu)
+[^wikidata-p35]: [Wikidata: China, head of state](https://www.wikidata.org/wiki/Q148#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: China, head of government](https://www.wikidata.org/wiki/Q148#P6) (checked 2026-12-23 by feed:wikidata)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-energy-use]: [World Bank: Energy use per person, China](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, China](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, China](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=CN) (checked 2026-12-23 by feed:worldbank)
+[^leader-mao]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "Mao Zedong ... 1 October 1949 ... 9 September 1976" (checked 2026-12-23 by agent)
+[^leader-hua]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "Hua Guofeng ... 9 September 1976 ... 18 December 1978" (checked 2026-12-23 by agent)
+[^leader-deng]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "Deng Xiaoping ... 18 December 1978 ... 24 June 1989" (checked 2026-12-23 by agent)
+[^leader-jiang]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "Jiang Zemin ... 24 June 1989 ... 15 November 2002" (checked 2026-12-23 by agent)
+[^leader-hu]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "Hu Jintao ... 15 November 2002 ... 15 November 2012" (checked 2026-12-23 by agent)
+[^leader-xi]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "The current paramount leader is Xi Jinping ... the most powerful position in the Chinese political system is the CCP general secretary" (checked 2026-12-23 by agent)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)

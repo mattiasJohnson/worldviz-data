@@ -1,0 +1,398 @@
+---
+name: Brazil
+map: 140
+from: 1886
+iso2: BR
+iso3: BRA
+wikidata: Q155
+factbook: south-america/br.json
+state_title: President
+government_title: President
+flag: br
+one_office: yes
+state_office: Q5176750
+government_office: Q5176750
+---
+
+# Brazil
+
+A federal republic led by its president.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 2023-01-01 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Deodoro da Fonseca | President | 1889-11-15 | 1891-11-23 | [^wikidata-p35-earlier] | feed:wikidata |
+| Floriano Peixoto | President | 1891-11-23 | 1894-11-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Prudente de Morais | President | 1894-11-15 | 1898-11-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Campos Sales | President | 1898-11-15 | 1902-11-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Rodrigues Alves | President | 1902-11-15 | 1906-11-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Afonso Pena | President | 1906-11-15 | 1909-06-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| Nilo Peçanha | President | 1909-06-14 | 1910-11-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Hermes da Fonseca | President | 1910-11-15 | 1914-11-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Venceslau Brás | President | 1914-11-15 | 1918-11-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Delfim Moreira | President | 1918-11-15 | 1919-07-28 | [^wikidata-p35-earlier] | feed:wikidata |
+| Epitácio Pessoa | President | 1919-07-28 | 1922-11-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Artur Bernardes | President | 1922-11-15 | 1926-11-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Washington Luís | President | 1926-11-15 | 1930-10-24 | [^wikidata-p35-earlier] | feed:wikidata |
+| Getúlio Vargas | President | 1930-11-03 | 1945-10-29 | [^wikidata-p35-earlier] | feed:wikidata |
+| José Linhares | President | 1945-10-29 | 1946-01-31 | [^wikidata-p35-earlier] | feed:wikidata |
+| Eurico Gaspar Dutra | President | 1946-01-31 | 1951-01-31 | [^wikidata-p35-earlier] | feed:wikidata |
+| Getúlio Vargas | President | 1951-01-31 | 1954-08-24 | [^wikidata-p35-earlier] | feed:wikidata |
+| Café Filho | President | 1954-08-24 | 1955-11-08 | [^wikidata-p35-earlier] | feed:wikidata |
+| Carlos Luz | President | 1955-11-09 | 1955-11-11 | [^wikidata-p35-earlier] | feed:wikidata |
+| Nereu Ramos | President | 1955-11-11 | 1956-01-31 | [^wikidata-p35-earlier] | feed:wikidata |
+| Juscelino Kubitschek | President | 1956-01-31 | 1961-01-31 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jânio Quadros | President | 1961-01-31 | 1961-08-25 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ranieri Mazzilli | President | 1961-08-25 | 1961-09-07 | [^wikidata-p35-earlier] | feed:wikidata |
+| João Goulart | President | 1961-09-08 | 1964-04-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ranieri Mazzilli | President | 1964-04-02 | 1964-04-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Humberto de Alencar Castelo Branco | President | 1964-04-15 | 1967-03-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Artur da Costa e Silva | President | 1967-03-15 | 1969-08-31 | [^wikidata-p35-earlier] | feed:wikidata |
+| Emílio Garrastazu Médici | President | 1969-10-30 | 1974-03-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ernesto Geisel | President | 1974-03-15 | 1979-03-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| João Figueiredo | President | 1979-03-15 | 1985-03-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| José Sarney | President | 1985-03-15 | 1990-03-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Fernando Collor de Mello | President | 1990-03-15 | 1992-10-02 | [^wikidata-p35] | feed:wikidata |
+| Itamar Franco | President | 1992-12-29 | 1994-12-31 | [^wikidata-p35] | feed:wikidata |
+| Fernando Henrique Cardoso | President | 1995-01-01 | 2002-12-31 | [^wikidata-p35] | feed:wikidata |
+| Luiz Inácio Lula da Silva | President | 2003-01-01 | 2010-12-31 | [^wikidata-p35] | feed:wikidata |
+| Dilma Rousseff | President | 2011-01-01 | 2016-08-31 | [^wikidata-p35] | feed:wikidata |
+| Michel Temer | President | 2016-08-31 | 2019-01-01 | [^wikidata-p35] | feed:wikidata |
+| Jair Bolsonaro | President | 2019-01-01 | 2023-01-01 | [^wikidata-p35] | feed:wikidata |
+| Luiz Inácio Lula da Silva | President | 2023-01-01 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Deodoro da Fonseca | President | 1889-11-15 | 1891-11-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Floriano Peixoto | President | 1891-11-23 | 1894-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Prudente de Morais | President | 1894-11-15 | 1898-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Campos Sales | President | 1898-11-15 | 1902-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Rodrigues Alves | President | 1902-11-15 | 1906-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Afonso Pena | President | 1906-11-15 | 1909-06-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nilo Peçanha | President | 1909-06-14 | 1910-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hermes da Fonseca | President | 1910-11-15 | 1914-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Venceslau Brás | President | 1914-11-15 | 1918-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Delfim Moreira | President | 1918-11-15 | 1919-07-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Epitácio Pessoa | President | 1919-07-28 | 1922-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Artur Bernardes | President | 1922-11-15 | 1926-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Washington Luís | President | 1926-11-15 | 1930-10-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Getúlio Vargas | President | 1930-11-03 | 1945-10-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Linhares | President | 1945-10-29 | 1946-01-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eurico Gaspar Dutra | President | 1946-01-31 | 1951-01-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Getúlio Vargas | President | 1951-01-31 | 1954-08-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Café Filho | President | 1954-08-24 | 1955-11-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Luz | President | 1955-11-09 | 1955-11-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nereu Ramos | President | 1955-11-11 | 1956-01-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juscelino Kubitschek | President | 1956-01-31 | 1961-01-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jânio Quadros | President | 1961-01-31 | 1961-08-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ranieri Mazzilli | President | 1961-08-25 | 1961-09-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| João Goulart | President | 1961-09-08 | 1964-04-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ranieri Mazzilli | President | 1964-04-02 | 1964-04-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Humberto de Alencar Castelo Branco | President | 1964-04-15 | 1967-03-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Artur da Costa e Silva | President | 1967-03-15 | 1969-08-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Emílio Garrastazu Médici | President | 1969-10-30 | 1974-03-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ernesto Geisel | President | 1974-03-15 | 1979-03-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| João Figueiredo | President | 1979-03-15 | 1985-03-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Sarney | President | 1985-03-15 | 1990-03-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Fernando Collor de Mello | President | 1990-03-15 | 1992-10-02 | [^wikidata-p6] | feed:wikidata |
+| Itamar Franco | President | 1992-12-29 | 1994-12-31 | [^wikidata-p6] | feed:wikidata |
+| Fernando Henrique Cardoso | President | 1995-01-01 | 2002-12-31 | [^wikidata-p6] | feed:wikidata |
+| Luiz Inácio Lula da Silva | President | 2003-01-01 | 2010-12-31 | [^wikidata-p6] | feed:wikidata |
+| Dilma Rousseff | President | 2011-01-01 | 2016-08-31 | [^wikidata-p6] | feed:wikidata |
+| Michel Temer | President | 2016-08-31 | 2019-01-01 | [^wikidata-p6] | feed:wikidata |
+| Jair Bolsonaro | President | 2019-01-01 | 2023-01-01 | [^wikidata-p6] | feed:wikidata |
+| Luiz Inácio Lula da Silva | President | 2023-01-01 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Workers' Party (PT) | 70 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Brazilian Democratic Movement Party (PMDB) | 66 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Brazilian Social Democratic Party (PSDB) | 54 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Social Democratic Party (PSD) | 37 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Progressive Party (PP) | 36 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Brazilian Socialist Party (PSB) | 34 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Party of the Republic (PR) | 34 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Brazilian Labour Party (PTB) | 25 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Democrats (DEM) | 22 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Brazilian Republican Party (PRB) | 21 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Democratic Labour Party (PDT) | 19 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Solidality (SD) | 15 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Social Christian Party (PSC) | 12 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Republican Party of the Social Order (PROS) | 11 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Popular Socialist Party (PPS) | 10 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Communist Party of Brazil (PC do B) | 10 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Green Party (PV) | 8 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Socialism and Liberty Party (PSOL) | 5 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Humanist Party of Solidarity (PHS) | 5 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | National Labour Party (PTN) | 4 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Progressive Republican Party (PRP) | 3 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Party of National Mobilization (PMN) | 3 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | National Ecologic Party (PEN) | 2 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Christian Social Democratic Party (PSDC) | 2 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Christian Labour Party (PTC) | 2 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Social Liberal Party (PSL) | 1 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Labour Party of Brazil (PT do B) | 1 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Renewed Brazilian Labour Party (PRTB) | 1 | 2014-10-05 | 2018-10-07 | [^ipu-2014-10-05] | feed:ipu |
+| Parliament | Workers' Party (PT) | 56 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Social Liberal Party (PSL) | 52 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Progressive Party (PP) | 37 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Brazilian Democratic Movement (MDB) | 34 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Social Democratic Party (PSD) | 34 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Party of the Republic (PR) | 33 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Brazilian Socialist Party (PSB) | 32 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Brazilian Republican Party (PRB) | 30 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Brazilian Social Democratic Party (PSDB) | 29 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Democrats (DEM) | 29 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Democratic Labour Party (PDT) | 28 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Solidality (SD) | 13 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Podemos (PODE) | 11 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Brazilian Labour Party (PTB) | 10 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Socialism and Liberty Party (PSOL) | 10 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Communist Party of Brazil (PC do B) | 9 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Social Christian Party (PSC) | 8 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Republican Party of the Social Order (PROS) | 8 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Popular Socialist Party (PPS) | 8 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Novo | 8 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Avante | 7 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Humanist Party of Solidarity (PHS) | 6 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Patriot (PATRI) | 5 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Green Party (PV) | 4 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Progressive Republican Party (PRP) | 4 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Party of National Mobilization (PMN) | 3 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Christian Labour Party (PTC) | 2 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Christian Democracy (DC) | 1 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Sustainability Network (REDE) | 1 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Free Fatherland Party (PPL) | 1 | 2018-10-07 | 2022-10-02 | [^ipu-2018-10-07] | feed:ipu |
+| Parliament | Liberal Party (PL) | 99 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Workers' Party (PT) | 69 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Brazil Union (União) | 59 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Progressive Party (PP) | 47 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Brazilian Democratic Movement (MDB) | 42 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Social Democratic Party (PSD) | 42 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Republicans (Republicanos) | 40 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Democratic Labour Party (PDT) | 17 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Brazilian Socialist Party (PSB) | 14 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Brazilian Social Democratic Party (PSDB) | 13 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Podemos (PODE) | 12 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Socialism and Liberty Party (PSOL) | 12 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Avante | 7 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Communist Party of Brazil (PC do B) | 6 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Social Christian Party (PSC) | 6 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Green Party (PV) | 6 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Cidadania | 5 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Patriot (PATRI) | 4 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Solidarity (Solidariedade) | 4 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Novo | 3 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Republican Party of the Social Order (PROS) | 3 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Sustainability Network (REDE) | 2 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Brazilian Labour Party (PTB) | 1 | 2022-10-02 | 2026-10-04 | [^ipu-2022-10-02] | feed:ipu |
+| Parliament | Liberal Party (PL) | 120 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Workers' Party (PT) | 70 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Brazil Union (União) | 43 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Social Democratic Party (PSD) | 43 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Progressive Party (PP) | 41 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Republicans (Republicanos) | 41 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Brazilian Democratic Movement (MDB) | 36 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Podemos (PODE) | 26 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Brazilian Socialist Party (PSB) | 15 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Socialism and Liberty Party (PSOL) | 14 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Brazilian Social Democratic Party (PSDB) | 11 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Communist Party of Brazil (PC do B) | 10 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Novo | 10 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Not listed by the source | 8 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Green Party (PV) | 7 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Avante | 5 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Democratic Renewal Party (PRD) | 5 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Democratic Labour Party (PDT) | 4 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Solidarity (Solidariedade) | 2 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Missão | 1 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+| Parliament | Sustainability Network (REDE) | 1 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Portuguese (official and most widely spoken language) |  |  | [^factbook] | feed:factbook |
+| Language | Less common languages include Spanish (border areas and schools) |  |  | [^factbook] | feed:factbook |
+| Language | German |  |  | [^factbook] | feed:factbook |
+| Language | Italian |  |  | [^factbook] | feed:factbook |
+| Language | Japanese |  |  | [^factbook] | feed:factbook |
+| Language | English |  |  | [^factbook] | feed:factbook |
+| Language | Many minor Amerindian languages |  |  | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 56.8 | 2022 | [^factbook] | feed:factbook |
+| Religion | Evangelical | 26.9 | 2022 | [^factbook] | feed:factbook |
+| Religion | None | 9.3 | 2022 | [^factbook] | feed:factbook |
+| Religion | Other | 4 | 2022 | [^factbook] | feed:factbook |
+| Religion | Spirtism (Espírita) | 1.8 | 2022 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 1.4 | 2022 | [^factbook] | feed:factbook |
+| Religion | Umbanda and Candomblé | 1.1 | 2022 | [^factbook] | feed:factbook |
+| Religion | Indigenous religions | 0.06 | 2022 | [^factbook] | feed:factbook |
+| Religion | Undeclared | 0.2 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Mixed | 45.3 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | White | 43.5 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Black | 10.2 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Indigenous | 0.6 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Asian | 0.4 | 2022 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 212812405 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 11.48 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 19.39 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.61 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 76.02 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 2279920092492 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 10713 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 406298241937 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 398319353081 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | China | 95639289252 | US dollars | 27.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 40819403959 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Argentina | 13857753849 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 11798032891 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Spain | 9942121416 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Singapore | 8087853275 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Mexico | 7893669355 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Chile | 6987343761 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Canada | 6454465861 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 6402946191 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 58515550383 | US dollars | 16.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil seeds and grains | 44113754376 | US dollars | 12.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ores | 36762650318 | US dollars | 10.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Meat | 24859441822 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Sugar | 20721934483 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 12979731584 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 12945556417 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 12392391530 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Coffee, tea and spices | 12243981335 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Wood pulp | 11455833515 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 70235729803 | US dollars | 25.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 43764165815 | US dollars | 15.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 13903515312 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Argentina | 13719560597 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 12207141530 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 7184735087 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 6007053769 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Mexico | 5923006726 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 5749941637 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 5571567246 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 41440432971 | US dollars | 15.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 36171510326 | US dollars | 13.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 33247332146 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 24221716974 | US dollars | 8.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Fertilisers | 14344656456 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 14091369528 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 11759720412 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 11496274553 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 8463600835 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Other chemicals | 7734713289 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 1528 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 49.16 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | -10.84 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 750530000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 762120000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 2.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 51.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 15.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 11.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 7.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 2.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 1.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Niobium (Columbium), mine production | 104000 | tonnes | 92.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Beryllium, mine production | 80 | tonnes | 18.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Asbestos, mine production | 150000 | tonnes | 15.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Vermiculite, mine production | 50000 | tonnes | 10.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tin, mine production | 28000 | tonnes | 9.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Compounds, mine production | 1800000 | tonnes | 8.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tantalum, mine production | 190 | tonnes | 7.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Bauxite, bauxite, mine production | 33000000 | tonnes, dry | 7.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Alumina, alumina, refinery production | 11000000 | tonnes, dry | 7.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Vanadium, mine production | 5300 | tonnes | 4.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lithium, mine production | 12000 | tonnes | 4.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Manganese, mine production | 800000 | tonnes | 4.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Chromium, mine production | 2000000 | tonnes | 3.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silicon, metal, production | 180000 | tonnes | 3.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Graphite (Natural), mine production | 65000 | tonnes | 3.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gypsum, mine production | 5800000 | tonnes | 3.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silicon, ferrosilicon, production | 170000 | tonnes | 3.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gold, mine production | 80 | tonnes | 2.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Salt, mine production | 6600000 | tonnes | 2.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, pig iron, production | 28000000 | tonnes | 2.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lime, production | 8200000 | tonnes | 2.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Phosphate Rock, mine production | 5000000 | tonnes | 2.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cement, production | 67000000 | tonnes | 1.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, raw steel, production | 35000000 | tonnes | 1.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Metal, smelter production | 20000 | tonnes | 1.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nickel, mine production | 70000 | tonnes | 1.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Aluminum, smelter production | 1200000 | tonnes | 1.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Fluorspar, mine production | 100000 | tonnes | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Potash, mine production | 300000 | tonnes | 0.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Rare Earths, mine production | 2000 | tonnes | 0.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 4221000 | barrels a day | 4.2 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 22702000000 | cubic metres a year | 0.5 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 15556000 | tonnes a year | 0.2 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2030-10-06 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Brazil](https://github.com/factbook/factbook.json/blob/master/south-america/br.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Brazil](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Brazil](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Brazil](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Brazil](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Brazil](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Brazil](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Brazil](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Brazil](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Brazil](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Brazil](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Brazil](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Brazil](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=BR) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2014-10-05]: [IPU Parline: Brazil, election of 2014-10-05](https://data.ipu.org/parliament/BR/BR-LC01/election/BR-LC01-E20141005) (checked 2026-12-23 by feed:ipu)
+[^ipu-2018-10-07]: [IPU Parline: Brazil, election of 2018-10-07](https://data.ipu.org/parliament/BR/BR-LC01/election/BR-LC01-E20181007) (checked 2026-12-23 by feed:ipu)
+[^ipu-2022-10-02]: [IPU Parline: Brazil, election of 2022-10-02](https://data.ipu.org/parliament/BR/BR-LC01/election/BR-LC01-E20221002) (checked 2026-12-23 by feed:ipu)
+[^ipu-2026-10-04]: [IPU Parline: Brazil, election of 2026-10-04](https://data.ipu.org/parliament/BR/BR-LC01/election/BR-LC01-E20261004) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Brazil, next expected election](https://data.ipu.org/parliament/BR/BR-LC01/election/BR-LC01-E20261004) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Brazil, head of state](https://www.wikidata.org/wiki/Q155#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ5176750%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Brazil, head of government](https://www.wikidata.org/wiki/Q155#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ5176750%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Politics of Brazil](https://en.wikipedia.org/wiki/Politics_of_Brazil) "Brazil is a federal presidential constitutional republic" (checked 2026-12-23 by agent)

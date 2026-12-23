@@ -1,0 +1,268 @@
+---
+name: Hungary
+map: 310
+from: 1918-11-16
+iso2: HU
+iso3: HUN
+wikidata: Q28
+factbook: europe/hu.json
+state_title: Head of state
+government_title: Prime Minister
+flag: hu
+state_office: Q520765
+government_office: Q3315094
+---
+
+# Hungary
+
+A parliamentary republic led by the prime minister, with a largely ceremonial president.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2026-05-09 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mátyás Szűrös | Head of state | 1989-10-23 | 1990-05-01 | [^wikidata-p35] | feed:wikidata |
+| Árpád Göncz | Head of state | 1990-05-02 | 1990-08-02 | [^wikidata-p35] | feed:wikidata |
+| Árpád Göncz | Head of state | 1990-08-03 | 2000-08-03 | [^wikidata-p35] | feed:wikidata |
+| Ferenc Mádl | Head of state | 2000-08-04 | 2005-08-04 | [^wikidata-p35] | feed:wikidata |
+| László Sólyom | Head of state | 2005-08-05 | 2010-08-05 | [^wikidata-p35] | feed:wikidata |
+| Pál Schmitt | Head of state | 2010-08-06 | 2012-04-02 | [^wikidata-p35] | feed:wikidata |
+| László Kövér | Head of state | 2012-04-02 | 2012-05-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| János Áder | Head of state | 2012-05-10 | 2022-05-09 | [^wikidata-p35] | feed:wikidata |
+| Katalin Novák | Head of state | 2022-05-10 | 2024-02-26 | [^wikidata-p35] | feed:wikidata |
+| László Kövér | Head of state | 2024-02-26 | 2024-03-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Tamás Sulyok | Head of state | 2024-03-05 | 2026-07-19 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ágnes Forsthoffer | Head of state | 2026-06-20 | 2026-08-19 | [^wikidata-p35] | feed:wikidata |
+| András Baka | Head of state | 2026-08-19 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mihály Károlyi | Prime Minister | 1918-10-31 | 1919-01-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dénes Berinkey | Prime Minister | 1919-01-11 | 1919-03-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sándor Garbai | Prime Minister | 1919-03-21 | 1919-08-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gyula Peidl | Prime Minister | 1919-08-01 | 1919-08-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| István Friedrich | Prime Minister | 1919-08-07 | 1919-08-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| István Friedrich | Prime Minister | 1919-08-15 | 1919-11-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Károly Huszár | Prime Minister | 1919-11-24 | 1920-03-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sándor Simonyi-Semadam | Prime Minister | 1920-03-15 | 1920-07-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Pál Teleki | Prime Minister | 1920-07-19 | 1921-04-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| István Bethlen | Prime Minister | 1921-04-14 | 1931-08-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gyula Károlyi | Prime Minister | 1931-08-24 | 1932-10-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gyula Gömbös | Prime Minister | 1932-10-01 | 1936-10-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kálmán Darányi | Prime Minister | 1936-10-10 | 1938-05-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Béla Imrédy | Prime Minister | 1938-05-14 | 1939-02-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Pál Teleki | Prime Minister | 1939-02-16 | 1941-04-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| László Bárdossy | Prime Minister | 1941-04-03 | 1942-03-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ferenc Keresztes-Fischer | Prime Minister | 1942-03-07 | 1942-03-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Miklós Kállay | Prime Minister | 1942-03-09 | 1944-03-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| Döme Sztójay | Prime Minister | 1944-03-22 | 1944-08-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Géza Lakatos | Prime Minister | 1944-08-29 | 1944-10-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ferenc Szálasi | Prime Minister | 1944-10-16 | 1945-03-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Béla Miklós | Prime Minister | 1944-12-22 | 1945-11-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Zoltán Tildy | Prime Minister | 1945-11-15 | 1946-02-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ferenc Nagy | Prime Minister | 1946-02-04 | 1947-05-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Lajos Dinnyés | Prime Minister | 1947-05-31 | 1948-12-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| István Dobi | Prime Minister | 1948-12-10 | 1952-08-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mátyás Rákosi | Prime Minister | 1952-08-14 | 1953-07-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Imre Nagy | Prime Minister | 1953-07-04 | 1955-04-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| András Hegedüs | Prime Minister | 1955-04-18 | 1956-10-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Imre Nagy | Prime Minister | 1956-10-24 | 1956-11-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| János Kádár | Prime Minister | 1956-11-04 | 1958-01-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ferenc Münnich | Prime Minister | 1958-01-28 | 1961-09-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| János Kádár | Prime Minister | 1961-09-13 | 1965-06-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gyula Kállai | Prime Minister | 1965-06-30 | 1967-04-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jenő Fock | Prime Minister | 1967-04-14 | 1975-05-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| György Lázár | Prime Minister | 1975-05-15 | 1987-06-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Károly Grósz | Prime Minister | 1987-06-25 | 1988-11-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Miklós Németh | Prime Minister | 1988-11-24 | 1990-05-23 | [^wikidata-p6] | feed:wikidata |
+| József Antall | Prime Minister | 1990-05-23 | 1993-12-12 | [^wikidata-p6] | feed:wikidata |
+| Péter Boross | Prime Minister | 1993-12-21 | 1994-07-15 | [^wikidata-p6] | feed:wikidata |
+| Gyula Horn | Prime Minister | 1994-07-15 | 1998-07-06 | [^wikidata-p6] | feed:wikidata |
+| Viktor Orbán | Prime Minister | 1998-07-06 | 2002-05-27 | [^wikidata-p6] | feed:wikidata |
+| Péter Medgyessy | Prime Minister | 2002-05-27 | 2004-09-29 | [^wikidata-p6] | feed:wikidata |
+| Ferenc Gyurcsány | Prime Minister | 2004-09-29 | 2009-04-14 | [^wikidata-p6] | feed:wikidata |
+| Gordon Bajnai | Prime Minister | 2009-04-14 | 2010-05-29 | [^wikidata-p6] | feed:wikidata |
+| Viktor Orbán | Prime Minister | 2010-05-29 | 2026-05-09 | [^wikidata-p6] | feed:wikidata |
+| Péter Magyar | Prime Minister | 2026-05-09 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Hungarian Civic Union-Christian Democratic People's Party (FIDESZ-KDNP) | 133 | 2018-04-08 | 2022-04-03 | [^ipu-2018-04-08] | feed:ipu |
+| Parliament | Movement for a Better Hungary (Jobbik) | 26 | 2018-04-08 | 2022-04-03 | [^ipu-2018-04-08] | feed:ipu |
+| Parliament | Hungarian Socialist Party (MSZP)- Dialogue for Hungary (Párbeszéd) | 20 | 2018-04-08 | 2022-04-03 | [^ipu-2018-04-08] | feed:ipu |
+| Parliament | Democratic Coalition (DK) | 9 | 2018-04-08 | 2022-04-03 | [^ipu-2018-04-08] | feed:ipu |
+| Parliament | Politics Can Be Different (LMP) | 8 | 2018-04-08 | 2022-04-03 | [^ipu-2018-04-08] | feed:ipu |
+| Parliament | Together (EGYÜTT) | 1 | 2018-04-08 | 2022-04-03 | [^ipu-2018-04-08] | feed:ipu |
+| Parliament | Representative of the German minority living in Hungary | 1 | 2018-04-08 | 2022-04-03 | [^ipu-2018-04-08] | feed:ipu |
+| Parliament | Independents | 1 | 2018-04-08 | 2022-04-03 | [^ipu-2018-04-08] | feed:ipu |
+| Parliament | Hungarian Civic Union-Christian Democratic People's Party (FIDESZ-KDNP) | 135 | 2022-04-03 | 2026-04-12 | [^ipu-2022-04-03] | feed:ipu |
+| Parliament | Democratic Coalition (DK) | 15 | 2022-04-03 | 2026-04-12 | [^ipu-2022-04-03] | feed:ipu |
+| Parliament | Movement for a Better Hungary (Jobbik) | 10 | 2022-04-03 | 2026-04-12 | [^ipu-2022-04-03] | feed:ipu |
+| Parliament | Hungarian Socialist Party (MSZP) | 10 | 2022-04-03 | 2026-04-12 | [^ipu-2022-04-03] | feed:ipu |
+| Parliament | Momentum | 10 | 2022-04-03 | 2026-04-12 | [^ipu-2022-04-03] | feed:ipu |
+| Parliament | Dialogue for Hungary (Párbeszéd) | 6 | 2022-04-03 | 2026-04-12 | [^ipu-2022-04-03] | feed:ipu |
+| Parliament | Our Homeland (Mi Hazánk) | 6 | 2022-04-03 | 2026-04-12 | [^ipu-2022-04-03] | feed:ipu |
+| Parliament | Politics Can Be Different (LMP) | 5 | 2022-04-03 | 2026-04-12 | [^ipu-2022-04-03] | feed:ipu |
+| Parliament | Representative of the German minority living in Hungary | 1 | 2022-04-03 | 2026-04-12 | [^ipu-2022-04-03] | feed:ipu |
+| Parliament | Independents | 1 | 2022-04-03 | 2026-04-12 | [^ipu-2022-04-03] | feed:ipu |
+| Parliament | TISZA Party | 141 | 2026-04-12 |  | [^ipu-2026-04-12] | feed:ipu |
+| Parliament | Hungarian Civic Union-Christian Democratic People's Party (FIDESZ-KDNP) | 52 | 2026-04-12 |  | [^ipu-2026-04-12] | feed:ipu |
+| Parliament | Our Homeland (Mi Hazánk) | 6 | 2026-04-12 |  | [^ipu-2026-04-12] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Hungarian (official) | 98.8 | 2022 | [^factbook] | feed:factbook |
+| Language | English | 25.3 | 2022 | [^factbook] | feed:factbook |
+| Language | German | 12.6 | 2022 | [^factbook] | feed:factbook |
+| Language | Russian | 2.1 | 2022 | [^factbook] | feed:factbook |
+| Language | French | 1.5 | 2022 | [^factbook] | feed:factbook |
+| Language | Romanian | 1.4 | 2022 | [^factbook] | feed:factbook |
+| Language | Other | 5.1 | 2022 | [^factbook] | feed:factbook |
+| Religion | Catholic (Roman Catholic 27.5%, Greek Catholic 1.7%, other Catholic 0.9%) | 30.1 | 2022 | [^factbook] | feed:factbook |
+| Religion | Calvinist | 9.8 | 2022 | [^factbook] | feed:factbook |
+| Religion | Lutheran | 1.8 | 2022 | [^factbook] | feed:factbook |
+| Religion | Other Christian (includes Orthodox) | 1.6 | 2022 | [^factbook] | feed:factbook |
+| Religion | Other | 0.4 | 2022 | [^factbook] | feed:factbook |
+| Religion | None | 16.1 | 2022 | [^factbook] | feed:factbook |
+| Religion | No answer | 40.1 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Hungarian | 84.3 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Romani | 2.1 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | German | 1 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 1.2 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Unspecified | 13.7 | 2022 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 9513965 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 21.16 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 14.35 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.41 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 76.72 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 246490213513 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 25908 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 179026907176 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 167980299598 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Germany | 37363588642 | US dollars | 23.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 10898138585 | US dollars | 6.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Romania | 9094015100 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Poland | 7835816271 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 7600120472 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Slovakia | 7572924414 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 6745411445 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 6416891159 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Czechia | 6079013119 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Austria | 5916851412 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 37882867026 | US dollars | 23.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 26647490145 | US dollars | 16.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 24879785601 | US dollars | 15.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 12240285881 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 5262470439 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 5258443075 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 4596698295 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Rubber | 3203736617 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Organic chemicals | 1841819035 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cereals | 1817095734 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 33026856656 | US dollars | 22.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 11188018326 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Poland | 9691027903 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Slovakia | 9123887639 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Austria | 8509666728 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Czechia | 8431944150 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 7473659554 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 6101046876 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 5533503168 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Romania | 4874829908 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 31751797868 | US dollars | 21.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 20689722753 | US dollars | 13.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 14572440438 | US dollars | 9.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 14358408838 | US dollars | 9.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 8347454657 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 6611803685 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 3344140350 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 3330987817 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Aluminium | 2953875162 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 2932782913 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 2521 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 63.19 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 49.48 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 40240000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 48900000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 40 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 1.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 27.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 20.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 3.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Zeolites (Natural), mine production | 31000 | tonnes | 2.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Perlite, production | 80000 | tonnes | 1.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 36000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 1612000000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 4293000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2030-04 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Hungary](https://github.com/factbook/factbook.json/blob/master/europe/hu.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Hungary](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Hungary](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Hungary](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Hungary](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Hungary](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Hungary](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Hungary](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Hungary](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Hungary](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Hungary](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Hungary](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Hungary](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=HU) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2018-04-08]: [IPU Parline: Hungary, election of 2018-04-08](https://data.ipu.org/parliament/HU/HU-LC01/election/HU-LC01-E20180408) (checked 2026-12-23 by feed:ipu)
+[^ipu-2022-04-03]: [IPU Parline: Hungary, election of 2022-04-03](https://data.ipu.org/parliament/HU/HU-LC01/election/HU-LC01-E20220403) (checked 2026-12-23 by feed:ipu)
+[^ipu-2026-04-12]: [IPU Parline: Hungary, election of 2026-04-12](https://data.ipu.org/parliament/HU/HU-LC01/election/HU-LC01-E20260412) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Hungary, next expected election](https://data.ipu.org/parliament/HU/HU-LC01/election/HU-LC01-E20260412) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Hungary, head of state](https://www.wikidata.org/wiki/Q28#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Hungary, head of government](https://www.wikidata.org/wiki/Q28#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3315094%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ520765%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Politics of Hungary](https://en.wikipedia.org/wiki/Politics_of_Hungary) "the president is the head of state and holds a largely ceremonial position" (checked 2026-12-23 by agent)

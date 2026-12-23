@@ -1,0 +1,253 @@
+---
+name: Austria
+map: 305
+from: 1918-11-12
+iso2: AT
+iso3: AUT
+wikidata: Q40
+factbook: europe/au.json
+state_title: Federal President
+government_title: Federal Chancellor
+flag: at
+state_office: Q475658
+government_office: Q1006398
+---
+
+# Austria
+
+A federal republic led by its chancellor.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2025-03-03 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Karl Seitz | Federal President | 1919-03-05 | 1920-12-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| Michael Hainisch | Federal President | 1920-12-09 | 1928-12-10 | [^wikidata-p35] | feed:wikidata |
+| Wilhelm Miklas | Federal President | 1928-12-10 | 1938-05-13 | [^wikidata-p35] | feed:wikidata |
+| Karl Renner | Federal President | 1945-12-20 | 1950-12-31 | [^wikidata-p35] | feed:wikidata |
+| Leopold Figl | Federal President | 1950-12-31 | 1951-06-21 | [^wikidata-p35-earlier] | feed:wikidata |
+| Theodor Körner | Federal President | 1951-06-21 | 1957-01-04 | [^wikidata-p35] | feed:wikidata |
+| Adolf Schärf | Federal President | 1957-05-22 | 1965-02-28 | [^wikidata-p35] | feed:wikidata |
+| Franz Jonas | Federal President | 1965-06-09 | 1974-04-24 | [^wikidata-p35] | feed:wikidata |
+| Rudolf Kirchschläger | Federal President | 1974-07-08 | 1986-07-08 | [^wikidata-p35] | feed:wikidata |
+| Kurt Waldheim | Federal President | 1986-07-08 | 1992-07-08 | [^wikidata-p35] | feed:wikidata |
+| Thomas Klestil | Federal President | 1992-07-08 | 2004-07-06 | [^wikidata-p35] | feed:wikidata |
+| Heinz Fischer | Federal President | 2004-07-08 | 2016-07-08 | [^wikidata-p35] | feed:wikidata |
+| Alexander Van der Bellen | Federal President | 2017-01-26 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Karl Renner | Federal Chancellor | 1918-10-30 | 1919-10-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Michael Mayr | Federal Chancellor | 1920-07-07 | 1921-06-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Johannes Schober | Federal Chancellor | 1921-06-21 | 1922-01-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Walter Breisky | Federal Chancellor | 1922-01-26 | 1922-01-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Johannes Schober | Federal Chancellor | 1922-01-27 | 1922-05-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ignaz Seipel | Federal Chancellor | 1922-05-31 | 1924-11-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Rudolf Ramek | Federal Chancellor | 1924-11-20 | 1926-10-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ignaz Seipel | Federal Chancellor | 1926-10-20 | 1929-05-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Johannes Schober | Federal Chancellor | 1929-09-26 | 1930-09-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carl Vaugoin | Federal Chancellor | 1930-09-30 | 1930-12-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Otto Ender | Federal Chancellor | 1930-12-04 | 1931-06-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Engelbert Dollfuss | Federal Chancellor | 1932-05-20 | 1934-07-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kurt Schuschnigg | Federal Chancellor | 1934-07-29 | 1938-03-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Arthur Seyss-Inquart | Federal Chancellor | 1938-03-11 | 1938-03-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Karl Renner | Federal Chancellor | 1945-04-27 | 1945-12-20 | [^wikidata-p6] | feed:wikidata |
+| Leopold Figl | Federal Chancellor | 1949-12-20 | 1953-02-25 | [^wikidata-p6] | feed:wikidata |
+| Julius Raab | Federal Chancellor | 1953-04-02 | 1961-04-11 | [^wikidata-p6] | feed:wikidata |
+| Alfons Gorbach | Federal Chancellor | 1961-04-11 | 1964-02-25 | [^wikidata-p6] | feed:wikidata |
+| Josef Klaus | Federal Chancellor | 1964-04-02 | 1970-03-03 | [^wikidata-p6] | feed:wikidata |
+| Bruno Kreisky | Federal Chancellor | 1970-04-21 | 1983-05-24 | [^wikidata-p6] | feed:wikidata |
+| Fred Sinowatz | Federal Chancellor | 1983-05-24 | 1986-06-16 | [^wikidata-p6] | feed:wikidata |
+| Franz Vranitzky | Federal Chancellor | 1986-06-16 | 1997-01-20 | [^wikidata-p6] | feed:wikidata |
+| Viktor Klima | Federal Chancellor | 1997-01-28 | 2000-02-04 | [^wikidata-p6] | feed:wikidata |
+| Wolfgang Schüssel | Federal Chancellor | 2000-02-04 | 2007-01-11 | [^wikidata-p6] | feed:wikidata |
+| Alfred Gusenbauer | Federal Chancellor | 2007-01-11 | 2008-12-02 | [^wikidata-p6] | feed:wikidata |
+| Werner Faymann | Federal Chancellor | 2008-12-02 | 2016-05-09 | [^wikidata-p6] | feed:wikidata |
+| Reinhold Mitterlehner | Federal Chancellor | 2016-05-09 | 2016-05-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Christian Kern | Federal Chancellor | 2016-05-17 | 2017-12-18 | [^wikidata-p6] | feed:wikidata |
+| Sebastian Kurz | Federal Chancellor | 2017-12-18 | 2019-05-28 | [^wikidata-p6] | feed:wikidata |
+| Hartwig Löger | Federal Chancellor | 2019-05-28 | 2019-06-03 | [^wikidata-p6] | feed:wikidata |
+| Brigitte Bierlein | Federal Chancellor | 2019-06-03 | 2020-01-07 | [^wikidata-p6] | feed:wikidata |
+| Sebastian Kurz | Federal Chancellor | 2020-01-07 | 2021-10-11 | [^wikidata-p6] | feed:wikidata |
+| Alexander Schallenberg | Federal Chancellor | 2021-10-11 | 2021-12-06 | [^wikidata-p6] | feed:wikidata |
+| Karl Nehammer | Federal Chancellor | 2021-12-06 | 2025-01-10 | [^wikidata-p6] | feed:wikidata |
+| Alexander Schallenberg | Federal Chancellor | 2025-01-10 | 2025-03-03 | [^wikidata-p6] | feed:wikidata |
+| Christian Stocker | Federal Chancellor | 2025-03-03 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | People's Party (ÖVP) | 62 | 2017-10-15 | 2019-09-29 | [^ipu-2017-10-15] | feed:ipu |
+| Parliament | Social Democratic Party (SPÖ) | 52 | 2017-10-15 | 2019-09-29 | [^ipu-2017-10-15] | feed:ipu |
+| Parliament | Freedom Party (FPÖ) | 51 | 2017-10-15 | 2019-09-29 | [^ipu-2017-10-15] | feed:ipu |
+| Parliament | NEOS (“New Austria”) | 10 | 2017-10-15 | 2019-09-29 | [^ipu-2017-10-15] | feed:ipu |
+| Parliament | Peter Pilz List (PILZ) | 8 | 2017-10-15 | 2019-09-29 | [^ipu-2017-10-15] | feed:ipu |
+| Parliament | People's Party (ÖVP) | 71 | 2019-09-29 | 2024-09-29 | [^ipu-2019-09-29] | feed:ipu |
+| Parliament | Social Democratic Party (SPÖ) | 40 | 2019-09-29 | 2024-09-29 | [^ipu-2019-09-29] | feed:ipu |
+| Parliament | Freedom Party (FPÖ) | 31 | 2019-09-29 | 2024-09-29 | [^ipu-2019-09-29] | feed:ipu |
+| Parliament | Greens | 26 | 2019-09-29 | 2024-09-29 | [^ipu-2019-09-29] | feed:ipu |
+| Parliament | NEOS (“New Austria”) | 15 | 2019-09-29 | 2024-09-29 | [^ipu-2019-09-29] | feed:ipu |
+| Parliament | Freedom Party (FPÖ) | 57 | 2024-09-29 |  | [^ipu-2024-09-29] | feed:ipu |
+| Parliament | People's Party (ÖVP) | 51 | 2024-09-29 |  | [^ipu-2024-09-29] | feed:ipu |
+| Parliament | Social Democratic Party (SPÖ) | 41 | 2024-09-29 |  | [^ipu-2024-09-29] | feed:ipu |
+| Parliament | NEOS (“New Austria”) | 18 | 2024-09-29 |  | [^ipu-2024-09-29] | feed:ipu |
+| Parliament | Greens | 16 | 2024-09-29 |  | [^ipu-2024-09-29] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | German (official nationwide) | 88.6 | 2001 | [^factbook] | feed:factbook |
+| Language | Turkish | 2.3 | 2001 | [^factbook] | feed:factbook |
+| Language | Serbian | 2.2 | 2001 | [^factbook] | feed:factbook |
+| Language | Croatian (official in Burgenland) | 1.6 | 2001 | [^factbook] | feed:factbook |
+| Language | Other | 5.3 | 2001 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 55.2 | 2021 | [^factbook] | feed:factbook |
+| Religion | Muslim | 8.3 | 2021 | [^factbook] | feed:factbook |
+| Religion | Orthodox | 4.9 | 2021 | [^factbook] | feed:factbook |
+| Religion | Evangelical Christian | 3.8 | 2021 | [^factbook] | feed:factbook |
+| Religion | Jewish | 0.1 | 2021 | [^factbook] | feed:factbook |
+| Religion | Other | 5.4 | 2021 | [^factbook] | feed:factbook |
+| Religion | None | 22.4 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Austrian | 80.8 | 2018 | [^factbook] | feed:factbook |
+| Ethnic group | German | 2.6 | 2018 | [^factbook] | feed:factbook |
+| Ethnic group | Bosnian and Herzegovinian | 1.9 | 2018 | [^factbook] | feed:factbook |
+| Ethnic group | Turkish | 1.8 | 2018 | [^factbook] | feed:factbook |
+| Ethnic group | Serbian | 1.6 | 2018 | [^factbook] | feed:factbook |
+| Ethnic group | Romanian | 1.3 | 2018 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 10 | 2018 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 9206585 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 21.09 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 14.15 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.31 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 82 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 585552838971 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 63602 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 321303843821 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 307330749191 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Germany | 56943008296 | US dollars | 27.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 17493214505 | US dollars | 8.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 12790069026 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Switzerland | 10695195273 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hungary | 8509666728 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 7381347862 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Czechia | 6879804121 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 6857114578 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Poland | 6575580755 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 5512653297 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 34922322444 | US dollars | 17.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 20762859113 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 19422002122 | US dollars | 9.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 18894767197 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 9048003472 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 8909663730 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel articles | 6844846171 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 6495938914 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Paper | 5870786552 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 5805009353 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 73615248241 | US dollars | 35.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 14802967649 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 13444037715 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Czechia | 9955493454 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Switzerland | 8682530781 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Poland | 7775414736 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 6918317268 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 6524716872 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Hungary | 5916851412 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 5878187271 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 26550123945 | US dollars | 12.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 24269632258 | US dollars | 11.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 21361503735 | US dollars | 10.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 13253788292 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 11954106859 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 8001450288 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 6048063672 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 5812073719 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Aluminium | 4809392247 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Woven clothes | 4718011202 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 3294 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 60.69 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 56.16 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 73220000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 75840000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 51.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 11.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 14.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 6.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 11.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 4.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Magnesium Compounds, mine production | 650000 | tonnes | 3.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tungsten, mine production | 840 | tonnes | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 18000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 548976000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 1288000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| President | national | 2028 | expected | [^election-president] | agent |
+| Parliament | national | 2029-09 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Austria](https://github.com/factbook/factbook.json/blob/master/europe/au.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Austria](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Austria](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Austria](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Austria](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Austria](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Austria](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Austria](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Austria](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Austria](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Austria](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Austria](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Austria](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=AT) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2017-10-15]: [IPU Parline: Austria, election of 2017-10-15](https://data.ipu.org/parliament/AT/AT-LC01/election/AT-LC01-E20171015) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-09-29]: [IPU Parline: Austria, election of 2019-09-29](https://data.ipu.org/parliament/AT/AT-LC01/election/AT-LC01-E20190929) (checked 2026-12-23 by feed:ipu)
+[^ipu-2024-09-29]: [IPU Parline: Austria, election of 2024-09-29](https://data.ipu.org/parliament/AT/AT-LC01/election/AT-LC01-E20240929) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Austria, next expected election](https://data.ipu.org/parliament/AT/AT-LC01/election/AT-LC01-E20240929) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Austria, head of state](https://www.wikidata.org/wiki/Q40#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Federal President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ475658%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Austria, head of government](https://www.wikidata.org/wiki/Q40#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Federal Chancellor)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1006398%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Austria](https://en.wikipedia.org/wiki/Austria) "a popularly elected president as head of state and a chancellor as head of government and chief executive" (checked 2026-12-23 by agent)
+[^election-president]: [Wikipedia: 2028 Austrian presidential election](https://en.wikipedia.org/wiki/2028_Austrian_presidential_election) "Presidential elections will likely be held in Austria in 2028" (checked 2026-12-23 by agent)

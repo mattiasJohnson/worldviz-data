@@ -1,0 +1,173 @@
+---
+name: Taiwan
+map: 713
+from: 1949-12-08
+iso2: TW
+iso3: TWN
+wikidata: Q865
+factbook: east-n-southeast-asia/tw.json
+state_title: President
+government_title: Premier
+flag: tw
+government_office: Q702650
+---
+
+# Taiwan
+
+A democracy led by its president, who appoints the premier. China claims it: see [Disputed places](/wiki/disputed/).[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 2024-05-20 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Yan Xishan | President | 1949-01-20 | 1950-03-01 | [^wikidata-p35] | feed:wikidata |
+| Li Zongren | President | 1949-01-21 | 1950-03-01 | [^wikidata-p35] | feed:wikidata |
+| Chiang Kai-shek | President | 1950-03-01 | 1975-04-05 | [^wikidata-p35] | feed:wikidata |
+| Yen Chia-kan | President | 1975-04-06 | 1978-05-20 | [^wikidata-p35] | feed:wikidata |
+| Chiang Ching-kuo | President | 1978-05-20 | 1988-01-13 | [^wikidata-p35] | feed:wikidata |
+| Lee Teng-hui | President | 1988-01-13 | 2000-05-20 | [^wikidata-p35] | feed:wikidata |
+| Chen Shui-bian | President | 2000-05-20 | 2008-05-20 | [^wikidata-p35] | feed:wikidata |
+| Ma Ying-jeou | President | 2008-05-20 | 2016-05-20 | [^wikidata-p35] | feed:wikidata |
+| Tsai Ing-wen | President | 2016-05-20 | 2024-05-20 | [^wikidata-p35] | feed:wikidata |
+| Lai Ching-te | President | 2024-05-20 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Yan Xishan | Premier | 1949 | 1950 | [^wikidata-p6-earlier] | feed:wikidata |
+| Chen Cheng | Premier | 1950-03-07 | 1954-06-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Yu Hung-chun | Premier | 1954-06-07 | 1958-06-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Chen Cheng | Premier | 1958-06-30 | 1963-07-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Wang Yun-wu | Premier | 1963-07-01 | 1963-09-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Chen Cheng | Premier | 1963-09-16 | 1963-12-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Yen Chia-kan | Premier | 1963-12-15 | 1972-05-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Chiang Ching-kuo | Premier | 1972-05-29 | 1978-05-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hsu Ching-chung | Premier | 1978-05-19 | 1978-06-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sun Yun-suan | Premier | 1978-06-01 | 1984-05-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Yu Kuo-hwa | Premier | 1984-05-20 | 1989-05-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Lee Huan | Premier | 1989-05-21 | 1990-06-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hau Pei-tsun | Premier | 1990-06-01 | 1993-02-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Lien Chan | Premier | 1993-02-10 | 1997-09-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vincent Siew | Premier | 1997-09-01 | 2000-05-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tang Fei | Premier | 2000-05-20 | 2000-10-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Chang Chun-hsiung | Premier | 2000-10-06 | 2002-02-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| You Si-kun | Premier | 2002-02-01 | 2005-02-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Frank Hsieh | Premier | 2005-02-01 | 2006-01-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Su Tseng-chang | Premier | 2006-01-25 | 2007-05-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Chang Chun-hsiung | Premier | 2007-05-21 | 2008-05-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Liu Chao-shiuan | Premier | 2008-05-20 | 2009-09-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Wu Den-yih | Premier | 2009-09-10 | 2012-02-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sean Chen | Premier | 2012-02-06 | 2013-02-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jiang Yi-huah | Premier | 2013-02-18 | 2014-12-08 | [^wikidata-p6] | feed:wikidata |
+| Mao Chi-kuo | Premier | 2014-12-08 | 2016-02-01 | [^wikidata-p6] | feed:wikidata |
+| Chang San-cheng | Premier | 2016-02-01 | 2016-05-19 | [^wikidata-p6] | feed:wikidata |
+| Lin Chuan | Premier | 2016-05-20 | 2017-09-08 | [^wikidata-p6] | feed:wikidata |
+| Lai Ching-te | Premier | 2017-09-08 | 2019-01-14 | [^wikidata-p6] | feed:wikidata |
+| Su Tseng-chang | Premier | 2019-01-14 | 2023-01-30 | [^wikidata-p6] | feed:wikidata |
+| Chen Chien-jen | Premier | 2023-01-31 | 2024-05-19 | [^wikidata-p6] | feed:wikidata |
+| Cho Jung-tai | Premier | 2024-05-20 |  | [^wikidata-p6] | feed:wikidata |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Mandarin (official) |  |  | [^factbook] | feed:factbook |
+| Language | Min Nan |  |  | [^factbook] | feed:factbook |
+| Language | Hakka dialects |  |  | [^factbook] | feed:factbook |
+| Language | Approximately 16 indigenous languages |  |  | [^factbook] | feed:factbook |
+| Religion | Buddhist | 35.3 | 2005 | [^factbook] | feed:factbook |
+| Religion | Taoist | 33.2 | 2005 | [^factbook] | feed:factbook |
+| Religion | Christian | 3.9 | 2005 | [^factbook] | feed:factbook |
+| Religion | Folk religion (includes Confucian) approximately | 10 | 2005 | [^factbook] | feed:factbook |
+| Religion | None or unspecified | 18.2 | 2005 | [^factbook] | feed:factbook |
+| Ethnic group | Han Chinese more than | 95 |  | [^factbook] | feed:factbook |
+| Ethnic group | Indigenous Malayo-Polynesian peoples | 2.3 |  | [^factbook] | feed:factbook |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | China | 104628118464 | US dollars | 19.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 94710510540 | US dollars | 18.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China, Hong Kong SAR | 64478299301 | US dollars | 12.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Singapore | 53070169629 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 28981756827 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Japan | 27825464090 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Malaysia | 17186342820 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Thailand | 14225614392 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Viet Nam | 14204420593 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 11124779837 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 290442957661 | US dollars | 55.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 102770536241 | US dollars | 19.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 18215687008 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 12878323838 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 11014327916 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 9663155901 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 9122118879 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Organic chemicals | 8533979806 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel articles | 8141830627 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Copper | 4604537594 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 73639358885 | US dollars | 21.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 44990863539 | US dollars | 12.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 38836657149 | US dollars | 11.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 38539096493 | US dollars | 11.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Malaysia | 14560743804 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Australia | 14357041124 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 11081445504 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Singapore | 10113018268 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Saudi Arabia | 8427411020 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Viet Nam | 7885617489 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 104800261141 | US dollars | 30.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 56739989979 | US dollars | 16.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 51421500695 | US dollars | 14.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 13727861871 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 11646339919 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 9519630937 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 7906031960 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 7551723417 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Copper | 7533709663 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Other chemicals | 6064412750 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 288390000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 288390000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 1.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 1.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 4.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 5.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 48.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 36.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 1.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Oil, production | 800 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 60761000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 5212000 | tonnes a year | 0.1 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| President | national | 2028 | expected | [^election-president] | agent |
+
+[^factbook]: [CIA World Factbook, final edition: Taiwan](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/tw.json) (checked 2026-12-23 by feed:factbook)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Taiwan, head of state](https://www.wikidata.org/wiki/Q865#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Taiwan, head of government](https://www.wikidata.org/wiki/Q865#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Premier)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ702650%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Taiwan](https://en.wikipedia.org/wiki/Taiwan) "This legacy has resulted in executive powers currently being concentrated in the office of the president rather than the premier." (checked 2026-12-23 by agent)
+[^election-president]: [Wikipedia: 2028 Taiwanese presidential election](https://en.wikipedia.org/wiki/2028_Taiwanese_presidential_election) "Presidential elections are scheduled to be held in Taiwan during 2028" (checked 2026-12-23 by agent)

@@ -1,0 +1,204 @@
+---
+name: Iran
+map: 630
+from: 1979-04-01
+iso2: IR
+iso3: IRN
+wikidata: Q794
+factbook: middle-east/ir.json
+state_title: Supreme Leader
+government_title: President
+flag: ir
+---
+
+# Iran
+
+An Islamic republic with an elected president. The last word belongs to the supreme leader.[^power-leader]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 1979 |  | [^power-leader] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Ruhollah Khomeini | Supreme Leader | 1979-12-03 | 1989-06-03 | [^wikidata-p35] | feed:wikidata |
+| Ali Khamenei | Supreme Leader | 1989-06-04 | 2026-02-28 | [^wikidata-p35] | feed:wikidata |
+| Mojtaba Khamenei | Supreme Leader | 2026-03-08 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Abolhassan Banisadr | President | 1980-02-04 | 1981-06-21 | [^wikidata-p6] | feed:wikidata |
+| Mohammad-Ali Rajai | President | 1981-08-02 | 1981-08-30 | [^wikidata-p6] | feed:wikidata |
+| Ali Khamenei | President | 1981-10-13 | 1989-08-03 | [^wikidata-p6] | feed:wikidata |
+| Akbar Hashemi Rafsanjani | President | 1989-08-03 | 1997-08-03 | [^wikidata-p6] | feed:wikidata |
+| Mohammad Khatami | President | 1997-08-03 | 2005-08-03 | [^wikidata-p6] | feed:wikidata |
+| Mahmoud Ahmadinejad | President | 2005-08-03 | 2013-08-03 | [^wikidata-p6] | feed:wikidata |
+| Hassan Rouhani | President | 2013-08-03 | 2021-08-03 | [^wikidata-p6] | feed:wikidata |
+| Ebrahim Raisi | President | 2021-08-03 | 2024-05-19 | [^wikidata-p6] | feed:wikidata |
+| Masoud Pezeshkian | President | 2024-07-28 |  | [^wikidata-p6] | feed:wikidata |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Persian Farsi (official) |  |  | [^factbook] | feed:factbook |
+| Language | Azeri and other Turkic dialects |  |  | [^factbook] | feed:factbook |
+| Language | Kurdish |  |  | [^factbook] | feed:factbook |
+| Language | Gilaki and Mazandarani |  |  | [^factbook] | feed:factbook |
+| Language | Luri |  |  | [^factbook] | feed:factbook |
+| Language | Balochi |  |  | [^factbook] | feed:factbook |
+| Language | Arabic |  |  | [^factbook] | feed:factbook |
+| Religion | Muslim (official) | 98.5 | 2020 | [^factbook] | feed:factbook |
+| Religion | Christian | 0.7 | 2020 | [^factbook] | feed:factbook |
+| Religion | Baha'i | 0.3 | 2020 | [^factbook] | feed:factbook |
+| Religion | Agnostic | 0.3 | 2020 | [^factbook] | feed:factbook |
+| Religion | Other (includes Zoroastrian, Jewish, Hindu) | 0.2 | 2020 | [^factbook] | feed:factbook |
+| Ethnic group | Persian |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Azeri |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Kurd |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Lur |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Baloch |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Arab |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Turkmen |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Turkic tribes |  |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 92417681 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 8.58 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 22.02 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.68 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 77.85 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 443227989277 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 4796 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 108725545523 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 124694966866 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | China | 4442559996 | US dollars | 34.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 2454368088 | US dollars | 18.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Pakistan | 1201452843 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 1058569165 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Azerbaijan | 633046891 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Armenia | 628513686 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Uzbekistan | 332743768 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Kuwait | 327933629 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 238349421 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Kazakhstan | 216649562 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 2254368027 | US dollars | 17.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fruit and nuts | 1317038491 | US dollars | 10.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Organic chemicals | 1257568477 | US dollars | 9.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 1256092525 | US dollars | 9.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ores | 1248886512 | US dollars | 9.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 925389548 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 663744125 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Copper | 615597298 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Salt, stone and cement | 436301481 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Zinc | 340649596 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 8941162509 | US dollars | 39.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 3096497001 | US dollars | 13.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 3004128078 | US dollars | 13.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 1297731440 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 1252909167 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 552932539 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Malaysia | 533600948 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 460155763 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 276799526 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Canada | 273822443 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 3451872262 | US dollars | 15.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 1933510039 | US dollars | 8.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cereals | 1901600814 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 1436513490 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil seeds and grains | 1432440839 | US dollars | 6.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Animal feed | 1200344611 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 1112691801 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 879201991 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 614415839 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Fats and oils | 600675336 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 3456 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 98.76 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | -27.76 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 395780000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 395600000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 1.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 3.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 0.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 89.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 4.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Strontium, mine production | 250000 | tonnes | 55.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Feldspar And Nepheline Syenite, mine production | 3900000 | tonnes | 12.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gypsum, mine production | 16000000 | tonnes | 10.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Barite, mine production | 300000 | tonnes | 3.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nitrogen (Fixed)—Ammonia, plant production | 4800000 | tonnes | 3.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sulfur, production, all forms | 2100000 | tonnes | 2.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iodine, mine production | 700 | tonnes | 2.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cement, production | 68000000 | tonnes | 1.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, raw steel, production | 32000000 | tonnes | 1.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lead, mine production | 70000 | tonnes | 1.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Salt, mine production | 4200000 | tonnes | 1.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Perlite, production | 70000 | tonnes | 1.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Molybdenum, mine production | 3300 | tonnes | 1.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lime, production | 4000000 | tonnes | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Compounds, mine production | 200000 | tonnes | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Fluorspar, mine production | 70000 | tonnes | 0.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Metal, smelter production | 5000 | tonnes | 0.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 4112000 | barrels a day | 4.1 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 265088000000 | cubic metres a year | 6.4 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 2209000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| President | national | 2028 | expected | [^election-president] | agent |
+| Parliament | national | 2028-02 | expected | [^ipu-next] | feed:ipu |
+
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^factbook]: [CIA World Factbook, final edition: Iran](https://github.com/factbook/factbook.json/blob/master/middle-east/ir.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-gdp]: [World Bank: GDP, Iran](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Iran](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Iran](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Iran](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Iran](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Iran](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Iran](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Iran](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Iran](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^ipu-next]: [IPU Parline: Iran, next expected election](https://data.ipu.org/parliament/IR/IR-LC01/election/IR-LC01-E20240301) (checked 2026-12-23 by feed:ipu)
+[^wikidata-p35]: [Wikidata: Iran, head of state](https://www.wikidata.org/wiki/Q794#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Iran, head of government](https://www.wikidata.org/wiki/Q794#P6) (checked 2026-12-23 by feed:wikidata)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Iran](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Iran](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Iran](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=IR) (checked 2026-12-23 by feed:worldbank)
+[^power-leader]: [Wikipedia: Iran](https://en.wikipedia.org/wiki/Iran) "Iran's government is a theocratic Islamic republic governed by elected and unelected institutions, with ultimate authority vested in the supreme leader." (checked 2026-12-23 by agent)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^election-president]: [Wikipedia: 2028 Iranian presidential election](https://en.wikipedia.org/wiki/2028_Iranian_presidential_election) "Presidential elections are scheduled to be held in the Islamic Republic of Iran in 2028" (checked 2026-12-23 by agent)

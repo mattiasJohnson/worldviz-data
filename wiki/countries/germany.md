@@ -1,0 +1,239 @@
+---
+name: Germany
+map: 260
+from: 1949-05-23
+iso2: DE
+iso3: DEU
+wikidata: Q183
+factbook: europe/gm.json
+state_title: Federal President
+government_title: Federal Chancellor
+flag: de
+---
+
+# Germany
+
+A federal republic of 16 states. The chancellor leads the government.[^power-chancellor]
+
+This page covers the Federal Republic, founded in 1949.
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 1949-09-15 |  | [^power-chancellor][^power-first] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Karl Arnold | Federal President | 1949-09-07 | 1949-09-11 | [^wikidata-p35] | feed:wikidata |
+| Theodor Heuss | Federal President | 1949-09-12 | 1959-09-12 | [^wikidata-p35] | feed:wikidata |
+| Heinrich Lübke | Federal President | 1959-09-13 | 1969-06-30 | [^wikidata-p35] | feed:wikidata |
+| Gustav Heinemann | Federal President | 1969-07-01 | 1974-06-30 | [^wikidata-p35] | feed:wikidata |
+| Walter Scheel | Federal President | 1974-07-01 | 1979-06-30 | [^wikidata-p35] | feed:wikidata |
+| Karl Carstens | Federal President | 1979-07-01 | 1984-06-30 | [^wikidata-p35] | feed:wikidata |
+| Richard von Weizsäcker | Federal President | 1984-07-01 | 1994-06-30 | [^wikidata-p35] | feed:wikidata |
+| Roman Herzog | Federal President | 1994-07-01 | 1999-06-30 | [^wikidata-p35] | feed:wikidata |
+| Johannes Rau | Federal President | 1999-07-01 | 2004-06-30 | [^wikidata-p35] | feed:wikidata |
+| Horst Köhler | Federal President | 2004-07-01 | 2010-05-31 | [^wikidata-p35] | feed:wikidata |
+| Jens Böhrnsen | Federal President | 2010-06-01 | 2010-06-29 | [^wikidata-p35] | feed:wikidata |
+| Christian Wulff | Federal President | 2010-06-30 | 2012-02-17 | [^wikidata-p35] | feed:wikidata |
+| Horst Seehofer | Federal President | 2012-02-18 | 2012-03-17 | [^wikidata-p35] | feed:wikidata |
+| Joachim Gauck | Federal President | 2012-03-18 | 2017-03-18 | [^wikidata-p35] | feed:wikidata |
+| Frank-Walter Steinmeier | Federal President | 2017-03-19 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Konrad Adenauer | Federal Chancellor | 1949-09-20 | 1963-10-11 | [^wikidata-p6] | feed:wikidata |
+| Ludwig Erhard | Federal Chancellor | 1963-10-17 | 1966-11-30 | [^wikidata-p6] | feed:wikidata |
+| Kurt Georg Kiesinger | Federal Chancellor | 1966-12-01 | 1969-10-21 | [^wikidata-p6] | feed:wikidata |
+| Willy Brandt | Federal Chancellor | 1969-10-22 | 1974-05-07 | [^wikidata-p6] | feed:wikidata |
+| Walter Scheel | Federal Chancellor | 1974-05-07 | 1974-05-16 | [^wikidata-p6] | feed:wikidata |
+| Helmut Schmidt | Federal Chancellor | 1974-05-16 | 1982-10-01 | [^wikidata-p6] | feed:wikidata |
+| Helmut Kohl | Federal Chancellor | 1982-10-04 | 1998-10-26 | [^wikidata-p6] | feed:wikidata |
+| Gerhard Schröder | Federal Chancellor | 1998-10-27 | 2005-10-18 | [^wikidata-p6] | feed:wikidata |
+| Angela Merkel | Federal Chancellor | 2005-11-22 | 2021-12-08 | [^wikidata-p6] | feed:wikidata |
+| Olaf Scholz | Federal Chancellor | 2021-12-08 | 2025-05-06 | [^wikidata-p6] | feed:wikidata |
+| Friedrich Merz | Federal Chancellor | 2025-05-06 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Bundestag | Christian Democratic Union (CDU) | 200 | 2017-09-24 | 2021-09-26 | [^ipu-2017-09-24] | feed:ipu |
+| Bundestag | Social Democratic Party (SPD) | 153 | 2017-09-24 | 2021-09-26 | [^ipu-2017-09-24] | feed:ipu |
+| Bundestag | Alternative for Germany (AfD) | 94 | 2017-09-24 | 2021-09-26 | [^ipu-2017-09-24] | feed:ipu |
+| Bundestag | Free Democratic Party (FDP) | 80 | 2017-09-24 | 2021-09-26 | [^ipu-2017-09-24] | feed:ipu |
+| Bundestag | Left Party (Die Linke) | 69 | 2017-09-24 | 2021-09-26 | [^ipu-2017-09-24] | feed:ipu |
+| Bundestag | Green Party | 67 | 2017-09-24 | 2021-09-26 | [^ipu-2017-09-24] | feed:ipu |
+| Bundestag | Christian Social Union of Bavaria (CSU) | 46 | 2017-09-24 | 2021-09-26 | [^ipu-2017-09-24] | feed:ipu |
+| Bundestag | Social Democratic Party (SPD) | 206 | 2021-09-26 | 2025-02-23 | [^ipu-2021-09-26] | feed:ipu |
+| Bundestag | Christian Democratic Union (CDU) | 152 | 2021-09-26 | 2025-02-23 | [^ipu-2021-09-26] | feed:ipu |
+| Bundestag | Green Party | 118 | 2021-09-26 | 2025-02-23 | [^ipu-2021-09-26] | feed:ipu |
+| Bundestag | Free Democratic Party (FDP) | 92 | 2021-09-26 | 2025-02-23 | [^ipu-2021-09-26] | feed:ipu |
+| Bundestag | Alternative for Germany (AfD) | 83 | 2021-09-26 | 2025-02-23 | [^ipu-2021-09-26] | feed:ipu |
+| Bundestag | Christian Social Union of Bavaria (CSU) | 45 | 2021-09-26 | 2025-02-23 | [^ipu-2021-09-26] | feed:ipu |
+| Bundestag | Left Party (Die Linke) | 39 | 2021-09-26 | 2025-02-23 | [^ipu-2021-09-26] | feed:ipu |
+| Bundestag | The South-Schleswigian Voters’ Association | 1 | 2021-09-26 | 2025-02-23 | [^ipu-2021-09-26] | feed:ipu |
+| Bundestag | Christian Democratic Union (CDU) | 164 | 2025-02-23 |  | [^ipu-2025-02-23] | feed:ipu |
+| Bundestag | Alternative for Germany (AfD) | 152 | 2025-02-23 |  | [^ipu-2025-02-23] | feed:ipu |
+| Bundestag | Social Democratic Party (SPD) | 120 | 2025-02-23 |  | [^ipu-2025-02-23] | feed:ipu |
+| Bundestag | Green Party | 85 | 2025-02-23 |  | [^ipu-2025-02-23] | feed:ipu |
+| Bundestag | Left Party (Die Linke) | 64 | 2025-02-23 |  | [^ipu-2025-02-23] | feed:ipu |
+| Bundestag | Christian Social Union of Bavaria (CSU) | 44 | 2025-02-23 |  | [^ipu-2025-02-23] | feed:ipu |
+| Bundestag | The South-Schleswigian Voters’ Association | 1 | 2025-02-23 |  | [^ipu-2025-02-23] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | German (official) |  |  | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 24.8 | 2022 | [^factbook] | feed:factbook |
+| Religion | Protestant | 22.6 | 2022 | [^factbook] | feed:factbook |
+| Religion | Muslim | 3.7 | 2022 | [^factbook] | feed:factbook |
+| Religion | Other | 5.1 | 2022 | [^factbook] | feed:factbook |
+| Religion | None | 43.8 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | German | 85.4 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Turkish | 1.8 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Ukrainian | 1.4 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Syrian | 1.1 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Romanian | 1 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Poland | 1 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Other/stateless/unspecified | 8.3 | 2022 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 83522129 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 23.7 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 13.89 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.36 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 80.79 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 5118495916655 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 61283 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 2052030167542 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 1938669129229 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | United States | 160374328955 | US dollars | 10.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 109661719877 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 104658183069 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Poland | 90984868279 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 90179531116 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 83183008995 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 77157176596 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Austria | 73615248241 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Switzerland | 68404052813 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Belgium | 57162293385 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 276830465255 | US dollars | 17.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 256527614914 | US dollars | 16.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 156887729507 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 116774181275 | US dollars | 7.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 78461822417 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 70323117832 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aircraft and spacecraft | 34753779022 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Other chemicals | 33476481791 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel articles | 32947198349 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 32416865399 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 149480011357 | US dollars | 11.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 104131975717 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Poland | 94588852776 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 80931672840 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 79934994449 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Czechia | 73426919553 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 71290393105 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Austria | 56943008296 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Belgium | 55020021012 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Switzerland | 51053660596 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 200350623756 | US dollars | 14.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 166159867544 | US dollars | 12.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 143508299385 | US dollars | 10.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 102565583540 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 71056361545 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 47875806301 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 45140984867 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 37116318026 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 27497763574 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 25680618039 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 2874 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 77.28 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 70.26 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 500470000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 520270000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 3.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 27.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 17.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 10.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 16.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 20.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 3.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Potash, mine production | 3000000 | tonnes | 6.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Salt, mine production | 15000000 | tonnes | 5.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Peat, mine production | 830000 | tonnes | 4.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gypsum, mine production | 4700000 | tonnes | 2.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, refinery production | 610000 | tonnes | 2.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sand And Gravel (Industrial), mine production | 9200000 | tonnes | 2.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Diatomite, mine production | 50000 | tonnes | 2.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, raw steel, production | 38000000 | tonnes | 2.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, pig iron, production | 25000000 | tonnes | 1.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nitrogen (Fixed)—Ammonia, plant production | 2000000 | tonnes | 1.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Selenium, refinery production | 47 | tonnes | 1.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lime, production | 4800000 | tonnes | 1.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cadmium, refinery production | 220 | tonnes | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 131000 | barrels a day | 0.1 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 4337000000 | cubic metres a year | 0.1 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 109741000 | tonnes a year | 1.2 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2029-02 | expected | [^ipu-next] | feed:ipu |
+
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^factbook]: [CIA World Factbook, final edition: Germany](https://github.com/factbook/factbook.json/blob/master/europe/gm.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-gdp]: [World Bank: GDP, Germany](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Germany](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Germany](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Germany](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Germany](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Germany](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Germany](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Germany](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Germany](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2017-09-24]: [IPU Parline: Germany, election of 2017-09-24](https://data.ipu.org/parliament/DE/DE-LC01/election/DE-LC01-E20170924) (checked 2026-12-23 by feed:ipu)
+[^ipu-2021-09-26]: [IPU Parline: Germany, election of 2021-09-26](https://data.ipu.org/parliament/DE/DE-LC01/election/DE-LC01-E20210926) (checked 2026-12-23 by feed:ipu)
+[^ipu-2025-02-23]: [IPU Parline: Germany, election of 2025-02-23](https://data.ipu.org/parliament/DE/DE-LC01/election/DE-LC01-E20250223) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Germany, next expected election](https://data.ipu.org/parliament/DE/DE-LC01/election/DE-LC01-E20250223) (checked 2026-12-23 by feed:ipu)
+[^wikidata-p35]: [Wikidata: Germany, head of state](https://www.wikidata.org/wiki/Q183#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Germany, head of government](https://www.wikidata.org/wiki/Q183#P6) (checked 2026-12-23 by feed:wikidata)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Germany](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Germany](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Germany](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=DE) (checked 2026-12-23 by feed:worldbank)
+[^power-chancellor]: [Wikipedia: Chancellor of Germany](https://en.wikipedia.org/wiki/Chancellor_of_Germany) "Germany has often been referred to as a "chancellor democracy", reflecting the role of the chancellor as Germany's chief executive." (checked 2026-12-23 by agent)
+[^power-first]: [Wikipedia: Konrad Adenauer](https://en.wikipedia.org/wiki/Konrad_Adenauer) "Adenauer was elected Chancellor (head of government) on 15 September 1949" (checked 2026-12-23 by agent)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)

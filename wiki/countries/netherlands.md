@@ -1,0 +1,282 @@
+---
+name: Netherlands
+map: 210
+from: 1886
+iso2: NL
+iso3: NLD
+wikidata: Q55
+factbook: europe/nl.json
+state_title: Monarch
+government_title: Prime Minister
+flag: nl
+government_office: Q3058109
+---
+
+# Netherlands
+
+A monarchy led in practice by the prime minister.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2026-02-23 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| William III | Monarch | 1849-03-17 | 1890-11-23 | [^wikidata-p35] | feed:wikidata |
+| Wilhelmina | Monarch | 1890-11-23 | 1948-09-04 | [^wikidata-p35] | feed:wikidata |
+| Juliana | Monarch | 1948-09-04 | 1980-04-30 | [^wikidata-p35] | feed:wikidata |
+| Beatrix | Monarch | 1980-04-30 | 2013-04-30 | [^wikidata-p35] | feed:wikidata |
+| Willem-Alexander | Monarch | 2013-04-30 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Jan Heemskerk | Prime Minister | 1883-04-23 | 1888-04-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Æneas Mackay Jr. | Prime Minister | 1888-04-20 | 1891-08-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gijsbert van Tienhoven | Prime Minister | 1891-08-21 | 1894-03-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Joan Röell | Prime Minister | 1894-05-09 | 1897-07-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nicolaas Pierson | Prime Minister | 1897-07-27 | 1901-08-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Abraham Kuyper | Prime Minister | 1901-08-01 | 1905-08-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Theo de Meester | Prime Minister | 1905-08-17 | 1908-02-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Theo Heemskerk | Prime Minister | 1908-02-12 | 1913-08-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Pieter Cort van der Linden | Prime Minister | 1913-08-29 | 1918-09-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Charles Ruijs de Beerenbrouck | Prime Minister | 1918-09-09 | 1925-08-04 | [^wikidata-p6] | feed:wikidata |
+| Hendrikus Colijn | Prime Minister | 1925-08-04 | 1926-03-08 | [^wikidata-p6] | feed:wikidata |
+| Dirk Jan de Geer | Prime Minister | 1926-03-08 | 1929-08-10 | [^wikidata-p6] | feed:wikidata |
+| Charles Ruijs de Beerenbrouck | Prime Minister | 1929-08-10 | 1933-05-26 | [^wikidata-p6] | feed:wikidata |
+| Hendrikus Colijn | Prime Minister | 1933-05-26 | 1939-08-10 | [^wikidata-p6] | feed:wikidata |
+| Dirk Jan de Geer | Prime Minister | 1939-08-10 | 1940-09-03 | [^wikidata-p6] | feed:wikidata |
+| Pieter Sjoerds Gerbrandy | Prime Minister | 1940-09-03 | 1945-06-24 | [^wikidata-p6] | feed:wikidata |
+| Willem Schermerhorn | Prime Minister | 1945-06-24 | 1946-07-03 | [^wikidata-p6] | feed:wikidata |
+| Louis Beel | Prime Minister | 1946-07-03 | 1948-08-07 | [^wikidata-p6] | feed:wikidata |
+| Willem Drees | Prime Minister | 1948-08-07 | 1958-12-22 | [^wikidata-p6] | feed:wikidata |
+| Louis Beel | Prime Minister | 1958-12-22 | 1959-05-19 | [^wikidata-p6] | feed:wikidata |
+| Jan de Quay | Prime Minister | 1959-05-19 | 1963-07-24 | [^wikidata-p6] | feed:wikidata |
+| Victor Marijnen | Prime Minister | 1963-07-24 | 1965-04-14 | [^wikidata-p6] | feed:wikidata |
+| Jo Cals | Prime Minister | 1965-04-14 | 1966-11-22 | [^wikidata-p6] | feed:wikidata |
+| Jelle Zijlstra | Prime Minister | 1966-11-22 | 1967-04-05 | [^wikidata-p6] | feed:wikidata |
+| Piet de Jong | Prime Minister | 1967-04-05 | 1971-07-06 | [^wikidata-p6] | feed:wikidata |
+| Barend Biesheuvel | Prime Minister | 1971-07-06 | 1973-05-11 | [^wikidata-p6] | feed:wikidata |
+| Joop den Uyl | Prime Minister | 1973-05-11 | 1977-12-19 | [^wikidata-p6] | feed:wikidata |
+| Dries van Agt | Prime Minister | 1977-12-19 | 1982-11-04 | [^wikidata-p6] | feed:wikidata |
+| Ruud Lubbers | Prime Minister | 1982-11-04 | 1994-08-22 | [^wikidata-p6] | feed:wikidata |
+| Wim Kok | Prime Minister | 1994-08-22 | 2002-07-22 | [^wikidata-p6] | feed:wikidata |
+| Jan Peter Balkenende | Prime Minister | 2002-07-22 | 2010-10-14 | [^wikidata-p6] | feed:wikidata |
+| Mark Rutte | Prime Minister | 2010-10-14 | 2024-07-02 | [^wikidata-p6] | feed:wikidata |
+| Dick Schoof | Prime Minister | 2024-07-02 | 2026-02-23 | [^wikidata-p6] | feed:wikidata |
+| Rob Jetten | Prime Minister | 2026-02-23 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | People's Party for Freedom and Democracy (VVD) | 33 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | Party for Freedom (PVV) | 20 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | Christian Democratic Appeal (CDA) | 19 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | Democrats 66 (D66) | 19 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | Green Left | 14 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | Socialist Party (SP) | 14 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | Labour Party (PvdA) | 9 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | Christian Union (CU) | 5 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | Party for the Animals (PvdD) | 5 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | Party for the over 50 (50Plus) | 4 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | Reformed Political Party (SGP) | 3 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | DENK | 3 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | Forum for Democracy (FvD) | 2 | 2017-03-15 | 2021-03-17 | [^ipu-2017-03-15] | feed:ipu |
+| Parliament | People's Party for Freedom and Democracy (VVD) | 34 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Democrats 66 (D66) | 24 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Party for Freedom (PVV) | 17 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Christian Democratic Appeal (CDA) | 15 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Socialist Party (SP) | 9 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Labour Party (PvdA) | 9 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Green Left | 8 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Forum for Democracy (FvD) | 8 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Party for the Animals (PvdD) | 6 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Christian Union | 5 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Volt | 3 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | JA21 | 3 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Reformed Political Party (SGP) | 3 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | DENK | 3 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Party for the over 50 (50Plus) | 1 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Farmer-Citizen Movement (BoerBurgerBeweging, BBB) | 1 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | BIJ1 | 1 | 2021-03-17 | 2023-11-22 | [^ipu-2021-03-17] | feed:ipu |
+| Parliament | Party for Freedom (PVV) | 37 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | Labour Party (PvdA) | 25 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | People's Party for Freedom and Democracy (VVD) | 24 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | New Social Contract (NSC) | 20 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | Democrats 66 (D66) | 9 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | Farmer-Citizen Movement (BoerBurgerBeweging, BBB) | 7 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | Christian Democratic Appeal (CDA) | 5 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | Socialist Party (SP) | 5 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | Forum for Democracy (FvD) | 3 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | Party for the Animals (PvdD) | 3 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | Christian Union | 3 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | Reformed Political Party (SGP) | 3 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | DENK | 3 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | Volt | 2 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | JA21 | 1 | 2023-11-22 | 2025-10-29 | [^ipu-2023-11-22] | feed:ipu |
+| Parliament | Democrats 66 (D66) | 26 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | Party for Freedom (PVV) | 26 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | People's Party for Freedom and Democracy (VVD) | 22 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | Green Left - Labour Party (PvdA) | 20 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | Christian Democratic Appeal (CDA) | 18 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | JA21 | 9 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | Forum for Democracy (FvD) | 7 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | Farmer-Citizen Movement (BoerBurgerBeweging, BBB) | 4 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | Christian Union (CU) | 3 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | DENK | 3 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | Party for the Animals (PvdD) | 3 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | Reformed Political Party (SGP) | 3 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | Socialist Party (SP) | 3 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | Party for the over 50 (50Plus) | 2 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+| Parliament | Volt | 1 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Dutch (official) |  |  | [^factbook] | feed:factbook |
+| Language | Frisian (official in Fryslan province) |  |  | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 20.1 | 2019 | [^factbook] | feed:factbook |
+| Religion | Protestant (includes Dutch Reformed, Protestant Church of The Netherlands, Calvinist) | 14.8 | 2019 | [^factbook] | feed:factbook |
+| Religion | Muslim | 5 | 2019 | [^factbook] | feed:factbook |
+| Religion | Other (includes Hindu, Buddhist, Jewish) | 5.9 | 2019 | [^factbook] | feed:factbook |
+| Religion | None | 54.1 | 2019 | [^factbook] | feed:factbook |
+| Ethnic group | Dutch | 75.4 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | EU (excluding Dutch) | 6.4 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Turkish | 2.4 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Moroccan | 2.4 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Surinamese | 2.1 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Indonesian | 2 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 9.3 | 2021 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 18087118 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 20.87 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 14.93 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.43 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 81.97 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 1322734530825 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 73131 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 1079455941273 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 940807010331 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Germany | 104131975717 | US dollars | 17.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Belgium | 90790994118 | US dollars | 15.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 37216459470 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 36265006503 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 30209852116 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 27487258930 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Spain | 21284863611 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 20400442345 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Sweden | 19399463749 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Poland | 16946737212 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 85599719421 | US dollars | 14.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 80059543314 | US dollars | 13.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 48083542266 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 34606874748 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 26506802963 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 24705062551 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 23401732899 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Organic chemicals | 17592461452 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Dairy, eggs and honey | 13173985440 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 12094031704 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 104658183069 | US dollars | 15.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 70364765548 | US dollars | 10.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 70237333054 | US dollars | 10.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Belgium | 58812068443 | US dollars | 8.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Kingdom | 32027363038 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 24281414153 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 18804214089 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Norway | 16593590136 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Poland | 15912111848 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 15842091439 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 126453637023 | US dollars | 18.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 82723256019 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 75343984445 | US dollars | 10.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 42229423581 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 39386455705 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 29059825000 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 17985246119 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 16702177020 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Other chemicals | 13637457144 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 12110102185 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 3419 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 82.57 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 88.38 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 134960000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 121110000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 25 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 21.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 5.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 34.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 7.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 3.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Sand And Gravel (Industrial), mine production | 68000000 | tonnes | 15.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cadmium, refinery production | 600 | tonnes | 2.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Salt, mine production | 5400000 | tonnes | 2.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nitrogen (Fixed)—Ammonia, plant production | 2000000 | tonnes | 1.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 70000 | barrels a day | 0.1 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 11788000000 | cubic metres a year | 0.3 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 1761000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2029-10 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Netherlands](https://github.com/factbook/factbook.json/blob/master/europe/nl.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Netherlands](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Netherlands](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Netherlands](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Netherlands](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Netherlands](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Netherlands](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Netherlands](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Netherlands](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Netherlands](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Netherlands](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Netherlands](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Netherlands](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=NL) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2017-03-15]: [IPU Parline: Netherlands, election of 2017-03-15](https://data.ipu.org/parliament/NL/NL-LC01/election/NL-LC01-E20170315) (checked 2026-12-23 by feed:ipu)
+[^ipu-2021-03-17]: [IPU Parline: Netherlands, election of 2021-03-17](https://data.ipu.org/parliament/NL/NL-LC01/election/NL-LC01-E20210317) (checked 2026-12-23 by feed:ipu)
+[^ipu-2023-11-22]: [IPU Parline: Netherlands, election of 2023-11-22](https://data.ipu.org/parliament/NL/NL-LC01/election/NL-LC01-E20231122) (checked 2026-12-23 by feed:ipu)
+[^ipu-2025-10-29]: [IPU Parline: Netherlands, election of 2025-10-29](https://data.ipu.org/parliament/NL/NL-LC01/election/NL-LC01-E20251029) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Netherlands, next expected election](https://data.ipu.org/parliament/NL/NL-LC01/election/NL-LC01-E20251029) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Netherlands, head of state](https://www.wikidata.org/wiki/Q55#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Netherlands, head of government](https://www.wikidata.org/wiki/Q55#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3058109%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Prime Minister of the Netherlands](https://en.wikipedia.org/wiki/Prime_Minister_of_the_Netherlands) "The prime minister is the leading political figure and holder of the de facto highest office in the Netherlands." (checked 2026-12-23 by agent)

@@ -1,0 +1,269 @@
+---
+name: Spain
+map: 230
+from: 1886
+iso2: ES
+iso3: ESP
+wikidata: Q29
+factbook: europe/sp.json
+state_title: Head of state
+government_title: Prime Minister
+flag: es
+state_office: Q3847454
+government_office: Q844587
+---
+
+# Spain
+
+A monarchy governed by the prime minister.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2018-06-02 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Alfonso XIII | Head of state | 1886-05-17 | 1931-04-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| Francisco Franco | Head of state | 1936-10-01 | 1975-11-20 | [^wikidata-p35] | feed:wikidata |
+| Juan Carlos I | Head of state | 1975-11-22 | 2014-06-19 | [^wikidata-p35] | feed:wikidata |
+| Felipe VI | Head of state | 2014-06-19 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| José Sánchez-Guerra y Martínez | Prime Minister | 1922-03-08 | 1922-12-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Joaquín Chapaprieta | Prime Minister | 1935-09-25 | 1935-12-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Augusto Barcia Trelles | Prime Minister | 1936-05-10 | 1936-05-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Santiago Casares Quiroga | Prime Minister | 1936-05-10 | 1936-07-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Luis Carrero Blanco | Prime Minister | 1973-06-09 | 1973-12-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Torcuato Fernández-Miranda | Prime Minister | 1973-12-20 | 1973-12-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Arias Navarro | Prime Minister | 1973-12-31 | 1976-07-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Fernando de Santiago | Prime Minister | 1976-07-02 | 1976-07-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Adolfo Suárez | Prime Minister | 1976-07-03 | 1981-02-25 | [^wikidata-p6] | feed:wikidata |
+| Leopoldo Calvo-Sotelo | Prime Minister | 1981-02-25 | 1982-12-01 | [^wikidata-p6] | feed:wikidata |
+| Felipe González | Prime Minister | 1982-12-01 | 1996-05-04 | [^wikidata-p6] | feed:wikidata |
+| José María Aznar | Prime Minister | 1996-05-04 | 2004-04-16 | [^wikidata-p6] | feed:wikidata |
+| José Luis Rodríguez Zapatero | Prime Minister | 2004-04-16 | 2011-12-21 | [^wikidata-p6] | feed:wikidata |
+| Mariano Rajoy | Prime Minister | 2011-12-21 | 2018-06-01 | [^wikidata-p6] | feed:wikidata |
+| Pedro Sánchez | Prime Minister | 2018-06-02 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | People's Party (PP) | 137 | 2016-06-26 | 2019-04-28 | [^ipu-2016-06-26] | feed:ipu |
+| Parliament | Spanish Socialist Workers' Party (PSOE) | 85 | 2016-06-26 | 2019-04-28 | [^ipu-2016-06-26] | feed:ipu |
+| Parliament | Podemos (We Can") - IU (United Left) - EQUO | 45 | 2016-06-26 | 2019-04-28 | [^ipu-2016-06-26] | feed:ipu |
+| Parliament | Ciudadanos (Citizens", C's) | 32 | 2016-06-26 | 2019-04-28 | [^ipu-2016-06-26] | feed:ipu |
+| Parliament | En Comú Podem (ECP) | 12 | 2016-06-26 | 2019-04-28 | [^ipu-2016-06-26] | feed:ipu |
+| Parliament | Podemos - COMPROMIS - EUPV (United Left of the Valencian Country) | 9 | 2016-06-26 | 2019-04-28 | [^ipu-2016-06-26] | feed:ipu |
+| Parliament | Republican Left of Catalonia (ERC) - CATALUNYA SÍERC-CATSI | 9 | 2016-06-26 | 2019-04-28 | [^ipu-2016-06-26] | feed:ipu |
+| Parliament | Democratic Convergence of Catalonia (CDC) | 8 | 2016-06-26 | 2019-04-28 | [^ipu-2016-06-26] | feed:ipu |
+| Parliament | En Marea coalition (Podemos-En Marea-Anova-EU) | 5 | 2016-06-26 | 2019-04-28 | [^ipu-2016-06-26] | feed:ipu |
+| Parliament | Basque Nationalist Party (EAJ-PNV) | 5 | 2016-06-26 | 2019-04-28 | [^ipu-2016-06-26] | feed:ipu |
+| Parliament | Unite Basque Country (Euskal Herria Bildueh Bildu, EH Bildu) | 2 | 2016-06-26 | 2019-04-28 | [^ipu-2016-06-26] | feed:ipu |
+| Parliament | Canarian Coalition - Canarian Nationalist Party (CCa - PNC) | 1 | 2016-06-26 | 2019-04-28 | [^ipu-2016-06-26] | feed:ipu |
+| Parliament | Spanish Socialist Workers' Party (PSOE) | 123 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | People's Party (PP) | 66 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Ciudadanos (Citizens", C's) | 57 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Podemos (We Can") - IU (United Left) - EQUO | 35 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Vox | 24 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Republican Left of Catalonia (ERC) - Sovereigntists (Sobiranistes) | 15 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | EN COMÚ PODEMEN (ECP) - Guanyem el Canvi | 7 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Junts per Catalunya (“Together for Catalonia”, JxCAT) - Junts | 7 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Basque Nationalist Party (EAJ-PNV) | 6 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Unite Basque Country (Euskal Herria Bildueh Bildu, EH Bildu) | 4 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Canarian Coalition - Canarian Nationalist Party (CCa - PNC) | 2 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Navarra Suma (NA+) | 2 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Compromís 2019 | 1 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Regionalist Party of Cantabria (PRC) | 1 | 2019-04-28 | 2019-11-10 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Spanish Socialist Workers' Party (PSOE) | 120 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | People's Party (PP) | 88 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Vox | 52 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Podemos (We Can") - IU (United Left) | 26 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Republican Left of Catalonia (ERC) - Sovereigntists (Sobiranistes) | 13 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Ciudadanos (Citizens", C's) | 10 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Junts per Catalunya (“Together for Catalonia”, JxCAT) - Junts | 8 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | EN COMÚ PODEMEN (ECP) - Guanyem el Canvi | 7 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Basque Nationalist Party (EAJ-PNV) | 7 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Unite Basque Country (Euskal Herria Bildueh Bildu, EH Bildu) | 5 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Más País - EQUO | 2 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Popular Unity Candidacy - For Rupture (CUP - PR) | 2 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Podemos (We Can") - EU | 2 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Canarian Coalition - Canarian Nationalist Party - New Canaries (CCa - PNC - NC) | 2 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Navarra Suma (NA+) | 2 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Més Compromís | 1 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Galician Nationalist Bloc (BNG) | 1 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | Regionalist Party of Cantabria (PRC) | 1 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | ¡Teruel Existe! | 1 | 2019-11-10 | 2023-07-23 | [^ipu-2019-11-10] | feed:ipu |
+| Parliament | People's Party (PP) | 136 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
+| Parliament | Spanish Socialist Workers' Party (PSOE) | 122 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
+| Parliament | Vox | 33 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
+| Parliament | SUMAR | 31 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
+| Parliament | Republican Left of Catalonia (ERC) | 7 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
+| Parliament | Junts per Catalunya (“Together for Catalonia”, JxCAT) - Junts | 7 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
+| Parliament | Unite Basque Country (Euskal Herria Bildueh Bildu, EH Bildu) | 6 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
+| Parliament | Basque Nationalist Party (EAJ-PNV) | 5 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
+| Parliament | Galician Nationalist Bloc (BNG) | 1 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
+| Parliament | Canarian Coalition | 1 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
+| Parliament | Navarrese People's Union (UPN) | 1 | 2023-07-23 | 2026-11-29 | [^ipu-2023-07-23] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Castilian Spanish (official) | 74 |  | [^factbook] | feed:factbook |
+| Language | Catalan (official in Catalonia, the Balearic Islands, and the Valencian Community) | 17 |  | [^factbook] | feed:factbook |
+| Language | Galician (official in Galicia) | 7 |  | [^factbook] | feed:factbook |
+| Language | Basque (official in the Basque Country and Navarre) | 2 |  | [^factbook] | feed:factbook |
+| Language | Aranese (official in part of Catalonia) <5,000 speakers |  |  | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 58.2 | 2021 | [^factbook] | feed:factbook |
+| Religion | Atheist | 16.2 | 2021 | [^factbook] | feed:factbook |
+| Religion | Agnostic | 10.8 | 2021 | [^factbook] | feed:factbook |
+| Religion | Other | 2.7 | 2021 | [^factbook] | feed:factbook |
+| Religion | Non-believer | 10.5 | 2021 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 1.7 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Spanish | 84.8 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Moroccan | 1.7 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Romanian | 1.2 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 12.3 | 2021 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 49359198 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 21.64 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 12.62 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.1 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 83.89 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 1909685061758 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 38690 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 696621044320 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 623056882118 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | France | 56564458681 | US dollars | 14.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 41062159531 | US dollars | 10.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Portugal | 37180165268 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 34599095513 | US dollars | 8.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 26179155230 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 20611526237 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Morocco | 14328301004 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 12337800335 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Belgium | 11761969565 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Poland | 10266064271 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 65430700331 | US dollars | 16.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 28634908003 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 22855544318 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 21552928304 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 18881724465 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 14666894312 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fruit and nuts | 11629665476 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Meat | 10608325591 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Vegetables | 10084255985 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fats and oils | 9593700678 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 53072122068 | US dollars | 11.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 46155052380 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 43743390627 | US dollars | 9.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 32976661549 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 27546847104 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 21284863611 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Portugal | 19495288256 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Morocco | 13159723052 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Kingdom | 10852895285 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Belgium | 10839691608 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 60754614674 | US dollars | 13.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 48921888644 | US dollars | 10.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 44368278858 | US dollars | 9.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 43279679766 | US dollars | 9.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 22004430124 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 15918347659 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 11748702172 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 11576041777 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 11526450636 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Woven clothes | 11198763969 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 2305 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 67.68 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 78.37 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 287890000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 275100000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 18.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 11.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 20.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 21.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 2.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 21.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 3.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Strontium, mine production | 100000 | tonnes | 22.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gypsum, mine production | 11000000 | tonnes | 6.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Compounds, mine production | 640000 | tonnes | 3.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Diatomite, mine production | 50000 | tonnes | 2.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Pumice And Pumicite, mine production | 300000 | tonnes | 1.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Salt, mine production | 4000000 | tonnes | 1.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sand And Gravel (Industrial), mine production | 6300000 | tonnes | 1.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Fluorspar, mine production | 140000 | tonnes | 1.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Potash, mine production | 450000 | tonnes | 0.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tungsten, mine production | 800 | tonnes | 0.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silicon, ferrosilicon, production | 40000 | tonnes | 0.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Alumina, alumina, refinery production | 810000 | tonnes, dry | 0.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 47000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 34124000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 1280000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2030-11 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Spain](https://github.com/factbook/factbook.json/blob/master/europe/sp.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Spain](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Spain](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Spain](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Spain](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Spain](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Spain](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Spain](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Spain](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Spain](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Spain](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Spain](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Spain](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=ES) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2016-06-26]: [IPU Parline: Spain, election of 2016-06-26](https://data.ipu.org/parliament/ES/ES-LC01/election/ES-LC01-E20160626) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-04-28]: [IPU Parline: Spain, election of 2019-04-28](https://data.ipu.org/parliament/ES/ES-LC01/election/ES-LC01-E20190428) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-11-10]: [IPU Parline: Spain, election of 2019-11-10](https://data.ipu.org/parliament/ES/ES-LC01/election/ES-LC01-E20191110) (checked 2026-12-23 by feed:ipu)
+[^ipu-2023-07-23]: [IPU Parline: Spain, election of 2023-07-23](https://data.ipu.org/parliament/ES/ES-LC01/election/ES-LC01-E20230723) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Spain, next expected election](https://data.ipu.org/parliament/ES/ES-LC01/election/ES-LC01-E20261129) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Spain, head of state](https://www.wikidata.org/wiki/Q29#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3847454%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Spain, head of government](https://www.wikidata.org/wiki/Q29#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ844587%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Prime Minister of Spain](https://en.wikipedia.org/wiki/Prime_Minister_of_Spain) "As chief executive, the prime minister also advises the monarch on the exercise of their royal prerogatives." (checked 2026-12-23 by agent)

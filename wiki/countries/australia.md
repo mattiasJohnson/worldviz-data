@@ -1,0 +1,290 @@
+---
+name: Australia
+map: 900
+from: 1901-01-01
+iso2: AU
+iso3: AUS
+wikidata: Q408
+factbook: australia-oceania/as.json
+state_title: Monarch
+government_title: Prime Minister
+flag: au
+---
+
+# Australia
+
+A federal monarchy where the prime minister governs.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2022-05-23 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| William McKell | Monarch | 1947-03-11 | 1953-05-07 | [^wikidata-p35] | feed:wikidata |
+| Elizabeth II | Monarch | 1952-02-06 | 2022-09-08 | [^wikidata-p35] | feed:wikidata |
+| William Slim | Monarch | 1953-05-08 | 1960-02-01 | [^wikidata-p35] | feed:wikidata |
+| William Morrison | Monarch | 1960-02-02 | 1961-08-02 | [^wikidata-p35] | feed:wikidata |
+| William Sidney | Monarch | 1961-08-03 | 1965-05-06 | [^wikidata-p35] | feed:wikidata |
+| Richard Casey, Baron Casey | Monarch | 1965-05-07 | 1969-04-29 | [^wikidata-p35] | feed:wikidata |
+| Paul Hasluck | Monarch | 1969-04-30 | 1974-07-10 | [^wikidata-p35] | feed:wikidata |
+| John Kerr | Monarch | 1974-07-11 | 1977-12-07 | [^wikidata-p35] | feed:wikidata |
+| Zelman Cowen | Monarch | 1977-12-08 | 1982-07-28 | [^wikidata-p35] | feed:wikidata |
+| Ninian Stephen | Monarch | 1982-07-29 | 1989-02-15 | [^wikidata-p35] | feed:wikidata |
+| Bill Hayden | Monarch | 1989-02-16 | 1996-02-15 | [^wikidata-p35] | feed:wikidata |
+| William Deane | Monarch | 1996-02-16 | 2001-06-28 | [^wikidata-p35] | feed:wikidata |
+| Peter Hollingworth | Monarch | 2001-06-29 | 2003-05-29 | [^wikidata-p35] | feed:wikidata |
+| Michael Jeffery | Monarch | 2003-08-11 | 2008-09-04 | [^wikidata-p35] | feed:wikidata |
+| Quentin Bryce | Monarch | 2008-09-05 | 2014-03-27 | [^wikidata-p35] | feed:wikidata |
+| Charles III | Monarch | 2022-09-08 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Edmund Barton | Prime Minister | 1901-01-01 | 1903-09-24 | [^wikidata-p6] | feed:wikidata |
+| Alfred Deakin | Prime Minister | 1903-09-24 | 1904-04-27 | [^wikidata-p6] | feed:wikidata |
+| Chris Watson | Prime Minister | 1904-04-27 | 1904-08-17 | [^wikidata-p6] | feed:wikidata |
+| George Reid | Prime Minister | 1904-08-18 | 1905-07-05 | [^wikidata-p6] | feed:wikidata |
+| Alfred Deakin | Prime Minister | 1905-07-05 | 1908-11-13 | [^wikidata-p6] | feed:wikidata |
+| Andrew Fisher | Prime Minister | 1908-11-13 | 1909-06-02 | [^wikidata-p6] | feed:wikidata |
+| Alfred Deakin | Prime Minister | 1909-06-02 | 1910-04-29 | [^wikidata-p6] | feed:wikidata |
+| Andrew Fisher | Prime Minister | 1910-04-29 | 1913-06-24 | [^wikidata-p6] | feed:wikidata |
+| Joseph Cook | Prime Minister | 1913-06-24 | 1914-09-17 | [^wikidata-p6] | feed:wikidata |
+| Andrew Fisher | Prime Minister | 1914-09-17 | 1915-10-27 | [^wikidata-p6] | feed:wikidata |
+| Billy Hughes | Prime Minister | 1915-10-27 | 1923-02-09 | [^wikidata-p6] | feed:wikidata |
+| Stanley Bruce | Prime Minister | 1923-02-09 | 1929-10-22 | [^wikidata-p6] | feed:wikidata |
+| James Scullin | Prime Minister | 1929-10-22 | 1932-01-06 | [^wikidata-p6] | feed:wikidata |
+| Joseph Lyons | Prime Minister | 1932-01-06 | 1939-04-07 | [^wikidata-p6] | feed:wikidata |
+| Earle Page | Prime Minister | 1939-04-07 | 1939-04-26 | [^wikidata-p6] | feed:wikidata |
+| Robert Menzies | Prime Minister | 1939-04-26 | 1941-08-29 | [^wikidata-p6] | feed:wikidata |
+| Arthur Fadden | Prime Minister | 1941-08-29 | 1941-10-07 | [^wikidata-p6] | feed:wikidata |
+| John Curtin | Prime Minister | 1941-10-07 | 1945-07-05 | [^wikidata-p6] | feed:wikidata |
+| Frank Forde | Prime Minister | 1945-07-06 | 1945-07-13 | [^wikidata-p6] | feed:wikidata |
+| Ben Chifley | Prime Minister | 1945-07-13 | 1949-12-19 | [^wikidata-p6] | feed:wikidata |
+| Robert Menzies | Prime Minister | 1949-12-19 | 1966-01-26 | [^wikidata-p6] | feed:wikidata |
+| Harold Holt | Prime Minister | 1966-01-26 | 1967-12-19 | [^wikidata-p6] | feed:wikidata |
+| John McEwen | Prime Minister | 1967-12-19 | 1968-01-10 | [^wikidata-p6] | feed:wikidata |
+| John Gorton | Prime Minister | 1968-01-10 | 1971-03-10 | [^wikidata-p6] | feed:wikidata |
+| William McMahon | Prime Minister | 1971-03-10 | 1972-12-05 | [^wikidata-p6] | feed:wikidata |
+| Gough Whitlam | Prime Minister | 1972-12-05 | 1975-11-11 | [^wikidata-p6] | feed:wikidata |
+| Malcolm Fraser | Prime Minister | 1975-11-11 | 1983-03-11 | [^wikidata-p6] | feed:wikidata |
+| Bob Hawke | Prime Minister | 1983-03-11 | 1991-12-20 | [^wikidata-p6] | feed:wikidata |
+| Paul Keating | Prime Minister | 1991-12-20 | 1996-03-11 | [^wikidata-p6] | feed:wikidata |
+| John Howard | Prime Minister | 1996-03-11 | 2007-03-12 | [^wikidata-p6] | feed:wikidata |
+| Kevin Rudd | Prime Minister | 2007-03-12 | 2010-06-24 | [^wikidata-p6] | feed:wikidata |
+| Julia Gillard | Prime Minister | 2010-06-24 | 2013-06-27 | [^wikidata-p6] | feed:wikidata |
+| Kevin Rudd | Prime Minister | 2013-06-27 | 2013-09-18 | [^wikidata-p6] | feed:wikidata |
+| Tony Abbott | Prime Minister | 2013-09-18 | 2015-09-15 | [^wikidata-p6] | feed:wikidata |
+| Malcolm Turnbull | Prime Minister | 2015-09-15 | 2018-08-24 | [^wikidata-p6] | feed:wikidata |
+| Scott Morrison | Prime Minister | 2018-08-24 | 2022-05-23 | [^wikidata-p6] | feed:wikidata |
+| Anthony Albanese | Prime Minister | 2022-05-23 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Liberal National coalition | 76 | 2016-07-02 | 2019-05-18 | [^ipu-2016-07-02] | feed:ipu |
+| Parliament | Australian Labor Party (ALP) | 69 | 2016-07-02 | 2019-05-18 | [^ipu-2016-07-02] | feed:ipu |
+| Parliament | Independents | 2 | 2016-07-02 | 2019-05-18 | [^ipu-2016-07-02] | feed:ipu |
+| Parliament | The Greens | 1 | 2016-07-02 | 2019-05-18 | [^ipu-2016-07-02] | feed:ipu |
+| Parliament | Katter's Australian Party (KAP) | 1 | 2016-07-02 | 2019-05-18 | [^ipu-2016-07-02] | feed:ipu |
+| Parliament | Nick Xenophon Team | 1 | 2016-07-02 | 2019-05-18 | [^ipu-2016-07-02] | feed:ipu |
+| Parliament | Australian Labor Party (ALP) | 77 | 2022-05-21 | 2025-05-03 | [^ipu-2022-05-21] | feed:ipu |
+| Parliament | Liberal National coalition | 58 | 2022-05-21 | 2025-05-03 | [^ipu-2022-05-21] | feed:ipu |
+| Parliament | Independents | 10 | 2022-05-21 | 2025-05-03 | [^ipu-2022-05-21] | feed:ipu |
+| Parliament | The Greens | 4 | 2022-05-21 | 2025-05-03 | [^ipu-2022-05-21] | feed:ipu |
+| Parliament | Centre Alliance | 1 | 2022-05-21 | 2025-05-03 | [^ipu-2022-05-21] | feed:ipu |
+| Parliament | Katter's Australian Party (KAP) | 1 | 2022-05-21 | 2025-05-03 | [^ipu-2022-05-21] | feed:ipu |
+| Parliament | Australian Labor Party (ALP) | 94 | 2025-05-03 |  | [^ipu-2025-05-03] | feed:ipu |
+| Parliament | Liberal National coalition | 43 | 2025-05-03 |  | [^ipu-2025-05-03] | feed:ipu |
+| Parliament | Independents | 10 | 2025-05-03 |  | [^ipu-2025-05-03] | feed:ipu |
+| Parliament | The Greens | 1 | 2025-05-03 |  | [^ipu-2025-05-03] | feed:ipu |
+| Parliament | Centre Alliance | 1 | 2025-05-03 |  | [^ipu-2025-05-03] | feed:ipu |
+| Parliament | Katter's Australian Party (KAP) | 1 | 2025-05-03 |  | [^ipu-2025-05-03] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | English | 72 | 2021 | [^factbook] | feed:factbook |
+| Language | Mandarin | 2.7 | 2021 | [^factbook] | feed:factbook |
+| Language | Arabic | 1.4 | 2021 | [^factbook] | feed:factbook |
+| Language | Vietnamese | 1.3 | 2021 | [^factbook] | feed:factbook |
+| Language | Cantonese | 1.2 | 2021 | [^factbook] | feed:factbook |
+| Language | Other | 15.7 | 2021 | [^factbook] | feed:factbook |
+| Language | Unspecified | 5.7 | 2021 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 20 | 2021 | [^factbook] | feed:factbook |
+| Religion | Protestant | 18.1 | 2021 | [^factbook] | feed:factbook |
+| Religion | Other Christian | 3.5 | 2021 | [^factbook] | feed:factbook |
+| Religion | Muslim | 3.2 | 2021 | [^factbook] | feed:factbook |
+| Religion | Hindu | 2.7 | 2021 | [^factbook] | feed:factbook |
+| Religion | Buddhist | 2.4 | 2021 | [^factbook] | feed:factbook |
+| Religion | Orthodox (Eastern Orthodox 2.1%, Oriental Orthodox 0.2%) | 2.3 | 2021 | [^factbook] | feed:factbook |
+| Religion | Other | 2.1 | 2021 | [^factbook] | feed:factbook |
+| Religion | None | 38.4 | 2021 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 7.3 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | English | 33 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Australian | 29.9 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Irish | 9.5 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Scottish | 8.6 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Chinese | 5.5 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Italian | 4.4 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | German | 4 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Indian | 3.1 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Australian Aboriginal | 2.9 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Greek | 1.7 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Unspecified | 4.7 | 2021 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 27611026 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 18.09 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 17.68 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.48 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 83.05 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 1804898443664 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 65369 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 418484075172 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 417666006732 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | China | 125381052025 | US dollars | 35.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Japan | 49955794620 | US dollars | 14.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 29240254108 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 17898670479 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 15201556876 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 14357041124 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Indonesia | 10073838754 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Singapore | 8205015044 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 7962274088 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Malaysia | 7578272823 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 119044504369 | US dollars | 33.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ores | 100650526261 | US dollars | 28.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 32909230829 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Meat | 14071256711 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cereals | 8428263404 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Inorganic chemicals | 7739508207 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 4705718674 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 4701506185 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Copper | 4334046406 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Salt, stone and cement | 4271803391 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 74806242962 | US dollars | 26.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 33669863077 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 16830681866 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 16377541430 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Thailand | 13827702205 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 12295952049 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Malaysia | 11322609390 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Singapore | 10728303564 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Viet Nam | 7872225780 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 7729436663 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 42776117829 | US dollars | 14.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 40100299483 | US dollars | 14.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 37893236023 | US dollars | 13.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 31638244073 | US dollars | 11.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 10763781889 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 9558024233 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Gold, gems and jewellery | 8994862965 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 7242834864 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 7097294743 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Furniture and lamps | 5517800512 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 5000 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 90.24 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | -211.16 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 286340000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 286340000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 4.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 13.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 19.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 16.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 42.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 2.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Garnet (Industrial), mine production | 350000 | tonnes | 47.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zirconium, mineral concentrates, mine production (thousand metric tons, gross weight) | 400000 | tonnes | 33.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lithium, mine production | 92000 | tonnes | 31.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Bauxite, bauxite, mine production | 97000000 | tonnes, dry | 22.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Alumina, alumina, refinery production | 17000000 | tonnes, dry | 11.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lead, mine production | 480000 | tonnes | 10.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gold, mine production | 280 | tonnes | 8.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zinc, mine production | 1100000 | tonnes | 8.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Manganese, mine production | 1600000 | tonnes | 8.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Rare Earths, mine production | 29000 | tonnes | 7.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Salt, mine production | 12000000 | tonnes | 4.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tin, mine production | 12000 | tonnes | 4.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silver, mine production | 1000 | tonnes | 3.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, mine production | 730000 | tonnes | 3.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cadmium, refinery production | 600 | tonnes | 2.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gypsum, mine production | 4200000 | tonnes | 2.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Aluminum, smelter production | 1500000 | tonnes | 2.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tantalum, mine production | 50 | tonnes | 2.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Compounds, mine production | 400000 | tonnes | 1.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, refinery production | 460000 | tonnes | 1.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sand And Gravel (Industrial), mine production | 5600000 | tonnes | 1.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Antimony, mine production | 1300 | tonnes | 1.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cobalt, mine production | 3700 | tonnes | 1.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nickel, mine production | 45000 | tonnes | 1.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tungsten, mine production | 1000 | tonnes | 1.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sulfur, production, all forms | 900000 | tonnes | 1.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Phosphate Rock, mine production | 2500000 | tonnes | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silicon, metal, production | 47000 | tonnes | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nitrogen (Fixed)—Ammonia, plant production | 1500000 | tonnes | 0.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lime, production | 1900000 | tonnes | 0.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 386000 | barrels a day | 0.4 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 151307000000 | cubic metres a year | 3.7 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 445077000 | tonnes a year | 4.8 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2028-05 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Australia](https://github.com/factbook/factbook.json/blob/master/australia-oceania/as.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Australia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Australia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Australia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Australia](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Australia](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Australia](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Australia](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Australia](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Australia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Australia](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Australia](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Australia](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=AU) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2016-07-02]: [IPU Parline: Australia, election of 2016-07-02](https://data.ipu.org/parliament/AU/AU-LC01/election/AU-LC01-E20160702) (checked 2026-12-23 by feed:ipu)
+[^ipu-2022-05-21]: [IPU Parline: Australia, election of 2022-05-21](https://data.ipu.org/parliament/AU/AU-LC01/election/AU-LC01-E20220521) (checked 2026-12-23 by feed:ipu)
+[^ipu-2025-05-03]: [IPU Parline: Australia, election of 2025-05-03](https://data.ipu.org/parliament/AU/AU-LC01/election/AU-LC01-E20250503) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Australia, next expected election](https://data.ipu.org/parliament/AU/AU-LC01/election/AU-LC01-E20250503) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Australia, head of state](https://www.wikidata.org/wiki/Q408#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Australia, head of government](https://www.wikidata.org/wiki/Q408#P6) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Government of Australia](https://en.wikipedia.org/wiki/Government_of_Australia) "The prime minister is the head of the federal government and is a role which exists by constitutional convention, rather than by law." (checked 2026-12-23 by agent)

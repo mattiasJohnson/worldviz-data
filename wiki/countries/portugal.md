@@ -1,0 +1,313 @@
+---
+name: Portugal
+map: 235
+from: 1886
+iso2: PT
+iso3: PRT
+wikidata: Q45
+factbook: europe/po.json
+state_title: Head of state
+government_title: Prime Minister
+flag: pt
+state_office: Q322459
+government_office: Q1723031
+---
+
+# Portugal
+
+A republic led in practice by the prime minister.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2024-04-02 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Manuel de Arriaga | Head of state | 1911-08-24 | 1915-05-26 | [^wikidata-p35-earlier] | feed:wikidata |
+| Teófilo Braga | Head of state | 1915-05-29 | 1915-10-05 | [^wikidata-p35-earlier] | feed:wikidata |
+| Bernardino Machado | Head of state | 1915-10-05 | 1917-12-05 | [^wikidata-p35-earlier] | feed:wikidata |
+| Sidónio Pais | Head of state | 1918-04-28 | 1918-12-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| João do Canto e Castro | Head of state | 1918-12-16 | 1919-10-05 | [^wikidata-p35-earlier] | feed:wikidata |
+| António José de Almeida | Head of state | 1919-10-05 | 1923-10-05 | [^wikidata-p35-earlier] | feed:wikidata |
+| Manuel Teixeira Gomes | Head of state | 1923-10-06 | 1925-12-11 | [^wikidata-p35-earlier] | feed:wikidata |
+| Bernardino Machado | Head of state | 1925-12-11 | 1926-05-31 | [^wikidata-p35-earlier] | feed:wikidata |
+| José Mendes Cabeçadas | Head of state | 1926-05-31 | 1926-06-17 | [^wikidata-p35-earlier] | feed:wikidata |
+| Manuel Gomes da Costa | Head of state | 1926-06-29 | 1926-07-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| Óscar Carmona | Head of state | 1926-11-16 | 1951-04-18 | [^wikidata-p35-earlier] | feed:wikidata |
+| Francisco Craveiro Lopes | Head of state | 1951-08-09 | 1958-08-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| Américo Tomás | Head of state | 1958-08-09 | 1974-04-25 | [^wikidata-p35-earlier] | feed:wikidata |
+| António de Spínola | Head of state | 1974-05-15 | 1974-09-30 | [^wikidata-p35-earlier] | feed:wikidata |
+| Francisco da Costa Gomes | Head of state | 1974-09-30 | 1976-07-13 | [^wikidata-p35-earlier] | feed:wikidata |
+| António Ramalho Eanes | Head of state | 1976-07-14 | 1986-03-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| Mário Soares | Head of state | 1986-03-09 | 1996-03-09 | [^wikidata-p35] | feed:wikidata |
+| Jorge Sampaio | Head of state | 1996-03-09 | 2006-03-09 | [^wikidata-p35] | feed:wikidata |
+| Aníbal Cavaco Silva | Head of state | 2006-03-09 | 2016-03-09 | [^wikidata-p35] | feed:wikidata |
+| Marcelo Rebelo de Sousa | Head of state | 2016-03-09 | 2026-03-09 | [^wikidata-p35] | feed:wikidata |
+| António José Seguro | Head of state | 2026-03-09 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| João Crisóstomo de Abreu e Sousa | Prime Minister | 1890-10-11 | 1892-01-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Teófilo Braga | Prime Minister | 1910-10-05 | 1911-09-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| João Pinheiro Chagas | Prime Minister | 1911-09-04 | 1911-11-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Augusto de Vasconcelos | Prime Minister | 1911-11-12 | 1912-06-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Duarte Leite | Prime Minister | 1912-06-16 | 1913-01-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Afonso Costa | Prime Minister | 1913-01-09 | 1914-02-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Victor Hugo de Azevedo Coutinho | Prime Minister | 1914-12-12 | 1915-01-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Joaquim Pimenta de Castro | Prime Minister | 1915-01-25 | 1915-05-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| José de Castro | Prime Minister | 1915-05-29 | 1915-11-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Afonso Costa | Prime Minister | 1915-11-29 | 1916-03-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Afonso Costa | Prime Minister | 1917-04-25 | 1917-12-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sidónio Pais | Prime Minister | 1917-12-05 | 1918-12-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| João Tamagnini Barbosa | Prime Minister | 1918-12-23 | 1919-01-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Relvas | Prime Minister | 1919-01-27 | 1919-03-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Domingos Pereira | Prime Minister | 1919-03-30 | 1919-06-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alfredo de Sá Cardoso | Prime Minister | 1919-06-29 | 1920-01-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francisco José Fernandes Costa | Prime Minister | 1920-01-15 | 1920-01-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alfredo de Sá Cardoso | Prime Minister | 1920-01-15 | 1920-01-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Domingos Pereira | Prime Minister | 1920-01-21 | 1920-03-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| António Maria Baptista | Prime Minister | 1920-03-08 | 1920-06-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Ramos Preto | Prime Minister | 1920-06-06 | 1920-06-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| António Maria da Silva | Prime Minister | 1920-06-26 | 1920-07-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| António Granjo | Prime Minister | 1920-07-19 | 1920-11-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Álvaro de Castro | Prime Minister | 1920-11-20 | 1920-11-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Liberato Pinto | Prime Minister | 1920-11-30 | 1921-03-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Bernardino Machado | Prime Minister | 1921-03-02 | 1921-05-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tomé de Barros Queirós | Prime Minister | 1921-05-24 | 1921-08-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| António Granjo | Prime Minister | 1921-08-30 | 1921-10-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel Maria Coelho | Prime Minister | 1921-10-20 | 1921-11-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Maia Pinto | Prime Minister | 1921-11-05 | 1921-12-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francisco Cunha Leal | Prime Minister | 1921-12-16 | 1922-02-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| António Maria da Silva | Prime Minister | 1922-02-06 | 1923-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| António Ginestal Machado | Prime Minister | 1923-11-15 | 1923-12-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Álvaro de Castro | Prime Minister | 1923-12-18 | 1924-07-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alfredo Rodrigues Gaspar | Prime Minister | 1924-07-07 | 1924-11-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Domingues dos Santos | Prime Minister | 1924-11-22 | 1925-02-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vitorino Guimarães | Prime Minister | 1925-02-16 | 1925-07-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| António Maria da Silva | Prime Minister | 1925-07-02 | 1925-08-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Domingos Pereira | Prime Minister | 1925-08-01 | 1925-12-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| António Maria da Silva | Prime Minister | 1925-12-18 | 1926-05-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Manuel Gomes da Costa | Prime Minister | 1926-06-29 | 1926-07-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Óscar Carmona | Prime Minister | 1926-07-09 | 1928-04-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Vicente de Freitas | Prime Minister | 1928-04-18 | 1929-07-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Artur Ivens Ferraz | Prime Minister | 1929-07-08 | 1930-01-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Domingos Oliveira | Prime Minister | 1931-01-21 | 1932-07-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| António de Oliveira Salazar | Prime Minister | 1932-07-05 | 1968-09-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Marcello Caetano | Prime Minister | 1968-09-27 | 1974-04-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Adelino da Palma Carlos | Prime Minister | 1974-05-16 | 1974-07-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vasco Gonçalves | Prime Minister | 1974-07-18 | 1975-09-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Baptista Pinheiro de Azevedo | Prime Minister | 1975-09-19 | 1976-06-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mário Soares | Prime Minister | 1976-07-23 | 1978-08-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alfredo Nobre da Costa | Prime Minister | 1978-08-28 | 1978-11-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| Carlos Mota Pinto | Prime Minister | 1978-11-22 | 1979-08-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Maria de Lourdes Pintasilgo | Prime Minister | 1979-08-01 | 1980-01-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francisco Sá Carneiro | Prime Minister | 1980-01-03 | 1980-12-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Diogo Freitas do Amaral | Prime Minister | 1980-12-04 | 1981-01-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Francisco Pinto Balsemão | Prime Minister | 1981-01-09 | 1983-06-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mário Soares | Prime Minister | 1983-06-09 | 1985-11-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Aníbal Cavaco Silva | Prime Minister | 1985-11-06 | 1995-10-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| António Guterres | Prime Minister | 1995-10-28 | 2002-04-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Manuel Barroso | Prime Minister | 2002-04-06 | 2004-07-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Pedro Santana Lopes | Prime Minister | 2004-07-17 | 2005-03-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| José Sócrates | Prime Minister | 2005-03-12 | 2011-06-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Pedro Passos Coelho | Prime Minister | 2011-06-21 | 2015-11-26 | [^wikidata-p6] | feed:wikidata |
+| António Costa | Prime Minister | 2015-11-26 | 2024-04-02 | [^wikidata-p6] | feed:wikidata |
+| Luís Montenegro | Prime Minister | 2024-04-02 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Social Democratic Party (PPD/PSD) - Democratic and Social Centre - People's Party (CDS-PP) | 102 | 2015-10-04 | 2019-10-06 | [^ipu-2015-10-04] | feed:ipu |
+| Parliament | Socialist Party (PS) | 86 | 2015-10-04 | 2019-10-06 | [^ipu-2015-10-04] | feed:ipu |
+| Parliament | Left Bloc (BE) | 19 | 2015-10-04 | 2019-10-06 | [^ipu-2015-10-04] | feed:ipu |
+| Parliament | Communist Party - Green Coalition (PCP-PEV) | 17 | 2015-10-04 | 2019-10-06 | [^ipu-2015-10-04] | feed:ipu |
+| Parliament | Social Democratic Party (PPD/PSD) | 5 | 2015-10-04 | 2019-10-06 | [^ipu-2015-10-04] | feed:ipu |
+| Parliament | Party for People, Animals and Nature (PAN) | 1 | 2015-10-04 | 2019-10-06 | [^ipu-2015-10-04] | feed:ipu |
+| Parliament | Socialist Party (PS) | 108 | 2019-10-06 | 2022-01-30 | [^ipu-2019-10-06] | feed:ipu |
+| Parliament | Social Democratic Party (PPD/PSD) | 79 | 2019-10-06 | 2022-01-30 | [^ipu-2019-10-06] | feed:ipu |
+| Parliament | Left Bloc (BE) | 19 | 2019-10-06 | 2022-01-30 | [^ipu-2019-10-06] | feed:ipu |
+| Parliament | Communist Party - Green Coalition (PCP-PEV) | 12 | 2019-10-06 | 2022-01-30 | [^ipu-2019-10-06] | feed:ipu |
+| Parliament | Social Democratic Party (PPD/PSD) - Democratic and Social Centre - People's Party (CDS-PP) | 5 | 2019-10-06 | 2022-01-30 | [^ipu-2019-10-06] | feed:ipu |
+| Parliament | Party for People, Animals and Nature (PAN) | 4 | 2019-10-06 | 2022-01-30 | [^ipu-2019-10-06] | feed:ipu |
+| Parliament | Chega (CH) | 1 | 2019-10-06 | 2022-01-30 | [^ipu-2019-10-06] | feed:ipu |
+| Parliament | Liberal Initiative (IL) | 1 | 2019-10-06 | 2022-01-30 | [^ipu-2019-10-06] | feed:ipu |
+| Parliament | LIVRE (L) | 1 | 2019-10-06 | 2022-01-30 | [^ipu-2019-10-06] | feed:ipu |
+| Parliament | Socialist Party (PS) | 120 | 2022-01-30 | 2024-03-10 | [^ipu-2022-01-30] | feed:ipu |
+| Parliament | Social Democratic Party (PPD/PSD) | 72 | 2022-01-30 | 2024-03-10 | [^ipu-2022-01-30] | feed:ipu |
+| Parliament | Chega (CH) | 12 | 2022-01-30 | 2024-03-10 | [^ipu-2022-01-30] | feed:ipu |
+| Parliament | Liberal Initiative (IL) | 8 | 2022-01-30 | 2024-03-10 | [^ipu-2022-01-30] | feed:ipu |
+| Parliament | Communist Party - Green Coalition (PCP-PEV) | 6 | 2022-01-30 | 2024-03-10 | [^ipu-2022-01-30] | feed:ipu |
+| Parliament | Left Bloc (BE) | 5 | 2022-01-30 | 2024-03-10 | [^ipu-2022-01-30] | feed:ipu |
+| Parliament | Social Democratic Party (PPD/PSD) - Democratic and Social Centre - People's Party (CDS-PP) | 3 | 2022-01-30 | 2024-03-10 | [^ipu-2022-01-30] | feed:ipu |
+| Parliament | Social Democratic Party (PPD/PSD) - Democratic and Social Centre - People's Party (CDS-PP) - People's Monarchist Party (PPM) | 2 | 2022-01-30 | 2024-03-10 | [^ipu-2022-01-30] | feed:ipu |
+| Parliament | LIVRE (L) | 1 | 2022-01-30 | 2024-03-10 | [^ipu-2022-01-30] | feed:ipu |
+| Parliament | Party for People, Animals and Nature (PAN) | 1 | 2022-01-30 | 2024-03-10 | [^ipu-2022-01-30] | feed:ipu |
+| Parliament | Socialist Party (PS) | 78 | 2024-03-10 | 2025-05-18 | [^ipu-2024-03-10] | feed:ipu |
+| Parliament | Social Democratic Party (PPD/PSD) - Democratic and Social Centre - People's Party (CDS-PP) - People's Monarchist Party (PPM) | 77 | 2024-03-10 | 2025-05-18 | [^ipu-2024-03-10] | feed:ipu |
+| Parliament | Chega (CH) | 50 | 2024-03-10 | 2025-05-18 | [^ipu-2024-03-10] | feed:ipu |
+| Parliament | Liberal Initiative (IL) | 8 | 2024-03-10 | 2025-05-18 | [^ipu-2024-03-10] | feed:ipu |
+| Parliament | Left Bloc (BE) | 5 | 2024-03-10 | 2025-05-18 | [^ipu-2024-03-10] | feed:ipu |
+| Parliament | Communist Party - Green Coalition (PCP-PEV) | 4 | 2024-03-10 | 2025-05-18 | [^ipu-2024-03-10] | feed:ipu |
+| Parliament | LIVRE (L) | 4 | 2024-03-10 | 2025-05-18 | [^ipu-2024-03-10] | feed:ipu |
+| Parliament | Social Democratic Party (PPD/PSD) - Democratic and Social Centre - People's Party (CDS-PP) | 3 | 2024-03-10 | 2025-05-18 | [^ipu-2024-03-10] | feed:ipu |
+| Parliament | Party for People, Animals and Nature (PAN) | 1 | 2024-03-10 | 2025-05-18 | [^ipu-2024-03-10] | feed:ipu |
+| Parliament | Social Democratic Party (PPD/PSD) - Democratic and Social Centre - People's Party (CDS-PP) | 88 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
+| Parliament | Chega (CH) | 60 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
+| Parliament | Socialist Party (PS) | 58 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
+| Parliament | Liberal Initiative (IL) | 9 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
+| Parliament | LIVRE (L) | 6 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
+| Parliament | Communist Party - Green Coalition (PCP-PEV) | 3 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
+| Parliament | Social Democratic Party (PPD/PSD) - Democratic and Social Centre - People's Party (CDS-PP) - People's Monarchist Party (PPM) | 3 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
+| Parliament | Left Bloc (BE) | 1 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
+| Parliament | Party for People, Animals and Nature (PAN) | 1 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
+| Parliament | Together for the People (JPP) | 1 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Portuguese (official) |  |  | [^factbook] | feed:factbook |
+| Language | Mirandese (official, but locally used) |  |  | [^factbook] | feed:factbook |
+| Religion | Catholic | 68.1 | 2021 | [^factbook] | feed:factbook |
+| Religion | Not applicable | 12.9 | 2021 | [^factbook] | feed:factbook |
+| Religion | No religion | 12 | 2021 | [^factbook] | feed:factbook |
+| Religion | No response | 2.2 | 2021 | [^factbook] | feed:factbook |
+| Religion | Protestant | 1.8 | 2021 | [^factbook] | feed:factbook |
+| Religion | Other | 1 | 2021 | [^factbook] | feed:factbook |
+| Religion | Other Christians (less than 1%) |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Orthodox |  | 2021 | [^factbook] | feed:factbook |
+| Religion | Muslim |  | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Portuguese | 95 |  | [^factbook] | feed:factbook |
+| Ethnic group | Citizens from Portugal’s former colonies in Africa |  |  | [^factbook] | feed:factbook |
+| Ethnic group | Asia (Han Chinese) |  |  | [^factbook] | feed:factbook |
+| Ethnic group | South America (Brazilian) and other foreign born | 5 |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 11405627 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 24.94 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 12.71 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.41 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 82.38 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 348643001618 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 30568 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 151306752318 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 148724695650 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Spain | 19495288256 | US dollars | 22.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 9951238671 | US dollars | 11.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 9375673064 | US dollars | 10.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 6384267487 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 4468624180 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 3913192907 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 2933815733 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Morocco | 2674676541 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Belgium | 1982990982 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Poland | 1368273699 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 11174739811 | US dollars | 13.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 8433795228 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 5966103595 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 3839052101 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 3812509632 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 3786193576 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Knitted clothes | 2735233903 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 2551158921 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Paper | 2487995641 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel articles | 2296942837 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Spain | 37180165268 | US dollars | 32.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 12923082390 | US dollars | 11.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 8381899972 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 6105406171 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 5891292686 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 5741076677 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Belgium | 3505850076 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 3505716529 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 2603856824 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Ireland | 2097038558 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 13640733793 | US dollars | 11.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 11890323871 | US dollars | 10.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 10977380750 | US dollars | 9.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 10511252601 | US dollars | 9.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 4952377308 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 4091085374 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 3817095832 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 3658856212 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 2643260301 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Fish and seafood | 2480793339 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 1721 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 58.54 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 74.23 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 51130000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 60440000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 29.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 26.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 17.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 7.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 16.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 2.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Tungsten, mine production | 700 | tonnes | 0.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 8000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2029-09 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Portugal](https://github.com/factbook/factbook.json/blob/master/europe/po.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Portugal](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Portugal](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Portugal](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Portugal](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Portugal](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Portugal](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Portugal](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Portugal](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Portugal](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Portugal](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Portugal](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Portugal](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=PT) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2015-10-04]: [IPU Parline: Portugal, election of 2015-10-04](https://data.ipu.org/parliament/PT/PT-LC01/election/PT-LC01-E20151004) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-10-06]: [IPU Parline: Portugal, election of 2019-10-06](https://data.ipu.org/parliament/PT/PT-LC01/election/PT-LC01-E20191006) (checked 2026-12-23 by feed:ipu)
+[^ipu-2022-01-30]: [IPU Parline: Portugal, election of 2022-01-30](https://data.ipu.org/parliament/PT/PT-LC01/election/PT-LC01-E20220130) (checked 2026-12-23 by feed:ipu)
+[^ipu-2024-03-10]: [IPU Parline: Portugal, election of 2024-03-10](https://data.ipu.org/parliament/PT/PT-LC01/election/PT-LC01-E20240310) (checked 2026-12-23 by feed:ipu)
+[^ipu-2025-05-18]: [IPU Parline: Portugal, election of 2025-05-18](https://data.ipu.org/parliament/PT/PT-LC01/election/PT-LC01-E20250518) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Portugal, next expected election](https://data.ipu.org/parliament/PT/PT-LC01/election/PT-LC01-E20250518) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Portugal, head of state](https://www.wikidata.org/wiki/Q45#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ322459%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Portugal, head of government](https://www.wikidata.org/wiki/Q45#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1723031%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Prime Minister of Portugal](https://en.wikipedia.org/wiki/Prime_Minister_of_Portugal) "the prime minister is the country's leading political figure and de facto chief executive" (checked 2026-12-23 by agent)

@@ -1,0 +1,235 @@
+---
+name: South Korea
+map: 732
+from: 1948-08-15
+iso2: KR
+iso3: KOR
+wikidata: Q884
+factbook: east-n-southeast-asia/ks.json
+usgs: Korea, Republic of
+flag: kr
+one_office: yes
+government_title: President
+state_title: President
+---
+
+# South Korea
+
+A republic led by its president, who appoints a prime minister.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 2025-06-04 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Syngman Rhee | President | 1948-07-24 | 1960-04-27 | [^wikidata-p35] | feed:wikidata |
+| Yun Po-sun | President | 1960-08-13 | 1962-03-24 | [^wikidata-p35] | feed:wikidata |
+| Park Chung Hee | President | 1963-12-17 | 1979-10-26 | [^wikidata-p35] | feed:wikidata |
+| Choi Kyu-hah | President | 1979-12-26 | 1980-08-16 | [^wikidata-p35] | feed:wikidata |
+| Chun Doo-hwan | President | 1980-08-27 | 1988-02-24 | [^wikidata-p35] | feed:wikidata |
+| Roh Tae-woo | President | 1988-02-25 | 1993-02-24 | [^wikidata-p35] | feed:wikidata |
+| Kim Young-sam | President | 1993-02-25 | 1998-02-24 | [^wikidata-p35] | feed:wikidata |
+| Kim Dae-jung | President | 1998-02-25 | 2003-02-24 | [^wikidata-p35] | feed:wikidata |
+| Roh Moo-hyun | President | 2003-02-25 | 2008-02-24 | [^wikidata-p35] | feed:wikidata |
+| Lee Myung-bak | President | 2008-02-25 | 2013-02-24 | [^wikidata-p35] | feed:wikidata |
+| Park Geun-hye | President | 2013-02-25 | 2017-03-10 | [^wikidata-p35] | feed:wikidata |
+| Moon Jae-in | President | 2017-05-10 | 2022-05-09 | [^wikidata-p35] | feed:wikidata |
+| Yoon Suk Yeol | President | 2022-05-10 | 2025-04-04 | [^wikidata-p35] | feed:wikidata |
+| Lee Jae Myung | President | 2025-06-04 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Syngman Rhee | President | 1948-07-24 | 1960-04-27 | [^wikidata-p6] | feed:wikidata |
+| Yun Po-sun | President | 1960-08-13 | 1962-03-24 | [^wikidata-p6] | feed:wikidata |
+| Park Chung Hee | President | 1963-12-17 | 1979-10-26 | [^wikidata-p6] | feed:wikidata |
+| Choi Kyu-hah | President | 1979-12-26 | 1980-08-16 | [^wikidata-p6] | feed:wikidata |
+| Chun Doo-hwan | President | 1980-08-27 | 1988-02-24 | [^wikidata-p6] | feed:wikidata |
+| Roh Tae-woo | President | 1988-02-25 | 1993-02-24 | [^wikidata-p6] | feed:wikidata |
+| Kim Young-sam | President | 1993-02-25 | 1998-02-24 | [^wikidata-p6] | feed:wikidata |
+| Kim Dae-jung | President | 1998-02-25 | 2003-02-24 | [^wikidata-p6] | feed:wikidata |
+| Roh Moo-hyun | President | 2003-02-25 | 2008-02-24 | [^wikidata-p6] | feed:wikidata |
+| Lee Myung-bak | President | 2008-02-25 | 2013-02-24 | [^wikidata-p6] | feed:wikidata |
+| Park Geun-hye | President | 2013-02-25 | 2017-03-10 | [^wikidata-p6] | feed:wikidata |
+| Moon Jae-in | President | 2017-05-10 | 2022-05-09 | [^wikidata-p6] | feed:wikidata |
+| Yoon Suk Yeol | President | 2022-05-10 | 2025-04-04 | [^wikidata-p6] | feed:wikidata |
+| Lee Jae Myung | President | 2025-06-04 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Minjoo Party of Korea | 123 | 2016-04-13 | 2020-04-15 | [^ipu-2016-04-13] | feed:ipu |
+| Parliament | Saenuri Party | 122 | 2016-04-13 | 2020-04-15 | [^ipu-2016-04-13] | feed:ipu |
+| Parliament | People's Party | 38 | 2016-04-13 | 2020-04-15 | [^ipu-2016-04-13] | feed:ipu |
+| Parliament | Independents | 11 | 2016-04-13 | 2020-04-15 | [^ipu-2016-04-13] | feed:ipu |
+| Parliament | Justice Party | 6 | 2016-04-13 | 2020-04-15 | [^ipu-2016-04-13] | feed:ipu |
+| Parliament | Minjoo Party of Korea | 163 | 2020-04-15 | 2024-04-10 | [^ipu-2020-04-15] | feed:ipu |
+| Parliament | United Future Party | 84 | 2020-04-15 | 2024-04-10 | [^ipu-2020-04-15] | feed:ipu |
+| Parliament | Future Korea Party | 19 | 2020-04-15 | 2024-04-10 | [^ipu-2020-04-15] | feed:ipu |
+| Parliament | Citizen Party | 17 | 2020-04-15 | 2024-04-10 | [^ipu-2020-04-15] | feed:ipu |
+| Parliament | Justice Party | 6 | 2020-04-15 | 2024-04-10 | [^ipu-2020-04-15] | feed:ipu |
+| Parliament | Independents | 5 | 2020-04-15 | 2024-04-10 | [^ipu-2020-04-15] | feed:ipu |
+| Parliament | Parti Minjoo ouvert | 3 | 2020-04-15 | 2024-04-10 | [^ipu-2020-04-15] | feed:ipu |
+| Parliament | People’s Party | 3 | 2020-04-15 | 2024-04-10 | [^ipu-2020-04-15] | feed:ipu |
+| Parliament | Democratic Party of Korea | 161 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
+| Parliament | People Power Party | 90 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
+| Parliament | People Future Party | 18 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
+| Parliament | Democratic Alliance | 14 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
+| Parliament | Rebuilding Korea Party | 12 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
+| Parliament | New Reform Party | 3 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
+| Parliament | New Future Party | 1 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
+| Parliament | Progressive Party | 1 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Korean |  |  | [^factbook] | feed:factbook |
+| Language | English |  |  | [^factbook] | feed:factbook |
+| Religion | Protestant | 17 | 2021 | [^factbook] | feed:factbook |
+| Religion | Buddhist | 16 | 2021 | [^factbook] | feed:factbook |
+| Religion | Catholic | 6 | 2021 | [^factbook] | feed:factbook |
+| Religion | None | 60 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Korean |  |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 51684564 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 20.33 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 10.2 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 0.75 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 83.63 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 1881747723984 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 36408 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 865374763887 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 762503279460 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | China | 136024403509 | US dollars | 18.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 130693747714 | US dollars | 18.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Viet Nam | 58315763804 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 38836657149 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China, Hong Kong SAR | 36250162556 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Japan | 29977090340 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Singapore | 23226085650 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 19631868504 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Australia | 16377541430 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Mexico | 14605019305 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 232964011688 | US dollars | 32.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 94736867762 | US dollars | 13.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 84308483443 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 54929270436 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 36779388923 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 25882507049 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ships | 25812814728 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Organic chemicals | 23323290590 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 15249062313 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 11253683086 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 138865135438 | US dollars | 22.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 70658580358 | US dollars | 11.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 41218783901 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Saudi Arabia | 31510008261 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Australia | 29240254108 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 28981756827 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Viet Nam | 28443529612 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 20581489163 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Arab Emirates | 17930839369 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Qatar | 14208423371 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 160649358863 | US dollars | 26.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 111768530756 | US dollars | 18.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 66830122029 | US dollars | 10.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 21801033941 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 19137722326 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Ores | 18921304198 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 14153350727 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 14027247518 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 12712917550 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Inorganic chemicals | 10150928507 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 5564 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 77.91 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 83.24 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 624660000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 624660000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 29.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 6.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 27.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 31.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 1 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Cadmium, refinery production | 4300 | tonnes | 18.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Indium, refinery production | 180 | tonnes | 16.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zeolites (Natural), mine production | 160000 | tonnes | 12.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Bismuth, refinery production | 1000 | tonnes | 6.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Diatomite, mine production | 120000 | tonnes | 4.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Talc And Pyrophyllite, mine production | 300000 | tonnes | 4.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Rhenium, mine production | 3000 | kilograms | 3.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sulfur, production, all forms | 3100000 | tonnes | 3.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Feldspar And Nepheline Syenite, mine production | 1000000 | tonnes | 3.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, pig iron, production | 41000000 | tonnes | 3.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, raw steel, production | 60000000 | tonnes | 3.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, refinery production | 610000 | tonnes | 2.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lime, production | 5000000 | tonnes | 1.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cement, production | 37000000 | tonnes | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 38000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 55127000 | cubic metres a year |  | 2021 | [^factbook] | feed:factbook |
+| Coal, production | 16081000 | tonnes a year | 0.2 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| President | national | 2030-03-27 | expected | [^election-president] | agent |
+| Parliament | national | 2028-04 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: South Korea](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/ks.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, South Korea](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, South Korea](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, South Korea](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, South Korea](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, South Korea](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, South Korea](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, South Korea](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, South Korea](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, South Korea](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, South Korea](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, South Korea](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, South Korea](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=KR) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2016-04-13]: [IPU Parline: South Korea, election of 2016-04-13](https://data.ipu.org/parliament/KR/KR-LC01/election/KR-LC01-E20160413) (checked 2026-12-23 by feed:ipu)
+[^ipu-2020-04-15]: [IPU Parline: South Korea, election of 2020-04-15](https://data.ipu.org/parliament/KR/KR-LC01/election/KR-LC01-E20200415) (checked 2026-12-23 by feed:ipu)
+[^ipu-2024-04-10]: [IPU Parline: South Korea, election of 2024-04-10](https://data.ipu.org/parliament/KR/KR-LC01/election/KR-LC01-E20240410) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: South Korea, next expected election](https://data.ipu.org/parliament/KR/KR-LC01/election/KR-LC01-E20240410) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: South Korea, head of state](https://www.wikidata.org/wiki/Q884#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: South Korea, head of government](https://www.wikidata.org/wiki/Q884#P6) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: President of South Korea](https://en.wikipedia.org/wiki/President_of_South_Korea) "The President of South Korea wields significant power with limited checks and balances" (checked 2026-12-23 by agent)
+[^election-president]: [Wikipedia: 2030 South Korean presidential election](https://en.wikipedia.org/wiki/2030_South_Korean_presidential_election) "Presidential elections are scheduled to be held in South Korea on 27 March 2030" (checked 2026-12-23 by agent)

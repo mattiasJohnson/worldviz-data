@@ -1,0 +1,54 @@
+---
+name: Saarland
+country: germany
+map: DE-SL
+from: 1957
+nuts: DEC
+government_title: Minister-President
+parliament: Landtag
+---
+
+# Saarland
+
+A state of the Federal Republic of Germany since 1957. Its capital is Saarbrücken.[^state]
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Anke Rehlinger | Minister-President (SPD) | 2022-04-25 |  | [^head-2022-04-25] | feed:german-states |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Landtag | Social Democratic Party (SPD) | 29 | 2022 |  | [^seats-2022] | feed:german-states |
+| Landtag | Christian Democratic Union (CDU) | 19 | 2022 |  | [^seats-2022] | feed:german-states |
+| Landtag | Alternative for Germany (AfD) | 3 | 2022 |  | [^seats-2022] | feed:german-states |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 1012141 | people | 2025 | [^eurostat-population] | feed:eurostat |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 42756700000 | euro | 2024 | [^eurostat-gdp-euro] | feed:eurostat |
+| GDP per person | 42200 | euro | 2024 | [^eurostat-gdp-per-person-euro] | feed:eurostat |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Landtag election | regional | 2027-04-18 | confirmed | [^next-election] | feed:german-states |
+
+[^state]: [Wikipedia: States of Germany](https://en.wikipedia.org/wiki/States_of_Germany) "Saarland SL 1957 Saarbrücken" (checked 2026-12-23 by agent)
+[^head-2022-04-25]: [Wikipedia: Minister-president (Germany)](https://en.wikipedia.org/wiki/Minister-president_%28Germany%29) "Saarland ... Anke Rehlinger ... SPD ... 25 April 2022" (checked 2026-12-23 by feed:german-states)
+[^seats-2022]: [Wikipedia: Composition of the German state parliaments](https://en.wikipedia.org/wiki/Composition_of_the_German_state_parliaments) "Saarland 51 (26) 19 29 3 - - - - - - 2022 2027" (checked 2026-12-23 by feed:german-states)
+[^next-election]: [Wikipedia: 2027 Saarland state election](https://en.wikipedia.org/wiki/2027_Saarland_state_election) "will be held on 18 April 2027" (checked 2026-12-23 by feed:german-states)
+[^eurostat-gdp-euro]: [Eurostat, nama_10r_2gdp: Saarland (DEC)](https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table) (checked 2026-12-23 by feed:eurostat)
+[^eurostat-gdp-per-person-euro]: [Eurostat, nama_10r_2gdp: Saarland (DEC)](https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table) (checked 2026-12-23 by feed:eurostat)
+[^eurostat-population]: [Eurostat, demo_r_d2jan: Saarland (DEC)](https://ec.europa.eu/eurostat/databrowser/view/demo_r_d2jan/default/table) (checked 2026-12-23 by feed:eurostat)

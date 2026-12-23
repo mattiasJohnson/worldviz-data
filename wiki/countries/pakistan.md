@@ -1,0 +1,282 @@
+---
+name: Pakistan
+map: 770
+from: 1947-08-15
+iso2: PK
+iso3: PAK
+wikidata: Q843
+factbook: south-asia/pk.json
+state_title: Head of state
+government_title: Prime Minister
+flag: pk
+state_office: Q473984
+government_office: Q735575
+---
+
+# Pakistan
+
+A federal republic with an elected government, where the head of the army is seen as the most powerful person.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Asim Munir | Chief of the Army Staff | 2022-11-29 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Iskander Mirza | Head of state | 1956-03-23 | 1958-10-27 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ayub Khan | Head of state | 1958-10-27 | 1969-03-25 | [^wikidata-p35-earlier] | feed:wikidata |
+| Yahya Khan | Head of state | 1969-03-25 | 1971-12-20 | [^wikidata-p35-earlier] | feed:wikidata |
+| Zulfikar Ali Bhutto | Head of state | 1971-12-20 | 1973-08-13 | [^wikidata-p35-earlier] | feed:wikidata |
+| Fazal Elahi Chaudhry | Head of state | 1973-08-14 | 1978-09-16 | [^wikidata-p35-earlier] | feed:wikidata |
+| Zia-ul-Haq | Head of state | 1978-09-16 | 1988-08-17 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ghulam Ishaq Khan | Head of state | 1988-08-17 | 1993-07-18 | [^wikidata-p35-earlier] | feed:wikidata |
+| Wasim Sajjad | Head of state | 1993-07-18 | 1993-11-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| Farooq Leghari | Head of state | 1993-11-14 | 1997-12-02 | [^wikidata-p35-earlier] | feed:wikidata |
+| Wasim Sajjad | Head of state | 1997-12-02 | 1998-01-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Rafiq Tarar | Head of state | 1998-01-01 | 2001-06-20 | [^wikidata-p35-earlier] | feed:wikidata |
+| Pervez Musharraf | Head of state | 2001-06-20 | 2008-08-18 | [^wikidata-p35-earlier] | feed:wikidata |
+| Muhammad Mian Soomro | Head of state | 2008-08-18 | 2008-09-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| Asif Ali Zardari | Head of state | 2008-09-09 | 2013 | [^wikidata-p35-earlier] | feed:wikidata |
+| Mamnoon Hussain | Head of state | 2013 | 2018 | [^wikidata-p35] | feed:wikidata |
+| Arif Alvi | Head of state | 2018 | 2024 | [^wikidata-p35] | feed:wikidata |
+| Asif Ali Zardari | Head of state | 2024 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Liaquat Ali Khan | Prime Minister | 1947-08-15 | 1951-10-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Khwaja Nazimuddin | Prime Minister | 1951-10-17 | 1953-04-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mohammad Ali Bogra | Prime Minister | 1953-04-17 | 1955-08-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Chaudhri Muhammad Ali | Prime Minister | 1955-08-12 | 1956-09-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Huseyn Suhrawardy | Prime Minister | 1956-09-12 | 1957-10-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ayub Khan | Prime Minister | 1958-10-24 | 1958-10-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nurul Amin | Prime Minister | 1971-12-07 | 1971-12-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Zulfikar Ali Bhutto | Prime Minister | 1973-08-14 | 1977-07-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Muhammad Khan Junejo | Prime Minister | 1985-03-24 | 1988-05-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Benazir Bhutto | Prime Minister | 1988-12-02 | 1990-08-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nawaz Sharif | Prime Minister | 1990-11-06 | 1993-04-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Benazir Bhutto | Prime Minister | 1993-10-19 | 1996-11-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nawaz Sharif | Prime Minister | 1997-02-17 | 1999-10-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Pervez Musharraf | Prime Minister | 1999-10-12 | 2002-11-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Zafarullah Khan Jamali | Prime Minister | 2002-11-23 | 2004-06-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Shujaat Hussain | Prime Minister | 2004-06-30 | 2004-08-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Shaukat Aziz | Prime Minister | 2004-08-20 | 2007-11-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Yousaf Raza Gillani | Prime Minister | 2008-03-24 | 2012-06-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Raja Pervez Ashraf | Prime Minister | 2012-06-22 | 2013-03-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Mir Hazar Khan Khosa | Prime Minister | 2013-03-25 | 2013-06-05 | [^wikidata-p6] | feed:wikidata |
+| Nawaz Sharif | Prime Minister | 2013-06-05 | 2017-07-28 | [^wikidata-p6] | feed:wikidata |
+| Shahid Khaqan Abbasi | Prime Minister | 2017-08-01 | 2018-05-31 | [^wikidata-p6] | feed:wikidata |
+| Nasirul Mulk | Prime Minister | 2018-06-01 | 2018-08-18 | [^wikidata-p6] | feed:wikidata |
+| Imran Khan | Prime Minister | 2018-08-18 | 2022-04-10 | [^wikidata-p6] | feed:wikidata |
+| Shehbaz Sharif | Prime Minister | 2022-04-11 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Pakistan Muslim League (PML-N) | 157 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Pakistan People's Party Parliamentarians (PPPP) | 39 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Pakistan Tehreek-e-Insaf (PTI) | 35 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Independents | 27 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Muttahida Quami Movement (MQM) | 23 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Not listed by the source | 19 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Jamiat Ulama-e-Islam (F) (JUI-F) | 15 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Pakistan Muslim League (Functional) | 6 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Pashtoonkhwa Milli Awami Party (PMAP) | 4 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Jamaat-e-Islami Pakistan (JIP) | 4 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | National Patriotic Party (NPP) | 3 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Pakistan Muslim League | 2 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Qaumi Watan Party (Sherpao) | 1 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Pakistan Muslim League (Zia-ul-Huq) | 1 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | National Party | 1 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Awami Muslim League Pakistan (AMLP) | 1 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Awami Jamhuri Ittehad Pakistan (AJIP) | 1 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Awami National Party (ANP) | 1 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Balochistan National Party (Awami) | 1 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | All Pakistan Muslim League (APML) | 1 | 2013-05-11 | 2018-07-25 | [^ipu-2013-05-11] | feed:ipu |
+| Parliament | Pakistan Tehreek-e-Insaf (PTI) | 157 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Pakistan Muslim League-Nawaz (PML-N) | 84 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Pakistan People's Party Parliamentarians (PPPP) | 54 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Muttahida Majlis-e-Amal Pakistan (MMAP) | 16 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Muttahida Quami Movement Pakistan (MQMP) | 7 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Pakistan Muslim League (PML) | 5 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Balochistan Awami Party (BAP) | 5 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Independents | 4 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Balochistan National Party (BNP) | 4 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Grand Democratic Alliance (GDA) | 3 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Awami Muslim League Pakistan (AMLP) | 1 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Awami National Party (ANP) | 1 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Jamhoori Wattan Party (JWP) | 1 | 2018-07-25 | 2024-02-08 | [^ipu-2018-07-25] | feed:ipu |
+| Parliament | Independents | 101 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | Pakistan Muslim League-Nawaz (PML-N) | 75 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | Not listed by the source | 73 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | Pakistan People's Party Parliamentarians (PPPP) | 54 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | Muttahida Quami Movement Pakistan (MQMP) | 17 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | Jamiat Ulama-e-Islam Pakistan - JUI-P | 4 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | Pakistan Muslim League (PML) | 3 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | Istehkam-e-Pakistan Party - IPP | 2 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | Balochistan National Party (BNP) | 2 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | Majlis Wahdat-e-Muslimeen Pakistan – MWM (P) | 1 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | Pakistan Muslim League (Zia) -  PML (Z) | 1 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | Balochistan National Party (Awami) | 1 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | National Party | 1 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+| Parliament | Pashtoonkhwa Milli Awami Party (PMAP) | 1 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Punjabi | 38.8 |  | [^factbook] | feed:factbook |
+| Language | Pashto (alternate name, Pashtu) | 18.2 |  | [^factbook] | feed:factbook |
+| Language | Sindhi | 14.6 |  | [^factbook] | feed:factbook |
+| Language | Saraiki (a Punjabi variant) | 12.2 |  | [^factbook] | feed:factbook |
+| Language | Urdu | 7.1 |  | [^factbook] | feed:factbook |
+| Language | Balochi | 3 |  | [^factbook] | feed:factbook |
+| Language | Hindko | 2.4 |  | [^factbook] | feed:factbook |
+| Language | Brahui | 1.2 |  | [^factbook] | feed:factbook |
+| Language | Other | 2.4 |  | [^factbook] | feed:factbook |
+| Religion | Muslim | 96.4 | 2020 | [^factbook] | feed:factbook |
+| Religion | Hindu | 1.6 | 2020 | [^factbook] | feed:factbook |
+| Religion | Christian | 1.4 | 2020 | [^factbook] | feed:factbook |
+| Religion | Scheduled castes (less than 1%) |  | 2020 | [^factbook] | feed:factbook |
+| Religion | Qadiani/Ahmadi |  | 2020 | [^factbook] | feed:factbook |
+| Religion | Other |  | 2020 | [^factbook] | feed:factbook |
+| Religion | Sikh. |  | 2020 | [^factbook] | feed:factbook |
+| Ethnic group | Punjabi | 44.7 |  | [^factbook] | feed:factbook |
+| Ethnic group | Pashtun (Pathan) | 15.4 |  | [^factbook] | feed:factbook |
+| Ethnic group | Sindhi | 14.1 |  | [^factbook] | feed:factbook |
+| Ethnic group | Saraiki | 8.4 |  | [^factbook] | feed:factbook |
+| Ethnic group | Muhajirs | 7.6 |  | [^factbook] | feed:factbook |
+| Ethnic group | Baloch | 3.6 |  | [^factbook] | feed:factbook |
+| Ethnic group | Other | 6.3 |  | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 255219554 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 4.36 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 36.24 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 3.55 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 67.8 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 408629049469 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 1601 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 40778165381 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 70430628255 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | United States | 5472583525 | US dollars | 14.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 2910913049 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 2555581239 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 2289740937 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Arab Emirates | 1763105703 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Spain | 1558980325 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Afghanistan | 1512982529 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 1393047617 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 1117338311 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 1103684356 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Knitted clothes | 5709809092 | US dollars | 15.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Other textiles | 5553080835 | US dollars | 15.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Woven clothes | 4875247657 | US dollars | 13.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cereals | 4367337577 | US dollars | 11.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cotton | 2830248272 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Copper | 1125849108 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 853978418 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Leather goods | 793011307 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Salt, stone and cement | 619985469 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 570110515 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 18478155774 | US dollars | 28.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Arab Emirates | 5657893774 | US dollars | 8.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Saudi Arabia | 4503316551 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Qatar | 3836199080 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Indonesia | 3439391708 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 2133126514 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Kuwait | 2075356104 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 1376426732 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Singapore | 1329929155 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Morocco | 1264198090 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 18211544769 | US dollars | 28.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 6632374881 | US dollars | 10.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 3737992054 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 3447097973 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Fats and oils | 3332673487 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 2867414307 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 2601641223 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cotton | 2372834093 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 1976206591 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Inorganic chemicals | 1324176802 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 388.74 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 57.43 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 30.4 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 195030000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 195510000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 12.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 20.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 2.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 18.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 21 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 14.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 9.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Nitrogen (Fixed)—Ammonia, plant production | 3800000 | tonnes | 2.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Barite, mine production | 100000 | tonnes | 1.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Salt, mine production | 3100000 | tonnes | 1.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Fluorspar, mine production | 50000 | tonnes | 0.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 91000 | barrels a day | 0.1 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 27476000000 | cubic metres a year | 0.7 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 13765000 | tonnes a year | 0.1 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2029-02 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Pakistan](https://github.com/factbook/factbook.json/blob/master/south-asia/pk.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Pakistan](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Pakistan](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Pakistan](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Pakistan](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Pakistan](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Pakistan](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Pakistan](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Pakistan](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Pakistan](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Pakistan](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Pakistan](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Pakistan](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=PK) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2013-05-11]: [IPU Parline: Pakistan, election of 2013-05-11](https://data.ipu.org/parliament/PK/PK-LC01/election/PK-LC01-E20130511) (checked 2026-12-23 by feed:ipu)
+[^ipu-2018-07-25]: [IPU Parline: Pakistan, election of 2018-07-25](https://data.ipu.org/parliament/PK/PK-LC01/election/PK-LC01-E20180725) (checked 2026-12-23 by feed:ipu)
+[^ipu-2024-02-08]: [IPU Parline: Pakistan, election of 2024-02-08](https://data.ipu.org/parliament/PK/PK-LC01/election/PK-LC01-E20240208) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Pakistan, next expected election](https://data.ipu.org/parliament/PK/PK-LC01/election/PK-LC01-E20240208) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Pakistan, head of state](https://www.wikidata.org/wiki/Q843#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ473984%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Pakistan, head of government](https://www.wikidata.org/wiki/Q843#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ735575%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Chief of the Army Staff (Pakistan)](https://en.wikipedia.org/wiki/Chief_of_the_Army_Staff_%28Pakistan%29) "the position is seen as the most powerful office in the country. ... The incumbent COAS is Asim Munir, serving in this capacity since 29 November 2022." (checked 2026-12-23 by agent)

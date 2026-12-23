@@ -1,0 +1,810 @@
+{
+"2": {
+"n": "United States"
+},
+"3": {
+"n": "Alaska"
+},
+"4": {
+"n": "Hawaii"
+},
+"6": {
+"n": "Puerto Rico"
+},
+"20": {
+"n": "Canada"
+},
+"21": {
+"n": "Newfoundland"
+},
+"31": {
+"n": "Bahamas"
+},
+"40": {
+"n": "Cuba"
+},
+"41": {
+"n": "Haiti"
+},
+"42": {
+"n": "Dominican Republic"
+},
+"51": {
+"n": "Jamaica"
+},
+"52": {
+"n": "Trinidad and Tobago"
+},
+"53": {
+"n": "Barbados"
+},
+"65": {
+"n": "Guadeloupe"
+},
+"66": {
+"n": "Martinique"
+},
+"70": {
+"n": "Mexico"
+},
+"80": {
+"n": "Belize"
+},
+"90": {
+"n": "Guatemala"
+},
+"91": {
+"n": "Honduras"
+},
+"92": {
+"n": "El Salvador"
+},
+"93": {
+"n": "Nicaragua"
+},
+"94": {
+"n": "Costa Rica"
+},
+"95": {
+"n": "Panama"
+},
+"100": {
+"n": "Colombia"
+},
+"101": {
+"n": "Venezuela"
+},
+"110": {
+"n": "Guyana"
+},
+"115": {
+"n": "Suriname"
+},
+"120": {
+"n": "French Guyana"
+},
+"130": {
+"n": "Ecuador"
+},
+"135": {
+"n": "Peru"
+},
+"140": {
+"n": "Brazil"
+},
+"145": {
+"n": "Bolivia"
+},
+"150": {
+"n": "Paraguay"
+},
+"155": {
+"n": "Chile"
+},
+"160": {
+"n": "Argentina"
+},
+"165": {
+"n": "Uruguay"
+},
+"200": {
+"n": "United Kingdom"
+},
+"205": {
+"n": "Ireland"
+},
+"210": {
+"n": "Netherlands"
+},
+"211": {
+"n": "Belgium"
+},
+"212": {
+"n": "Luxembourg"
+},
+"220": {
+"n": "France"
+},
+"225": {
+"n": "Switzerland"
+},
+"230": {
+"n": "Spain"
+},
+"235": {
+"n": "Portugal"
+},
+"255": {
+"n": "Germany"
+},
+"260": {
+"n": "Germany",
+"past": [
+[
+"West Germany",
+"1949-01-01",
+"1990-10-02"
+]
+]
+},
+"265": {
+"n": "East Germany"
+},
+"290": {
+"n": "Poland"
+},
+"291": {
+"n": "Danzig"
+},
+"300": {
+"n": "Austria-Hungary"
+},
+"305": {
+"n": "Austria"
+},
+"310": {
+"n": "Hungary"
+},
+"315": {
+"n": "Czechoslovakia"
+},
+"316": {
+"n": "Czechia"
+},
+"317": {
+"n": "Slovakia"
+},
+"325": {
+"n": "Italy"
+},
+"338": {
+"n": "Malta"
+},
+"339": {
+"n": "Albania"
+},
+"340": {
+"n": "Serbia"
+},
+"341": {
+"n": "Montenegro"
+},
+"343": {
+"n": "North Macedonia"
+},
+"344": {
+"n": "Croatia"
+},
+"345": {
+"n": "Yugoslavia"
+},
+"346": {
+"n": "Bosnia and Herzegovina"
+},
+"347": {
+"n": "Kosovo"
+},
+"349": {
+"n": "Slovenia"
+},
+"350": {
+"n": "Greece"
+},
+"352": {
+"n": "Cyprus"
+},
+"355": {
+"n": "Bulgaria"
+},
+"359": {
+"n": "Moldova"
+},
+"360": {
+"n": "Romania"
+},
+"365": {
+"n": "Russia",
+"past": [
+[
+"Russian Empire",
+"1886-01-01",
+"1917-11-07"
+],
+[
+"Soviet Russia",
+"1917-11-08",
+"1922-12-29"
+],
+[
+"Soviet Union",
+"1922-12-30",
+"1991-12-25"
+]
+]
+},
+"366": {
+"n": "Estonia"
+},
+"367": {
+"n": "Latvia"
+},
+"368": {
+"n": "Lithuania"
+},
+"369": {
+"n": "Ukraine"
+},
+"370": {
+"n": "Belarus"
+},
+"371": {
+"n": "Armenia"
+},
+"372": {
+"n": "Georgia"
+},
+"373": {
+"n": "Azerbaijan"
+},
+"375": {
+"n": "Finland"
+},
+"380": {
+"n": "Sweden"
+},
+"385": {
+"n": "Norway"
+},
+"390": {
+"n": "Denmark"
+},
+"395": {
+"n": "Iceland"
+},
+"402": {
+"n": "Cape Verde"
+},
+"404": {
+"n": "Guinea-Bissau"
+},
+"411": {
+"n": "Equatorial Guinea"
+},
+"420": {
+"n": "Gambia"
+},
+"430": {
+"n": "French West Africa"
+},
+"432": {
+"n": "Mali"
+},
+"433": {
+"n": "Senegal"
+},
+"434": {
+"n": "Benin"
+},
+"435": {
+"n": "Mauritania"
+},
+"436": {
+"n": "Niger"
+},
+"437": {
+"n": "Côte d'Ivoire"
+},
+"438": {
+"n": "Guinea"
+},
+"439": {
+"n": "Burkina Faso"
+},
+"450": {
+"n": "Liberia"
+},
+"451": {
+"n": "Sierra Leone"
+},
+"452": {
+"n": "Ghana"
+},
+"460": {
+"n": "German Togoland"
+},
+"461": {
+"n": "Togo"
+},
+"462": {
+"n": "British Togoland"
+},
+"470": {
+"n": "Kamerun"
+},
+"471": {
+"n": "Cameroon"
+},
+"472": {
+"n": "British Cameroons"
+},
+"475": {
+"n": "Nigeria"
+},
+"481": {
+"n": "Gabon"
+},
+"482": {
+"n": "Central African Republic"
+},
+"483": {
+"n": "Chad"
+},
+"484": {
+"n": "Congo"
+},
+"490": {
+"n": "DR Congo",
+"past": [
+[
+"Zaire",
+"1971-10-27",
+"1997-05-16"
+]
+]
+},
+"500": {
+"n": "Uganda"
+},
+"501": {
+"n": "Kenya"
+},
+"510": {
+"n": "Tanzania"
+},
+"511": {
+"n": "Zanzibar"
+},
+"515": {
+"n": "Rwanda-Urundi"
+},
+"516": {
+"n": "Burundi"
+},
+"517": {
+"n": "Rwanda"
+},
+"520": {
+"n": "Somalia"
+},
+"521": {
+"n": "British Somaliland"
+},
+"522": {
+"n": "Djibouti"
+},
+"530": {
+"n": "Ethiopia"
+},
+"531": {
+"n": "Eritrea"
+},
+"540": {
+"n": "Angola"
+},
+"541": {
+"n": "Mozambique"
+},
+"550": {
+"n": "Federation of Rhodesia and Nyasaland"
+},
+"551": {
+"n": "Zambia"
+},
+"552": {
+"n": "Zimbabwe"
+},
+"553": {
+"n": "Malawi"
+},
+"560": {
+"n": "South Africa"
+},
+"561": {
+"n": "Cape Colony"
+},
+"562": {
+"n": "Natal"
+},
+"563": {
+"n": "Transvaal"
+},
+"564": {
+"n": "Orange Free State"
+},
+"565": {
+"n": "Namibia"
+},
+"570": {
+"n": "Lesotho"
+},
+"571": {
+"n": "Botswana"
+},
+"572": {
+"n": "Eswatini"
+},
+"580": {
+"n": "Madagascar"
+},
+"581": {
+"n": "Comoros"
+},
+"585": {
+"n": "Reunion"
+},
+"590": {
+"n": "Mauritius"
+},
+"600": {
+"n": "Morocco"
+},
+"602": {
+"n": "Spanish Morocco"
+},
+"609": {
+"n": "Spanish Sahara"
+},
+"610": {
+"n": "Spanish West Africa"
+},
+"615": {
+"n": "Algeria"
+},
+"616": {
+"n": "Tunisia"
+},
+"620": {
+"n": "Libya"
+},
+"625": {
+"n": "Sudan"
+},
+"626": {
+"n": "South Sudan"
+},
+"630": {
+"n": "Iran",
+"past": [
+[
+"Persia",
+"1886-01-01",
+"1935-03-20"
+]
+]
+},
+"640": {
+"n": "Türkiye",
+"past": [
+[
+"Ottoman Empire",
+"1886-01-01",
+"1923-10-28"
+]
+]
+},
+"645": {
+"n": "Iraq"
+},
+"651": {
+"n": "Egypt"
+},
+"652": {
+"n": "Syria"
+},
+"660": {
+"n": "Lebanon"
+},
+"663": {
+"n": "Jordan"
+},
+"665": {
+"n": "Palestine"
+},
+"666": {
+"n": "Israel"
+},
+"670": {
+"n": "Saudi Arabia"
+},
+"678": {
+"n": "Yemen"
+},
+"680": {
+"n": "Yemen, People's Republic of"
+},
+"681": {
+"n": "Aden"
+},
+"690": {
+"n": "Kuwait"
+},
+"692": {
+"n": "Bahrain"
+},
+"694": {
+"n": "Qatar"
+},
+"696": {
+"n": "United Arab Emirates"
+},
+"698": {
+"n": "Oman"
+},
+"700": {
+"n": "Afghanistan"
+},
+"701": {
+"n": "Turkmenistan"
+},
+"702": {
+"n": "Tajikistan"
+},
+"703": {
+"n": "Kyrgyzstan"
+},
+"704": {
+"n": "Uzbekistan"
+},
+"705": {
+"n": "Kazakhstan"
+},
+"710": {
+"n": "China"
+},
+"711": {
+"n": "Tibet"
+},
+"712": {
+"n": "Mongolia"
+},
+"713": {
+"n": "Taiwan"
+},
+"730": {
+"n": "Korea"
+},
+"731": {
+"n": "North Korea"
+},
+"732": {
+"n": "South Korea"
+},
+"740": {
+"n": "Japan"
+},
+"750": {
+"n": "India"
+},
+"760": {
+"n": "Bhutan"
+},
+"770": {
+"n": "Pakistan"
+},
+"771": {
+"n": "Bangladesh"
+},
+"775": {
+"n": "Myanmar"
+},
+"780": {
+"n": "Sri Lanka"
+},
+"781": {
+"n": "Maldives"
+},
+"790": {
+"n": "Nepal"
+},
+"800": {
+"n": "Thailand"
+},
+"811": {
+"n": "Cambodia"
+},
+"812": {
+"n": "Laos"
+},
+"815": {
+"n": "Vietnam"
+},
+"816": {
+"n": "Vietnam",
+"past": [
+[
+"North Vietnam",
+"1954-01-01",
+"1976-07-01"
+]
+]
+},
+"817": {
+"n": "South Vietnam"
+},
+"820": {
+"n": "Malaysia"
+},
+"821": {
+"n": "Federated Malay States"
+},
+"822": {
+"n": "Unfederated Malay States"
+},
+"823": {
+"n": "Sabah"
+},
+"824": {
+"n": "Sarawak"
+},
+"827": {
+"n": "Straits Settlements"
+},
+"830": {
+"n": "Singapore"
+},
+"835": {
+"n": "Brunei"
+},
+"840": {
+"n": "Philippines"
+},
+"850": {
+"n": "Indonesia"
+},
+"851": {
+"n": "West Irian"
+},
+"860": {
+"n": "Timor-Leste"
+},
+"900": {
+"n": "Australia"
+},
+"901": {
+"n": "New South Wales"
+},
+"902": {
+"n": "Western Australia"
+},
+"903": {
+"n": "South Australia"
+},
+"904": {
+"n": "Victoria"
+},
+"905": {
+"n": "Queensland"
+},
+"906": {
+"n": "Tasmania"
+},
+"910": {
+"n": "Papua New Guinea"
+},
+"911": {
+"n": "Papua"
+},
+"912": {
+"n": "New Guinea"
+},
+"920": {
+"n": "New Zealand"
+},
+"930": {
+"n": "New Caledonia"
+},
+"940": {
+"n": "Solomon Islands"
+},
+"950": {
+"n": "Fiji"
+},
+"960": {
+"n": "French Polynesia"
+},
+"1201": {
+"n": "Inini"
+},
+"3461": {
+"n": "Bosnia"
+},
+"3462": {
+"n": "Herzegovina"
+},
+"4781": {
+"n": "Lagos"
+},
+"4782": {
+"n": "Oil Rivers Protectorate"
+},
+"4783": {
+"n": "Southern Nigeria"
+},
+"4784": {
+"n": "Northern Nigeria"
+},
+"5200": {
+"n": "Italian Somaliland"
+},
+"5518": {
+"n": "Northeastern Rhodesia"
+},
+"5519": {
+"n": "Northwestern Rhodesia"
+},
+"5612": {
+"n": "British Bechuanaland"
+},
+"6021": {
+"n": "Southern zone of Spanish Morocco"
+},
+"6511": {
+"n": "Gaza"
+},
+"6631": {
+"n": "West Bank"
+},
+"6801": {
+"n": "Federation of South Arabia"
+},
+"6812": {
+"n": "East Aden Protectorate"
+},
+"7020": {
+"n": "Bokhara"
+},
+"7030": {
+"n": "Khiva"
+},
+"7351": {
+"n": "Southern Sakhalin Island"
+},
+"7506": {
+"n": "Jammu and Kashmir"
+},
+"7708": {
+"n": "Kashmir"
+},
+"8201": {
+"n": "Perak"
+},
+"8202": {
+"n": "Selangore"
+},
+"8203": {
+"n": "Pahang"
+},
+"9401": {
+"n": "German Solomon Islands"
+}
+}

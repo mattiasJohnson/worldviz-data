@@ -1,0 +1,258 @@
+---
+name: Russia
+map: 365
+from: 1991-12-26
+iso2: RU
+iso3: RUS
+wikidata: Q159
+factbook: central-asia/rs.json
+state_title: President
+government_title: Prime Minister
+flag: ru
+---
+
+# Russia
+
+A federal republic. Vladimir Putin has led it in practice since 1999, including the years when he was prime minister.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Vladimir Putin | President, and Prime Minister from 2008 to 2012 | 1999 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Boris Yeltsin | President | 1991-07-10 | 1999-12-31 | [^wikidata-p35] | feed:wikidata |
+| Vladimir Putin | President | 2000-05-07 | 2008-05-07 | [^wikidata-p35] | feed:wikidata |
+| Dmitry Medvedev | President | 2008-05-07 | 2012-05-07 | [^wikidata-p35] | feed:wikidata |
+| Vladimir Putin | President | 2012-05-07 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Boris Yeltsin | Prime Minister | 1991-11-06 | 1992-06-15 | [^wikidata-p6] | feed:wikidata |
+| Yegor Gaidar | Prime Minister | 1992-06-15 | 1992-12-15 | [^wikidata-p6] | feed:wikidata |
+| Viktor Chernomyrdin | Prime Minister | 1992-12-14 | 1998-03-23 | [^wikidata-p6] | feed:wikidata |
+| Sergey Kiriyenko | Prime Minister | 1998-03-23 | 1998-08-23 | [^wikidata-p6] | feed:wikidata |
+| Viktor Chernomyrdin | Prime Minister | 1998-08-23 | 1998-09-11 | [^wikidata-p6] | feed:wikidata |
+| Yevgeny Primakov | Prime Minister | 1998-09-11 | 1999-05-12 | [^wikidata-p6] | feed:wikidata |
+| Sergei Stepashin | Prime Minister | 1999-05-12 | 1999-08-09 | [^wikidata-p6] | feed:wikidata |
+| Vladimir Putin | Prime Minister | 1999-08-09 | 2000-05-07 | [^wikidata-p6] | feed:wikidata |
+| Mikhail Kasyanov | Prime Minister | 2000-05-07 | 2004-02-24 | [^wikidata-p6] | feed:wikidata |
+| Viktor Khristenko | Prime Minister | 2004-02-24 | 2004-03-05 | [^wikidata-p6] | feed:wikidata |
+| Mikhail Fradkov | Prime Minister | 2004-03-05 | 2007-09-14 | [^wikidata-p6] | feed:wikidata |
+| Viktor Zubkov | Prime Minister | 2007-09-14 | 2008-05-08 | [^wikidata-p6] | feed:wikidata |
+| Vladimir Putin | Prime Minister | 2008-05-08 | 2012-05-07 | [^wikidata-p6] | feed:wikidata |
+| Viktor Zubkov | Prime Minister | 2012-05-07 | 2012-05-08 | [^wikidata-p6] | feed:wikidata |
+| Dmitry Medvedev | Prime Minister | 2012-05-08 | 2020-01-16 | [^wikidata-p6] | feed:wikidata |
+| Mikhail Mishustin | Prime Minister | 2020-01-16 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | United Russia | 343 | 2016-09-18 | 2021-09-19 | [^ipu-2016-09-18] | feed:ipu |
+| Parliament | Communist Party (KPRF) | 42 | 2016-09-18 | 2021-09-19 | [^ipu-2016-09-18] | feed:ipu |
+| Parliament | Liberal Democratic Party of Russia (LDPR) | 39 | 2016-09-18 | 2021-09-19 | [^ipu-2016-09-18] | feed:ipu |
+| Parliament | A Just Russia | 23 | 2016-09-18 | 2021-09-19 | [^ipu-2016-09-18] | feed:ipu |
+| Parliament | Rodina (Motherland) | 1 | 2016-09-18 | 2021-09-19 | [^ipu-2016-09-18] | feed:ipu |
+| Parliament | Civic Platform (Grazhdanskaya Platforma) | 1 | 2016-09-18 | 2021-09-19 | [^ipu-2016-09-18] | feed:ipu |
+| Parliament | Independents | 1 | 2016-09-18 | 2021-09-19 | [^ipu-2016-09-18] | feed:ipu |
+| Parliament | United Russia | 326 | 2021-09-19 | 2026-09-18 | [^ipu-2021-09-19] | feed:ipu |
+| Parliament | Communist Party (KPRF) | 57 | 2021-09-19 | 2026-09-18 | [^ipu-2021-09-19] | feed:ipu |
+| Parliament | A Just Russia | 28 | 2021-09-19 | 2026-09-18 | [^ipu-2021-09-19] | feed:ipu |
+| Parliament | Liberal Democratic Party of Russia (LDPR) | 23 | 2021-09-19 | 2026-09-18 | [^ipu-2021-09-19] | feed:ipu |
+| Parliament | New People | 15 | 2021-09-19 | 2026-09-18 | [^ipu-2021-09-19] | feed:ipu |
+| Parliament | Independents | 1 | 2021-09-19 | 2026-09-18 | [^ipu-2021-09-19] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Russian (official) | 85.7 | 2010 | [^factbook] | feed:factbook |
+| Language | Tatar | 3.2 | 2010 | [^factbook] | feed:factbook |
+| Language | Chechen | 1 | 2010 | [^factbook] | feed:factbook |
+| Language | Other | 10.1 | 2010 | [^factbook] | feed:factbook |
+| Religion | Russian Orthodox (15-20%) |  | 2006 | [^factbook] | feed:factbook |
+| Religion | Muslim (10-15%) |  | 2006 | [^factbook] | feed:factbook |
+| Religion | Other Christian | 2 | 2006 | [^factbook] | feed:factbook |
+| Ethnic group | Russian | 77.7 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Tatar | 3.7 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Ukrainian | 1.4 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Bashkir | 1.1 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Chuvash | 1 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Chechen | 1 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 10.2 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Unspecified | 3.9 | 2010 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 143513328 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 17.79 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 17.03 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.42 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 73.44 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 2561310169359 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 17547 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 466237273304 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 397181687664 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | China | 129580478960 | US dollars | 34.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 66387358521 | US dollars | 17.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 25937416445 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Kazakhstan | 18235638119 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Brazil | 12207141530 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Armenia | 9237566939 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Uzbekistan | 7705242367 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 6870122686 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China, Hong Kong SAR | 6429105897 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Egypt | 6007182808 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 234418044359 | US dollars | 62.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 18816473060 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fertilisers | 15025735916 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 12341866667 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cereals | 10707196108 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 7894302417 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fats and oils | 6415970683 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ores | 6054568026 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fish and seafood | 5742794711 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Wood | 5656735487 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 113868811719 | US dollars | 56.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Kazakhstan | 9545229952 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 8499736998 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 8134100216 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 4837883942 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 4585563813 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 4523764705 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Armenia | 3135276014 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Uzbekistan | 2984775655 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Poland | 2958837397 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 37020713953 | US dollars | 18.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 29272943777 | US dollars | 14.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 20498616067 | US dollars | 10.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 11787014527 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 7508401188 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 6996554968 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 5058990244 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Inorganic chemicals | 5032136111 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Fruit and nuts | 4410953115 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Shoes | 3910881613 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 5727 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 89.76 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | -70.73 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 1192790000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 1176110000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 18.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 16.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 0.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 44.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 18.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 1.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Diamond (Industrial), mine production | 16000000 | carats | 42.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Asbestos, mine production | 310000 | tonnes | 32.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gemstones, mine production | 21000000 | carats | 30.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Antimony, mine production | 32000 | tonnes | 29.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Potash, mine production | 10000000 | tonnes | 20.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Vanadium, mine production | 21000 | tonnes | 19.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Peat, mine production | 1800000 | tonnes | 10.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zeolites (Natural), mine production | 130000 | tonnes | 10.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Helium, Production | 18000000 | cubic metres | 9.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gold, mine production | 310 | tonnes | 9.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nitrogen (Fixed)—Ammonia, plant production | 15000000 | tonnes | 9.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sulfur, production, all forms | 7500000 | tonnes | 8.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Vermiculite, mine production | 40000 | tonnes | 8.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Selenium, refinery production | 320 | tonnes | 8.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silicon, ferrosilicon, production | 420000 | tonnes | 8.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Compounds, mine production | 1700000 | tonnes | 8.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Titanium Sponge Metal, production | 25000 | tonnes | 6.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tellurium, refinery production | 67 | tonnes | 6.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lead, mine production | 260000 | tonnes | 5.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, mine production | 1300000 | tonnes | 5.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Phosphate Rock, mine production | 14000000 | tonnes | 5.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Metal, smelter production | 60000 | tonnes | 5.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Aluminum, smelter production | 3900000 | tonnes | 5.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nickel, mine production | 200000 | tonnes | 5.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silver, mine production | 1200 | tonnes | 4.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cadmium, refinery production | 1000 | tonnes | 4.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, pig iron, production | 47000000 | tonnes | 3.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, raw steel, production | 65000000 | tonnes | 3.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, refinery production | 950000 | tonnes | 3.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zinc, mine production | 430000 | tonnes | 3.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gypsum, mine production | 4300000 | tonnes | 2.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Barite, mine production | 230000 | tonnes | 2.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Salt, mine production | 7000000 | tonnes | 2.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cobalt, mine production | 7700 | tonnes | 2.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tungsten, mine production | 2000 | tonnes | 2.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Feldspar And Nepheline Syenite, mine production | 650000 | tonnes | 2.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Diatomite, mine production | 50000 | tonnes | 2.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Alumina, alumina, refinery production | 2900000 | tonnes, dry | 1.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sand And Gravel (Industrial), mine production | 7300000 | tonnes | 1.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cement, production | 59000000 | tonnes | 1.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tin, mine production | 4500 | tonnes | 1.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Graphite (Natural), mine production | 25000 | tonnes | 1.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Bauxite, bauxite, mine production | 5700000 | tonnes, dry | 1.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tantalum, mine production | 30 | tonnes | 1.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Arsenic, production (arsenic trioxide, gross weight) | 500 | tonnes | 0.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silicon, metal, production | 35000 | tonnes | 0.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gallium, primary production | 6000 | kilograms | 0.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Rare Earths, mine production | 2600 | tonnes | 0.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Indium, refinery production | 5 | tonnes | 0.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Molybdenum, mine production | 1300 | tonnes | 0.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 10879000 | barrels a day | 10.9 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 613447000000 | cubic metres a year | 14.8 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 531130000 | tonnes a year | 5.7 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2031-09 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Russia](https://github.com/factbook/factbook.json/blob/master/central-asia/rs.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Russia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Russia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Russia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Russia](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Russia](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Russia](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Russia](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Russia](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Russia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Russia](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Russia](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Russia](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=RU) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2016-09-18]: [IPU Parline: Russia, election of 2016-09-18](https://data.ipu.org/parliament/RU/RU-LC01/election/RU-LC01-E20160918) (checked 2026-12-23 by feed:ipu)
+[^ipu-2021-09-19]: [IPU Parline: Russia, election of 2021-09-19](https://data.ipu.org/parliament/RU/RU-LC01/election/RU-LC01-E20210919) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Russia, next expected election](https://data.ipu.org/parliament/RU/RU-LC01/election/RU-LC01-E20260918) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Russia, head of state](https://www.wikidata.org/wiki/Q159#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Russia, head of government](https://www.wikidata.org/wiki/Q159#P6) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: President of Russia](https://en.wikipedia.org/wiki/President_of_Russia) "The current president is Vladimir Putin, who has been the de facto leader of the federation since 1999." (checked 2026-12-23 by agent)

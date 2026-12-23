@@ -1,0 +1,262 @@
+---
+name: South Africa
+map: 560
+from: 1910-05-31
+iso2: ZA
+iso3: ZAF
+wikidata: Q258
+factbook: africa/sf.json
+state_title: Head of state
+flag: za
+state_office: Q890030 Q273884
+government_office: Q1511951 Q273884
+government_title: Head of government
+---
+
+# South Africa
+
+A republic where the president is both head of state and head of government.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 2018-02-15 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| C. R. Swart | Head of state | 1961-05-31 | 1967-06-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Tom Naudé | Head of state | 1967-06-01 | 1968-04-10 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jim Fouché | Head of state | 1968-04-10 | 1975-04-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jan de Klerk | Head of state | 1975-04-09 | 1975-04-19 | [^wikidata-p35-earlier] | feed:wikidata |
+| Nico Diederichs | Head of state | 1975-04-19 | 1978-08-21 | [^wikidata-p35-earlier] | feed:wikidata |
+| Marais Viljoen | Head of state | 1978-08-21 | 1978-10-10 | [^wikidata-p35-earlier] | feed:wikidata |
+| John Vorster | Head of state | 1978-10-10 | 1979-06-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Marais Viljoen | Head of state | 1979-06-04 | 1984-09-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| P. W. Botha | Head of state | 1984-09-03 | 1989-08-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| Chris Heunis | Head of state | 1989-01-19 | 1989-03-15 | [^wikidata-p35-earlier] | feed:wikidata |
+| F. W. de Klerk | Head of state | 1989-08-15 | 1994-05-10 | [^wikidata-p35-earlier] | feed:wikidata |
+| Nelson Mandela | Head of state | 1994-05-10 | 1999-06-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| Thabo Mbeki | Head of state | 1999-06-14 | 2008-09-24 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ivy Matsepe-Casaburri | Head of state | 2005-09-14 | 2005-09-18 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ivy Matsepe-Casaburri | Head of state | 2008-09-25 | 2008-09-25 | [^wikidata-p35-earlier] | feed:wikidata |
+| Kgalema Motlanthe | Head of state | 2008-09-25 | 2009-05-09 | [^wikidata-p35-earlier] | feed:wikidata |
+| Jacob Zuma | Head of state | 2009-05-09 | 2018-02-14 | [^wikidata-p35-earlier] | feed:wikidata |
+| Cyril Ramaphosa | Head of state | 2018-02-15 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Jan Smuts | Head of government | 1919-09-03 | 1924-06-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| J. B. M. Hertzog | Head of government | 1924-06-30 | 1939-09-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jan Smuts | Head of government | 1939-09-05 | 1948-06-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| D. F. Malan | Head of government | 1948-06-04 | 1954-11-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| J. G. Strijdom | Head of government | 1954-11-30 | 1958-08-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Hendrik Verwoerd | Head of government | 1958 | 1966 | [^wikidata-p6-earlier] | feed:wikidata |
+| John Vorster | Head of government | 1966-09-13 | 1978-10-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| P. W. Botha | Head of government | 1978-10-09 | 1984-09-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nelson Mandela | Head of government | 1994-05-10 | 1999-06-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Thabo Mbeki | Head of government | 1999-06-14 | 2008-09-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ivy Matsepe-Casaburri | Head of government | 2005-09-14 | 2005-09-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ivy Matsepe-Casaburri | Head of government | 2008-09-25 | 2008-09-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kgalema Motlanthe | Head of government | 2008-09-25 | 2009-05-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jacob Zuma | Head of government | 2009-05-09 | 2018-02-14 | [^wikidata-p6] | feed:wikidata |
+| Cyril Ramaphosa | Head of government | 2018-02-15 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | African National Congress (ANC) | 249 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | Democratic Alliance (DA) | 89 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | Economic Freedom Fighters (EFF) | 25 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | Inkatha Freedom Party (IFP) | 10 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | National Freedom Party (NFP) | 6 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | Freedom Front Plus (VF Plus) | 4 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | United Democratic Movement (UDM) | 4 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | African Christian Democratic Party (ACDP) | 3 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | African Independent Congress (AIC) | 3 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | Congress of the People (COPE) | 3 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | Agang SA | 2 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | African Peoples' Convention (APC) | 1 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | Pan Africanist Congress (PAC) | 1 | 2014-05-07 | 2019-05-08 | [^ipu-2014-05-07] | feed:ipu |
+| Parliament | African National Congress (ANC) | 230 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | Democratic Alliance (DA) | 84 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | Economic Freedom Fighters (EFF) | 44 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | Inkatha Freedom Party (IFP) | 14 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | Freedom Front Plus (FF Plus) | 10 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | African Christian Democratic Party (ACDP) | 4 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | United Democratic Movement (UDM) | 2 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | African Transformation Movement (ATM) | 2 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | GOOD | 2 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | National Freedom Party (NFP) | 2 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | African Independent Congress (AIC) | 2 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | Congress of the People (COPE) | 2 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | Pan Africanist Congress (PAC) | 1 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+| Parliament | Al Jama'ah | 1 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | IsiZulu or Zulu (official) | 25.3 | 2018 | [^factbook] | feed:factbook |
+| Language | IsiXhosa or Xhosa (official) | 14.8 | 2018 | [^factbook] | feed:factbook |
+| Language | Afrikaans (official) | 12.2 | 2018 | [^factbook] | feed:factbook |
+| Language | Sepedi or Pedi (official) | 10.1 | 2018 | [^factbook] | feed:factbook |
+| Language | Setswana or Tswana (official) | 9.1 | 2018 | [^factbook] | feed:factbook |
+| Language | English (official) | 8.1 | 2018 | [^factbook] | feed:factbook |
+| Language | Sesotho or Sotho (official) | 7.9 | 2018 | [^factbook] | feed:factbook |
+| Language | Xitsonga or Tsonga (official) | 3.6 | 2018 | [^factbook] | feed:factbook |
+| Language | SiSwati or Swati (official) | 2.8 | 2018 | [^factbook] | feed:factbook |
+| Language | Tshivenda or Venda (official) | 2.5 | 2018 | [^factbook] | feed:factbook |
+| Language | IsiNdebele or Ndebele (official) | 1.6 | 2018 | [^factbook] | feed:factbook |
+| Language | Other | 2 | 2018 | [^factbook] | feed:factbook |
+| Religion | Christian | 86 | 2015 | [^factbook] | feed:factbook |
+| Religion | Ancestral |  | 2015 | [^factbook] | feed:factbook |
+| Religion | Tribal |  | 2015 | [^factbook] | feed:factbook |
+| Religion | Animist |  | 2015 | [^factbook] | feed:factbook |
+| Religion | Or other traditional African religions | 5.4 | 2015 | [^factbook] | feed:factbook |
+| Religion | Muslim | 1.9 | 2015 | [^factbook] | feed:factbook |
+| Religion | Other | 1.5 | 2015 | [^factbook] | feed:factbook |
+| Religion | Nothing in particular | 5.2 | 2015 | [^factbook] | feed:factbook |
+| Ethnic group | Black African | 80.9 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Colored | 8.8 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | White | 7.8 | 2021 | [^factbook] | feed:factbook |
+| Ethnic group | Indian/Asian | 2.6 | 2021 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 64747319 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 6.89 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 25.72 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 2.21 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 66.31 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 449658292724 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 6945 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 134239869870 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 124765670478 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | China | 28031436476 | US dollars | 18.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 12624504777 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 12341941007 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 11563522429 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 7908861818 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Mozambique | 6453976026 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Japan | 5868361416 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Botswana | 4330411555 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 4086277634 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Zimbabwe | 3900673993 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 51478809372 | US dollars | 33.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ores | 20393593894 | US dollars | 13.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 16284140560 | US dollars | 10.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 10480059507 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 6768335210 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 5914959049 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fruit and nuts | 5567079628 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 2970856887 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 2318807235 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Drinks | 1512689091 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 21482624760 | US dollars | 21.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 7325164640 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 7243846451 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 5900987007 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Oman | 2967836323 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Arab Emirates | 2966476924 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Nigeria | 2546582682 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Saudi Arabia | 2498220358 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 2409137566 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Rep. of Tanzania | 2295049633 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 19769446029 | US dollars | 19.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 13443190365 | US dollars | 13.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 10535144265 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 8742730681 | US dollars | 8.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Gold, gems and jewellery | 4432124872 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 3011833316 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 2454287425 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 2452846916 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Inorganic chemicals | 2150786876 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Other chemicals | 2114619031 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 1907 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 93.27 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | -13.64 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 242760000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 236840000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 4.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 4.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 81.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 0.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Chromium, mine production | 23000000 | tonnes | 45.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Manganese, mine production | 7600000 | tonnes | 38.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Vermiculite, mine production | 160000 | tonnes | 34.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zirconium, mineral concentrates, mine production (thousand metric tons, gross weight) | 270000 | tonnes | 22.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Diamond (Industrial), mine production | 3000000 | carats | 7.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Garnet (Industrial), mine production | 40000 | tonnes | 5.4 | 2024 | [^usgs-minerals] | feed:minerals |
+| Vanadium, mine production | 5000 | tonnes | 4.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Talc And Pyrophyllite, mine production | 300000 | tonnes | 4.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Fluorspar, mine production | 410000 | tonnes | 4.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gemstones, mine production | 2100000 | carats | 3.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gold, mine production | 90 | tonnes | 2.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Phosphate Rock, mine production | 2200000 | tonnes | 0.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silicon, ferrosilicon, production | 35000 | tonnes | 0.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tellurium, refinery production | 5 | tonnes | 0.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 88000 | barrels a day | 0.1 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 66094000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 239712000 | tonnes a year | 2.6 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2029-05 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: South Africa](https://github.com/factbook/factbook.json/blob/master/africa/sf.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, South Africa](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, South Africa](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, South Africa](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, South Africa](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, South Africa](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, South Africa](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, South Africa](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, South Africa](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, South Africa](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, South Africa](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, South Africa](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, South Africa](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=ZA) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2014-05-07]: [IPU Parline: South Africa, election of 2014-05-07](https://data.ipu.org/parliament/ZA/ZA-LC01/election/ZA-LC01-E20140507) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-05-08]: [IPU Parline: South Africa, election of 2019-05-08](https://data.ipu.org/parliament/ZA/ZA-LC01/election/ZA-LC01-E20190508) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: South Africa, next expected election](https://data.ipu.org/parliament/ZA/ZA-LC01/election/ZA-LC01-E20240529) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: South Africa, head of state](https://www.wikidata.org/wiki/Q258#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ890030%20wd%3AQ273884%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: South Africa, head of government](https://www.wikidata.org/wiki/Q258#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Head of government)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1511951%20wd%3AQ273884%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: President of South Africa](https://en.wikipedia.org/wiki/President_of_South_Africa) "The executive powers of the republic are vested in the president" (checked 2026-12-23 by agent)

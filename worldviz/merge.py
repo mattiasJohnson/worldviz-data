@@ -1,0 +1,50 @@
+"""How a feed's rows enter a page.
+
+A feed owns the rows marked 'feed:<name>' and may add, change or remove those.
+It never touches a row by an agent or a person. Where the two disagree, the
+existing row stays and the disagreement is reported.
+"""
+from __future__ import annotations
+
+from .check import before
+from .model import KEYS, LEADER, TABLES, Page, Ref
+
+
+def same(a: dict, b: dict) -> bool:
+    return all(a[k] == b[k] for k in a if k not in ("Ref", "By", "Office"))
+
+
+def clash(section: str, a: dict, b: dict) -> bool:
+    """True when the rows claim the same slot: same key, or for offices, overlapping terms."""
+    if all(a[k] == b[k] for k in KEYS[section]):
+        return True
+    if TABLES[section] is LEADER:
+        return before(a["From"], b["To"] or "9999") and before(b["From"], a["To"] or "9999")
+    return False
+
+
+def merge(page: Page, section: str, feed: str, rows: list[dict], refs: list[Ref]) -> list[str]:
+    owner = f"feed:{feed}"
+    old = page.tables.get(section, [])
+    kept = [r for r in old if r["By"] != owner]
+    conflicts, new = [], []
+    for row in rows:
+        row = {**row, "By": owner}
+        hits = [k for k in kept if clash(section, k, row)]
+        if not hits:
+            new.append(row)
+        elif not any(same(h, row) for h in hits):
+            h = hits[0]
+            show = lambda r: ", ".join(v for k, v in r.items() if v and k not in ("Ref", "By"))
+            conflicts.append(f"{page.name}, {section}: kept [{show(h)}] by {h['By']}; {feed} says [{show(row)}]")
+    if rows:
+        # The feed's rows go back to where they were, so that a run without news changes nothing.
+        first = next((n for n, r in enumerate(old) if r["By"] == owner), len(old))
+        above = sum(r["By"] != owner for r in old[:first])
+        merged = kept[:above] + new + kept[above:]
+        if "From" in TABLES[section]:
+            merged.sort(key=lambda r: (r["From"], r.get("Chamber", ""), -int(r["Seats"]) if r.get("Seats", "").isdigit() else 0))
+        page.tables[section] = merged
+        for ref in refs:
+            page.refs[ref.id] = ref
+    return conflicts

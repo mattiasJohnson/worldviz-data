@@ -1,0 +1,244 @@
+---
+name: Indonesia
+map: 850
+from: 1945-08-17
+iso2: ID
+iso3: IDN
+wikidata: Q252
+factbook: east-n-southeast-asia/id.json
+state_title: President
+government_title: President
+flag: id
+one_office: yes
+---
+
+# Indonesia
+
+A republic led by its president.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 2024-10-20 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Sukarno | President | 1945-08-18 | 1967-03-12 | [^wikidata-p35] | feed:wikidata |
+| Suharto | President | 1967-03-12 | 1998-05-21 | [^wikidata-p35] | feed:wikidata |
+| B. J. Habibie | President | 1998-05-21 | 1999-10-20 | [^wikidata-p35] | feed:wikidata |
+| Abdurrahman Wahid | President | 1999-10-20 | 2001-07-23 | [^wikidata-p35] | feed:wikidata |
+| Megawati Sukarnoputri | President | 2001-07-23 | 2004-10-20 | [^wikidata-p35] | feed:wikidata |
+| Susilo Bambang Yudhoyono | President | 2004-10-20 | 2014-10-20 | [^wikidata-p35] | feed:wikidata |
+| Joko Widodo | President | 2014-10-20 | 2024-10-20 | [^wikidata-p35] | feed:wikidata |
+| Prabowo Subianto | President | 2024-10-20 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Sukarno | President | 1945-08-18 | 1967-03-12 | [^wikidata-p6] | feed:wikidata |
+| Suharto | President | 1967-03-12 | 1998-05-21 | [^wikidata-p6] | feed:wikidata |
+| B. J. Habibie | President | 1998-05-21 | 1999-10-20 | [^wikidata-p6] | feed:wikidata |
+| Abdurrahman Wahid | President | 1999-10-20 | 2001-07-23 | [^wikidata-p6] | feed:wikidata |
+| Megawati Sukarnoputri | President | 2001-07-23 | 2004-10-20 | [^wikidata-p6] | feed:wikidata |
+| Susilo Bambang Yudhoyono | President | 2004-10-20 | 2014-10-20 | [^wikidata-p6] | feed:wikidata |
+| Joko Widodo | President | 2014-10-20 | 2024-10-20 | [^wikidata-p6] | feed:wikidata |
+| Prabowo Subianto | President | 2024-10-20 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Indonesian Democratic Party (PDI) | 109 | 2014-04-09 | 2019-04-17 | [^ipu-2014-04-09] | feed:ipu |
+| Parliament | Golkar | 91 | 2014-04-09 | 2019-04-17 | [^ipu-2014-04-09] | feed:ipu |
+| Parliament | Gerindra (Great Indonesia Movement") | 73 | 2014-04-09 | 2019-04-17 | [^ipu-2014-04-09] | feed:ipu |
+| Parliament | Democratic Party (PD) | 61 | 2014-04-09 | 2019-04-17 | [^ipu-2014-04-09] | feed:ipu |
+| Parliament | National Mandate Party (PAN) | 49 | 2014-04-09 | 2019-04-17 | [^ipu-2014-04-09] | feed:ipu |
+| Parliament | National Awakening Party (PKB) | 47 | 2014-04-09 | 2019-04-17 | [^ipu-2014-04-09] | feed:ipu |
+| Parliament | Prosperous Justice Party (PKS) | 40 | 2014-04-09 | 2019-04-17 | [^ipu-2014-04-09] | feed:ipu |
+| Parliament | United Development Party (PPP) | 39 | 2014-04-09 | 2019-04-17 | [^ipu-2014-04-09] | feed:ipu |
+| Parliament | NasDem party | 35 | 2014-04-09 | 2019-04-17 | [^ipu-2014-04-09] | feed:ipu |
+| Parliament | Hanura (People's Conscience Party) | 16 | 2014-04-09 | 2019-04-17 | [^ipu-2014-04-09] | feed:ipu |
+| Parliament | Indonesian Democratic Party - Struggle (PDI-P) | 128 | 2019-04-17 | 2024-02-14 | [^ipu-2019-04-17] | feed:ipu |
+| Parliament | Party of Functional Groups (Golkar) | 85 | 2019-04-17 | 2024-02-14 | [^ipu-2019-04-17] | feed:ipu |
+| Parliament | Great Indonesia Movement (Gerindra) | 78 | 2019-04-17 | 2024-02-14 | [^ipu-2019-04-17] | feed:ipu |
+| Parliament | National Democratic Party (NasDem) | 59 | 2019-04-17 | 2024-02-14 | [^ipu-2019-04-17] | feed:ipu |
+| Parliament | National Awakening Party (PKB) | 58 | 2019-04-17 | 2024-02-14 | [^ipu-2019-04-17] | feed:ipu |
+| Parliament | Democratic Party (PD) | 54 | 2019-04-17 | 2024-02-14 | [^ipu-2019-04-17] | feed:ipu |
+| Parliament | Prosperous Justice Party (PKS) | 50 | 2019-04-17 | 2024-02-14 | [^ipu-2019-04-17] | feed:ipu |
+| Parliament | National Mandate Party (PAN) | 44 | 2019-04-17 | 2024-02-14 | [^ipu-2019-04-17] | feed:ipu |
+| Parliament | United Development Party (PPP) | 19 | 2019-04-17 | 2024-02-14 | [^ipu-2019-04-17] | feed:ipu |
+| Parliament | Indonesian Democratic Party - Struggle (PDI-P) | 110 | 2024-02-14 |  | [^ipu-2024-02-14] | feed:ipu |
+| Parliament | Party of Functional Groups (Golkar) | 102 | 2024-02-14 |  | [^ipu-2024-02-14] | feed:ipu |
+| Parliament | Great Indonesia Movement (Gerindra) | 86 | 2024-02-14 |  | [^ipu-2024-02-14] | feed:ipu |
+| Parliament | National Democratic Party (NasDem) | 69 | 2024-02-14 |  | [^ipu-2024-02-14] | feed:ipu |
+| Parliament | National Awakening Party (PKB) | 68 | 2024-02-14 |  | [^ipu-2024-02-14] | feed:ipu |
+| Parliament | Prosperous Justice Party (PKS) | 53 | 2024-02-14 |  | [^ipu-2024-02-14] | feed:ipu |
+| Parliament | National Mandate Party (PAN) | 48 | 2024-02-14 |  | [^ipu-2024-02-14] | feed:ipu |
+| Parliament | Democratic Party (PD) | 44 | 2024-02-14 |  | [^ipu-2024-02-14] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Bahasa Indonesia (official, modified form of Malay) |  |  | [^factbook] | feed:factbook |
+| Language | English |  |  | [^factbook] | feed:factbook |
+| Language | Dutch |  |  | [^factbook] | feed:factbook |
+| Language | Local dialects (of which the most widely spoken is Javanese) |  |  | [^factbook] | feed:factbook |
+| Religion | Muslim | 87.4 | 2022 | [^factbook] | feed:factbook |
+| Religion | Protestant | 7.5 | 2022 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 3.1 | 2022 | [^factbook] | feed:factbook |
+| Religion | Hindu | 1.7 | 2022 | [^factbook] | feed:factbook |
+| Religion | Other (includes Buddhist and Confucian) | 0.8 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Javanese | 40.1 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Sundanese | 15.5 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Malay | 3.7 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Batak | 3.6 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Madurese | 3 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Betawi | 2.9 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Minangkabau | 2.7 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Buginese | 2.7 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Bantenese | 2 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Banjarese | 1.7 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Balinese | 1.7 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Acehnese | 1.4 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Dayak | 1.4 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Sasak | 1.3 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Chinese | 1.2 | 2010 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 15 | 2010 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 285721236 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 7.54 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 24.25 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 2.12 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 71.29 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 1445642584145 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 5060 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 330279431214 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 297002335691 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | China | 65767749606 | US dollars | 22.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 28829217310 | US dollars | 9.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 23878823083 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Japan | 22187591509 | US dollars | 7.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Singapore | 14804686370 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Malaysia | 13506813150 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 12340413715 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Philippines | 11597543451 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Viet Nam | 9507961252 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Thailand | 8316447170 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 60699809521 | US dollars | 20.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fats and oils | 28390965185 | US dollars | 9.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 26334165935 | US dollars | 8.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 19593758432 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 12013224308 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Ores | 9850108088 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 9207057068 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Shoes | 9178123705 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 9158075700 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Nickel | 8528184341 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 73306618698 | US dollars | 31.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Singapore | 22062690179 | US dollars | 9.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 14112892763 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 11750478503 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Malaysia | 11103848796 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Australia | 10073838754 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Thailand | 9811595978 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 8850701669 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Viet Nam | 6482671842 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 6009938600 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 39929301027 | US dollars | 17.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 32130043534 | US dollars | 13.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 26282207303 | US dollars | 11.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 10777137758 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 10571230589 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 9984536572 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 7093528186 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cereals | 6292172181 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 5304915272 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Gold, gems and jewellery | 4572470565 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 1020 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 77.94 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | -92.85 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 371540000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 372500000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 7.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 0.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 10.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 18.5 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 61.5 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 1.9 | percent | 2024 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Nickel, mine production | 2600000 | tonnes | 66.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Tin, mine production | 61000 | tonnes | 21.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cobalt, mine production | 44000 | tonnes | 14.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zeolites (Natural), mine production | 120000 | tonnes | 9.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zirconium, mineral concentrates, mine production (thousand metric tons, gross weight) | 52000 | tonnes | 4.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nitrogen (Fixed)—Ammonia, plant production | 6000000 | tonnes | 3.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, mine production | 710000 | tonnes | 3.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gold, mine production | 90 | tonnes | 2.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Bauxite, bauxite, mine production | 10000000 | tonnes, dry | 2.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cement, production | 64000000 | tonnes | 1.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, refinery production | 400000 | tonnes | 1.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Alumina, alumina, refinery production | 1500000 | tonnes, dry | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sand And Gravel (Industrial), mine production | 3500000 | tonnes | 0.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 865000 | barrels a day | 0.9 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 58691000000 | cubic metres a year | 1.4 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 783453000 | tonnes a year | 8.4 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2029-04 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Indonesia](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/id.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Indonesia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Indonesia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Indonesia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Indonesia](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Indonesia](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Indonesia](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Indonesia](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Indonesia](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Indonesia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Indonesia](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Indonesia](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Indonesia](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=ID) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2014-04-09]: [IPU Parline: Indonesia, election of 2014-04-09](https://data.ipu.org/parliament/ID/ID-LC01/election/ID-LC01-E20140409) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-04-17]: [IPU Parline: Indonesia, election of 2019-04-17](https://data.ipu.org/parliament/ID/ID-LC01/election/ID-LC01-E20190417) (checked 2026-12-23 by feed:ipu)
+[^ipu-2024-02-14]: [IPU Parline: Indonesia, election of 2024-02-14](https://data.ipu.org/parliament/ID/ID-LC01/election/ID-LC01-E20240214) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Indonesia, next expected election](https://data.ipu.org/parliament/ID/ID-LC01/election/ID-LC01-E20240214) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Indonesia, head of state](https://www.wikidata.org/wiki/Q252#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Indonesia, head of government](https://www.wikidata.org/wiki/Q252#P6) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Indonesia](https://en.wikipedia.org/wiki/Indonesia) "The country is a presidential republic with an elected legislature" (checked 2026-12-23 by agent)

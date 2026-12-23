@@ -1,0 +1,289 @@
+---
+name: Israel
+map: 666
+from: 1948-05-14
+iso2: IL
+iso3: ISR
+wikidata: Q801
+factbook: middle-east/is.json
+state_title: President
+government_title: Prime Minister
+flag: il
+---
+
+# Israel
+
+A parliamentary republic led by the prime minister, with a mostly ceremonial president.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2026-12-10 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| David Ben-Gurion | President | 1948-05-14 | 1948-05-16 | [^wikidata-p35] | feed:wikidata |
+| Chaim Weizmann | President | 1948-05-16 | 1949-02-17 | [^wikidata-p35] | feed:wikidata |
+| Chaim Weizmann | President | 1949-02-17 | 1952-11-09 | [^wikidata-p35] | feed:wikidata |
+| Yosef Sprinzak | President | 1952-11-09 | 1952-12-10 | [^wikidata-p35] | feed:wikidata |
+| Yitzhak Ben-Zvi | President | 1952-12-16 | 1963-04-23 | [^wikidata-p35] | feed:wikidata |
+| Kadish Luz | President | 1963-04-24 | 1963-05-21 | [^wikidata-p35] | feed:wikidata |
+| Zalman Shazar | President | 1963-05-21 | 1973-05-24 | [^wikidata-p35] | feed:wikidata |
+| Ephraim Katzir | President | 1973-05-24 | 1978-05-29 | [^wikidata-p35] | feed:wikidata |
+| Yitzhak Navon | President | 1978-05-29 | 1983-05-05 | [^wikidata-p35] | feed:wikidata |
+| Chaim Herzog | President | 1983-05-05 | 1993-05-13 | [^wikidata-p35] | feed:wikidata |
+| Ezer Weizman | President | 1993-05-13 | 2000-07-13 | [^wikidata-p35] | feed:wikidata |
+| Avraham Burg | President | 2000-07-12 | 2000-08-01 | [^wikidata-p35] | feed:wikidata |
+| Moshe Katsav | President | 2000-08-01 | 2007-07-01 | [^wikidata-p35] | feed:wikidata |
+| Dalia Itzik | President | 2007-01-07 | 2007-07-18 | [^wikidata-p35] | feed:wikidata |
+| Shimon Peres | President | 2007-07-15 | 2014-07-24 | [^wikidata-p35] | feed:wikidata |
+| Reuven Rivlin | President | 2014-07-24 | 2021-07-07 | [^wikidata-p35] | feed:wikidata |
+| Isaac Herzog | President | 2021-07-07 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| David Ben-Gurion | Prime Minister | 1948-05-17 | 1954-01-26 | [^wikidata-p6] | feed:wikidata |
+| Moshe Sharett | Prime Minister | 1954-01-26 | 1955-11-03 | [^wikidata-p6] | feed:wikidata |
+| David Ben-Gurion | Prime Minister | 1955-11-03 | 1963-06-26 | [^wikidata-p6] | feed:wikidata |
+| Levi Eshkol | Prime Minister | 1963-06-26 | 1969-02-26 | [^wikidata-p6] | feed:wikidata |
+| Golda Meir | Prime Minister | 1969-03-17 | 1974-06-03 | [^wikidata-p6] | feed:wikidata |
+| Yitzhak Rabin | Prime Minister | 1974-06-03 | 1977-06-20 | [^wikidata-p6] | feed:wikidata |
+| Menachem Begin | Prime Minister | 1977-06-20 | 1983-10-10 | [^wikidata-p6] | feed:wikidata |
+| Shimon Peres | Prime Minister | 1984-09-13 | 1986-10-20 | [^wikidata-p6] | feed:wikidata |
+| Yitzhak Shamir | Prime Minister | 1986-10-20 | 1992-07-13 | [^wikidata-p6] | feed:wikidata |
+| Yitzhak Rabin | Prime Minister | 1992-07-13 | 1995-11-04 | [^wikidata-p6] | feed:wikidata |
+| Shimon Peres | Prime Minister | 1995-11-04 | 1996-06-18 | [^wikidata-p6] | feed:wikidata |
+| Benjamin Netanyahu | Prime Minister | 1996-06-18 | 1999-07-06 | [^wikidata-p6] | feed:wikidata |
+| Ehud Barak | Prime Minister | 1999-07-06 | 2001-03-07 | [^wikidata-p6] | feed:wikidata |
+| Ariel Sharon | Prime Minister | 2001-03-07 | 2006-04-14 | [^wikidata-p6] | feed:wikidata |
+| Ehud Olmert | Prime Minister | 2006-04-14 | 2009-03-31 | [^wikidata-p6] | feed:wikidata |
+| Benjamin Netanyahu | Prime Minister | 2009-03-31 | 2021-06-13 | [^wikidata-p6] | feed:wikidata |
+| Naftali Bennett | Prime Minister | 2021-06-13 | 2022-07-01 | [^wikidata-p6] | feed:wikidata |
+| Yair Lapid | Prime Minister | 2022-07-01 | 2022-12-29 | [^wikidata-p6] | feed:wikidata |
+| Benjamin Netanyahu | Prime Minister | 2022-12-29 | 2026-12-10 | [^wikidata-p6] | feed:wikidata |
+| Gadi Eisenkot | Prime Minister | 2026-12-10 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Likud | 30 | 2015-03-17 | 2019-04-09 | [^ipu-2015-03-17] | feed:ipu |
+| Parliament | Zionist Union | 24 | 2015-03-17 | 2019-04-09 | [^ipu-2015-03-17] | feed:ipu |
+| Parliament | Joint list | 13 | 2015-03-17 | 2019-04-09 | [^ipu-2015-03-17] | feed:ipu |
+| Parliament | Yesh Atid (There Is a Future) | 11 | 2015-03-17 | 2019-04-09 | [^ipu-2015-03-17] | feed:ipu |
+| Parliament | Kulanu Chaired by Moshe Kahlon | 10 | 2015-03-17 | 2019-04-09 | [^ipu-2015-03-17] | feed:ipu |
+| Parliament | Habayit Hayehudi (Jewish Home) | 8 | 2015-03-17 | 2019-04-09 | [^ipu-2015-03-17] | feed:ipu |
+| Parliament | Shas | 7 | 2015-03-17 | 2019-04-09 | [^ipu-2015-03-17] | feed:ipu |
+| Parliament | Likud Yisrael Beitenu | 6 | 2015-03-17 | 2019-04-09 | [^ipu-2015-03-17] | feed:ipu |
+| Parliament | United Torah Judaism (Yahadut Hatorah) | 6 | 2015-03-17 | 2019-04-09 | [^ipu-2015-03-17] | feed:ipu |
+| Parliament | Meretz | 5 | 2015-03-17 | 2019-04-09 | [^ipu-2015-03-17] | feed:ipu |
+| Parliament | Likud | 35 | 2019-04-09 | 2019-09-17 | [^ipu-2019-04-09] | feed:ipu |
+| Parliament | Blue and White | 35 | 2019-04-09 | 2019-09-17 | [^ipu-2019-04-09] | feed:ipu |
+| Parliament | Shas | 8 | 2019-04-09 | 2019-09-17 | [^ipu-2019-04-09] | feed:ipu |
+| Parliament | United Torah Judaism (Yahadut Hatorah) | 8 | 2019-04-09 | 2019-09-17 | [^ipu-2019-04-09] | feed:ipu |
+| Parliament | Hadash-Ta'al | 6 | 2019-04-09 | 2019-09-17 | [^ipu-2019-04-09] | feed:ipu |
+| Parliament | Israeli Labor | 6 | 2019-04-09 | 2019-09-17 | [^ipu-2019-04-09] | feed:ipu |
+| Parliament | United Right | 5 | 2019-04-09 | 2019-09-17 | [^ipu-2019-04-09] | feed:ipu |
+| Parliament | Yisrael Beiteinu | 5 | 2019-04-09 | 2019-09-17 | [^ipu-2019-04-09] | feed:ipu |
+| Parliament | Kulanu Chaired by Moshe Kahlon | 4 | 2019-04-09 | 2019-09-17 | [^ipu-2019-04-09] | feed:ipu |
+| Parliament | Meretz | 4 | 2019-04-09 | 2019-09-17 | [^ipu-2019-04-09] | feed:ipu |
+| Parliament | Ra'am–Balad | 4 | 2019-04-09 | 2019-09-17 | [^ipu-2019-04-09] | feed:ipu |
+| Parliament | Blue and White | 33 | 2019-09-17 | 2020-03-02 | [^ipu-2019-09-17] | feed:ipu |
+| Parliament | Likud | 32 | 2019-09-17 | 2020-03-02 | [^ipu-2019-09-17] | feed:ipu |
+| Parliament | Joint List | 13 | 2019-09-17 | 2020-03-02 | [^ipu-2019-09-17] | feed:ipu |
+| Parliament | Shas | 9 | 2019-09-17 | 2020-03-02 | [^ipu-2019-09-17] | feed:ipu |
+| Parliament | Yisrael Beiteinu | 8 | 2019-09-17 | 2020-03-02 | [^ipu-2019-09-17] | feed:ipu |
+| Parliament | United Torah Judaism (Yahadut Hatorah) | 7 | 2019-09-17 | 2020-03-02 | [^ipu-2019-09-17] | feed:ipu |
+| Parliament | Yemina | 7 | 2019-09-17 | 2020-03-02 | [^ipu-2019-09-17] | feed:ipu |
+| Parliament | Labour-Gesher | 6 | 2019-09-17 | 2020-03-02 | [^ipu-2019-09-17] | feed:ipu |
+| Parliament | Democratic Union | 5 | 2019-09-17 | 2020-03-02 | [^ipu-2019-09-17] | feed:ipu |
+| Parliament | Likud | 36 | 2020-03-02 | 2021-03-23 | [^ipu-2020-03-02] | feed:ipu |
+| Parliament | Blue and White | 33 | 2020-03-02 | 2021-03-23 | [^ipu-2020-03-02] | feed:ipu |
+| Parliament | Joint List | 15 | 2020-03-02 | 2021-03-23 | [^ipu-2020-03-02] | feed:ipu |
+| Parliament | Shas | 9 | 2020-03-02 | 2021-03-23 | [^ipu-2020-03-02] | feed:ipu |
+| Parliament | United Torah Judaism (Yahadut Hatorah) | 7 | 2020-03-02 | 2021-03-23 | [^ipu-2020-03-02] | feed:ipu |
+| Parliament | Labour-Gesher-Meretz | 7 | 2020-03-02 | 2021-03-23 | [^ipu-2020-03-02] | feed:ipu |
+| Parliament | Yisrael Beiteinu | 7 | 2020-03-02 | 2021-03-23 | [^ipu-2020-03-02] | feed:ipu |
+| Parliament | Yemina | 6 | 2020-03-02 | 2021-03-23 | [^ipu-2020-03-02] | feed:ipu |
+| Parliament | Likud | 30 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | Yesh Atid | 17 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | Shas | 9 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | Blue and White | 8 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | Yemina | 7 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | Israeli Labor | 7 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | United Torah Judaism (Yahadut Hatorah) | 7 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | Yisrael Beiteinu | 7 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | Religious Zionism | 6 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | Joint List (Hadash, Ta’al, Balad) | 6 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | New hope | 6 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | Meretz | 6 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | United Arab List | 4 | 2021-03-23 | 2022-11-01 | [^ipu-2021-03-23] | feed:ipu |
+| Parliament | Likud | 32 | 2022-11-01 | 2026-10-27 | [^ipu-2022-11-01] | feed:ipu |
+| Parliament | Yesh Atid | 24 | 2022-11-01 | 2026-10-27 | [^ipu-2022-11-01] | feed:ipu |
+| Parliament | Religious Zionism | 14 | 2022-11-01 | 2026-10-27 | [^ipu-2022-11-01] | feed:ipu |
+| Parliament | National Unity | 12 | 2022-11-01 | 2026-10-27 | [^ipu-2022-11-01] | feed:ipu |
+| Parliament | Shas | 11 | 2022-11-01 | 2026-10-27 | [^ipu-2022-11-01] | feed:ipu |
+| Parliament | United Torah Judaism (Yahadut Hatorah) | 7 | 2022-11-01 | 2026-10-27 | [^ipu-2022-11-01] | feed:ipu |
+| Parliament | Yisrael Beiteinu | 6 | 2022-11-01 | 2026-10-27 | [^ipu-2022-11-01] | feed:ipu |
+| Parliament | United Arab List | 5 | 2022-11-01 | 2026-10-27 | [^ipu-2022-11-01] | feed:ipu |
+| Parliament | Hadash-Ta'al | 5 | 2022-11-01 | 2026-10-27 | [^ipu-2022-11-01] | feed:ipu |
+| Parliament | Labour Party | 4 | 2022-11-01 | 2026-10-27 | [^ipu-2022-11-01] | feed:ipu |
+| Parliament | Likud | 27 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
+| Parliament | Yashar! | 21 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
+| Parliament | Beyachad (Together) | 12 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
+| Parliament | Joint List (Hadash, Ta’al, Balad) | 11 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
+| Parliament | Democratim (Democrats) | 8 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
+| Parliament | Ra’am | 8 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
+| Parliament | Yisrael Beiteinu | 7 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
+| Parliament | Otzma Yehudit | 7 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
+| Parliament | United Torah Judaism (Yahadut Hatorah) | 7 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
+| Parliament | Shas | 6 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
+| Parliament | Religious Zionism | 6 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Hebrew (official) |  |  | [^factbook] | feed:factbook |
+| Language | Arabic (special status under Israeli law) |  |  | [^factbook] | feed:factbook |
+| Language | English (most commonly used foreign language) |  |  | [^factbook] | feed:factbook |
+| Religion | Jewish | 73.5 | 2022 | [^factbook] | feed:factbook |
+| Religion | Muslim | 18.1 | 2022 | [^factbook] | feed:factbook |
+| Religion | Christian | 1.9 | 2022 | [^factbook] | feed:factbook |
+| Religion | Druze | 1.6 | 2022 | [^factbook] | feed:factbook |
+| Religion | Other | 4.9 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Jewish | 73.5 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Arab | 21.1 | 2022 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 5.4 | 2022 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 10122800 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 12.69 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 27.16 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 2.87 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 83.2 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 616594871569 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 60911 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 173682188752 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 157421800124 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | United States | 20586218631 | US dollars | 32.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Ireland | 3930309740 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 3270228090 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Egypt | 2973079061 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 2726718274 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 2223514576 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China, Hong Kong SAR | 2136901893 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 1958122285 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 1492424967 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 1472111935 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 16059583946 | US dollars | 25.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 7922762706 | US dollars | 12.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 6870283988 | US dollars | 10.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 5492318243 | US dollars | 8.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 5204778854 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 2801314826 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 2686484346 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fertilisers | 1841055630 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aircraft and spacecraft | 1713473268 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Inorganic chemicals | 1356433983 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 12957726019 | US dollars | 15.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 11391156102 | US dollars | 13.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 6043243883 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 3798007998 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 3626698960 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Switzerland | 3533818519 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China, Hong Kong SAR | 2812141008 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Belgium | 2765961845 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Arab Emirates | 2751666000 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United Kingdom | 2309231521 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 11801583562 | US dollars | 13.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 9601101425 | US dollars | 11.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 9231875010 | US dollars | 10.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Gold, gems and jewellery | 4211428992 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 3638146451 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 3584274666 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 3127422817 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 3010922567 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 2145632230 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel articles | 1912729877 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 2443 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 95.55 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 4.74 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 82100000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 75700000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 16.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 79.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 3.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Bromine, production | 200000 | tonnes | 46.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Potash, mine production | 2000000 | tonnes | 4.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Metal, smelter production | 20000 | tonnes | 1.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Phosphate Rock, mine production | 2400000 | tonnes | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 15000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 24186000000 | cubic metres a year | 0.6 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2030-10-29 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Israel](https://github.com/factbook/factbook.json/blob/master/middle-east/is.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Israel](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Israel](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Israel](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Israel](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Israel](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Israel](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Israel](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Israel](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Israel](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Israel](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Israel](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Israel](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=IL) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2015-03-17]: [IPU Parline: Israel, election of 2015-03-17](https://data.ipu.org/parliament/IL/IL-LC01/election/IL-LC01-E20150317) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-04-09]: [IPU Parline: Israel, election of 2019-04-09](https://data.ipu.org/parliament/IL/IL-LC01/election/IL-LC01-E20190409) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-09-17]: [IPU Parline: Israel, election of 2019-09-17](https://data.ipu.org/parliament/IL/IL-LC01/election/IL-LC01-E20190917) (checked 2026-12-23 by feed:ipu)
+[^ipu-2020-03-02]: [IPU Parline: Israel, election of 2020-03-02](https://data.ipu.org/parliament/IL/IL-LC01/election/IL-LC01-E20200302) (checked 2026-12-23 by feed:ipu)
+[^ipu-2021-03-23]: [IPU Parline: Israel, election of 2021-03-23](https://data.ipu.org/parliament/IL/IL-LC01/election/IL-LC01-E20210323) (checked 2026-12-23 by feed:ipu)
+[^ipu-2022-11-01]: [IPU Parline: Israel, election of 2022-11-01](https://data.ipu.org/parliament/IL/IL-LC01/election/IL-LC01-E20221101) (checked 2026-12-23 by feed:ipu)
+[^ipu-2026-10-27]: [IPU Parline: Israel, election of 2026-10-27](https://data.ipu.org/parliament/IL/IL-LC01/election/IL-LC01-E20261027) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Israel, next expected election](https://data.ipu.org/parliament/IL/IL-LC01/election/IL-LC01-E20261027) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Israel, head of state](https://www.wikidata.org/wiki/Q801#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Israel, head of government](https://www.wikidata.org/wiki/Q801#P6) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Prime Minister of Israel](https://en.wikipedia.org/wiki/Prime_Minister_of_Israel) "the president's role is mostly ceremonial, while the prime minister is vested with de jure and de facto executive authority" (checked 2026-12-23 by agent)

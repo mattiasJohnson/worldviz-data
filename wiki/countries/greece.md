@@ -1,0 +1,344 @@
+---
+name: Greece
+map: 350
+from: 1886
+iso2: GR
+iso3: GRC
+wikidata: Q41
+factbook: europe/gr.json
+state_title: Head of state
+government_title: Prime Minister
+flag: gr
+state_office: Q3409203
+government_office: Q4377230
+---
+
+# Greece
+
+A parliamentary republic where the prime minister and cabinet play the central role.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of government |  | 2019-06-08 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Pavlos Kountouriotis | Head of state | 1924-03-24 | 1926-03-15 | [^wikidata-p35] | feed:wikidata |
+| Theodoros Pangalos | Head of state | 1926-04-18 | 1926-08-22 | [^wikidata-p35] | feed:wikidata |
+| Pavlos Kountouriotis | Head of state | 1926-08-24 | 1929-12-09 | [^wikidata-p35] | feed:wikidata |
+| Alexandros Zaimis | Head of state | 1929-12-14 | 1935-10-10 | [^wikidata-p35] | feed:wikidata |
+| Georgios Papadopoulos | Head of state | 1973-06-01 | 1973-11-25 | [^wikidata-p35-earlier] | feed:wikidata |
+| Phaedon Gizikis | Head of state | 1973-11-25 | 1974-12-17 | [^wikidata-p35] | feed:wikidata |
+| Michail Stasinopoulos | Head of state | 1974-12-18 | 1975-06-19 | [^wikidata-p35] | feed:wikidata |
+| Konstantinos Tsatsos | Head of state | 1975-06-20 | 1980-05-15 | [^wikidata-p35] | feed:wikidata |
+| Konstantinos Karamanlis | Head of state | 1980-05-15 | 1985-03-10 | [^wikidata-p35] | feed:wikidata |
+| Christos Sartzetakis | Head of state | 1985-03-29 | 1990-05-05 | [^wikidata-p35-earlier] | feed:wikidata |
+| Konstantinos Karamanlis | Head of state | 1990-05-05 | 1995-03-10 | [^wikidata-p35-earlier] | feed:wikidata |
+| Konstantinos Stephanopoulos | Head of state | 1995-03-10 | 2005-03-12 | [^wikidata-p35-earlier] | feed:wikidata |
+| Karolos Papoulias | Head of state | 2005-03-21 | 2015-03-13 | [^wikidata-p35-earlier] | feed:wikidata |
+| Prokopis Pavlopoulos | Head of state | 2015-03-13 | 2020-03-13 | [^wikidata-p35] | feed:wikidata |
+| Katerina Sakellaropoulou | Head of state | 2020-03-13 | 2025-03-13 | [^wikidata-p35] | feed:wikidata |
+| Konstantinos Tasoulas | Head of state | 2025-03-13 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Theodoros Deligiannis | Prime Minister | 1885-04-19 | 1886-04-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dimitrios Valvis | Prime Minister | 1886-05-09 | 1886-05-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Charilaos Trikoupis | Prime Minister | 1886-05-09 | 1890-10-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Theodoros Deligiannis | Prime Minister | 1890-10-14 | 1892-02-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Konstantopoulos | Prime Minister | 1892-02-18 | 1892-06-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Charilaos Trikoupis | Prime Minister | 1892-06-10 | 1893-05-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sotirios Sotiropoulos | Prime Minister | 1893-05-03 | 1893-10-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Charilaos Trikoupis | Prime Minister | 1893-10-30 | 1895-01-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nikolaos Deligiannis | Prime Minister | 1895-02-05 | 1895-06-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Theodoros Deligiannis | Prime Minister | 1895-05-31 | 1897-04-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dimitrios Rallis | Prime Minister | 1897-04-18 | 1897-09-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Theotokis | Prime Minister | 1899-04-02 | 1901-11-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Theodoros Deligiannis | Prime Minister | 1902-11-24 | 1903-06-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Theotokis | Prime Minister | 1903-06-14 | 1903-06-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dimitrios Rallis | Prime Minister | 1903-06-28 | 1903-12-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Theotokis | Prime Minister | 1903-12-06 | 1904-12-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Theodoros Deligiannis | Prime Minister | 1904-12-16 | 1905-05-31 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dimitrios Rallis | Prime Minister | 1905-06-09 | 1905-12-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Theotokis | Prime Minister | 1905-12-08 | 1909-07-14 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dimitrios Rallis | Prime Minister | 1909-07-07 | 1909-08-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kyriakoulis Mavromichalis | Prime Minister | 1909-08-15 | 1910-01-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Stefanos Dragoumis | Prime Minister | 1910-01-18 | 1910-10-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eleftherios Venizelos | Prime Minister | 1910-10-06 | 1915-02-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dimitrios Gounaris | Prime Minister | 1915-03-10 | 1915-08-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eleftherios Venizelos | Prime Minister | 1915-08-10 | 1915-09-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Stefanos Skouloudis | Prime Minister | 1915-10-25 | 1916-06-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nikolaos Kalogeropoulos | Prime Minister | 1916-09-16 | 1916-10-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Spyridon Lambros | Prime Minister | 1916-10-10 | 1917-05-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eleftherios Venizelos | Prime Minister | 1917-06-14 | 1920-11-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dimitrios Rallis | Prime Minister | 1920-11-04 | 1921-01-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nikolaos Kalogeropoulos | Prime Minister | 1921-01-24 | 1921-04-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nikolaos Kalogeropoulos | Prime Minister | 1921-02-06 | 1921-04-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dimitrios Gounaris | Prime Minister | 1921-04-08 | 1922-05-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nikolaos Stratos | Prime Minister | 1922-05-03 | 1922-05-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Petros Protopapadakis | Prime Minister | 1922-05-09 | 1922-08-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nikolaos Triantafyllakos | Prime Minister | 1922-08-28 | 1922-09-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Anastasios Charalambis | Prime Minister | 1922-09-16 | 1922-09-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sotirios Krokidas | Prime Minister | 1922-09-30 | 1922-11-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Stylianos Gonatas | Prime Minister | 1922-11-14 | 1924-01-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eleftherios Venizelos | Prime Minister | 1924-01-24 | 1924-02-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Kafantaris | Prime Minister | 1924-02-06 | 1924-03-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandros Papanastasiou | Prime Minister | 1924-03-12 | 1924-07-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Themistoklis Sofoulis | Prime Minister | 1924-07-24 | 1924-10-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Andreas Michalakopoulos | Prime Minister | 1924-10-07 | 1925-06-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Theodoros Pangalos | Prime Minister | 1925-06-25 | 1926-07-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Athanasios Eftaxias | Prime Minister | 1926-07-19 | 1926-08-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Kondylis | Prime Minister | 1926-08-23 | 1926-12-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandros Zaimis | Prime Minister | 1926-12-04 | 1928-07-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eleftherios Venizelos | Prime Minister | 1928-07-04 | 1932-05-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandros Papanastasiou | Prime Minister | 1932-05-26 | 1932-06-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eleftherios Venizelos | Prime Minister | 1932-06-05 | 1932-11-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Panagis Tsaldaris | Prime Minister | 1932-11-03 | 1933-01-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Eleftherios Venizelos | Prime Minister | 1933-01-16 | 1933-03-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandros Othonaios | Prime Minister | 1933-03-06 | 1933-03-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Panagis Tsaldaris | Prime Minister | 1933-03-10 | 1935-10-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Kondylis | Prime Minister | 1935-10-10 | 1935-11-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Demertzis | Prime Minister | 1935-11-30 | 1936-04-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ioannis Metaxas | Prime Minister | 1936-04-13 | 1941-01-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandros Koryzis | Prime Minister | 1941-01-29 | 1941-04-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Tsolakoglou | Prime Minister | 1941-04-30 | 1942-12-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Logothetopoulos | Prime Minister | 1942-12-02 | 1943-04-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ioannis Rallis | Prime Minister | 1943-04-07 | 1944-10-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandros Svolos | Prime Minister | 1944-04-10 | 1944-10-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sofoklis Venizelos | Prime Minister | 1944-04-14 | 1944-04-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Papandreou | Prime Minister | 1944-04-26 | 1945-01-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nikolaos Plastiras | Prime Minister | 1945-01-03 | 1945-04-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Petros Voulgaris | Prime Minister | 1945-04-09 | 1945-10-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Damaskinos of Athens | Prime Minister | 1945-10-17 | 1945-11-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Panagiotis Kanellopoulos | Prime Minister | 1945-11-01 | 1945-11-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| Themistoklis Sofoulis | Prime Minister | 1945-11-22 | 1946-04-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Panagiotis Poulitsas | Prime Minister | 1946-04-04 | 1946-04-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Tsaldaris | Prime Minister | 1946-04-18 | 1947-01-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dimitrios Maximos | Prime Minister | 1947-01-24 | 1947-08-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Tsaldaris | Prime Minister | 1947-08-29 | 1947-09-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Themistoklis Sofoulis | Prime Minister | 1947-09-07 | 1949-06-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandros Diomidis | Prime Minister | 1949-06-30 | 1950-01-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ioannis Theotokis | Prime Minister | 1950-01-06 | 1950-03-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sofoklis Venizelos | Prime Minister | 1950-03-23 | 1950-04-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nikolaos Plastiras | Prime Minister | 1950-04-15 | 1950-08-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Sofoklis Venizelos | Prime Minister | 1950-08-21 | 1951-11-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Nikolaos Plastiras | Prime Minister | 1951-11-01 | 1952-10-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dimitrios Kiousopoulos | Prime Minister | 1952-10-11 | 1952-11-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandros Papagos | Prime Minister | 1952-11-19 | 1955-10-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Karamanlis | Prime Minister | 1955-10-06 | 1958-03-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Georgakopoulos | Prime Minister | 1958-03-05 | 1958-05-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Karamanlis | Prime Minister | 1958-03-17 | 1961-09-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Dovas | Prime Minister | 1961-09-20 | 1961-11-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Karamanlis | Prime Minister | 1961-11-04 | 1963-06-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Panagiotis Pipinelis | Prime Minister | 1963-06-19 | 1963-09-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Stylianos Mavromichalis | Prime Minister | 1963-09-29 | 1963-11-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Papandreou | Prime Minister | 1963-11-08 | 1963-12-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ioannis Paraskevopoulos | Prime Minister | 1963-12-30 | 1964-02-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Papandreou | Prime Minister | 1964-02-18 | 1965-07-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Athanasiadis-Novas | Prime Minister | 1965-07-15 | 1965-08-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ilias Tsirimokos | Prime Minister | 1965-08-20 | 1965-09-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Stefanos Stefanopoulos | Prime Minister | 1965-09-17 | 1966-12-22 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ioannis Paraskevopoulos | Prime Minister | 1966-12-22 | 1967-04-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Panagiotis Kanellopoulos | Prime Minister | 1967-04-03 | 1967-04-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Kollias | Prime Minister | 1967-04-21 | 1967-12-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Papadopoulos | Prime Minister | 1967-12-13 | 1973-10-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Spyros Markezinis | Prime Minister | 1973-10-08 | 1973-11-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Adamantios Androutsopoulos | Prime Minister | 1973-11-25 | 1974-07-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Karamanlis | Prime Minister | 1974-07-24 | 1980-05-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Georgios Rallis | Prime Minister | 1980-05-10 | 1981-10-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Andreas Papandreou | Prime Minister | 1981-10-21 | 1989-07-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Tzannis Tzannetakis | Prime Minister | 1989-06-02 | 1989-10-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ioannis Grivas | Prime Minister | 1989-10-12 | 1989-11-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Xenophon Zolotas | Prime Minister | 1989-11-23 | 1990-04-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantinos Mitsotakis | Prime Minister | 1990-04-11 | 1993-10-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Andreas Papandreou | Prime Minister | 1993-10-13 | 1996-01-17 | [^wikidata-p6-earlier] | feed:wikidata |
+| Costas Simitis | Prime Minister | 1996-01-22 | 2004-03-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kostas Karamanlis | Prime Minister | 2004-03-10 | 2009-10-06 | [^wikidata-p6-earlier] | feed:wikidata |
+| George Papandreou | Prime Minister | 2009-10-06 | 2011-11-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Lucas Papademos | Prime Minister | 2011-11-11 | 2012-05-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Panayiotis Pikrammenos | Prime Minister | 2012-05-16 | 2012-06-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Antonis Samaras | Prime Minister | 2012-06-20 | 2015-01-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexis Tsipras | Prime Minister | 2015-01-26 | 2015-08-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vassiliki Thanou-Christophilou | Prime Minister | 2015-08-27 | 2015-09-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexis Tsipras | Prime Minister | 2015-09-21 | 2019-06-08 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kyriakos Mitsotakis | Prime Minister | 2019-06-08 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Coalition of the Radical Left (SYRIZA) | 145 | 2015-09-20 | 2019-07-07 | [^ipu-2015-09-20] | feed:ipu |
+| Parliament | New Democracy (ND) | 75 | 2015-09-20 | 2019-07-07 | [^ipu-2015-09-20] | feed:ipu |
+| Parliament | Golden Dawn (Chryssi Ayghi) | 18 | 2015-09-20 | 2019-07-07 | [^ipu-2015-09-20] | feed:ipu |
+| Parliament | Democratic Coalition (PASOK-DIMAR) | 17 | 2015-09-20 | 2019-07-07 | [^ipu-2015-09-20] | feed:ipu |
+| Parliament | Communist Party (KKE) | 15 | 2015-09-20 | 2019-07-07 | [^ipu-2015-09-20] | feed:ipu |
+| Parliament | The River (To Potami) | 11 | 2015-09-20 | 2019-07-07 | [^ipu-2015-09-20] | feed:ipu |
+| Parliament | Independent Greeks (AnEl) | 10 | 2015-09-20 | 2019-07-07 | [^ipu-2015-09-20] | feed:ipu |
+| Parliament | Union of Centrists (EK) | 9 | 2015-09-20 | 2019-07-07 | [^ipu-2015-09-20] | feed:ipu |
+| Parliament | New Democracy (ND) | 158 | 2019-07-07 | 2023-05-21 | [^ipu-2019-07-07] | feed:ipu |
+| Parliament | Coalition of the Radical Left (SYRIZA) | 86 | 2019-07-07 | 2023-05-21 | [^ipu-2019-07-07] | feed:ipu |
+| Parliament | Movement for Change (KINAL) | 22 | 2019-07-07 | 2023-05-21 | [^ipu-2019-07-07] | feed:ipu |
+| Parliament | Communist Party (KKE) | 15 | 2019-07-07 | 2023-05-21 | [^ipu-2019-07-07] | feed:ipu |
+| Parliament | Greek Solution (EL) | 10 | 2019-07-07 | 2023-05-21 | [^ipu-2019-07-07] | feed:ipu |
+| Parliament | MeRA25 | 9 | 2019-07-07 | 2023-05-21 | [^ipu-2019-07-07] | feed:ipu |
+| Parliament | New Democracy (ND) | 146 | 2023-05-21 | 2023-06-25 | [^ipu-2023-05-21] | feed:ipu |
+| Parliament | Coalition of the Radical Left (SYRIZA) | 71 | 2023-05-21 | 2023-06-25 | [^ipu-2023-05-21] | feed:ipu |
+| Parliament | PASOK - Movement for Change (KINAL) | 41 | 2023-05-21 | 2023-06-25 | [^ipu-2023-05-21] | feed:ipu |
+| Parliament | Communist Party (KKE) | 26 | 2023-05-21 | 2023-06-25 | [^ipu-2023-05-21] | feed:ipu |
+| Parliament | Greek Solution (EL) | 16 | 2023-05-21 | 2023-06-25 | [^ipu-2023-05-21] | feed:ipu |
+| Parliament | New Democracy (ND) | 158 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
+| Parliament | Coalition of the Radical Left (SYRIZA) | 47 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
+| Parliament | Panhellenic Socialist Movement - Movement for Change (PASOK-KINAL) | 32 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
+| Parliament | Communist Party (KKE) | 21 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
+| Parliament | SPARTIATES | 12 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
+| Parliament | Greek Solution (EL) | 12 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
+| Parliament | Democratic Patriotic Movement “ΝΙΚΕ” | 10 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
+| Parliament | PLEFSI-ELEFTHERIAS | 8 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | Greek (official) | 99 |  | [^factbook] | feed:factbook |
+| Language | Other (includes English and French) | 1 |  | [^factbook] | feed:factbook |
+| Religion | Greek Orthodox (81-90%) |  | 2015 | [^factbook] | feed:factbook |
+| Religion | Muslim | 2 | 2015 | [^factbook] | feed:factbook |
+| Religion | Other | 3 | 2015 | [^factbook] | feed:factbook |
+| Religion | None (4-15%) |  | 2015 | [^factbook] | feed:factbook |
+| Religion | Unspecified | 1 | 2015 | [^factbook] | feed:factbook |
+| Ethnic group | Greek | 91.6 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Albanian | 4.4 | 2011 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 4 | 2011 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 10369461 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 24.4 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 12.85 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.24 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 81.84 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 280635521324 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 27064 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 110743741990 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 123451154938 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Italy | 4962791701 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 3822335455 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Cyprus | 3213915669 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 2732102822 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Romania | 2197646126 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 2106998352 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Bulgaria | 1750980817 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 1545312480 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 1539229224 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Spain | 1509556332 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 15829520346 | US dollars | 29.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 3167655482 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 2885648253 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 2387000356 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Prepared vegetables and fruit | 1862191598 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 1858380120 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fruit and nuts | 1661857192 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 1632581998 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Dairy, eggs and honey | 1624246011 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Tobacco | 1529577542 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 9496149096 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 8279043647 | US dollars | 9.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 7393619578 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Iraq | 5411792391 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 4931259009 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 4329797690 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 3976108405 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Kazakhstan | 3886642337 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Spain | 3294803099 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Bulgaria | 2840960927 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 22767719513 | US dollars | 25.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 6992698572 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 6631133580 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 5143301607 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 4241175411 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 3033542984 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 2450876950 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 2090983341 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Aluminium | 1967912338 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Meat | 1857429229 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 1962 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 81.14 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 93.54 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 58270000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 55560000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 5.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 20.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 22.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 1.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 38.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 4.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 7.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Perlite, production | 840000 | tonnes | 18.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Pumice And Pumicite, mine production | 1000000 | tonnes | 5.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Alumina, alumina, refinery production | 850000 | tonnes, dry | 0.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Magnesium Compounds, mine production | 130000 | tonnes | 0.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 5000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 1323000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 10469000 | tonnes a year | 0.1 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2027-06 | expected | [^ipu-next] | feed:ipu |
+
+[^factbook]: [CIA World Factbook, final edition: Greece](https://github.com/factbook/factbook.json/blob/master/europe/gr.json) (checked 2026-12-23 by feed:factbook)
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Greece](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Greece](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Greece](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Greece](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Greece](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Greece](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Greece](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Greece](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Greece](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Greece](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Greece](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Greece](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=GR) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2015-09-20]: [IPU Parline: Greece, election of 2015-09-20](https://data.ipu.org/parliament/GR/GR-LC01/election/GR-LC01-E20150920) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-07-07]: [IPU Parline: Greece, election of 2019-07-07](https://data.ipu.org/parliament/GR/GR-LC01/election/GR-LC01-E20190707) (checked 2026-12-23 by feed:ipu)
+[^ipu-2023-05-21]: [IPU Parline: Greece, election of 2023-05-21](https://data.ipu.org/parliament/GR/GR-LC01/election/GR-LC01-E20230521) (checked 2026-12-23 by feed:ipu)
+[^ipu-2023-06-25]: [IPU Parline: Greece, election of 2023-06-25](https://data.ipu.org/parliament/GR/GR-LC01/election/GR-LC01-E20230625) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Greece, next expected election](https://data.ipu.org/parliament/GR/GR-LC01/election/GR-LC01-E20230625) (checked 2026-12-23 by feed:ipu)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Greece, head of state](https://www.wikidata.org/wiki/Q41#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Greece, head of government](https://www.wikidata.org/wiki/Q41#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ4377230%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3409203%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^power]: [Wikipedia: Politics of Greece](https://en.wikipedia.org/wiki/Politics_of_Greece) "The prime minister and cabinet play the central role in the political process" (checked 2026-12-23 by agent)

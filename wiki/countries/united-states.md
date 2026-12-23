@@ -1,0 +1,293 @@
+---
+name: United States
+map: 2
+from: 1886
+iso2: US
+iso3: USA
+wikidata: Q30
+factbook: north-america/us.json
+state_title: President
+government_title: President
+flag: us
+one_office: yes
+---
+
+# United States
+
+A federal republic where the president is both head of state and head of government.[^power-president]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 1886 |  | [^power-president] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Grover Cleveland | President | 1885-03-04 | 1889-03-04 | [^wikidata-p35] | feed:wikidata |
+| Benjamin Harrison | President | 1889-03-04 | 1893-03-04 | [^wikidata-p35] | feed:wikidata |
+| Grover Cleveland | President | 1893-03-04 | 1897-03-04 | [^wikidata-p35] | feed:wikidata |
+| William McKinley | President | 1897-03-04 | 1901-09-14 | [^wikidata-p35] | feed:wikidata |
+| Theodore Roosevelt | President | 1901-09-14 | 1909-03-04 | [^wikidata-p35] | feed:wikidata |
+| William Howard Taft | President | 1909-03-04 | 1913-03-04 | [^wikidata-p35] | feed:wikidata |
+| Woodrow Wilson | President | 1913-03-04 | 1921-03-04 | [^wikidata-p35] | feed:wikidata |
+| Warren G. Harding | President | 1921-03-04 | 1923-08-02 | [^wikidata-p35] | feed:wikidata |
+| Calvin Coolidge | President | 1923-08-02 | 1929-03-04 | [^wikidata-p35] | feed:wikidata |
+| Herbert Hoover | President | 1929-03-04 | 1933-03-04 | [^wikidata-p35] | feed:wikidata |
+| Franklin D. Roosevelt | President | 1933-03-04 | 1945-04-12 | [^wikidata-p35] | feed:wikidata |
+| Harry S. Truman | President | 1945-04-12 | 1953-01-20 | [^wikidata-p35] | feed:wikidata |
+| Dwight D. Eisenhower | President | 1953-01-20 | 1961-01-20 | [^wikidata-p35] | feed:wikidata |
+| John F. Kennedy | President | 1961-01-20 | 1963-11-22 | [^wikidata-p35] | feed:wikidata |
+| Lyndon B. Johnson | President | 1963-11-22 | 1969-01-20 | [^wikidata-p35] | feed:wikidata |
+| Richard Nixon | President | 1969-01-20 | 1974-08-09 | [^wikidata-p35] | feed:wikidata |
+| Gerald Ford | President | 1974-08-09 | 1977-01-20 | [^wikidata-p35] | feed:wikidata |
+| Jimmy Carter | President | 1977-01-20 | 1981-01-20 | [^wikidata-p35] | feed:wikidata |
+| Ronald Reagan | President | 1981-01-20 | 1989-01-20 | [^wikidata-p35] | feed:wikidata |
+| George H. W. Bush | President | 1989-01-20 | 1993-01-20 | [^wikidata-p35] | feed:wikidata |
+| Bill Clinton | President | 1993-01-20 | 2001-01-20 | [^wikidata-p35] | feed:wikidata |
+| George W. Bush | President | 2001-01-20 | 2009-01-20 | [^wikidata-p35] | feed:wikidata |
+| Barack Obama | President | 2009-01-20 | 2017-01-20 | [^wikidata-p35] | feed:wikidata |
+| Donald Trump | President | 2017-01-20 | 2021-01-20 | [^wikidata-p35] | feed:wikidata |
+| Joe Biden | President | 2021-01-20 | 2025-01-20 | [^wikidata-p35] | feed:wikidata |
+| Donald Trump | President | 2025-01-20 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Grover Cleveland | President | 1885-03-04 | 1889-03-04 | [^wikidata-p6] | feed:wikidata |
+| Benjamin Harrison | President | 1889-03-04 | 1893-03-04 | [^wikidata-p6] | feed:wikidata |
+| Grover Cleveland | President | 1893-03-04 | 1897-03-04 | [^wikidata-p6] | feed:wikidata |
+| William McKinley | President | 1897-03-04 | 1901-09-14 | [^wikidata-p6] | feed:wikidata |
+| Theodore Roosevelt | President | 1901-09-14 | 1909-03-04 | [^wikidata-p6] | feed:wikidata |
+| William Howard Taft | President | 1909-03-04 | 1913-03-04 | [^wikidata-p6] | feed:wikidata |
+| Woodrow Wilson | President | 1913-03-04 | 1921-03-04 | [^wikidata-p6] | feed:wikidata |
+| Warren G. Harding | President | 1921-03-04 | 1923-08-02 | [^wikidata-p6] | feed:wikidata |
+| Calvin Coolidge | President | 1923-08-02 | 1929-03-04 | [^wikidata-p6] | feed:wikidata |
+| Herbert Hoover | President | 1929-03-04 | 1933-03-04 | [^wikidata-p6] | feed:wikidata |
+| Franklin D. Roosevelt | President | 1933-03-04 | 1945-04-12 | [^wikidata-p6] | feed:wikidata |
+| Harry S. Truman | President | 1945-04-12 | 1953-01-20 | [^wikidata-p6] | feed:wikidata |
+| Dwight D. Eisenhower | President | 1953-01-20 | 1961-01-20 | [^wikidata-p6] | feed:wikidata |
+| John F. Kennedy | President | 1961-01-20 | 1963-11-22 | [^wikidata-p6] | feed:wikidata |
+| Lyndon B. Johnson | President | 1963-11-22 | 1969-01-20 | [^wikidata-p6] | feed:wikidata |
+| Richard Nixon | President | 1969-01-20 | 1974-08-09 | [^wikidata-p6] | feed:wikidata |
+| Gerald Ford | President | 1974-08-09 | 1977-01-20 | [^wikidata-p6] | feed:wikidata |
+| Jimmy Carter | President | 1977-01-20 | 1981-01-20 | [^wikidata-p6] | feed:wikidata |
+| Ronald Reagan | President | 1981-01-20 | 1989-01-20 | [^wikidata-p6] | feed:wikidata |
+| George H. W. Bush | President | 1989-01-20 | 1993-01-20 | [^wikidata-p6] | feed:wikidata |
+| Bill Clinton | President | 1993-01-20 | 2001-01-20 | [^wikidata-p6] | feed:wikidata |
+| George W. Bush | President | 2001-01-20 | 2009-01-20 | [^wikidata-p6] | feed:wikidata |
+| Barack Obama | President | 2009-01-20 | 2017-01-20 | [^wikidata-p6] | feed:wikidata |
+| Donald Trump | President | 2017-01-20 | 2021-01-20 | [^wikidata-p6] | feed:wikidata |
+| Joe Biden | President | 2021-01-20 | 2025-01-20 | [^wikidata-p6] | feed:wikidata |
+| Donald Trump | President | 2025-01-20 |  | [^wikidata-p6] | feed:wikidata |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| House of Representatives | Republican Party | 241 | 2016-11-06 | 2018-11-06 | [^ipu-2016-11-06] | feed:ipu |
+| House of Representatives | Democratic Party | 194 | 2016-11-06 | 2018-11-06 | [^ipu-2016-11-06] | feed:ipu |
+| House of Representatives | Democratic Party | 235 | 2018-11-06 | 2020-11-03 | [^ipu-2018-11-06] | feed:ipu |
+| House of Representatives | Republican Party | 199 | 2018-11-06 | 2020-11-03 | [^ipu-2018-11-06] | feed:ipu |
+| House of Representatives | Not listed by the source | 1 | 2018-11-06 | 2020-11-03 | [^ipu-2018-11-06] | feed:ipu |
+| House of Representatives | Democratic Party | 223 | 2020-11-03 | 2022-11-08 | [^ipu-2020-11-03] | feed:ipu |
+| House of Representatives | Republican Party | 212 | 2020-11-03 | 2022-11-08 | [^ipu-2020-11-03] | feed:ipu |
+| House of Representatives | Republican Party | 222 | 2022-11-08 | 2024-11-05 | [^ipu-2022-11-08] | feed:ipu |
+| House of Representatives | Democratic Party | 213 | 2022-11-08 | 2024-11-05 | [^ipu-2022-11-08] | feed:ipu |
+| House of Representatives | Republican Party | 220 | 2024-11-05 | 2026-11-03 | [^ipu-2024-11-05] | feed:ipu |
+| House of Representatives | Democratic Party | 215 | 2024-11-05 | 2026-11-03 | [^ipu-2024-11-05] | feed:ipu |
+| House of Representatives | Democratic Party | 260 | 2026-11-03 |  | [^ipu-2026-11-03] | feed:ipu |
+| House of Representatives | Republican Party | 175 | 2026-11-03 |  | [^ipu-2026-11-03] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | English only (official) | 78.2 | 2017 | [^factbook] | feed:factbook |
+| Language | Spanish | 13.4 | 2017 | [^factbook] | feed:factbook |
+| Language | Chinese | 1.1 | 2017 | [^factbook] | feed:factbook |
+| Language | Other | 7.3 | 2017 | [^factbook] | feed:factbook |
+| Religion | Protestant | 46.5 | 2014 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 20.8 | 2014 | [^factbook] | feed:factbook |
+| Religion | Jewish | 1.9 | 2014 | [^factbook] | feed:factbook |
+| Religion | Church of Jesus Christ | 1.6 | 2014 | [^factbook] | feed:factbook |
+| Religion | Other Christian | 0.9 | 2014 | [^factbook] | feed:factbook |
+| Religion | Muslim | 0.9 | 2014 | [^factbook] | feed:factbook |
+| Religion | Jehovah's Witness | 0.8 | 2014 | [^factbook] | feed:factbook |
+| Religion | Buddhist | 0.7 | 2014 | [^factbook] | feed:factbook |
+| Religion | Hindu | 0.7 | 2014 | [^factbook] | feed:factbook |
+| Religion | Other | 1.8 | 2014 | [^factbook] | feed:factbook |
+| Religion | Unaffiliated | 22.8 | 2014 | [^factbook] | feed:factbook |
+| Religion | Don't know/refused | 0.6 | 2014 | [^factbook] | feed:factbook |
+| Ethnic group | White | 61.6 | 2020 | [^factbook] | feed:factbook |
+| Ethnic group | Black or African American | 12.4 | 2020 | [^factbook] | feed:factbook |
+| Ethnic group | Asian | 6 | 2020 | [^factbook] | feed:factbook |
+| Ethnic group | Indigenous and Alaska native | 1.1 | 2020 | [^factbook] | feed:factbook |
+| Ethnic group | Native Hawaiian and Other Pacific Islander | 0.2 | 2020 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 8.4 | 2020 | [^factbook] | feed:factbook |
+| Ethnic group | Two or more races | 10.2 | 2020 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 341784857 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 18.39 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 17.1 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 1.63 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 78.89 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 30769700000000 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 90027 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 3215368000000 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 4113828000000 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Mexico | 283580882584 | US dollars | 14.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Canada | 275763995092 | US dollars | 14.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 143942109802 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 80931672840 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Japan | 79245632801 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 70658580358 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 70364765548 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 66635920908 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Brazil | 43764165815 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 43218942436 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 350652307034 | US dollars | 18.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 258890822621 | US dollars | 13.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Electronics and electrical equipment | 188363883925 | US dollars | 9.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cars and other vehicles | 143150187573 | US dollars | 7.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Optical and medical instruments | 107767317648 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Medicines | 93842967244 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Plastics | 79297901880 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aircraft and spacecraft | 64666497067 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Gold, gems and jewellery | 52993732112 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Organic chemicals | 51967629678 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Mexico | 495485613803 | US dollars | 15.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 455362147978 | US dollars | 14.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Canada | 400582505653 | US dollars | 12.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 160374328955 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Japan | 140997199870 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Viet Nam | 140489324345 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 130693747714 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 94710510540 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 84856671220 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Ireland | 78055924099 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 513219632637 | US dollars | 16.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 477125288465 | US dollars | 15.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 383375401446 | US dollars | 12.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 247322431378 | US dollars | 7.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 176960142543 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Optical and medical instruments | 124138043138 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Gold, gems and jewellery | 83935184123 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 78429317389 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Furniture and lamps | 72885815685 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Organic chemicals | 64387743996 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Energy use per person | 6454 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 80.93 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | -9.78 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+| Electricity made | 4519790000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity used | 4535810000000 | kWh | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 17.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 5.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 10.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 8.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 1.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 40 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 16.3 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 0.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
+
+## Resources
+
+| Resource | Value | Unit | World share | Year | Ref | By |
+|---|---|---|---|---|---|---|
+| Beryllium, mine production | 230 | tonnes | 53.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Helium, Production | 81000000 | cubic metres | 42.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Diatomite, mine production | 720000 | tonnes | 28.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sand And Gravel (Industrial), mine production | 120000000 | tonnes | 27.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Vermiculite, mine production | 100000 | tonnes | 21.7 | 2025 | [^usgs-minerals] | feed:minerals |
+| Molybdenum, mine production | 40000 | tonnes | 15.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Salt, mine production | 40000000 | tonnes | 14.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Neon, rare gases production, (million liters) | 110000000 | litres | 13.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Rare Earths, mine production | 51000 | tonnes | 13.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gypsum, mine production | 20000000 | tonnes | 12.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Rhenium, mine production | 9800 | kilograms | 12.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Garnet (Industrial), mine production | 77000 | tonnes | 10.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Perlite, production | 460000 | tonnes | 10.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Sulfur, production, all forms | 8100000 | tonnes | 9.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Nitrogen (Fixed)—Ammonia, plant production | 14000000 | tonnes | 8.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zirconium, mineral concentrates, mine production (thousand metric tons, gross weight) | 100000 | tonnes | 8.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Phosphate Rock, mine production | 20000000 | tonnes | 8.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lead, mine production | 280000 | tonnes | 6.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zeolites (Natural), mine production | 80000 | tonnes | 6.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Zinc, mine production | 670000 | tonnes | 5.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Gold, mine production | 160 | tonnes | 4.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, mine production | 1000000 | tonnes | 4.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, raw steel, production | 82000000 | tonnes | 4.3 | 2025 | [^usgs-minerals] | feed:minerals |
+| Silver, mine production | 1100 | tonnes | 4.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Lime, production | 15000000 | tonnes | 3.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Copper, refinery production | 850000 | tonnes | 2.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cement, production | 84000000 | tonnes | 2.2 | 2025 | [^usgs-minerals] | feed:minerals |
+| Pumice And Pumicite, mine production | 430000 | tonnes | 2.1 | 2025 | [^usgs-minerals] | feed:minerals |
+| Peat, mine production | 330000 | tonnes | 1.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Iron And Steel, pig iron, production | 21000000 | tonnes | 1.6 | 2025 | [^usgs-minerals] | feed:minerals |
+| Feldspar And Nepheline Syenite, mine production | 440000 | tonnes | 1.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Krypton, rare gases production, (million liters) | 1500000 | litres | 1.4 | 2025 | [^usgs-minerals] | feed:minerals |
+| Potash, mine production | 500000 | tonnes | 1.0 | 2025 | [^usgs-minerals] | feed:minerals |
+| Aluminum, smelter production | 660000 | tonnes | 0.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Cadmium, refinery production | 200 | tonnes | 0.9 | 2025 | [^usgs-minerals] | feed:minerals |
+| Xenon, rare gases production, (million liters) | 100000 | litres | 0.8 | 2025 | [^usgs-minerals] | feed:minerals |
+| Alumina, alumina, refinery production | 710000 | tonnes, dry | 0.5 | 2025 | [^usgs-minerals] | feed:minerals |
+| Oil, production | 20953000 | barrels a day | 21.0 | 2023 | [^factbook] | feed:factbook |
+| Natural gas, production | 1072000000000 | cubic metres a year | 25.9 | 2023 | [^factbook] | feed:factbook |
+| Coal, production | 534234000 | tonnes a year | 5.7 | 2023 | [^factbook] | feed:factbook |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| President | national | 2028-11-07 | confirmed | [^election-2028] | agent |
+| Parliament | national | 2028-11-07 | expected | [^ipu-next] | feed:ipu |
+
+[^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
+[^factbook]: [CIA World Factbook, final edition: United States](https://github.com/factbook/factbook.json/blob/master/north-america/us.json) (checked 2026-12-23 by feed:factbook)
+[^worldbank-gdp]: [World Bank: GDP, United States](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, United States](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, United States](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, United States](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, United States](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, United States](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, United States](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, United States](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, United States](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^ipu-2016-11-06]: [IPU Parline: United States, election of 2016-11-06](https://data.ipu.org/parliament/US/US-LC01/election/US-LC01-E20161106) (checked 2026-12-23 by feed:ipu)
+[^ipu-2018-11-06]: [IPU Parline: United States, election of 2018-11-06](https://data.ipu.org/parliament/US/US-LC01/election/US-LC01-E20181106) (checked 2026-12-23 by feed:ipu)
+[^ipu-2020-11-03]: [IPU Parline: United States, election of 2020-11-03](https://data.ipu.org/parliament/US/US-LC01/election/US-LC01-E20201103) (checked 2026-12-23 by feed:ipu)
+[^ipu-2022-11-08]: [IPU Parline: United States, election of 2022-11-08](https://data.ipu.org/parliament/US/US-LC01/election/US-LC01-E20221108) (checked 2026-12-23 by feed:ipu)
+[^ipu-2024-11-05]: [IPU Parline: United States, election of 2024-11-05](https://data.ipu.org/parliament/US/US-LC01/election/US-LC01-E20241105) (checked 2026-12-23 by feed:ipu)
+[^ipu-2026-11-03]: [IPU Parline: United States, election of 2026-11-03](https://data.ipu.org/parliament/US/US-LC01/election/US-LC01-E20261103) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: United States, next expected election](https://data.ipu.org/parliament/US/US-LC01/election/US-LC01-E20261103) (checked 2026-12-23 by feed:ipu)
+[^wikidata-p35]: [Wikidata: United States, head of state](https://www.wikidata.org/wiki/Q30#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: United States, head of government](https://www.wikidata.org/wiki/Q30#P6) (checked 2026-12-23 by feed:wikidata)
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-energy-use]: [World Bank: Energy use per person, United States](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, United States](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, United States](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=US) (checked 2026-12-23 by feed:worldbank)
+[^power-president]: [Wikipedia: President of the United States](https://en.wikipedia.org/wiki/President_of_the_United_States) "Article II of the Constitution establishes the executive branch of the federal government and vests executive power in the president." (checked 2026-12-23 by agent)
+[^election-2028]: [Wikipedia: 2028 United States presidential election](https://en.wikipedia.org/wiki/2028_United_States_presidential_election) "to elect members of the Electoral College will be held on November 7, 2028" (checked 2026-12-23 by agent)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
