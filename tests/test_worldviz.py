@@ -393,6 +393,23 @@ class Building(unittest.TestCase):
     def test_links_only_go_to_the_web_or_this_site(self):
         self.assertNotIn("href=\"javascript", build.body(swap("Some words.", "[x](javascript:alert)")))
 
+    def test_a_data_file_gets_a_new_name_only_when_it_changes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            def names(text):
+                folder = Path(tmp) / str(len(list(Path(tmp).iterdir())))
+                (folder / "regions").mkdir(parents=True)
+                (folder / "leaders.json").write_text(text)
+                (folder / "regions/germany.json").write_text("{}")
+                found = build.name_by_content(folder)
+                for name, mark in found.items():
+                    self.assertTrue((folder / f"{name}.{mark}.json").exists(), name)
+                return found
+            first, same, other = names("1"), names("1"), names("2")
+        self.assertEqual(sorted(first), ["leaders", "regions/germany"])
+        self.assertEqual(first, same)
+        self.assertNotEqual(first["leaders"], other["leaders"])
+        self.assertEqual(first["regions/germany"], other["regions/germany"])
+
 
 class Reading(unittest.TestCase):
     """What a visitor sees on a wiki page."""
