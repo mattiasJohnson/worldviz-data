@@ -143,11 +143,20 @@
 "220": {
 "n": "France"
 },
+"221": {
+"n": "Monaco"
+},
+"223": {
+"n": "Liechtenstein"
+},
 "225": {
 "n": "Switzerland"
 },
 "230": {
 "n": "Spain"
+},
+"232": {
+"n": "Andorra"
 },
 "235": {
 "n": "Portugal"
@@ -194,6 +203,12 @@
 },
 "325": {
 "n": "Italy"
+},
+"328": {
+"n": "Vatican City"
+},
+"331": {
+"n": "San Marino"
 },
 "338": {
 "n": "Malta"

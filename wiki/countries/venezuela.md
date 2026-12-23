@@ -217,6 +217,20 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 | Natural gas, production | 23873000000 | cubic metres a year | 0.6 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 149000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1978-12-03 | Luis Herrera Campins | [^wikidata-elections] | feed:presidents |
+| 1988-12-04 | Carlos Andrés Pérez | [^wikidata-elections] | feed:presidents |
+| 1993-12-05 | Rafael Caldera | [^wikidata-elections] | feed:presidents |
+| 1998-12-06 | Hugo Chávez | [^wikidata-elections] | feed:presidents |
+| 2000-07-30 | Hugo Chávez | [^wikidata-elections] | feed:presidents |
+| 2006-12-03 | Hugo Chávez | [^wikidata-elections] | feed:presidents |
+| 2012-10-07 | Hugo Chávez | [^wikidata-elections] | feed:presidents |
+| 2013-04-14 | Nicolás Maduro | [^wikidata-elections] | feed:presidents |
+| 2018-05-20 | Nicolás Maduro | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -247,3 +261,4 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 [^guaido]: [Wikipedia: Juan Guaidó](https://en.wikipedia.org/wiki/Juan_Guaid%C3%B3) "Venezuelan presidential crisis between 2019 and 2023, when he was recognized" (checked 2026-12-23 by agent)
 [^octavio-lepage]: [Wikipedia: Octavio Lepage](https://en.wikipedia.org/wiki/Octavio_Lepage) "Acting President of Venezuela In office 21 May 1993 – 5 June 1993" (checked 2026-12-23 by agent)
 [^rodriguez]: [Wikipedia: President of Venezuela](https://en.wikipedia.org/wiki/President_of_Venezuela) "Incumbent Delcy Rodríguez Acting since 5 January 2026" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Venezuela](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ717%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

@@ -222,6 +222,12 @@ A republic led by a president who is both head of state and head of government.[
 | Electricity from coal | 3.7 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 7.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2019-05-05 | Laurentino Cortizo | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -260,3 +266,4 @@ A republic led by a president who is both head of state and head of government.[
 [^ernesto-perez-balladares]: [Wikipedia: Ernesto Pérez Balladares](https://en.wikipedia.org/wiki/Ernesto_P%C3%A9rez_Balladares) "President of Panama In office 1 September 1994 – 1 September 1999" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Panama](https://en.wikipedia.org/wiki/Politics_of_Panama) "the President of Panama is both head of state and head of the government of Panama. Executive power is exercised by the president." (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Panama 5 5 May 2024 5 May 2029 5 5 May 2024 5 May 2029" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Panama](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ804%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

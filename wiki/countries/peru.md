@@ -281,6 +281,24 @@ A republic led by a president who is both head of state and head of government.[
 | Natural gas, production | 14647000000 | cubic metres a year | 0.4 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 1382000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1956-06-17 | Manuel Prado Ugarteche | [^wikidata-elections] | feed:presidents |
+| 1963-06-09 | Fernando Belaúnde | [^wikidata-elections] | feed:presidents |
+| 1980-05-18 | Fernando Belaúnde | [^wikidata-elections] | feed:presidents |
+| 1985-04-14 | Alan García | [^wikidata-elections] | feed:presidents |
+| 1990-06-10 | Alberto Fujimori | [^wikidata-elections] | feed:presidents |
+| 1995-04-09 | Alberto Fujimori | [^wikidata-elections] | feed:presidents |
+| 2000-05-28 | Alberto Fujimori | [^wikidata-elections] | feed:presidents |
+| 2001-06-03 | Alejandro Toledo | [^wikidata-elections] | feed:presidents |
+| 2006-06-04 | Alan García | [^wikidata-elections] | feed:presidents |
+| 2011-06-05 | Ollanta Humala | [^wikidata-elections] | feed:presidents |
+| 2016-06-05 | Pedro Pablo Kuczynski | [^wikidata-elections] | feed:presidents |
+| 2021-06-06 | Pedro Castillo | [^wikidata-elections] | feed:presidents |
+| 2026-06-07 | Keiko Fujimori | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -315,3 +333,4 @@ A republic led by a president who is both head of state and head of government.[
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ5708511%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Peru](https://en.wikipedia.org/wiki/President_of_Peru) "is the head of state and head of government of Peru. The president is the head of the executive branch" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Peru 5 12 Apr 2026 13 Apr 2031 5 12 Apr 2026 13 Apr 2031" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Peru](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ419%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

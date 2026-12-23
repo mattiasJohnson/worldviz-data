@@ -234,6 +234,15 @@ A republic without a president since February 2026, when the transitional counci
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 81.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1902-05-26 | Pierre Théoma Boisrond-Canal | [^wikidata-elections] | feed:presidents |
+| 2000-11-26 | Jean-Bertrand Aristide | [^wikidata-elections] | feed:presidents |
+| 2016-02-14 | Jocelerme Privert | [^wikidata-elections] | feed:presidents |
+| 2016-11-20 | Jovenel Moïse | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -264,3 +273,4 @@ A republic without a president since February 2026, when the transitional counci
 [^council]: [Wikipedia: Transitional Presidential Council](https://en.wikipedia.org/wiki/Transitional_Presidential_Council) "following the installation ceremony on 25 April 2024 ... The council dissolved on 7 February 2026, with no successor." (checked 2026-12-23 by agent)
 [^sole-leader]: [Wikipedia: Alix Didier Fils-Aimé](https://en.wikipedia.org/wiki/Alix_Didier_Fils-Aim%C3%A9) "became the country’s sole leader following the dissolution of the Transitional Presidential Council, starting on 7 February 2026" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: Next Haitian general election](https://en.wikipedia.org/wiki/Next_Haitian_general_election) "General elections are scheduled to be held in Haiti on 18 July 2027. The presidency" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Haiti](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ790%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
