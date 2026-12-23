@@ -1,6 +1,6 @@
 # worldviz-data
 
-The facts behind [WorldViz](https://github.com/mattiasJohnson/WorldViz): who leads each country, its parties and coming elections, economy, trade, energy, people and resources. Every fact is a row in a markdown table with a source.
+The facts behind [WorldViz](https://worldviz.mattias.tech): who leads each country, its parties and coming elections, economy, trade, energy, people and resources. Every fact is a row in a markdown table with a source.
 
 **This is the source of truth.** The website only shows what is here.
 
@@ -26,13 +26,6 @@ python3 -m worldviz update    # fetch the public databases
 python3 -m worldviz verify    # are the quoted words still on the source pages?
 ```
 
-To build the website, put the WorldViz repository beside this one:
-
-```
-python3 -m worldviz build     # writes ../WorldViz/dist
-python3 -m worldviz serve     # http://localhost:8000
-```
-
 How to update the data, by hand or with an agent: [AGENTS.md](AGENTS.md). What each source allows: [LICENCES.md](LICENCES.md).
 
 ## Every night
@@ -43,4 +36,4 @@ The job [Nightly update](https://github.com/mattiasJohnson/worldviz-data/actions
 
 The same command works on a server or in a session: it only makes commits, on `main` and on the branch `waiting`, and leaves the pushing to you.
 
-If the two repositories are not side by side, set `WORLDVIZ_VIEW` to the `view` folder and `WORLDVIZ_DIST` to where the site should go.
+The website is made from this repository with `python3 -m worldviz build`. Its own design files are kept elsewhere; `WORLDVIZ_VIEW` names their folder and `WORLDVIZ_DIST` the folder for the result.

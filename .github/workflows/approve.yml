@@ -36,11 +36,5 @@ jobs:
           if ! python3 -m worldviz check; then say "Not published: the pages do not pass the checks together."; exit 1; fi
           git push origin HEAD:main
           git push origin --delete waiting || true
-          say "Approved. The site updates in a few minutes."
+          say "Approved. The site shows it within about an hour."
           gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$NUMBER" -f state=closed > /dev/null
-  deploy:
-    needs: approve
-    permissions:
-      contents: read
-    uses: ./.github/workflows/deploy.yml
-    secrets: inherit

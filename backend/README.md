@@ -17,10 +17,10 @@ Visitors only talk to the website. The worker adds a secret key, and the inbox i
    /srv/worldviz/worldviz-data/backend/install.sh
    ```
    Add [Caddyfile](Caddyfile) to the server's own Caddyfile and reload Caddy. Another web server works too: pass `/inbox/` on to `127.0.0.1:8001`.
-3. **GitHub.** In the [settings for Actions](https://github.com/mattiasJohnson/worldviz-data/settings/secrets/actions):
-   - secret `INBOX_KEY`: the value of `WORLDVIZ_INBOX_KEY` in `/etc/worldviz.env`
-   - [variable](https://github.com/mattiasJohnson/worldviz-data/settings/variables/actions) `INBOX_ORIGIN`: `https://worldviz-api.mattias.tech`
-4. Run [Deploy](https://github.com/mattiasJohnson/worldviz-data/actions/workflows/deploy.yml). The buttons appear on the site.
+3. **Website.** In the settings for Actions of the website's own repository, not this one, add:
+   - the secret `INBOX_KEY`: the value of `WORLDVIZ_INBOX_KEY` in `/etc/worldviz.env`
+   - the variable `INBOX_ORIGIN`: `https://worldviz-api.mattias.tech`
+4. Run the Deploy job there. The buttons appear on the site.
 
 Your page is https://worldviz.mattias.tech/inbox/ and its password is `WORLDVIZ_INBOX_TOKEN` in `/etc/worldviz.env`.
 

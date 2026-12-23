@@ -13,8 +13,6 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 90
-    outputs:
-      changed: ${{ steps.run.outputs.changed }}
     env:
       GH_TOKEN: ${{ github.token }}
       WORLDVIZ_REPORT: ${{ github.workspace }}/../waiting.json
@@ -29,10 +27,7 @@ jobs:
           before=$(git rev-parse HEAD)
           code=0; python3 -u -m worldviz nightly || code=$?
           if [ "$code" != 0 ] && [ "$code" != 4 ]; then exit "$code"; fi
-          if [ "$(git rev-parse HEAD)" != "$before" ]; then
-            git push origin HEAD:main
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          fi
+          if [ "$(git rev-parse HEAD)" != "$before" ]; then git push origin HEAD:main; fi
           echo "code=$code" >> "$GITHUB_OUTPUT"
       - name: Ask the owner
         run: |
@@ -57,10 +52,3 @@ jobs:
         run: |
           echo "::error::A database has not answered for over a week. The log of the update step names it."
           exit 1
-  deploy:
-    needs: update
-    if: ${{ !cancelled() && needs.update.outputs.changed == 'true' }}
-    permissions:
-      contents: read
-    uses: ./.github/workflows/deploy.yml
-    secrets: inherit

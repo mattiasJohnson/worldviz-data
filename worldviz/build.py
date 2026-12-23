@@ -12,7 +12,7 @@ from pathlib import Path
 
 from .model import DATA, DELEGATES, ROOT, TABLES, Page, cells, key_countries, load_all, refs_in
 
-# The website's own files live in the WorldViz repository, which normally sits beside this one.
+# The website's own files live in a repository of their own, which normally sits beside this one.
 VIEW = Path(os.environ.get("WORLDVIZ_VIEW") or next((p for n in ("WorldViz", "worldviz") if (p := ROOT.parent / n / "view").is_dir()), ROOT.parent / "WorldViz" / "view"))
 DIST = Path(os.environ.get("WORLDVIZ_DIST") or VIEW.parent / "dist")
 PEOPLE = ("population", "over-65", "under-15", "fertility", "life-expectancy")  # series for the People view; energy-* is Energy, the rest economy
@@ -174,8 +174,7 @@ def write(path: Path, data) -> None:
 
 def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW) -> None:
     cfg = json.loads((view / "config.json").read_text())
-    # the place that hosts the site may know better than config.json whether there is an inbox, and whether the source is public
-    cfg |= {k: os.environ[e] for k, e in (("inbox_url", "WORLDVIZ_INBOX_URL"), ("source_url", "WORLDVIZ_SOURCE_URL")) if e in os.environ}
+    cfg["inbox_url"] = os.environ.get("WORLDVIZ_INBOX_URL", cfg["inbox_url"])  # the job that puts the site online knows whether there is an inbox
     pages = pages or load_all()
     shutil.rmtree(dist, ignore_errors=True)
     shutil.copytree(view, dist, ignore=shutil.ignore_patterns("wiki.css", "wiki.js", "config.json"))
@@ -186,7 +185,7 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
     places = lambda ps: {p.slug: {k: p.meta[k] for k in shown if p.meta.get(k)} for p in ps}
     disputed = next(p for p in pages if p.slug == "disputed")
     write(dist / "data/index.json", {
-        "built": date.today().isoformat(), "updated": last_run(), "wiki": cfg["wiki_url"], "title": cfg["title"], "inbox": cfg["inbox_url"],
+        "built": date.today().isoformat(), "updated": last_run(), "version": os.environ.get("WORLDVIZ_VERSION", ""), "wiki": cfg["wiki_url"], "title": cfg["title"], "inbox": cfg["inbox_url"],
         "key": [k["map"] for k in key_countries()], "countries": places(states), "regions": places(regions),
         "relations": {p.slug: p.name for p in pairs},
         "disputed": (d := rows(disputed, "Disputed places")), "disputedSources": sources(disputed, d),
