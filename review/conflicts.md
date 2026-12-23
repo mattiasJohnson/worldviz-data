@@ -3,10 +3,13 @@
 Written by `python3 -m worldviz update`. The wiki's row was kept each time.
 
 - Australia, Head of state: Wikidata has no end date for Peter Cosgrove, who was followed by Charles III, so that entry was left out
+- Greece, Head of government: kept [Alexis Tsipras, Prime Minister, 2015-09-21, 2019-07-08] by agent; wikidata says [Alexis Tsipras, 2015-09-21, 2019-06-08, Prime Minister]
+- Greece, Head of government: kept [Alexis Tsipras, Prime Minister, 2015-09-21, 2019-07-08] by agent; wikidata says [Kyriakos Mitsotakis, 2019-06-08, Prime Minister]
 - Hungary, Head of state: Wikidata has no end date for Tamás Sulyok, who was followed by Ágnes Forsthoffer, so that entry was left out
 - Mexico, Head of state: Wikidata's entry for Felipe Calderón has no start date, so it was left out
 - Mexico, Head of government: Wikidata's entry for Felipe Calderón has no start date, so it was left out
 - North Korea, Head of government: Wikidata has no end date for Kim Jae-ryong, who was followed by Pak Thae-song, so that entry was left out
+- Sweden, Head of government: kept [Ingvar Carlsson, Prime Minister, 1986-03-12, 1991-10-04] by agent; wikidata says [Ingvar Carlsson, 1990-02-27, 1991-10-04, Prime Minister]
 - Sweden, Head of government: kept [Carl Bildt, Prime Minister, 1991-10-04, 1994-10-07] by agent; wikidata says [Carl Bildt, 1991-10-14, 1994-10-07, Prime Minister]
 - Sweden, Head of government: kept [Stefan Löfven, Prime Minister, 2014-10-03, 2021-11-30] by agent; wikidata says [Stefan Löfven, 2014-10-03, 2021-10-30, Prime Minister]
 - Switzerland, Head of state: Wikidata's entry for Federal Council (Switzerland) has no start date, so it was left out
