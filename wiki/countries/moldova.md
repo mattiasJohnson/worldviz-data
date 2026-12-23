@@ -70,6 +70,30 @@ A republic where the government holds executive power. The president has an impo
 | Eugen Osmochescu | Prime Minister | 2026-07-08 | 2026-07-22 | [^wikidata-p6-earlier] | feed:wikidata |
 | Vasile Tofan | Prime Minister | 2026-07-22 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Petru Lucinschi | Agrarian Party of Moldova |  |  | [^wikidata-parties] | feed:parties |
+| Vladimir Voronin | Party of Communists of the Republic of Moldova |  |  | [^wikidata-parties] | feed:parties |
+| Mihai Ghimpu | Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Serafim Urechean | Liberal Democratic Party of Moldova |  |  | [^wikidata-parties] | feed:parties |
+| Dumitru Braghiș | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Natalia Gherman | Liberal Democratic Party of Moldova |  |  | [^wikidata-parties] | feed:parties |
+| Valeriu Streleț | Liberal Democratic Party of Moldova |  |  | [^wikidata-parties] | feed:parties |
+| Gheorghe Brega | Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Pavel Filip | European Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Natalia Gavrilița | Party of Action and Solidarity |  |  | [^wikidata-parties] | feed:parties |
+| Alexandru Munteanu | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Mircea Snegur | Agrarian Party of Moldova | 1991 | 1995 | [^wikidata-parties] | feed:parties |
+| Mircea Snegur | Liberal Party | 1995 | 2003 | [^wikidata-parties] | feed:parties |
+| Ion Chicu | Independent | 1998 | 2021 | [^wikidata-parties] | feed:parties |
+| Marian Lupu | European Social Democratic Party | 2009 | 2019 | [^wikidata-parties] | feed:parties |
+| Iurie Leancă | Liberal Democratic Party of Moldova | 2009 | 2015 | [^wikidata-parties] | feed:parties |
+| Igor Dodon | Independent | 2016 | 2020 | [^wikidata-parties] | feed:parties |
+| Maia Sandu | Party of Action and Solidarity | 2016 | 2020 | [^party-maia-sandu] | agent |
+| Maia Sandu | Independent | 2020 |  | [^party-maia-sandu] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -252,3 +276,5 @@ A republic where the government holds executive power. The president has an impo
 [^power]: [Wikipedia: Politics of Moldova](https://en.wikipedia.org/wiki/Politics_of_Moldova) "the prime minister is the head of the Government of Moldova ... The government exercises executive power ... the President plays an important role in foreign affairs and setting the domestic agenda along with the prime minister" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Moldova 4 28 Sep 2025 Sep 2029 4 20 Oct 2024 Nov 2028" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Moldova](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ217%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Moldova](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ347679%20wd%3AQ355874%20wd%3AQ189435%20wd%3AQ294473%20wd%3AQ312340%20wd%3AQ4164146%20wd%3AQ2143400%20wd%3AQ1265040%20wd%3AQ58087%20wd%3AQ6968023%20wd%3AQ7911417%20wd%3AQ15715802%20wd%3AQ7155601%20wd%3AQ75020865%20wd%3AQ105193792%20wd%3AQ136489383%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-maia-sandu]: [Wikipedia: Maia Sandu](https://en.wikipedia.org/wiki/Maia_Sandu) "Party Independent (2020–present) Other political affiliations Liberal Democratic Party (2014–2015) Party of Action and Solidarity (2016–2020)" (checked 2026-12-23 by agent)

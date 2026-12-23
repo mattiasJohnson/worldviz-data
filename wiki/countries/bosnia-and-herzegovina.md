@@ -52,6 +52,31 @@ A republic with three presidents, one Bosniak, one Croat and one Serb, who take 
 | Zoran Tegeltija | Chairman of the Council of Ministers | 2019-12-23 | 2023-01-25 | [^zoran-tegeltija] | agent |
 | Borjana Krišto | Chairwoman of the Council of Ministers | 2023-01-25 |  | [^borjana-kristo] | agent |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Jure Pelivan | Croatian Democratic Union of Bosnia and Herzegovina |  |  | [^wikidata-parties] | feed:parties |
+| Haris Silajdžić | Party for Bosnia and Herzegovina |  |  | [^wikidata-parties] | feed:parties |
+| Hasan Muratović | Party of Democratic Action |  |  | [^wikidata-parties] | feed:parties |
+| Spasoje Tuševljak | Serb Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Martin Raguž | Croatian Democratic Union 1990 |  |  | [^wikidata-parties] | feed:parties |
+| Božidar Matić | Social Democratic Party of Bosnia and Herzegovina |  |  | [^wikidata-parties] | feed:parties |
+| Zlatko Lagumdžija | Social Democratic Party of Bosnia and Herzegovina |  |  | [^wikidata-parties] | feed:parties |
+| Dragan Mikerević | Party of Democratic Progress |  |  | [^wikidata-parties] | feed:parties |
+| Adnan Terzić | Union for a Better Future of Bosnia and Herzegovina |  |  | [^wikidata-parties] | feed:parties |
+| Nikola Špirić | Alliance of Independent Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Vjekoslav Bevanda | Croatian Democratic Union of Bosnia and Herzegovina |  |  | [^wikidata-parties] | feed:parties |
+| Denis Zvizdić | Party of Democratic Action |  | 2021-07-02 | [^wikidata-parties] | feed:parties |
+| Zoran Tegeltija | Alliance of Independent Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Borjana Krišto | Croatian Democratic Union of Bosnia and Herzegovina |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Croatian Democratic Union of Bosnia and Herzegovina | centre-right to right | [^stands-croatian-democratic-union-of-bosnia-and-herzegovina] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -261,3 +286,5 @@ A republic with three presidents, one Bosniak, one Croat and one Serb, who take 
 [^presidency]: [Wikipedia: Presidency of Bosnia and Herzegovina](https://en.wikipedia.org/wiki/Presidency_of_Bosnia_and_Herzegovina) "it consists of one Bosniak and one Croat member ... and one Serb member ... The chairmanship rotates among the three members every eight months" (checked 2026-12-23 by agent)
 [^high-representative]: [Wikipedia: High Representative for Bosnia and Herzegovina](https://en.wikipedia.org/wiki/High_Representative_for_Bosnia_and_Herzegovina) "remain a highly contested attribute of the high representative ... give the high representative a wide range of powers, including imposing and annulling laws and appointing and removing officials" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Bosnia and Herzegovina 4 4 Oct 2026 6 Oct 2030 4 4 Oct 2026 6 Oct 2030" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Bosnia and Herzegovina](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ16513879%20wd%3AQ57381%20wd%3AQ4808284%20wd%3AQ20640948%20wd%3AQ12636401%20wd%3AQ4953066%20wd%3AQ58124%20wd%3AQ705229%20wd%3AQ359826%20wd%3AQ311882%20wd%3AQ57844%20wd%3AQ19501831%20wd%3AQ12752078%20wd%3AQ387491%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-croatian-democratic-union-of-bosnia-and-herzegovina]: [Wikipedia: Croatian Democratic Union of Bosnia and Herzegovina](https://en.wikipedia.org/wiki/Croatian_Democratic_Union_of_Bosnia_and_Herzegovina) "Political position Centre-right to right-wing" (checked 2026-12-23 by agent)

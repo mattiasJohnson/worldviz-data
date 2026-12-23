@@ -71,6 +71,41 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Bjarni Benediktsson | Prime Minister | 2024-04-09 | 2024-12-21 | [^wikidata-p6] | feed:wikidata |
 | Kristrún Frostadóttir | Prime Minister | 2024-12-21 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Kristján Eldjárn | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Vigdís Finnbogadóttir | Independence Party |  |  | [^wikidata-parties] | feed:parties |
+| Halla Tómasdóttir | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Björn Þórðarson | Progressive Party |  |  | [^wikidata-parties] | feed:parties |
+| Ólafur Thors | Independence Party |  |  | [^wikidata-parties] | feed:parties |
+| Stefán Jóhann Stefánsson | Social Democratic Party |  | 2000-05-05 | [^wikidata-parties] | feed:parties |
+| Steingrímur Steinþórsson | Progressive Party |  |  | [^wikidata-parties] | feed:parties |
+| Hermann Jónasson | Progressive Party |  |  | [^wikidata-parties] | feed:parties |
+| Emil Jónsson | Social Democratic Party |  | 2000-05-05 | [^wikidata-parties] | feed:parties |
+| Jóhann Hafstein | Independence Party |  |  | [^wikidata-parties] | feed:parties |
+| Ólafur Jóhannesson | Progressive Party |  |  | [^wikidata-parties] | feed:parties |
+| Geir Hallgrímsson | Independence Party |  |  | [^wikidata-parties] | feed:parties |
+| Benedikt Gröndal | Social Democratic Party |  | 2000-05-05 | [^wikidata-parties] | feed:parties |
+| Gunnar Thoroddsen | Independence Party |  |  | [^wikidata-parties] | feed:parties |
+| Steingrímur Hermannsson | Progressive Party |  |  | [^wikidata-parties] | feed:parties |
+| Þorsteinn Pálsson | Independence Party |  |  | [^wikidata-parties] | feed:parties |
+| Davíð Oddsson | Independence Party |  |  | [^wikidata-parties] | feed:parties |
+| Halldór Ásgrímsson | Progressive Party |  |  | [^wikidata-parties] | feed:parties |
+| Geir Haarde | Independence Party |  |  | [^wikidata-parties] | feed:parties |
+| Sigurður Ingi Jóhannsson | Progressive Party |  |  | [^wikidata-parties] | feed:parties |
+| Katrín Jakobsdóttir | Left-Green Movement |  |  | [^wikidata-parties] | feed:parties |
+| Kristrún Frostadóttir | Social Democratic Alliance |  |  | [^wikidata-parties] | feed:parties |
+| Jóhanna Sigurðardóttir | Social Democratic Alliance | 2000 |  | [^wikidata-parties] | feed:parties |
+| Sigmundur Davíð Gunnlaugsson | Progressive Party | 2008-12 | 2017-09-24 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Social Democratic Alliance | centre-left | [^stands-social-democratic-alliance] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -258,3 +293,5 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^power]: [Wikipedia: Politics of Iceland](https://en.wikipedia.org/wiki/Politics_of_Iceland) "the President has limited powers and is poised in a largely ceremonial office ... The head of government is the prime minister, who, together with the cabinet, takes care of the executive part of government" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Iceland 4 30 Nov 2024 2 Dec 2028 4 1 Jun 2024 Jun 2028" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Iceland](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ189%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Iceland](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ310396%20wd%3AQ189797%20wd%3AQ24494577%20wd%3AQ177712%20wd%3AQ293025%20wd%3AQ962257%20wd%3AQ962138%20wd%3AQ165477%20wd%3AQ631523%20wd%3AQ984026%20wd%3AQ292994%20wd%3AQ962090%20wd%3AQ712686%20wd%3AQ984037%20wd%3AQ358173%20wd%3AQ335707%20wd%3AQ298030%20wd%3AQ208879%20wd%3AQ202032%20wd%3AQ57772%20wd%3AQ463588%20wd%3AQ201075%20wd%3AQ467464%20wd%3AQ108856371%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-social-democratic-alliance]: [Wikipedia: Social Democratic Alliance](https://en.wikipedia.org/wiki/Social_Democratic_Alliance) "Political position Centre-left" (checked 2026-12-23 by agent)

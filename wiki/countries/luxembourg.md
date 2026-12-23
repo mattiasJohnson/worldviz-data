@@ -60,6 +60,28 @@ A grand duchy where the prime minister leads the government.[^power] The grand d
 | Xavier Bettel | Prime Minister | 2013-12-04 | 2023-11-17 | [^wikidata-p6] | feed:wikidata |
 | Luc Frieden | Prime Minister | 2023-11-17 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Hubert Loutsch | Christian Social People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Victor Thorn | Liberal League |  |  | [^wikidata-parties] | feed:parties |
+| Pierre Prüm | Independent National Party |  |  | [^wikidata-parties] | feed:parties |
+| Joseph Bech | Christian Social People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Pierre Frieden | Christian Social People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Pierre Werner | Christian Social People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Gaston Thorn | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Jacques Santer | Christian Social People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Jean-Claude Juncker | Christian Social People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Xavier Bettel | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Luc Frieden | Christian Social People's Party |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Christian Social People's Party | centre-right | [^stands-christian-social-people-s-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -229,3 +251,5 @@ A grand duchy where the prime minister leads the government.[^power] The grand d
 [^henri]: [Wikipedia: Henri, Grand Duke of Luxembourg](https://en.wikipedia.org/wiki/Henri,_Grand_Duke_of_Luxembourg) "Grand Duke of Luxembourg Reign 7 October 2000 – 3 October 2025" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Prime Minister of Luxembourg](https://en.wikipedia.org/wiki/Prime_Minister_of_Luxembourg) "is the head of government of Luxembourg. The prime minister leads the executive branch, chairs the Council of Government and appoints its ministers" (checked 2026-12-23 by agent)
 [^grand-duke]: [Wikipedia: Grand Duke of Luxembourg](https://en.wikipedia.org/wiki/Grand_Duke_of_Luxembourg) "is the head of state of the country" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Luxembourg](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ730154%20wd%3AQ976032%20wd%3AQ981324%20wd%3AQ315685%20wd%3AQ706106%20wd%3AQ315661%20wd%3AQ295128%20wd%3AQ39659%20wd%3AQ57661%20wd%3AQ561213%20wd%3AQ592101%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-christian-social-people-s-party]: [Wikipedia: Christian Social People's Party](https://en.wikipedia.org/wiki/Christian_Social_People's_Party) "has been described as centre-right" (checked 2026-12-23 by agent)

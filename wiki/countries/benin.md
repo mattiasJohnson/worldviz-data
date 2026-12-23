@@ -1,0 +1,253 @@
+---
+name: Benin
+map: 434
+from: 1960-08-01
+iso2: BJ
+iso3: BEN
+wikidata: Q962
+factbook: africa/bn.json
+state_title: President
+government_title: President
+flag: bj
+one_office: yes
+state_office: Q2407810
+government_office: Q2407810
+---
+
+# Benin
+
+A republic where the president is both head of state and head of government.[^power]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| = Head of state |  | 2026-05-24 |  | [^power] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Hubert Maga | President | 1960-08-01 | 1963-10-28 | [^hubert-maga] | agent |
+| Christophe Soglo | Head of the Provisional Government | 1963-10-28 | 1964-01-25 | [^christophe-soglo] | agent |
+| Christophe Soglo | President | 1965-12-22 | 1967-12-17 | [^christophe-soglo-2] | agent |
+| Émile Derlin Zinsou | President | 1968-07-17 | 1969-12-10 | [^emile-derlin-zinsou] | agent |
+| Hubert Maga | Chairman of the Presidential Council | 1970-05-07 | 1972-05-07 | [^hubert-maga-2] | agent |
+| Mathieu Kérékou | President | 1972-10-26 | 1991-04-04 | [^mathieu-kerekou] | agent |
+| Nicéphore Soglo | President | 1991-04-04 | 1996-04-04 | [^wikidata-p35] | feed:wikidata |
+| Mathieu Kérékou | President | 1996-04-04 | 2006-04-06 | [^wikidata-p35] | feed:wikidata |
+| Thomas Boni Yayi | President | 2006-04-06 | 2016-04-06 | [^wikidata-p35] | feed:wikidata |
+| Patrice Talon | President | 2016-04-06 | 2026-05-24 | [^wikidata-p35] | feed:wikidata |
+| Romuald Wadagni | President | 2026-05-24 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Hubert Maga | President | 1960-08-01 | 1963-10-28 | [^hubert-maga] | agent |
+| Christophe Soglo | Head of the Provisional Government | 1963-10-28 | 1964-01-25 | [^christophe-soglo] | agent |
+| Christophe Soglo | President | 1965-12-22 | 1967-12-17 | [^christophe-soglo-2] | agent |
+| Émile Derlin Zinsou | President | 1968-07-17 | 1969-12-10 | [^emile-derlin-zinsou] | agent |
+| Hubert Maga | Chairman of the Presidential Council | 1970-05-07 | 1972-05-07 | [^hubert-maga-2] | agent |
+| Mathieu Kérékou | President | 1972-10-26 | 1990-03-12 | [^mathieu-kerekou][^soglo-prime-minister] | agent |
+| Nicéphore Soglo | Prime Minister | 1990-03-12 | 1991-04-04 | [^soglo-prime-minister] | agent |
+| Nicéphore Soglo | President | 1991-04-04 | 1996-04-04 | [^wikidata-p6] | feed:wikidata |
+| Mathieu Kérékou | President | 1996-04-04 | 2006-04-06 | [^wikidata-p6] | feed:wikidata |
+| Thomas Boni Yayi | President | 2006-04-06 | 2016-04-06 | [^wikidata-p6] | feed:wikidata |
+| Patrice Talon | President | 2016-04-06 | 2026-05-24 | [^wikidata-p6] | feed:wikidata |
+| Romuald Wadagni | President | 2026-05-24 |  | [^wikidata-p6] | feed:wikidata |
+
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Mathieu Kérékou | People's Revolutionary Party of Benin |  | 1990-04-30 | [^wikidata-parties] | feed:parties |
+| Nicéphore Soglo | Benin Rebirth Party |  |  | [^wikidata-parties] | feed:parties |
+| Thomas Boni Yayi | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Patrice Talon | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Romuald Wadagni | Independent |  |  | [^party-romuald-wadagni] | agent |
+
+## Parliament
+
+| Chamber | Party | Seats | From | To | Ref | By |
+|---|---|---|---|---|---|---|
+| Parliament | Cauri Forces for an Emerging Benin (FCBE) | 33 | 2015-04-26 | 2019-04-28 | [^ipu-2015-04-26] | feed:ipu |
+| Parliament | Build the Nation Union (UN) | 13 | 2015-04-26 | 2019-04-28 | [^ipu-2015-04-26] | feed:ipu |
+| Parliament | Party for Democratic Renewal (PRD) | 10 | 2015-04-26 | 2019-04-28 | [^ipu-2015-04-26] | feed:ipu |
+| Parliament | Rebirth of Benin - Patriotic Revival Party (RB-RP) | 7 | 2015-04-26 | 2019-04-28 | [^ipu-2015-04-26] | feed:ipu |
+| Parliament | National Alliance for Democracy and Development (AND) | 5 | 2015-04-26 | 2019-04-28 | [^ipu-2015-04-26] | feed:ipu |
+| Parliament | Sun Alliance | 4 | 2015-04-26 | 2019-04-28 | [^ipu-2015-04-26] | feed:ipu |
+| Parliament | United Democratic Forces (FDU) | 4 | 2015-04-26 | 2019-04-28 | [^ipu-2015-04-26] | feed:ipu |
+| Parliament | Union for Benin (UB) | 2 | 2015-04-26 | 2019-04-28 | [^ipu-2015-04-26] | feed:ipu |
+| Parliament | Alliance for a Triumphant Benin (ABT) | 2 | 2015-04-26 | 2019-04-28 | [^ipu-2015-04-26] | feed:ipu |
+| Parliament | Scout Alliance (Alliance « Éclaireur ») | 2 | 2015-04-26 | 2019-04-28 | [^ipu-2015-04-26] | feed:ipu |
+| Parliament | Reso Atao party | 1 | 2015-04-26 | 2019-04-28 | [^ipu-2015-04-26] | feed:ipu |
+| Parliament | Progressive Union | 47 | 2019-04-28 | 2023-01-08 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Republican Bloc (BR) | 36 | 2019-04-28 | 2023-01-08 | [^ipu-2019-04-28] | feed:ipu |
+| Parliament | Progressive Union for Renewal | 53 | 2023-01-08 | 2026-01-11 | [^ipu-2023-01-08] | feed:ipu |
+| Parliament | Republican Block (BR) | 28 | 2023-01-08 | 2026-01-11 | [^ipu-2023-01-08] | feed:ipu |
+| Parliament | Democrats | 28 | 2023-01-08 | 2026-01-11 | [^ipu-2023-01-08] | feed:ipu |
+| Parliament | Progressive Union for Renewal | 60 | 2026-01-11 |  | [^ipu-2026-01-11] | feed:ipu |
+| Parliament | Republican Bloc (BR) | 49 | 2026-01-11 |  | [^ipu-2026-01-11] | feed:ipu |
+
+## People
+
+| Topic | Group | Share | Year | Ref | By |
+|---|---|---|---|---|---|
+| Language | 55 languages |  |  | [^factbook] | feed:factbook |
+| Language | French (official) |  |  | [^factbook] | feed:factbook |
+| Language | Fon (a Gbe language) |  |  | [^factbook] | feed:factbook |
+| Language | Yom (a Gur language) and Yoruba are the most important indigenous languages in the south |  |  | [^factbook] | feed:factbook |
+| Language | Half a dozen regionally important languages in the north |  |  | [^factbook] | feed:factbook |
+| Language | Including Bariba and Fulfulde |  |  | [^factbook] | feed:factbook |
+| Religion | Muslim | 27.7 | 2013 | [^factbook] | feed:factbook |
+| Religion | Roman Catholic | 25.5 | 2013 | [^factbook] | feed:factbook |
+| Religion | Protestant (Celestial 6.7%, Methodist 3.4%, other Protestant 3.4%) | 13.5 | 2013 | [^factbook] | feed:factbook |
+| Religion | Vodoun | 11.6 | 2013 | [^factbook] | feed:factbook |
+| Religion | Other Christian | 9.5 | 2013 | [^factbook] | feed:factbook |
+| Religion | Other traditional religions | 2.6 | 2013 | [^factbook] | feed:factbook |
+| Religion | Other | 2.6 | 2013 | [^factbook] | feed:factbook |
+| Religion | None | 5.8 | 2013 | [^factbook] | feed:factbook |
+| Ethnic group | Fon and related | 38.4 | 2013 | [^factbook] | feed:factbook |
+| Ethnic group | Adja and related | 15.1 | 2013 | [^factbook] | feed:factbook |
+| Ethnic group | Yoruba and related | 12 | 2013 | [^factbook] | feed:factbook |
+| Ethnic group | Bariba and related | 9.6 | 2013 | [^factbook] | feed:factbook |
+| Ethnic group | Fulani and related | 8.6 | 2013 | [^factbook] | feed:factbook |
+| Ethnic group | Ottamari and related | 6.1 | 2013 | [^factbook] | feed:factbook |
+| Ethnic group | Yoa-Lokpa and related | 4.3 | 2013 | [^factbook] | feed:factbook |
+| Ethnic group | Dendi and related | 2.9 | 2013 | [^factbook] | feed:factbook |
+| Ethnic group | Other | 0.9 | 2013 | [^factbook] | feed:factbook |
+| Ethnic group | Foreigner | 1.9 | 2013 | [^factbook] | feed:factbook |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 14814460 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 3.15 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 41.26 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 4.48 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 60.96 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 29088701136 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 1964 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 6405066471 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 8422087659 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | Bangladesh | 480809890 | US dollars | 32.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | India | 190817879 | US dollars | 13.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | China | 181025125 | US dollars | 12.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Pakistan | 148786372 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | USA | 70895967 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Denmark | 68507884 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Chad | 35394871 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Nigeria | 33955489 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Arab Emirates | 29931602 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Togo | 25842253 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Cotton | 532565522 | US dollars | 36.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil seeds and grains | 403339676 | US dollars | 27.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Animal feed | 117314411 | US dollars | 8.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fruit and nuts | 96021130 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fats and oils | 45590318 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Oil, gas, coal and electricity | 40689515 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Iron and steel | 39343265 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Wood | 37849013 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Prepared vegetables and fruit | 24558041 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aircraft and spacecraft | 20145000 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | India | 860643496 | US dollars | 18.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 659983390 | US dollars | 14.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 337160595 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | USA | 282244205 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Morocco | 239320919 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Nigeria | 188897164 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Togo | 178474961 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russian Federation | 158306603 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Belgium | 127311421 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Côte d'Ivoire | 116507212 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cereals | 1014120947 | US dollars | 22.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Oil, gas, coal and electricity | 536566572 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 363715352 | US dollars | 7.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 297843840 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Fertilisers | 265782146 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 241500879 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 142013931 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 140574207 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 137437428 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Fish and seafood | 124244159 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 1010000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 2310000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 72.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 23.8 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Energy use per person | 430.48 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
+| Energy from fossil fuels | 40.5 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
+| Energy imported, net | 43.8 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
+
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2006-03-05 | Thomas Boni Yayi | [^wikidata-elections] | feed:presidents |
+| 2011-03-13 | Thomas Boni Yayi | [^wikidata-elections] | feed:presidents |
+| 2016-03-06 | Patrice Talon | [^wikidata-elections] | feed:presidents |
+| 2021-04-11 | Patrice Talon | [^wikidata-elections] | feed:presidents |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| Parliament | national | 2033-01 | expected | [^ipu-next] | feed:ipu |
+| President | national | 2033-05 | deadline | [^election-president] | agent |
+
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^factbook]: [CIA World Factbook, final edition: Benin](https://github.com/factbook/factbook.json/blob/master/africa/bn.json) (checked 2026-12-23 by feed:factbook)
+[^ipu-2015-04-26]: [IPU Parline: Benin, election of 2015-04-26](https://data.ipu.org/parliament/BJ/BJ-LC01/election/BJ-LC01-E20150426) (checked 2026-12-23 by feed:ipu)
+[^ipu-2019-04-28]: [IPU Parline: Benin, election of 2019-04-28](https://data.ipu.org/parliament/BJ/BJ-LC01/election/BJ-LC01-E20190428) (checked 2026-12-23 by feed:ipu)
+[^ipu-2023-01-08]: [IPU Parline: Benin, election of 2023-01-08](https://data.ipu.org/parliament/BJ/BJ-LC01/election/BJ-LC01-E20230108) (checked 2026-12-23 by feed:ipu)
+[^ipu-2026-01-11]: [IPU Parline: Benin, election of 2026-01-11](https://data.ipu.org/parliament/BJ/BJ-LC01/election/BJ-LC01-E20260111) (checked 2026-12-23 by feed:ipu)
+[^ipu-next]: [IPU Parline: Benin, next expected election](https://data.ipu.org/parliament/BJ/BJ-LC01/election/BJ-LC01-E20260111) (checked 2026-12-23 by feed:ipu)
+[^worldbank-gdp]: [World Bank: GDP, Benin](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Benin](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Benin](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Benin](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Benin](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Benin](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Benin](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Benin](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Benin](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-use]: [World Bank: Energy use per person, Benin](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Benin](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-energy-imported]: [World Bank: Energy imported, net, Benin](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=BJ) (checked 2026-12-23 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Benin, head of state](https://www.wikidata.org/wiki/Q962#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Benin, head of government](https://www.wikidata.org/wiki/Q962#P6) (checked 2026-12-23 by feed:wikidata)
+[^hubert-maga]: [Wikipedia: Hubert Maga](https://en.wikipedia.org/wiki/Hubert_Maga) "President of Dahomey In office August 1, 1960 – October 28, 1963" (checked 2026-12-23 by agent)
+[^christophe-soglo]: [Wikipedia: Christophe Soglo](https://en.wikipedia.org/wiki/Christophe_Soglo) "Head of the Provisional Government In office 28 October 1963 – 25 January 1964" (checked 2026-12-23 by agent)
+[^christophe-soglo-2]: [Wikipedia: Christophe Soglo](https://en.wikipedia.org/wiki/Christophe_Soglo) "President of Dahomey In office 22 December 1965 – 17 December 1967" (checked 2026-12-23 by agent)
+[^emile-derlin-zinsou]: [Wikipedia: Émile Derlin Zinsou](https://en.wikipedia.org/wiki/%C3%89mile_Derlin_Zinsou) "President of Dahomey In office 17 July 1968 – 10 December 1969" (checked 2026-12-23 by agent)
+[^hubert-maga-2]: [Wikipedia: Hubert Maga](https://en.wikipedia.org/wiki/Hubert_Maga) "Chairman of the Presidential Council of Dahomey In office May 7, 1970 – May 7, 1972" (checked 2026-12-23 by agent)
+[^mathieu-kerekou]: [Wikipedia: Mathieu Kérékou](https://en.wikipedia.org/wiki/Mathieu_K%C3%A9r%C3%A9kou) "In office 26 October 1972 – 4 April 1991" (checked 2026-12-23 by agent)
+[^power]: [Wikipedia: Politics of Benin](https://en.wikipedia.org/wiki/Politics_of_Benin) "the President of Benin is both head of state and head of government" (checked 2026-12-23 by agent)
+[^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Benin 7 11 Jan 2026 11 Jan 2033 7 12 Apr 2026 May 2033" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Benin](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ962%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Benin](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ206719%20wd%3AQ336218%20wd%3AQ29196%20wd%3AQ16669148%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-romuald-wadagni]: [Wikipedia: Romuald Wadagni](https://en.wikipedia.org/wiki/Romuald_Wadagni) "Party Independent" (checked 2026-12-23 by agent)
+[^soglo-prime-minister]: [Wikipedia: Nicéphore Soglo](https://en.wikipedia.org/wiki/Nic%C3%A9phore_Soglo) "Prime Minister of Benin In office 12 March 1990 – 4 April 1991" (checked 2026-12-23 by agent)

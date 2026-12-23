@@ -54,6 +54,27 @@ A republic where the prime minister and cabinet govern.[^power]
 | Ľudovít Ódor | Prime Minister | 2023-05-15 | 2023-10-25 | [^wikidata-p6] | feed:wikidata |
 | Robert Fico | Prime Minister | 2023-10-25 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Michal Kováč | People's Party – Movement for a Democratic Slovakia |  | 2014-01-11 | [^wikidata-parties] | feed:parties |
+| Vladimír Mečiar | People's Party – Movement for a Democratic Slovakia |  | 2014-01-11 | [^wikidata-parties] | feed:parties |
+| Igor Matovič | Slovakia Movement |  |  | [^wikidata-parties] | feed:parties |
+| Eduard Heger | Slovakia Movement |  | 2023 | [^wikidata-parties] | feed:parties |
+| Ivan Gašparovič | Republic Movement | 1992 |  | [^wikidata-parties] | feed:parties |
+| Robert Fico | Direction – Social Democracy | 1999 |  | [^wikidata-parties] | feed:parties |
+| Peter Pellegrini | Direction – Social Democracy | 2000 | 2020 | [^party-peter-pellegrini] | agent |
+| Iveta Radičová | Slovak Democratic and Christian Union – Democratic Party | 2006 | 2012 | [^wikidata-parties] | feed:parties |
+| Peter Pellegrini | Voice – Social Democracy | 2020 | 2024 | [^party-peter-pellegrini] | agent |
+| Peter Pellegrini | Independent | 2024 |  | [^party-peter-pellegrini] | agent |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Direction – Social Democracy | centre-left to left | [^stands-direction-social-democracy] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -237,3 +258,6 @@ A republic where the prime minister and cabinet govern.[^power]
 [^power]: [Wikipedia: Politics of Slovakia](https://en.wikipedia.org/wiki/Politics_of_Slovakia) "Executive power is exercised by the government led by the Prime Minister" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Slovakia 4 30 Sep 2023 25 Sep 2027 5 23 Mar 2024 Mar 2029" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Slovakia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ214%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Slovakia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ356990%20wd%3AQ316526%20wd%3AQ57295%20wd%3AQ57606%20wd%3AQ211771%20wd%3AQ552706%20wd%3AQ46227987%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-peter-pellegrini]: [Wikipedia: Peter Pellegrini](https://en.wikipedia.org/wiki/Peter_Pellegrini) "Party Independent Other political affiliations Direction – Social Democracy (2000–2020) Voice – Social Democracy (2020–2024)" (checked 2026-12-23 by agent)
+[^stands-direction-social-democracy]: [Wikipedia: Direction – Social Democracy](https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy) "Political position Centre-left to left-wing" (checked 2026-12-23 by agent)

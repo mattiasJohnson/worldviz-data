@@ -51,6 +51,30 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 | Avdullah Hoti | Prime Minister | 2020-06-03 | 2021-03-22 | [^wikidata-p6] | feed:wikidata |
 | Albin Kurti | Prime Minister | 2021-03-22 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Fatmir Sejdiu | Democratic League of Kosovo |  |  | [^wikidata-parties] | feed:parties |
+| Jakup Krasniqi | Democratic Party of Kosovo |  |  | [^wikidata-parties] | feed:parties |
+| Behgjet Pacolli | New Kosovo Alliance |  |  | [^wikidata-parties] | feed:parties |
+| Atifete Jahjaga | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Hashim Thaçi | Democratic Party of Kosovo |  |  | [^wikidata-parties] | feed:parties |
+| Vjosa Osmani | Guxo |  |  | [^wikidata-parties] | feed:parties |
+| Glauk Konjufca | Vetëvendosje |  |  | [^wikidata-parties] | feed:parties |
+| Albulena Haxhiu | Vetëvendosje |  |  | [^wikidata-parties] | feed:parties |
+| Isa Mustafa | Democratic League of Kosovo |  |  | [^wikidata-parties] | feed:parties |
+| Ramush Haradinaj | Alliance for the Future of Kosovo |  |  | [^wikidata-parties] | feed:parties |
+| Albin Kurti | Vetëvendosje |  |  | [^wikidata-parties] | feed:parties |
+| Avdullah Hoti | Democratic League of Kosovo |  |  | [^wikidata-parties] | feed:parties |
+| Justina Shiroka Pula | Independent | 2017 |  | [^party-justina-shiroka-pula] | agent |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Vetëvendosje | centre-left to left | [^stands-vetevendosje] | agent |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -139,3 +163,6 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 [^claimed]: [Wikipedia: Kosovo](https://en.wikipedia.org/wiki/Kosovo) "Serbia does not officially recognise Kosovo as a sovereign state and continues to claim it" (checked 2026-12-23 by agent)
 [^declared]: [Wikipedia: Kosovo](https://en.wikipedia.org/wiki/Kosovo) "Kosovo unilaterally declared its independence from Serbia on 17 February 2008" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Kosovo](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ1246%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Kosovo](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ193148%20wd%3AQ562918%20wd%3AQ123004%20wd%3AQ57509%20wd%3AQ57634%20wd%3AQ13047644%20wd%3AQ5567306%20wd%3AQ13036897%20wd%3AQ177851%20wd%3AQ316553%20wd%3AQ441633%20wd%3AQ30323682%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-justina-shiroka-pula]: [Wikipedia: Justina Shiroka Pula](https://en.wikipedia.org/wiki/Justina_Shiroka_Pula) "Party Independent (since 2017)" (checked 2026-12-23 by agent)
+[^stands-vetevendosje]: [Wikipedia: Vetëvendosje](https://en.wikipedia.org/wiki/Vet%C3%ABvendosje) "has been described as centre-left and left-wing" (checked 2026-12-23 by agent)

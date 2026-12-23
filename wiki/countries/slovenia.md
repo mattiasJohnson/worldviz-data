@@ -52,6 +52,28 @@ A republic where the prime minister and cabinet govern.[^power]
 | Robert Golob | Prime Minister | 2022-05-25 | 2026-06-04 | [^wikidata-p6] | feed:wikidata |
 | Janez Janša | Prime Minister | 2026-06-04 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Borut Pahor | Social Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Nataša Pirc Musar | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Lojze Peterle | New Slovenia |  |  | [^wikidata-parties] | feed:parties |
+| Andrej Bajuk | New Slovenia |  |  | [^wikidata-parties] | feed:parties |
+| Anton Rop | Liberal Democracy of Slovenia |  | 2007 | [^wikidata-parties] | feed:parties |
+| Janez Janša | Slovenian Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Miro Cerar | Modern Centre Party |  | 2021-12-04 | [^wikidata-parties] | feed:parties |
+| Marjan Šarec | List of Marjan Šarec |  | 2022 | [^wikidata-parties] | feed:parties |
+| Janez Drnovšek | Liberal Democracy of Slovenia | 1990 | 2006 | [^wikidata-parties] | feed:parties |
+| Janez Drnovšek | Movement for Justice and Development | 2006 |  | [^wikidata-parties] | feed:parties |
+| Robert Golob | Freedom Movement | 2022 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Slovenian Democratic Party | centre-right to right | [^stands-slovenian-democratic-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -240,3 +262,5 @@ A republic where the prime minister and cabinet govern.[^power]
 [^power]: [Wikipedia: Politics of Slovenia](https://en.wikipedia.org/wiki/Politics_of_Slovenia) "the Prime Minister of Slovenia is the head of government ... Executive power is exercised by the Government of Slovenia" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Slovenia 4 22 Mar 2026 22 Mar 2030 5 23 Oct 2022 Oct 2027" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Slovenia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ215%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Slovenia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ171228%20wd%3AQ206471%20wd%3AQ12797332%20wd%3AQ282653%20wd%3AQ434177%20wd%3AQ464922%20wd%3AQ57627%20wd%3AQ17117413%20wd%3AQ12795878%20wd%3AQ18645045%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-slovenian-democratic-party]: [Wikipedia: Slovenian Democratic Party](https://en.wikipedia.org/wiki/Slovenian_Democratic_Party) "eventually came to be described as a centre-right to right-wing party" (checked 2026-12-23 by agent)

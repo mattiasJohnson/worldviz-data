@@ -86,6 +86,49 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 | Fatos Nano | Prime Minister | 2002-07-31 | 2005-09-10 | [^wikidata-p6-earlier] | feed:wikidata |
 | Edi Rama | Prime Minister | 2013-09-11 |  | [^edi-rama] | agent |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Zog I | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Omer Nishani | Party of Labour of Albania |  | 1991-06-05 | [^wikidata-parties] | feed:parties |
+| Haxhi Lleshi | Party of Labour of Albania |  | 1991-06-05 | [^wikidata-parties] | feed:parties |
+| Kastriot Islami | Democratic Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Pjetër Arbnori | Democratic Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Skënder Gjinushi | Social Democratic Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Rexhep Meidani | Socialist Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Alfred Moisiu | Democratic Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Bamir Topi | Democratic Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Bujar Nishani | Democratic Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Bajram Begaj | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Pandeli Evangjeli | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Shefqet Vërlaci | Albanian Fascist Party |  | 1943-07-27 | [^wikidata-parties] | feed:parties |
+| Mehdi Frashëri | Balli Kombëtar |  | 1945 | [^wikidata-parties] | feed:parties |
+| Mustafa Merlika-Kruja | Albanian Fascist Party |  | 1943-07-27 | [^wikidata-parties] | feed:parties |
+| Ekrem Libohova | Albanian Fascist Party |  | 1943-07-27 | [^wikidata-parties] | feed:parties |
+| Maliq Bushati | Albanian Fascist Party |  | 1943-07-27 | [^wikidata-parties] | feed:parties |
+| Rexhep Mitrovica | Balli Kombëtar |  | 1945 | [^wikidata-parties] | feed:parties |
+| Fiqri Dine | Balli Kombëtar |  | 1945 | [^wikidata-parties] | feed:parties |
+| Ibrahim Biçakçiu | Balli Kombëtar |  | 1945 | [^wikidata-parties] | feed:parties |
+| Mehmet Shehu | Party of Labour of Albania |  | 1991-06-05 | [^wikidata-parties] | feed:parties |
+| Adil Çarçani | Party of Labour of Albania |  | 1991-06-05 | [^wikidata-parties] | feed:parties |
+| Fatos Nano | Socialist Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Ylli Bufi | Socialist Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Aleksandër Meksi | Democratic Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Bashkim Fino | Socialist Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Pandeli Majko | Socialist Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Edi Rama | Socialist Party of Albania |  |  | [^wikidata-parties] | feed:parties |
+| Essad Toptani | Young Turks | 1908 |  | [^wikidata-parties] | feed:parties |
+| Sali Berisha | Democratic Party of Albania | 1991 |  | [^wikidata-parties] | feed:parties |
+| Ilir Meta | Socialist Party of Albania | 1991 | 2004 | [^wikidata-parties] | feed:parties |
+| Ilir Meta | Independent | 2017 | 2022 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Socialist Party of Albania | centre-left | [^stands-socialist-party-of-albania] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -258,3 +301,5 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 [^power]: [Wikipedia: Politics of Albania](https://en.wikipedia.org/wiki/Politics_of_Albania) "The executive power is exercised by the Government and the prime minister with its Cabinet" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Albania](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ222%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^president-role]: [Wikipedia: Albania](https://en.wikipedia.org/wiki/Albania) "the president as the ceremonial head of state and the prime minister as the functional head of government" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Albania](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ60699%20wd%3AQ560630%20wd%3AQ212666%20wd%3AQ1722312%20wd%3AQ733779%20wd%3AQ57625%20wd%3AQ3108905%20wd%3AQ294250%20wd%3AQ190889%20wd%3AQ57300%20wd%3AQ57526%20wd%3AQ727132%20wd%3AQ107422711%20wd%3AQ366796%20wd%3AQ897430%20wd%3AQ463851%20wd%3AQ223435%20wd%3AQ984363%20wd%3AQ897707%20wd%3AQ779006%20wd%3AQ836500%20wd%3AQ897703%20wd%3AQ834937%20wd%3AQ172213%20wd%3AQ357219%20wd%3AQ311596%20wd%3AQ779674%20wd%3AQ1441888%20wd%3AQ809978%20wd%3AQ381214%20wd%3AQ316901%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-socialist-party-of-albania]: [Wikipedia: Socialist Party of Albania](https://en.wikipedia.org/wiki/Socialist_Party_of_Albania) "is a social-democratic centre-left political party in Albania" (checked 2026-12-23 by agent)

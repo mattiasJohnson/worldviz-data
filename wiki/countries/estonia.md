@@ -53,6 +53,28 @@ A republic where the prime minister and cabinet govern.[^power]
 | Kaja Kallas | Prime Minister | 2021-01-26 | 2024-07-22 | [^wikidata-p6-earlier] | feed:wikidata |
 | Kristen Michal | Prime Minister | 2024-07-23 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Lennart Meri | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Alar Karis | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ülle Madise | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Andres Tarand | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Taavi Rõivas | Estonian Reform Party |  |  | [^wikidata-parties] | feed:parties |
+| Tiit Vähi | Estonian Coalition Party | 1991 | 1999 | [^wikidata-parties] | feed:parties |
+| Mart Laar | Pro Patria National Coalition Party | 1992 | 1995 | [^wikidata-parties] | feed:parties |
+| Arnold Rüütel | People's Union of Estonia | 1994 | 2012 | [^wikidata-parties] | feed:parties |
+| Andrus Ansip | Estonian Reform Party | 1994 |  | [^wikidata-parties] | feed:parties |
+| Siim Kallas | Estonian Reform Party | 1994-11-13 |  | [^wikidata-parties] | feed:parties |
+| Mart Laar | Pro Patria Union | 1995 | 2006 | [^wikidata-parties] | feed:parties |
+| Kristen Michal | Estonian Reform Party | 1996 |  | [^wikidata-parties] | feed:parties |
+| Mart Siimann | Estonian Coalition Party | 1997 | 1999 | [^wikidata-parties] | feed:parties |
+| Toomas Hendrik Ilves | Social Democratic Party | 1999 |  | [^wikidata-parties] | feed:parties |
+| Jüri Ratas | Estonian Centre Party | 2000-08-08 | 2024-01-29 | [^wikidata-parties] | feed:parties |
+| Juhan Parts | Res Publica Party | 2002 | 2006 | [^wikidata-parties] | feed:parties |
+| Kaja Kallas | Estonian Reform Party | 2011-01-13 |  | [^wikidata-parties] | feed:parties |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -224,3 +246,4 @@ A republic where the prime minister and cabinet govern.[^power]
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ737115%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Estonia](https://en.wikipedia.org/wiki/Politics_of_Estonia) "Executive power is exercised by the government, which is led by the prime minister." (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Estonia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ191%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Estonia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153149%20wd%3AQ194000%20wd%3AQ57289%20wd%3AQ12358575%20wd%3AQ16407395%20wd%3AQ725427%20wd%3AQ307473%20wd%3AQ463099%20wd%3AQ470939%20wd%3AQ156469%20wd%3AQ312894%20wd%3AQ57640%20wd%3AQ3785077%20wd%3AQ2621730%20wd%3AQ11869065%20wd%3AQ1789192%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)

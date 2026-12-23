@@ -11,6 +11,7 @@ import re
 import urllib.parse
 from datetime import date
 
+from ..check import before
 from ..merge import STILL_FRESH, merge
 from ..model import ROOT, Ref
 from ..net import get_json
@@ -141,6 +142,9 @@ def tidy(found: list[dict], page, notes: list[str], where: str) -> list[dict]:
         if not n or not a:
             notes.append(f"{page.name}, {where}: Wikidata's entry for {b.get('title') or b.get('label') or 'someone'} has {'no start date' if n else 'an unusable name'}, so it was left out")
             continue
+        if z and before(z, a):
+            notes.append(f"{page.name}, {where}: Wikidata's entry for {n} ends before it starts, so it was left out")
+            continue
         old = rows.get((n, a))
         if not old or (z and not old["To"]):
             rows[n, a] = {"Name": n, "From": a, "To": z}
@@ -173,10 +177,13 @@ def run(pages, today: str) -> list[str]:
     current = {(p.slug, prop): terms(claims[p.meta["wikidata"]].get(prop, [])) for p in pages for prop in SECTIONS}
     for p in pages:
         if p.meta.get("one_office"):  # the same person is head of state and of government, and Wikidata lists them once
-            current[p.slug, "P35"] = current[p.slug, "P6"] = max(current[p.slug, "P35"], current[p.slug, "P6"], key=len)
+            state, government = current[p.slug, "P35"], current[p.slug, "P6"]
+            if p.meta["one_office"] == "yes":  # a prime minister who does not lead the government can be in the second list, so it counts only when it has everyone in the first
+                current[p.slug, "P35"] = current[p.slug, "P6"] = government if {b["who"] for b in state} <= {b["who"] for b in government} else state
     who = names({b["who"] for found in [*current.values(), *earlier.values()] for b in found if not b.get("end") or b["end"] > min(p.meta["from"] for p in pages)})
     full = lambda found: [{**who[b["who"]], **b} for b in found if b["who"] in who]
     for page in pages:
+        joined = page.meta.get("one_office", "yes").replace("yes", "")  # the day the head of state took over the government
         for prop, (section, title) in SECTIONS.items():
             if section in page.meta.get("by_hand", "").split("; "):  # an office held by several people at once
                 continue
@@ -201,5 +208,10 @@ def run(pages, today: str) -> list[str]:
                     refs.append(ref)
             for r in rows:
                 r["Office"] = page.meta.get(title, "")
+            if joined and prop == "P35":
+                president, sources = [dict(r) for r in rows if not r["To"] or r["To"] > joined], refs
+            elif joined:
+                rows = [{**r, "To": min(r["To"] or joined, joined)} for r in rows if r["From"] < joined] + [{**r, "From": max(r["From"], joined)} for r in president]
+                refs = refs + sources
             notes += merge(page, section, "wikidata", rows, refs)
     return notes

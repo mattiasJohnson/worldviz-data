@@ -62,6 +62,37 @@ A republic where the president and the government share executive power. The pri
 | Inga Ruginienė | Prime Minister | 2025-09-25 | 2026-07-14 | [^wikidata-p6] | feed:wikidata |
 | Mindaugas Sinkevičius | Prime Minister | 2026-07-14 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Algirdas Brazauskas | Social Democratic Party of Lithuania |  |  | [^wikidata-parties] | feed:parties |
+| Rolandas Paksas | Order and Justice |  | 2020-06-06 | [^wikidata-parties] | feed:parties |
+| Artūras Paulauskas | New Union |  | 2011-07-09 | [^wikidata-parties] | feed:parties |
+| Gitanas Nausėda | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Aleksandras Abišala | Sąjūdis |  | 1993 | [^wikidata-parties] | feed:parties |
+| Bronislovas Lubys | Democratic Labour Party of Lithuania |  | 2001 | [^wikidata-parties] | feed:parties |
+| Adolfas Šleževičius | Democratic Labour Party of Lithuania |  | 2001 | [^wikidata-parties] | feed:parties |
+| Laurynas Stankevičius | Democratic Labour Party of Lithuania |  | 2001 | [^wikidata-parties] | feed:parties |
+| Irena Degutienė | Homeland Union |  |  | [^wikidata-parties] | feed:parties |
+| Eugenijus Gentvilas | Liberal Union of Lithuania |  | 2003 | [^wikidata-parties] | feed:parties |
+| Algirdas Butkevičius | Social Democratic Party of Lithuania |  |  | [^wikidata-parties] | feed:parties |
+| Saulius Skvernelis | Lithuanian Farmers and Greens Union |  |  | [^wikidata-parties] | feed:parties |
+| Ingrida Šimonytė | Homeland Union |  |  | [^wikidata-parties] | feed:parties |
+| Rimantas Šadžius | Social Democratic Party of Lithuania |  |  | [^wikidata-parties] | feed:parties |
+| Mindaugas Sinkevičius | Social Democratic Party of Lithuania |  |  | [^wikidata-parties] | feed:parties |
+| Andrius Kubilius | Homeland Union | 1993 |  | [^wikidata-parties] | feed:parties |
+| Zigmantas Balčytis | Social Democratic Party of Lithuania | 2001 | 2021 | [^wikidata-parties] | feed:parties |
+| Gediminas Kirkilas | Social Democratic Party of Lithuania | 2001 | 2017 | [^wikidata-parties] | feed:parties |
+| Gintautas Paluckas | Social Democratic Party of Lithuania | 2003 |  | [^wikidata-parties] | feed:parties |
+| Inga Ruginienė | Social Democratic Party of Lithuania | 2024 |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Social Democratic Party of Lithuania | centre-left | [^stands-social-democratic-party-of-lithuania] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -259,3 +290,5 @@ A republic where the president and the government share executive power. The pri
 [^power]: [Wikipedia: Politics of Lithuania](https://en.wikipedia.org/wiki/Politics_of_Lithuania) "Executive power is exercised by the president and the Government, which is headed by the prime minister ... oversees foreign and security policy" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Lithuania 4 13 Oct 2024 8 Oct 2028 5 12 May 2024 13 May 2029" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Lithuania](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ37%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Lithuania](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ212751%20wd%3AQ296956%20wd%3AQ356704%20wd%3AQ9268379%20wd%3AQ2001278%20wd%3AQ734808%20wd%3AQ364965%20wd%3AQ1376624%20wd%3AQ270360%20wd%3AQ57663%20wd%3AQ204847%20wd%3AQ117150%20wd%3AQ118937%20wd%3AQ394006%20wd%3AQ1797508%20wd%3AQ437096%20wd%3AQ12655545%20wd%3AQ1563291%20wd%3AQ124516173%20wd%3AQ1936326%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-social-democratic-party-of-lithuania]: [Wikipedia: Social Democratic Party of Lithuania](https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Lithuania) "is a centre-left and social democratic political party in Lithuania" (checked 2026-12-23 by agent)

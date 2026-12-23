@@ -1,0 +1,174 @@
+---
+name: Palestine
+map: 665
+from: 1988-11-15
+iso2: PS
+iso3: PSE
+wikidata: Q219060
+state_title: President
+government_title: Prime Minister
+flag: ps
+state_office: Q3911022
+government_office: Q15041211
+---
+
+# Palestine
+
+Two territories, the West Bank and the Gaza Strip, both occupied by Israel.[^power] The Palestinian Authority governs parts of the West Bank, and Hamas took over Gaza in 2007.[^divided] Israel's army has held much of Gaza since the Gaza war.[^gaza-army] Real power is left empty, because control is split between Israel, the Palestinian Authority and Hamas.
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Yasser Arafat | President | 1989-04-02 | 2004-11-11 | [^wikidata-p35] | feed:wikidata |
+| Mahmoud Abbas | President | 2005-01-15 |  | [^wikidata-p35] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Yasser Arafat | Prime Minister | 1994-07-05 | 2003-04-29 | [^wikidata-p6] | feed:wikidata |
+| Mahmoud Abbas | Prime Minister | 2003-04-29 | 2003-09-06 | [^wikidata-p6] | feed:wikidata |
+| Ahmed Qurei | Prime Minister | 2003-09-06 | 2006-03-29 | [^wikidata-p6] | feed:wikidata |
+| Ismail Haniyeh | Prime Minister | 2006-03-29 | 2007-06-14 | [^wikidata-p6] | feed:wikidata |
+| Salam Fayyad | Prime Minister | 2007-06-14 | 2013-06-06 | [^wikidata-p6] | feed:wikidata |
+| Rami Hamdallah | Prime Minister | 2013-06-06 | 2013-09-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Rami Hamdallah | Prime Minister | 2013-09-19 | 2014-06-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Rami Hamdallah | Prime Minister | 2014-06-02 | 2019-03-10 | [^wikidata-p6] | feed:wikidata |
+| Mohammad Shtayyeh | Prime Minister | 2019-04-13 | 2024-03-31 | [^mohammad-shtayyeh] | agent |
+| Mohammad Mustafa | Prime Minister | 2024-03-31 |  | [^mohammad-mustafa] | agent |
+
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Yasser Arafat | Fatah |  |  | [^wikidata-parties] | feed:parties |
+| Mahmoud Abbas | Fatah |  |  | [^wikidata-parties] | feed:parties |
+| Ahmed Qurei | Fatah |  |  | [^wikidata-parties] | feed:parties |
+| Ismail Haniyeh | Hamas |  |  | [^wikidata-parties] | feed:parties |
+| Salam Fayyad | Third Way |  |  | [^wikidata-parties] | feed:parties |
+| Rami Hamdallah | Fatah |  |  | [^wikidata-parties] | feed:parties |
+| Mohammad Shtayyeh | Fatah |  |  | [^wikidata-parties] | feed:parties |
+| Mohammad Mustafa | Independent |  |  | [^party-mohammad-mustafa] | agent |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Fatah | centre to centre-left | [^stands-fatah] | agent |
+
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population | 5413596 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Aged 65 and over | 3.85 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
+| Aged under 15 | 37.59 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
+| Births per woman | 3.25 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
+| Life expectancy at birth | 69.21 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP | 17167100000 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
+| GDP per person | 3171 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| Exports of goods and services | 3644200000 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
+| Imports of goods and services | 9190000000 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
+
+## Trade
+
+| Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
+|---|---|---|---|---|---|---|---|---|
+| Exports | partner | TÃ¼rkiye | 21147081 | US dollars | 21.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United Kingdom | 12512654 | US dollars | 12.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Saudi Arabia | 7712076 | US dollars | 7.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | USA | 7238619 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Germany | 6953932 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Qatar | 5314665 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | France | 4400384 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Netherlands | 3656765 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Kuwait | 3574350 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Italy | 3153191 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fruit and nuts | 61808639 | US dollars | 62.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Fats and oils | 14330489 | US dollars | 14.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Coffee, tea and spices | 2643741 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Prepared vegetables and fruit | 2105107 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Stone and cement articles | 2074668 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Aluminium | 1992725 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Vegetables | 1988852 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Shoes | 1143274 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Machinery and computers | 1049059 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | product | Woven clothes | 984887 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | TÃ¼rkiye | 795121965 | US dollars | 39.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Egypt | 460850798 | US dollars | 23.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | China | 154441834 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Germany | 105598886 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Saudi Arabia | 88660185 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Switzerland | 64622220 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Italy | 62681749 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Netherlands | 33912296 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Brazil | 33885173 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | France | 29765430 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Iron and steel | 123737656 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Baked goods and cereal foods | 122133239 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Sugar | 110947226 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Machinery and computers | 95859083 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Cars and other vehicles | 90303289 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Fats and oils | 86436264 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Plastics | 82840467 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Flour, malt and starch | 77179450 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Medicines | 69985547 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | product | Electronics and electrical equipment | 65766378 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Electricity made | 990000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity used | 7990000000 | kWh | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from nuclear | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from hydropower | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from wind | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from solar | 39.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from bioenergy and other renewables | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Electricity from oil and other fossil fuels | 60.6 | percent | 2024 | [^ember-electricity] | feed:electricity |
+
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2005-01-09 | Mahmoud Abbas | [^wikidata-elections] | feed:presidents |
+
+## Upcoming elections
+
+| Election | Level | Date | Certainty | Ref | By |
+|---|---|---|---|---|---|
+| President | national | 2027-09-11 | expected | [^election-president] | agent |
+
+[^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
+[^worldbank-gdp]: [World Bank: GDP, Palestine](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person]: [World Bank: GDP per person, Palestine](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-exports]: [World Bank: Exports of goods and services, Palestine](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-imports]: [World Bank: Imports of goods and services, Palestine](https://data.worldbank.org/indicator/NE.IMP.GNFS.CD?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population]: [World Bank: Population, Palestine](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-over-65]: [World Bank: Aged 65 and over, Palestine](https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-under-15]: [World Bank: Aged under 15, Palestine](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-fertility]: [World Bank: Births per woman, Palestine](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Palestine](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=PS) (checked 2026-12-23 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
+[^wikidata-p35]: [Wikidata: Palestine, head of state](https://www.wikidata.org/wiki/Q219060#P35) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6]: [Wikidata: Palestine, head of government](https://www.wikidata.org/wiki/Q219060#P6) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15041211%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^mohammad-shtayyeh]: [Wikipedia: Mohammad Shtayyeh](https://en.wikipedia.org/wiki/Mohammad_Shtayyeh) "Prime Minister of Palestine In office 13 April 2019 – 31 March 2024" (checked 2026-12-23 by agent)
+[^mohammad-mustafa]: [Wikipedia: Mohammad Mustafa (politician)](https://en.wikipedia.org/wiki/Mohammad_Mustafa_%28politician%29) "Prime Minister of Palestine Incumbent Assumed office 31 March 2024" (checked 2026-12-23 by agent)
+[^power]: [Wikipedia: Politics of Palestine](https://en.wikipedia.org/wiki/Politics_of_Palestine) "it comprises the territories of the West Bank and the Gaza Strip, both of which are under occupation by Israel" (checked 2026-12-23 by agent)
+[^divided]: [Wikipedia: Politics of Palestine](https://en.wikipedia.org/wiki/Politics_of_Palestine) "In 2007, internal divisions between Palestinian political factions led to a takeover of Gaza by Hamas ... the West Bank has been governed in part by the Fatah-led PA" (checked 2026-12-23 by agent)
+[^gaza-army]: [Wikipedia: Governance of the Gaza Strip](https://en.wikipedia.org/wiki/Governance_of_the_Gaza_Strip) "During the Gaza war, the group lost control over most of the Gaza Strip to the Israel Defense Forces" (checked 2026-12-23 by agent)
+[^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Palestine 4 25 Jan 2006 11 Sep 2027 4 9 Jan 2005 11 Sep 2027" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Palestine](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ219060%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Palestine](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ34211%20wd%3AQ127998%20wd%3AQ378833%20wd%3AQ152378%20wd%3AQ57741%20wd%3AQ13415154%20wd%3AQ16192933%20wd%3AQ20423278%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-mohammad-mustafa]: [Wikipedia: Mohammad Mustafa (politician)](https://en.wikipedia.org/wiki/Mohammad_Mustafa_%28politician%29) "Party Independent" (checked 2026-12-23 by agent)
+[^stands-fatah]: [Wikipedia: Fatah](https://en.wikipedia.org/wiki/Fatah) "Political position Centre to centre-left" (checked 2026-12-23 by agent)

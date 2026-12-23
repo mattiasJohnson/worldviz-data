@@ -64,6 +64,33 @@ A principality where the prince and an elected parliament share power, and the p
 | Daniel Risch | Prime Minister | 2021-03-25 | 2025-04-10 | [^wikidata-p6] | feed:wikidata |
 | Brigitte Haas | Prime Minister | 2025-04-10 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Josef Ospelt | Progressive Citizens' Party |  |  | [^wikidata-parties] | feed:parties |
+| Felix Gubelmann | Progressive Citizens' Party |  |  | [^wikidata-parties] | feed:parties |
+| Gustav Schädler | Patriotic Union |  |  | [^wikidata-parties] | feed:parties |
+| Josef Hoop | Progressive Citizens' Party |  |  | [^wikidata-parties] | feed:parties |
+| Alexander Frick | Progressive Citizens' Party |  |  | [^wikidata-parties] | feed:parties |
+| Gerard Batliner | Progressive Citizens' Party |  |  | [^wikidata-parties] | feed:parties |
+| Alfred Hilbe | Patriotic Union |  |  | [^wikidata-parties] | feed:parties |
+| Walter Kieber | Progressive Citizens' Party |  |  | [^wikidata-parties] | feed:parties |
+| Hans Brunhart | Patriotic Union |  |  | [^wikidata-parties] | feed:parties |
+| Markus Büchel | Progressive Citizens' Party |  |  | [^wikidata-parties] | feed:parties |
+| Mario Frick | Patriotic Union |  |  | [^wikidata-parties] | feed:parties |
+| Otmar Hasler | Progressive Citizens' Party |  |  | [^wikidata-parties] | feed:parties |
+| Klaus Tschütscher | Patriotic Union |  |  | [^wikidata-parties] | feed:parties |
+| Adrian Hasler | Progressive Citizens' Party |  |  | [^wikidata-parties] | feed:parties |
+| Daniel Risch | Patriotic Union |  |  | [^wikidata-parties] | feed:parties |
+| Brigitte Haas | Patriotic Union |  |  | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Patriotic Union | centre to centre-right | [^stands-patriotic-union] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -148,3 +175,5 @@ A principality where the prince and an elected parliament share power, and the p
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ62396902%20wd%3AQ62396915%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^regent]: [Wikipedia: Alois, Hereditary Prince of Liechtenstein](https://en.wikipedia.org/wiki/Alois,_Hereditary_Prince_of_Liechtenstein) "Alois has been regent of the country since 15 August 2004, while his father remains the head of state" (checked 2026-12-23 by agent)
 [^prince-powers]: [Wikipedia: Politics of Liechtenstein](https://en.wikipedia.org/wiki/Politics_of_Liechtenstein) "political power is shared by the monarch and a democratically elected parliament ... the Prince of Liechtenstein is head of state and exercises considerable political powers" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Liechtenstein](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ345148%20wd%3AQ12362570%20wd%3AQ345161%20wd%3AQ345112%20wd%3AQ689754%20wd%3AQ268968%20wd%3AQ1368902%20wd%3AQ717704%20wd%3AQ696665%20wd%3AQ1901454%20wd%3AQ543453%20wd%3AQ238670%20wd%3AQ57778%20wd%3AQ373092%20wd%3AQ30882650%20wd%3AQ129676165%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-patriotic-union]: [Wikipedia: Patriotic Union (Liechtenstein)](https://en.wikipedia.org/wiki/Patriotic_Union_%28Liechtenstein%29) "Political position Centre to centre-right" (checked 2026-12-23 by agent)

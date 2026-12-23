@@ -70,6 +70,21 @@ A principality where the prince holds most of the power to govern.[^power] The m
 | Isabelle Berro-Amadeï | Minister of State | 2025-01-10 | 2025-07-21 | [^wikidata-p6] | feed:wikidata |
 | Christophe Mirmand | Minister of State | 2025-07-21 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Raymond Le Bourdon | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Jacques Rueff | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Émile Pelletier | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Jean Reymond | Independent |  |  | [^wikidata-parties] | feed:parties |
+| François-Didier Gregh | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Jean Herly | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Gilles Tonelli | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Serge Telle | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Christophe Mirmand | Independent |  |  | [^party-christophe-mirmand] | agent |
+| Didier Guillaume | Independent | 2018 | 2025 | [^wikidata-parties] | feed:parties |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -142,3 +157,5 @@ A principality where the prince holds most of the power to govern.[^power] The m
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Minister of State)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1655971%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Monaco](https://en.wikipedia.org/wiki/Politics_of_Monaco) "The Prince as head of state retains most of the country's governing power ... The Council of Government is under the authority of the prince." (checked 2026-12-23 by agent)
 [^minister-of-state]: [Wikipedia: Minister of State (Monaco)](https://en.wikipedia.org/wiki/Minister_of_State_%28Monaco%29) "is the head of government of Monaco, appointed by and subordinate to the Prince of Monaco" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Monaco](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ7298954%20wd%3AQ1398687%20wd%3AQ3588689%20wd%3AQ4392628%20wd%3AQ4148820%20wd%3AQ1685665%20wd%3AQ19924352%20wd%3AQ3479546%20wd%3AQ3027038%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-christophe-mirmand]: [Wikipedia: Christophe Mirmand](https://en.wikipedia.org/wiki/Christophe_Mirmand) "Party Independent" (checked 2026-12-23 by agent)

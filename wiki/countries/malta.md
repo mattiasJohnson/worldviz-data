@@ -54,6 +54,35 @@ A republic where the prime minister directs the government.[^power]
 | Joseph Muscat | Prime Minister | 2013-03-11 | 2020-01-13 | [^joseph-muscat] | agent |
 | Robert Abela | Prime Minister | 2020-01-13 |  | [^robert-abela] | agent |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Anton Buttigieg | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Agatha Barbara | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Paul Xuereb | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Ċensu Tabone | Nationalist Party |  |  | [^wikidata-parties] | feed:parties |
+| Ugo Mifsud Bonnici | Nationalist Party |  |  | [^wikidata-parties] | feed:parties |
+| Guido de Marco | Nationalist Party |  |  | [^wikidata-parties] | feed:parties |
+| Eddie Fenech Adami | Nationalist Party |  |  | [^wikidata-parties] | feed:parties |
+| George Abela | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Marie-Louise Coleiro Preca | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| George Vella | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Myriam Spiteri Debono | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| George Borg Olivier | Nationalist Party |  |  | [^wikidata-parties] | feed:parties |
+| Dom Mintoff | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Alfred Sant | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Lawrence Gonzi | Nationalist Party |  |  | [^wikidata-parties] | feed:parties |
+| Joseph Muscat | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Robert Abela | Labour Party |  |  | [^wikidata-parties] | feed:parties |
+| Karmenu Mifsud Bonnici | Labour Party | 1984 | 1992 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Labour Party | centre-left | [^stands-labour-party] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -195,3 +224,5 @@ A republic where the prime minister directs the government.[^power]
 [^robert-abela]: [Wikipedia: Robert Abela](https://en.wikipedia.org/wiki/Robert_Abela) "Prime Minister of Malta Incumbent Assumed office 13 January 2020" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Malta](https://en.wikipedia.org/wiki/Politics_of_Malta) "the general direction and control of the Government of Malta remaining with the prime minister of Malta" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Malta](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ233%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Malta](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ250177%20wd%3AQ168387%20wd%3AQ167796%20wd%3AQ167937%20wd%3AQ167699%20wd%3AQ167724%20wd%3AQ152511%20wd%3AQ57502%20wd%3AQ6762928%20wd%3AQ1508402%20wd%3AQ1647394%20wd%3AQ983140%20wd%3AQ167307%20wd%3AQ1043593%20wd%3AQ559545%20wd%3AQ57620%20wd%3AQ938224%20wd%3AQ37860840%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-labour-party]: [Wikipedia: Labour Party (Malta)](https://en.wikipedia.org/wiki/Labour_Party_%28Malta%29) "It sits on the centre-left of the political spectrum" (checked 2026-12-23 by agent)

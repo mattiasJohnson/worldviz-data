@@ -59,6 +59,36 @@ A republic where the prime minister and cabinet govern.[^power]
 | Talat Xhaferi | Prime Minister | 2024-01-28 | 2024-06-23 | [^wikidata-p6] | feed:wikidata |
 | Hristijan Mickoski | Prime Minister | 2024-06-23 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Kiro Gligorov | Social Democratic Union of Macedonia |  |  | [^wikidata-parties] | feed:parties |
+| Boris Trajkovski | VMRO-DPMNE |  |  | [^wikidata-parties] | feed:parties |
+| Ljupčo Jordanovski | Social Democratic Union of Macedonia |  |  | [^wikidata-parties] | feed:parties |
+| Branko Crvenkovski | Social Democratic Union of Macedonia |  |  | [^wikidata-parties] | feed:parties |
+| Gjorge Ivanov | VMRO-DPMNE |  |  | [^wikidata-parties] | feed:parties |
+| Stevo Pendarovski | Social Democratic Union of Macedonia |  |  | [^wikidata-parties] | feed:parties |
+| Gordana Siljanovska-Davkova | VMRO-DPMNE |  |  | [^wikidata-parties] | feed:parties |
+| Nikola Kljusev | VMRO-DPMNE |  |  | [^wikidata-parties] | feed:parties |
+| Radmila Šekerinska | Social Democratic Union of Macedonia |  |  | [^wikidata-parties] | feed:parties |
+| Hari Kostov | Social Democratic Union of Macedonia |  |  | [^wikidata-parties] | feed:parties |
+| Vlado Bučkovski | Social Democratic Union of Macedonia |  |  | [^wikidata-parties] | feed:parties |
+| Nikola Gruevski | VMRO-DPMNE |  |  | [^wikidata-parties] | feed:parties |
+| Emil Dimitriev | VMRO-DPMNE |  |  | [^wikidata-parties] | feed:parties |
+| Zoran Zaev | Social Democratic Union of Macedonia |  |  | [^wikidata-parties] | feed:parties |
+| Oliver Spasovski | Social Democratic Union of Macedonia |  |  | [^wikidata-parties] | feed:parties |
+| Dimitar Kovačevski | Social Democratic Union of Macedonia |  |  | [^wikidata-parties] | feed:parties |
+| Talat Xhaferi | Democratic Union for Integration |  |  | [^wikidata-parties] | feed:parties |
+| Hristijan Mickoski | VMRO-DPMNE |  |  | [^wikidata-parties] | feed:parties |
+| Ljubčo Georgievski | VMRO-DPMNE | 1990 | 2004 | [^wikidata-parties] | feed:parties |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| VMRO-DPMNE | centre-right to right | [^stands-vmro-dpmne] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -240,3 +270,5 @@ A republic where the prime minister and cabinet govern.[^power]
 [^power]: [Wikipedia: Politics of North Macedonia](https://en.wikipedia.org/wiki/Politics_of_North_Macedonia) "the Prime Minister is the head of government ... Executive power is exercised by the government." (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... North Macedonia 4 8 May 2024 May 2028 5 24 Apr 2024 Apr 2029" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, North Macedonia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ221%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, North Macedonia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153381%20wd%3AQ237782%20wd%3AQ1363047%20wd%3AQ157111%20wd%3AQ57436%20wd%3AQ15967423%20wd%3AQ12277168%20wd%3AQ1990673%20wd%3AQ956519%20wd%3AQ162983%20wd%3AQ965523%20wd%3AQ2529738%20wd%3AQ57766%20wd%3AQ22077723%20wd%3AQ220579%20wd%3AQ21467814%20wd%3AQ110288715%20wd%3AQ5860953%20wd%3AQ46675558%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^stands-vmro-dpmne]: [Wikipedia: VMRO-DPMNE](https://en.wikipedia.org/wiki/VMRO-DPMNE) "is a conservative and the main centre-right to right-wing political party in North Macedonia" (checked 2026-12-23 by agent)

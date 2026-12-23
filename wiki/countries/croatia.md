@@ -50,6 +50,32 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 | Tihomir Orešković | Prime Minister | 2016-01-22 | 2016-10-19 | [^wikidata-p6] | feed:wikidata |
 | Andrej Plenković | Prime Minister | 2016-10-19 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Vlatko Pavletić | Croatian Democratic Union |  |  | [^wikidata-parties] | feed:parties |
+| Zlatko Tomčić | Croatian Peasant Party |  |  | [^wikidata-parties] | feed:parties |
+| Stjepan Mesić | Croatian Independent Democrats |  |  | [^wikidata-parties] | feed:parties |
+| Ivo Josipović | Social Democratic Party of Croatia |  |  | [^wikidata-parties] | feed:parties |
+| Franjo Gregurić | Croatian Democratic Union |  |  | [^wikidata-parties] | feed:parties |
+| Hrvoje Šarinić | Croatian Democratic Union |  |  | [^wikidata-parties] | feed:parties |
+| Nikica Valentić | Croatian Democratic Union |  |  | [^wikidata-parties] | feed:parties |
+| Zlatko Mateša | Croatian Democratic Union |  |  | [^wikidata-parties] | feed:parties |
+| Ivica Račan | Social Democratic Party of Croatia |  |  | [^wikidata-parties] | feed:parties |
+| Jadranka Kosor | Croatian Democratic Union |  |  | [^wikidata-parties] | feed:parties |
+| Tihomir Orešković | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Andrej Plenković | Croatian Democratic Union |  |  | [^wikidata-parties] | feed:parties |
+| Ivo Sanader | Croatian Democratic Union | 1990 | 2010 | [^wikidata-parties] | feed:parties |
+| Zoran Milanović | Social Democratic Party of Croatia | 1999 | 2020 | [^party-zoran-milanovic] | agent |
+| Zoran Milanović | Independent | 2020 |  | [^party-zoran-milanovic] | agent |
+
+## Party positions
+
+| Party | Position | Ref | By |
+|---|---|---|---|
+| Croatian Democratic Union | centre-right to right | [^stands-croatian-democratic-union] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -249,3 +275,6 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 [^power]: [Wikipedia: Politics of Croatia](https://en.wikipedia.org/wiki/Politics_of_Croatia) "is directly elected to serve a five-year term ... the main executive power of Croatia, is headed by the prime minister" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Croatia 4 17 Apr 2024 30 Apr 2028 5 29 Dec 2024 Jan 2030" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Croatia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ224%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Croatia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1278802%20wd%3AQ1287389%20wd%3AQ146496%20wd%3AQ57258%20wd%3AQ982371%20wd%3AQ984278%20wd%3AQ727158%20wd%3AQ2625163%20wd%3AQ315467%20wd%3AQ56220%20wd%3AQ57611%20wd%3AQ21821359%20wd%3AQ11685764%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-zoran-milanovic]: [Wikipedia: Zoran Milanović](https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87) "Party Independent (2020–present) Other political affiliations Social Democratic Party (1999–2020)" (checked 2026-12-23 by agent)
+[^stands-croatian-democratic-union]: [Wikipedia: Croatian Democratic Union](https://en.wikipedia.org/wiki/Croatian_Democratic_Union) "is a major conservative, centre-right to right-wing political party in Croatia" (checked 2026-12-23 by agent)

@@ -62,6 +62,18 @@ A republic led by a president who is both head of state and head of government.[
 | Nicos Anastasiades | President | 2013-02-28 | 2023-02-28 | [^wikidata-p6] | feed:wikidata |
 | Nikos Christodoulides | President | 2023-02-28 |  | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Makarios III | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Spyros Kyprianou | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Tassos Papadopoulos | Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Nicos Anastasiades | Democratic Rally |  |  | [^wikidata-parties] | feed:parties |
+| Demetris Christofias | Progressive Party of Working People | 1964 | 2019-06-21 | [^wikidata-parties] | feed:parties |
+| Glafcos Clerides | Democratic Rally | 1976-07-04 | 2013-11-15 | [^wikidata-parties] | feed:parties |
+| Nikos Christodoulides | Independent | 2023 |  | [^party-nikos-christodoulides] | agent |
+
 ## Parliament
 
 | Chamber | Party | Seats | From | To | Ref | By |
@@ -244,3 +256,5 @@ A republic led by a president who is both head of state and head of government.[
 [^power]: [Wikipedia: President of Cyprus](https://en.wikipedia.org/wiki/President_of_Cyprus) "is the head of state and the head of government of Cyprus" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Cyprus 5 24 May 2026 May 2031 5 5 Feb 2023 Feb 2028" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Cyprus](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ229%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Cyprus](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153509%20wd%3AQ552389%20wd%3AQ317648%20wd%3AQ200776%20wd%3AQ57334%20wd%3AQ2112764%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^party-nikos-christodoulides]: [Wikipedia: Nikos Christodoulides](https://en.wikipedia.org/wiki/Nikos_Christodoulides) "Independent (2023–present)" (checked 2026-12-23 by agent)
