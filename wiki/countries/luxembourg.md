@@ -21,7 +21,10 @@ A grand duchy where the prime minister leads the government.[^power] The grand d
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2023-11-17 |  | [^power] | agent |
+| = Head of government |  | 1890-11-23 | 1912-02-25 | [^since-1890][^active] | agent |
+| = Head of government |  | 1919-05-15 | 1940-05-10 | [^since-1890][^invaded][^monarch-limited][^codified] | agent |
+| Gustav Simon | German chief of the civil administration | 1940-07-29 | 1944-09 | [^simon] | agent |
+| = Head of government |  | 1944-09 |  | [^power][^since-1890][^monarch-limited] | agent |
 
 ## Head of state
 
@@ -246,10 +249,16 @@ A grand duchy where the prime minister leads the government.[^power] The grand d
 [^adolphe]: [Wikipedia: Adolphe, Grand Duke of Luxembourg](https://en.wikipedia.org/wiki/Adolphe,_Grand_Duke_of_Luxembourg) "Grand Duke of Luxembourg Reign 23 November 1890 – 17 November 1905" (checked 2026-12-23 by agent)
 [^william-iv]: [Wikipedia: William IV, Grand Duke of Luxembourg](https://en.wikipedia.org/wiki/William_IV,_Grand_Duke_of_Luxembourg) "Grand Duke of Luxembourg Reign 17 November 1905 – 25 February 1912" (checked 2026-12-23 by agent)
 [^marie-adelaide]: [Wikipedia: Marie-Adélaïde, Grand Duchess of Luxembourg](https://en.wikipedia.org/wiki/Marie-Ad%C3%A9la%C3%AFde,_Grand_Duchess_of_Luxembourg) "Grand Duchess of Luxembourg Reign 25 February 1912 – 14 January 1919" (checked 2026-12-23 by agent)
-[^charlotte]: [Wikipedia: Charlotte, Grand Duchess of Luxembourg](https://en.wikipedia.org/wiki/Charlotte,_Grand_Duchess_of_Luxembourg) "Grand Duchess of Luxembourg Reign 14 January 1919 – 12 November 1964" (checked 2026-12-23 by agent)
 [^jean]: [Wikipedia: Jean, Grand Duke of Luxembourg](https://en.wikipedia.org/wiki/Jean,_Grand_Duke_of_Luxembourg) "Grand Duke of Luxembourg Reign 12 November 1964 – 7 October 2000" (checked 2026-12-23 by agent)
 [^henri]: [Wikipedia: Henri, Grand Duke of Luxembourg](https://en.wikipedia.org/wiki/Henri,_Grand_Duke_of_Luxembourg) "Grand Duke of Luxembourg Reign 7 October 2000 – 3 October 2025" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Prime Minister of Luxembourg](https://en.wikipedia.org/wiki/Prime_Minister_of_Luxembourg) "is the head of government of Luxembourg. The prime minister leads the executive branch, chairs the Council of Government and appoints its ministers" (checked 2026-12-23 by agent)
 [^grand-duke]: [Wikipedia: Grand Duke of Luxembourg](https://en.wikipedia.org/wiki/Grand_Duke_of_Luxembourg) "is the head of state of the country" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Luxembourg](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ730154%20wd%3AQ976032%20wd%3AQ981324%20wd%3AQ315685%20wd%3AQ706106%20wd%3AQ315661%20wd%3AQ295128%20wd%3AQ39659%20wd%3AQ57661%20wd%3AQ561213%20wd%3AQ592101%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-christian-social-people-s-party]: [Wikipedia: Christian Social People's Party](https://en.wikipedia.org/wiki/Christian_Social_People's_Party) "has been described as centre-right" (checked 2026-12-23 by agent)
+[^since-1890]: [Wikipedia: Constitution of Luxembourg](https://en.wikipedia.org/wiki/Constitution_of_Luxembourg) "from 1890 onward, most monarchs have limited themselves to a mostly representative role, a convention which was codified by constitutional amendment in 1919" (checked 2026-12-23 by agent)
+[^simon]: [Wikipedia: Gustav Simon](https://en.wikipedia.org/wiki/Gustav_Simon) "Chief of the Civil Administration of Luxembourg In office 29 July 1940 – September 1944" (checked 2026-12-23 by agent)
+[^active]: [Wikipedia: Marie-Adélaïde, Grand Duchess of Luxembourg](https://en.wikipedia.org/wiki/Marie-Ad%C3%A9la%C3%AFde,_Grand_Duchess_of_Luxembourg) "Grand Duchess of Luxembourg Reign 25 February 1912 – 14 January 1919" (checked 2026-12-23 by agent)
+[^invaded]: [Wikipedia: German occupation of Luxembourg during World War II](https://en.wikipedia.org/wiki/German_occupation_of_Luxembourg_during_World_War_II) "By the evening of 10 May 1940, most of the country, with the exception of the south, was occupied by German forces" (checked 2026-12-23 by agent)
+[^monarch-limited]: [Wikipedia: Charlotte, Grand Duchess of Luxembourg](https://en.wikipedia.org/wiki/Charlotte,_Grand_Duchess_of_Luxembourg) "the powers of the monarch were severely restricted, thus codifying actual practices" (checked 2026-12-23 by agent)
+[^codified]: [Wikipedia: Constitution of Luxembourg](https://en.wikipedia.org/wiki/Constitution_of_Luxembourg) "15 May 1919 – National sovereignty was transferred from the monarch to the nation" (checked 2026-12-23 by agent)
+[^charlotte]: [Wikipedia: Charlotte, Grand Duchess of Luxembourg](https://en.wikipedia.org/wiki/Charlotte,_Grand_Duchess_of_Luxembourg) "Grand Duchess of Luxembourg Reign 14 January 1919 – 12 November 1964" (checked 2026-12-23 by agent)

@@ -21,7 +21,7 @@ A republic where the prime minister and cabinet govern.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2023-10-25 |  | [^power] | agent |
+| = Head of government |  | 1993-01-01 |  | [^power][^since-1993] | agent |
 
 ## Head of state
 
@@ -261,3 +261,4 @@ A republic where the prime minister and cabinet govern.[^power]
 [^wikidata-parties]: [Wikidata: party membership of leaders, Slovakia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ356990%20wd%3AQ316526%20wd%3AQ57295%20wd%3AQ57606%20wd%3AQ211771%20wd%3AQ552706%20wd%3AQ46227987%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-peter-pellegrini]: [Wikipedia: Peter Pellegrini](https://en.wikipedia.org/wiki/Peter_Pellegrini) "Party Independent Other political affiliations Direction – Social Democracy (2000–2020) Voice – Social Democracy (2020–2024)" (checked 2026-12-23 by agent)
 [^stands-direction-social-democracy]: [Wikipedia: Direction – Social Democracy](https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy) "Political position Centre-left to left-wing" (checked 2026-12-23 by agent)
+[^since-1993]: [Wikipedia: Prime Minister of Slovakia](https://en.wikipedia.org/wiki/Prime_Minister_of_Slovakia) "in practice, the appointee is the country's political leader ... Since 1993, when Slovakia gained independence" (checked 2026-12-23 by agent)

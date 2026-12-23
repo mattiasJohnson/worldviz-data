@@ -21,7 +21,8 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2018-05-08 |  | [^power] | agent |
+| = Head of state |  | 1991-11-11 | 2018-04-09 | [^semi-presidential][^president-until-2018][^president-power][^presidency-start] | agent |
+| = Head of government |  | 2018-04-09 |  | [^power] | agent |
 
 ## Head of state
 
@@ -253,3 +254,7 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 [^wikidata-parties]: [Wikidata: party membership of leaders, Armenia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ612949%20wd%3AQ612803%20wd%3AQ93153%20wd%3AQ20513503%20wd%3AQ1975237%20wd%3AQ1975243%20wd%3AQ279396%20wd%3AQ501736%20wd%3AQ215782%20wd%3AQ110233%20wd%3AQ2633067%20wd%3AQ1979923%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-nikol-pashinyan]: [Wikipedia: Nikol Pashinyan](https://en.wikipedia.org/wiki/Nikol_Pashinyan) "Party Civil Contract (since 2013)" (checked 2026-12-23 by agent)
 [^party-vahagn-khachaturyan]: [Wikipedia: Vahagn Khachaturyan](https://en.wikipedia.org/wiki/Vahagn_Khachaturyan) "Party Independent Other political affiliations Armenian National Congress (2013–2022)" (checked 2026-12-23 by agent)
+[^semi-presidential]: [Wikipedia: Constitution of Armenia](https://en.wikipedia.org/wiki/Constitution_of_Armenia) "December 6, 2015 that changed the political structure from a semi-presidential system to a parliamentary republic" (checked 2026-12-23 by agent)
+[^president-until-2018]: [Wikipedia: President of Armenia](https://en.wikipedia.org/wiki/President_of_Armenia) "Armen Sarkissian replaced him as president on 9 April 2018" (checked 2026-12-23 by agent)
+[^president-power]: [Wikipedia: Politics of Armenia](https://en.wikipedia.org/wiki/Politics_of_Armenia) "The controversial constitutional reform to reduce presidential power was implemented, while the authority of the prime minister was strengthened" (checked 2026-12-23 by agent)
+[^presidency-start]: [Wikipedia: President of Armenia](https://en.wikipedia.org/wiki/President_of_Armenia) "Formation 11 November 1991" (checked 2026-12-23 by agent)

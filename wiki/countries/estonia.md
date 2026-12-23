@@ -1,7 +1,7 @@
 ---
 name: Estonia
 map: 366
-from: 1991-09-06
+from: 1918-11-11
 iso2: EE
 iso3: EST
 wikidata: Q191
@@ -10,7 +10,7 @@ state_title: President
 government_title: Prime Minister
 flag: ee
 state_office: Q890005
-government_office: Q737115
+government_office: Q737115 Q493018 Q12372127 Q7241200
 ---
 
 # Estonia
@@ -21,12 +21,15 @@ A republic where the prime minister and cabinet govern.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2024-07-23 |  | [^power] | agent |
+| = Head of government |  | 1920-12-21 | 1934-03-12 | [^interwar] | agent |
+| Konstantin Päts | State Elder, then President | 1934-03-12 | 1940-06-17 | [^pats][^pats-coup][^pats-end] | agent |
+| = Head of government |  | 1992-06-28 |  | [^power][^constitution-1992] | agent |
 
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Konstantin Päts | President | 1938-04-24 | 1940-07-23 | [^wikidata-p35] | feed:wikidata |
 | Lennart Meri | President | 1992-10-06 | 2001-10-08 | [^wikidata-p35] | feed:wikidata |
 | Arnold Rüütel | President | 2001-10-08 | 2006-10-09 | [^wikidata-p35] | feed:wikidata |
 | Toomas Hendrik Ilves | President | 2006-10-09 | 2016-10-09 | [^wikidata-p35] | feed:wikidata |
@@ -38,6 +41,34 @@ A republic where the prime minister and cabinet govern.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Konstantin Päts | Prime Minister | 1918-11-12 | 1919-05-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Otto Strandman | Prime Minister | 1919-05-09 | 1919-11-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jaan Tõnisson | Prime Minister | 1919-11-18 | 1920-07-28 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ado Birk | Prime Minister | 1920-07-28 | 1920-07-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jaan Tõnisson | Prime Minister | 1920-07-30 | 1920-10-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ants Piip | Prime Minister | 1920-10-26 | 1920-12-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ants Piip | Prime Minister | 1920-12-20 | 1921-01-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantin Päts | Prime Minister | 1921-01-25 | 1922-11-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Juhan Kukk | Prime Minister | 1922-10-21 | 1923-08-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantin Päts | Prime Minister | 1923-08-02 | 1924-03-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Friedrich Akel | Prime Minister | 1924-03-26 | 1924-12-16 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jüri Jaakson | Prime Minister | 1924-12-16 | 1925-12-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jaan Teemant | Prime Minister | 1925-12-15 | 1927-12-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jaan Tõnisson | Prime Minister | 1927-12-09 | 1928-12-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| August Rei | Prime Minister | 1928-12-04 | 1929-07-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Otto Strandman | Prime Minister | 1929-07-09 | 1931-02-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantin Päts | Prime Minister | 1931-02-12 | 1932-02-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jaan Teemant | Prime Minister | 1932-02-19 | 1932-07-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kaarel Eenpalu | Prime Minister | 1932-07-19 | 1932-11-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantin Päts | Prime Minister | 1932-11-01 | 1933-05-18 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jaan Tõnisson | Prime Minister | 1933-05-18 | 1933-10-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantin Päts | Prime Minister | 1933-10-21 | 1934-01-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantin Päts | Prime Minister | 1934-01-24 | 1937-09-03 | [^wikidata-p6-earlier] | feed:wikidata |
+| Konstantin Päts | Prime Minister | 1937-09-03 | 1938-05-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Kaarel Eenpalu | Prime Minister | 1938-04-21 | 1939-10-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Jüri Uluots | Prime Minister | 1939-10-12 | 1940-06-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Johannes Vares | Prime Minister | 1940-06-21 | 1940-08-25 | [^wikidata-p6-earlier] | feed:wikidata |
+| Otto Tief | Prime Minister | 1944-09-18 | 1953-01-12 | [^wikidata-p6-earlier] | feed:wikidata |
 | Edgar Savisaar | Prime Minister | 1991-08-20 | 1992-01-29 | [^wikidata-p6-earlier] | feed:wikidata |
 | Tiit Vähi | Prime Minister | 1992-01-30 | 1992-09 | [^wikidata-p6-earlier] | feed:wikidata |
 | Mart Laar | Prime Minister | 1992-11-21 | 1994-11-08 | [^wikidata-p6] | feed:wikidata |
@@ -243,7 +274,12 @@ A republic where the prime minister and cabinet govern.[^power]
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Estonia](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=EE) (checked 2026-12-23 by feed:worldbank)
 [^wikidata-p35]: [Wikidata: Estonia, head of state](https://www.wikidata.org/wiki/Q191#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Estonia, head of government](https://www.wikidata.org/wiki/Q191#P6) (checked 2026-12-23 by feed:wikidata)
-[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ737115%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ737115%20wd%3AQ493018%20wd%3AQ12372127%20wd%3AQ7241200%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Estonia](https://en.wikipedia.org/wiki/Politics_of_Estonia) "Executive power is exercised by the government, which is led by the prime minister." (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Estonia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ191%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Estonia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153149%20wd%3AQ194000%20wd%3AQ57289%20wd%3AQ12358575%20wd%3AQ16407395%20wd%3AQ725427%20wd%3AQ307473%20wd%3AQ463099%20wd%3AQ470939%20wd%3AQ156469%20wd%3AQ312894%20wd%3AQ57640%20wd%3AQ3785077%20wd%3AQ2621730%20wd%3AQ11869065%20wd%3AQ1789192%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^interwar]: [Wikipedia: Prime Minister of Estonia](https://en.wikipedia.org/wiki/Prime_Minister_of_Estonia) "The 1920 Constitution set up a head of government whose position called the State Elder" (checked 2026-12-23 by agent)
+[^pats]: [Wikipedia: Konstantin Päts](https://en.wikipedia.org/wiki/Konstantin_P%C3%A4ts) "Päts ruled as Prime Minister in duties of the State Elder (1934–1937) and President-Regent (1937–1938)" (checked 2026-12-23 by agent)
+[^constitution-1992]: [Wikipedia: Constitution of Estonia](https://en.wikipedia.org/wiki/Constitution_of_Estonia) "The present Constitution was enacted after a referendum on 28 June 1992." (checked 2026-12-23 by agent)
+[^pats-coup]: [Wikipedia: Konstantin Päts](https://en.wikipedia.org/wiki/Konstantin_P%C3%A4ts) "Konstantin Päts then carried out a self-coup on 12 March 1934." (checked 2026-12-23 by agent)
+[^pats-end]: [Wikipedia: Konstantin Päts](https://en.wikipedia.org/wiki/Konstantin_P%C3%A4ts) "After the 16–17 June 1940 Soviet invasion and occupation of Estonia" (checked 2026-12-23 by agent)

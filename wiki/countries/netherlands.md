@@ -20,7 +20,9 @@ A monarchy led in practice by the prime minister.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2026-02-23 |  | [^power] | agent |
+| = Head of government |  | 1886 | 1940-05-15 | [^since-1848][^fled] | agent |
+| Arthur Seyss-Inquart | German Reichskommissar | 1940-05-29 | 1945-05-05 | [^seyss][^seyss-dates] | agent |
+| = Head of government |  | 1945-05-05 |  | [^power] | agent |
 
 ## Head of state
 
@@ -318,3 +320,7 @@ A monarchy led in practice by the prime minister.[^power]
 [^power]: [Wikipedia: Prime Minister of the Netherlands](https://en.wikipedia.org/wiki/Prime_Minister_of_the_Netherlands) "The prime minister is the leading political figure and holder of the de facto highest office in the Netherlands." (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Netherlands](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ271408%20wd%3AQ780144%20wd%3AQ1690781%20wd%3AQ1375247%20wd%3AQ320014%20wd%3AQ747208%20wd%3AQ663299%20wd%3AQ1397415%20wd%3AQ983186%20wd%3AQ686476%20wd%3AQ693053%20wd%3AQ951705%20wd%3AQ735519%20wd%3AQ12769%20wd%3AQ781813%20wd%3AQ719701%20wd%3AQ736026%20wd%3AQ345481%20wd%3AQ318320%20wd%3AQ159840%20wd%3AQ221411%20wd%3AQ133386%20wd%3AQ57792%20wd%3AQ22338116%20wd%3AQ28860866%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-democrats-66]: [Wikipedia: Democrats 66](https://en.wikipedia.org/wiki/Democrats_66) "positioned on the centre to centre-left of the political spectrum" (checked 2026-12-23 by agent)
+[^since-1848]: [Wikipedia: Prime Minister of the Netherlands](https://en.wikipedia.org/wiki/Prime_Minister_of_the_Netherlands) "Since 1848, the role of the first minister has been relevant. In that year the Constitution of the Netherlands was amended to make ministers responsible to the States General and no longer responsible to the king" (checked 2026-12-23 by agent)
+[^seyss]: [Wikipedia: Reichskommissariat Niederlande](https://en.wikipedia.org/wiki/Reichskommissariat_Niederlande) "The administration was headed by Arthur Seyss-Inquart" (checked 2026-12-23 by agent)
+[^seyss-dates]: [Wikipedia: Arthur Seyss-Inquart](https://en.wikipedia.org/wiki/Arthur_Seyss-Inquart) "Reichskommissar of the Netherlands In office 29 May 1940 – 5 May 1945" (checked 2026-12-23 by agent)
+[^fled]: [Wikipedia: Reichskommissariat Niederlande](https://en.wikipedia.org/wiki/Reichskommissariat_Niederlande) "On the day of the capitulation (15 May 1940), the entire ministerial staff fled to London to form a Dutch government in exile" (checked 2026-12-23 by agent)

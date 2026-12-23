@@ -20,7 +20,9 @@ A monarchy led by the prime minister.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2021-10-14 |  | [^power] | agent |
+| = Head of government |  | 1905-08-26 | 1940-04-24 | [^since-1884] | agent |
+| Josef Terboven | German Reichskommissar | 1940-04-24 | 1945-05-07 | [^terboven][^terboven-dates] | agent |
+| = Head of government |  | 1945-05-07 |  | [^power][^since-1884] | agent |
 
 ## Head of state
 
@@ -295,3 +297,6 @@ A monarchy led by the prime minister.[^power]
 [^power]: [Wikipedia: Prime Minister of Norway](https://en.wikipedia.org/wiki/Prime_Minister_of_Norway) "Prime ministers control both the legislature and the executive (the cabinet) and hence wield considerable de facto powers." (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Norway](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ457149%20wd%3AQ560949%20wd%3AQ742596%20wd%3AQ560571%20wd%3AQ329789%20wd%3AQ540308%20wd%3AQ727748%20wd%3AQ144422%20wd%3AQ457244%20wd%3AQ704836%20wd%3AQ317659%20wd%3AQ164346%20wd%3AQ355258%20wd%3AQ337301%20wd%3AQ380659%20wd%3AQ326587%20wd%3AQ317412%20wd%3AQ337295%20wd%3AQ133009%20wd%3AQ317405%20wd%3AQ683650%20wd%3AQ311421%20wd%3AQ209611%20wd%3AQ207655%20wd%3AQ463758%20wd%3AQ57665%20wd%3AQ291644%20wd%3AQ467948%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-labour-party]: [Wikipedia: Labour Party (Norway)](https://en.wikipedia.org/wiki/Labour_Party_%28Norway%29) "It is positioned on the centre-left of the political spectrum" (checked 2026-12-23 by agent)
+[^since-1884]: [Wikipedia: Monarchy of Norway](https://en.wikipedia.org/wiki/Monarchy_of_Norway) "Formally, the king appoints the government according to his own judgment, but parliamentary practice has been in place since 1884." (checked 2026-12-23 by agent)
+[^terboven]: [Wikipedia: Reichskommissariat Norwegen](https://en.wikipedia.org/wiki/Reichskommissariat_Norwegen) "Reichskommissar Terboven held control over Norway as a governor ... Quisling became Minister President of Norway in 1942 but lacked any real power" (checked 2026-12-23 by agent)
+[^terboven-dates]: [Wikipedia: Josef Terboven](https://en.wikipedia.org/wiki/Josef_Terboven) "Reichskommissar for the Occupied Norwegian Territories In office 24 April 1940 – 7 May 1945" (checked 2026-12-23 by agent)

@@ -21,7 +21,8 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2016-10-19 |  | [^power] | agent |
+| = Head of state |  | 1992-04-27 | 2000-01-27 | [^president-until-2000] | agent |
+| = Head of government |  | 2000-01-27 |  | [^power][^since-2000] | agent |
 
 ## Head of state
 
@@ -278,3 +279,5 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 [^wikidata-parties]: [Wikidata: party membership of leaders, Croatia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1278802%20wd%3AQ1287389%20wd%3AQ146496%20wd%3AQ57258%20wd%3AQ982371%20wd%3AQ984278%20wd%3AQ727158%20wd%3AQ2625163%20wd%3AQ315467%20wd%3AQ56220%20wd%3AQ57611%20wd%3AQ21821359%20wd%3AQ11685764%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-zoran-milanovic]: [Wikipedia: Zoran Milanović](https://en.wikipedia.org/wiki/Zoran_Milanovi%C4%87) "Party Independent (2020–present) Other political affiliations Social Democratic Party (1999–2020)" (checked 2026-12-23 by agent)
 [^stands-croatian-democratic-union]: [Wikipedia: Croatian Democratic Union](https://en.wikipedia.org/wiki/Croatian_Democratic_Union) "is a major conservative, centre-right to right-wing political party in Croatia" (checked 2026-12-23 by agent)
+[^president-until-2000]: [Wikipedia: Prime Minister of Croatia](https://en.wikipedia.org/wiki/Prime_Minister_of_Croatia) "From 1990 to 2000 – during the semi-presidential period – the president of Croatia held de facto executive authority." (checked 2026-12-23 by agent)
+[^since-2000]: [Wikipedia: Prime Minister of Croatia](https://en.wikipedia.org/wiki/Prime_Minister_of_Croatia) "Since 2000, the prime minister has had a variety of constitutional powers expanded." (checked 2026-12-23 by agent)

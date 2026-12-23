@@ -22,7 +22,7 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2021-03-22 |  | [^power] | agent |
+| = Head of government |  | 2008-02-17 |  | [^power][^since-2008] | agent |
 
 ## Head of state
 
@@ -47,6 +47,7 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 | Hashim Thaçi | Prime Minister | 2008-01-09 | 2014-12-09 | [^wikidata-p6-earlier] | feed:wikidata |
 | Isa Mustafa | Prime Minister | 2014-12-09 | 2017-09-09 | [^wikidata-p6] | feed:wikidata |
 | Ramush Haradinaj | Prime Minister | 2017-09-09 | 2019-07-19 | [^wikidata-p6] | feed:wikidata |
+| Ramush Haradinaj | Prime Minister | 2019-07-19 | 2020-02-03 | [^haradinaj] | agent |
 | Albin Kurti | Prime Minister | 2020-02-03 | 2020-06-03 | [^wikidata-p6] | feed:wikidata |
 | Avdullah Hoti | Prime Minister | 2020-06-03 | 2021-03-22 | [^wikidata-p6] | feed:wikidata |
 | Albin Kurti | Prime Minister | 2021-03-22 |  | [^wikidata-p6] | feed:wikidata |
@@ -166,3 +167,5 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 [^wikidata-parties]: [Wikidata: party membership of leaders, Kosovo](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ193148%20wd%3AQ562918%20wd%3AQ123004%20wd%3AQ57509%20wd%3AQ57634%20wd%3AQ13047644%20wd%3AQ5567306%20wd%3AQ13036897%20wd%3AQ177851%20wd%3AQ316553%20wd%3AQ441633%20wd%3AQ30323682%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-justina-shiroka-pula]: [Wikipedia: Justina Shiroka Pula](https://en.wikipedia.org/wiki/Justina_Shiroka_Pula) "Party Independent (since 2017)" (checked 2026-12-23 by agent)
 [^stands-vetevendosje]: [Wikipedia: Vetëvendosje](https://en.wikipedia.org/wiki/Vet%C3%ABvendosje) "has been described as centre-left and left-wing" (checked 2026-12-23 by agent)
+[^since-2008]: [Wikipedia: Prime Minister of Kosovo](https://en.wikipedia.org/wiki/Prime_Minister_of_Kosovo) "Kosovo's declaration of independence on 17 February 2008" (checked 2026-12-23 by agent)
+[^haradinaj]: [Wikipedia: Ramush Haradinaj](https://en.wikipedia.org/wiki/Ramush_Haradinaj) "Prime Minister of Kosovo In office 9 September 2017 – 3 February 2020" (checked 2026-12-23 by agent)

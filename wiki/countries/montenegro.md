@@ -21,7 +21,8 @@ A republic where the prime minister and cabinet govern.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2023-10-31 |  | [^power] | agent |
+| Milo Đukanović | Leader of the ruling party, in turn Prime Minister and President | 2006-06-12 | 2020-12-04 | [^dukanovic][^dukanovic-2020] | agent |
+| = Head of government |  | 2020-12-04 |  | [^power] | agent |
 
 ## Head of state
 
@@ -255,3 +256,5 @@ A republic where the prime minister and cabinet govern.[^power]
 [^wikidata-parties]: [Wikidata: party membership of leaders, Montenegro](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57542%20wd%3AQ200305%20wd%3AQ356556%20wd%3AQ57746%20wd%3AQ27941657%20wd%3AQ97999161%20wd%3AQ16353146%20wd%3AQ101225458%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-jakov-milatovic]: [Wikipedia: Jakov Milatović](https://en.wikipedia.org/wiki/Jakov_Milatovi%C4%87) "Party Independent (before 2022, since 2024) Other political affiliations Europe Now! (2022–2024)" (checked 2026-12-23 by agent)
 [^stands-europe-now]: [Wikipedia: Europe Now!](https://en.wikipedia.org/wiki/Europe_Now%21) "is a centre to centre-right pro-European, and economically liberal political party in Montenegro" (checked 2026-12-23 by agent)
+[^dukanovic]: [Wikipedia: Milo Đukanović](https://en.wikipedia.org/wiki/Milo_%C4%90ukanovi%C4%87) "He is the longest-ruling contemporary politician in Europe, having held key positions in the country for over 33 years." (checked 2026-12-23 by agent)
+[^dukanovic-2020]: [Wikipedia: Milo Đukanović](https://en.wikipedia.org/wiki/Milo_%C4%90ukanovi%C4%87) "For the first time in three decades, in the 2020 parliamentary election , the opposition won more votes than Đukanović's ruling party and its partners." (checked 2026-12-23 by agent)

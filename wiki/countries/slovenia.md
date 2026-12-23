@@ -21,7 +21,7 @@ A republic where the prime minister and cabinet govern.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2026-06-04 |  | [^power] | agent |
+| = Head of government |  | 1992-04-27 |  | [^power][^constitution-1991] | agent |
 
 ## Head of state
 
@@ -264,3 +264,4 @@ A republic where the prime minister and cabinet govern.[^power]
 [^wikidata-elections]: [Wikidata: presidential elections, Slovenia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ215%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Slovenia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ171228%20wd%3AQ206471%20wd%3AQ12797332%20wd%3AQ282653%20wd%3AQ434177%20wd%3AQ464922%20wd%3AQ57627%20wd%3AQ17117413%20wd%3AQ12795878%20wd%3AQ18645045%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-slovenian-democratic-party]: [Wikipedia: Slovenian Democratic Party](https://en.wikipedia.org/wiki/Slovenian_Democratic_Party) "eventually came to be described as a centre-right to right-wing party" (checked 2026-12-23 by agent)
+[^constitution-1991]: [Wikipedia: Constitution of Slovenia](https://en.wikipedia.org/wiki/Constitution_of_Slovenia) "The Constitution was adopted by the National Assembly of the Republic of Slovenia on 23 December 1991." (checked 2026-12-23 by agent)

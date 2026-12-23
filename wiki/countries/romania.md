@@ -9,6 +9,7 @@ factbook: europe/ro.json
 state_title: Head of state
 government_title: Prime Minister
 flag: ro
+government_office: Q15304810
 ---
 
 # Romania
@@ -19,7 +20,12 @@ A republic where the prime minister runs the government and the president has a 
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2026-10-20 |  | [^power][^symbolic] | agent |
+| Carol I | King, who named the governments | 1886 | 1914-10-10 | [^carol-i][^carol-i-dates][^king-names] | agent |
+| Carol II | King, ruling as dictator | 1938-02-10 | 1940-09-06 | [^carol][^carol-dates][^carol-coup] | agent |
+| Ion Antonescu | Conducător | 1940-09-06 | 1944-08-23 | [^antonescu][^antonescu-dates] | agent |
+| Gheorghe Gheorghiu-Dej | Leader of the Communist Party | 1947-12-30 | 1965-03-19 | [^dej][^dej-dates] | agent |
+| Nicolae Ceaușescu | General Secretary of the Communist Party | 1965-03-22 | 1989-12-22 | [^ceausescu][^ceausescu-dates] | agent |
+| = Head of government |  | 1991-12-08 |  | [^power][^symbolic][^constitution-1991] | agent |
 
 ## Head of state
 
@@ -58,8 +64,33 @@ A republic where the prime minister runs the government and the president has a 
 | Dimitrie Sturdza | Prime Minister | 1895-10-15 | 1896-12-02 | [^wikidata-p6] | feed:wikidata |
 | Petre S. Aurelian | Prime Minister | 1896-12-02 | 1897-04-12 | [^wikidata-p6] | feed:wikidata |
 | Dimitrie Sturdza | Prime Minister | 1897-04-12 | 1899-04-23 | [^wikidata-p6] | feed:wikidata |
+| Gheorghe Grigore Cantacuzino | Prime Minister | 1899-04-23 | 1900-07-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Petre P. Carp | Prime Minister | 1900-07-07 | 1901-02-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Petre P. Carp | Prime Minister | 1900-07-19 | 1901-02-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dimitrie Sturdza | Prime Minister | 1901 | 1906 | [^wikidata-p6-earlier] | feed:wikidata |
+| Gheorghe Grigore Cantacuzino | Prime Minister | 1905-01-04 | 1907-03-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dimitrie Sturdza | Prime Minister | 1907 | 1908 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ion I. C. Brătianu | Prime Minister | 1909-01-09 | 1911-01-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Petre P. Carp | Prime Minister | 1911-01-14 | 1912-04-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Titu Maiorescu | Prime Minister | 1912 | 1913 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ion I. C. Brătianu | Prime Minister | 1914-01-16 | 1918-02-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandru Averescu | Prime Minister | 1918-02-09 | 1918-03-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandru Marghiloman | Prime Minister | 1918-03-05 | 1918-10-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ion I. C. Brătianu | Prime Minister | 1918-11-29 | 1919-10-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Artur Văitoianu | Prime Minister | 1919-10-01 | 1919-12-09 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandru Vaida-Voevod | Prime Minister | 1919-12-01 | 1920-03-12 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandru Averescu | Prime Minister | 1920-03-19 | 1921-12-18 | [^wikidata-p6-earlier] | feed:wikidata |
 | Take Ionescu | Prime Minister | 1921-12-17 | 1922-01-19 | [^wikidata-p6] | feed:wikidata |
+| Ion I. C. Brătianu | Prime Minister | 1922-01-17 | 1926-03-30 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandru Averescu | Prime Minister | 1926-03-30 | 1927-06-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ion I. C. Brătianu | Prime Minister | 1927-06-22 | 1927-11-24 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vintilă Brătianu | Prime Minister | 1927-11-24 | 1928-11-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Iuliu Maniu | Prime Minister | 1928-11-11 | 1930-06-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Iuliu Maniu | Prime Minister | 1930-06-13 | 1930-10-10 | [^wikidata-p6-earlier] | feed:wikidata |
 | Nicolae Iorga | Prime Minister | 1931-04-18 | 1932-06-05 | [^wikidata-p6] | feed:wikidata |
+| Alexandru Vaida-Voevod | Prime Minister | 1932-06-06 | 1932-10-19 | [^wikidata-p6-earlier] | feed:wikidata |
+| Iuliu Maniu | Prime Minister | 1932-10-20 | 1933-01-13 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandru Vaida-Voevod | Prime Minister | 1933-01-14 | 1933-11-13 | [^wikidata-p6-earlier] | feed:wikidata |
 | Ion G. Duca | Prime Minister | 1933-11-14 | 1933-12-29 | [^wikidata-p6] | feed:wikidata |
 | Gheorghe Tătărescu | Prime Minister | 1934-01-04 | 1937-12-28 | [^wikidata-p6] | feed:wikidata |
 | Octavian Goga | Prime Minister | 1937-12-29 | 1938-02-10 | [^wikidata-p6] | feed:wikidata |
@@ -69,6 +100,7 @@ A republic where the prime minister runs the government and the president has a 
 | Constantin Argetoianu | Prime Minister | 1939-09-28 | 1939-11-23 | [^wikidata-p6] | feed:wikidata |
 | Gheorghe Tătărescu | Prime Minister | 1939-11-24 | 1940-07-04 | [^wikidata-p6] | feed:wikidata |
 | Ion Gigurtu | Prime Minister | 1940-07-04 | 1940-09-04 | [^wikidata-p6] | feed:wikidata |
+| Ion Antonescu | Prime Minister | 1940-09-05 | 1944-08-23 | [^wikidata-p6-earlier] | feed:wikidata |
 | Constantin Sănătescu | Prime Minister | 1944-08-23 | 1944-12-05 | [^wikidata-p6] | feed:wikidata |
 | Nicolae Rădescu | Prime Minister | 1944-12-06 | 1945-02-28 | [^wikidata-p6] | feed:wikidata |
 | Petru Groza | Prime Minister | 1945-03-06 | 1952-06-02 | [^wikidata-p6] | feed:wikidata |
@@ -87,13 +119,17 @@ A republic where the prime minister runs the government and the president has a 
 | Adrian Năstase | Prime Minister | 2000-12-28 | 2004-12-28 | [^wikidata-p6] | feed:wikidata |
 | Călin Popescu-Tăriceanu | Prime Minister | 2004-12-28 | 2008-12-22 | [^wikidata-p6] | feed:wikidata |
 | Emil Boc | Prime Minister | 2008-12-22 | 2012-02-06 | [^wikidata-p6] | feed:wikidata |
+| Cătălin Predoiu | Prime Minister | 2012-02-06 | 2012-02-09 | [^wikidata-p6-earlier] | feed:wikidata |
 | Mihai Răzvan Ungureanu | Prime Minister | 2012-02-09 | 2012-05-07 | [^wikidata-p6] | feed:wikidata |
 | Victor Ponta | Prime Minister | 2012-05-07 | 2015-11-04 | [^wikidata-p6] | feed:wikidata |
+| Sorin Cîmpeanu | Prime Minister | 2015-11-05 | 2015-11-17 | [^wikidata-p6-earlier] | feed:wikidata |
 | Dacian Cioloș | Prime Minister | 2015-11-17 | 2017-01-04 | [^wikidata-p6] | feed:wikidata |
 | Sorin Grindeanu | Prime Minister | 2017-01-04 | 2017-06-29 | [^wikidata-p6] | feed:wikidata |
 | Mihai Tudose | Prime Minister | 2017-06-29 | 2018-01-16 | [^wikidata-p6] | feed:wikidata |
+| Mihai Fifor | Prime Minister | 2018-01-16 | 2018-01-29 | [^wikidata-p6-earlier] | feed:wikidata |
 | Viorica Dăncilă | Prime Minister | 2018-01-29 | 2019-11-04 | [^wikidata-p6] | feed:wikidata |
 | Ludovic Orban | Prime Minister | 2019-11-04 | 2020-12-07 | [^wikidata-p6] | feed:wikidata |
+| Nicolae Ciucă | Prime Minister | 2020-12-07 | 2020-12-23 | [^wikidata-p6-earlier] | feed:wikidata |
 | Florin Cîțu | Prime Minister | 2020-12-23 | 2021-11-25 | [^wikidata-p6] | feed:wikidata |
 | Nicolae Ciucă | Prime Minister | 2021-11-25 | 2023-06-15 | [^wikidata-p6] | feed:wikidata |
 | Marcel Ciolacu | Prime Minister | 2023-06-15 | 2025-05-06 | [^wikidata-p6] | feed:wikidata |
@@ -337,3 +373,17 @@ A republic where the prime minister runs the government and the president has a 
 [^wikidata-elections]: [Wikidata: presidential elections, Romania](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ218%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2025-05-18]: [Wikipedia: 2025 Romanian presidential election](https://en.wikipedia.org/wiki/2025_Romanian_presidential_election) "held in Romania on 4 May 2025, with a second round on 18 May 2025 ... Nicușor Dan and George Simion were the two candidates who advanced to the second round, in which the former was victorious" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Romania](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ612177%20wd%3AQ317313%20wd%3AQ362380%20wd%3AQ294072%20wd%3AQ309993%20wd%3AQ80504%20wd%3AQ189575%20wd%3AQ701484%20wd%3AQ18538164%20wd%3AQ11163124%20wd%3AQ153047%20wd%3AQ928939%20wd%3AQ539251%20wd%3AQ538455%20wd%3AQ711113%20wd%3AQ554730%20wd%3AQ1119350%20wd%3AQ1243658%20wd%3AQ313581%20wd%3AQ1377596%20wd%3AQ1842040%20wd%3AQ2268352%20wd%3AQ1127788%20wd%3AQ368100%20wd%3AQ380909%20wd%3AQ322985%20wd%3AQ513406%20wd%3AQ316823%20wd%3AQ126660%20wd%3AQ126671%20wd%3AQ370856%20wd%3AQ357004%20wd%3AQ255022%20wd%3AQ271966%20wd%3AQ207473%20wd%3AQ267857%20wd%3AQ57692%20wd%3AQ929248%20wd%3AQ19003460%20wd%3AQ12735517%20wd%3AQ9368300%20wd%3AQ671955%20wd%3AQ28035183%20wd%3AQ28950289%20wd%3AQ21179176%20wd%3AQ1151156%20wd%3AQ121140873%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^carol]: [Wikipedia: Carol II of Romania](https://en.wikipedia.org/wiki/Carol_II_of_Romania) "Carol established a royal dictatorship in 1938 by suspending the 1923 constitution , abolishing all political parties" (checked 2026-12-23 by agent)
+[^carol-dates]: [Wikipedia: Carol II of Romania](https://en.wikipedia.org/wiki/Carol_II_of_Romania) "King of Romania Reign 8 June 1930 – 6 September 1940" (checked 2026-12-23 by agent)
+[^antonescu]: [Wikipedia: Kingdom of Romania](https://en.wikipedia.org/wiki/Kingdom_of_Romania) "only to become a military dictatorship under Ion Antonescu in 1940 after the forced abdication of King Carol II, with his successor, King Michael I being a figurehead with no effective political power" (checked 2026-12-23 by agent)
+[^antonescu-dates]: [Wikipedia: Ion Antonescu](https://en.wikipedia.org/wiki/Ion_Antonescu) "Conducător of Romania In office 6 September 1940 – 23 August 1944" (checked 2026-12-23 by agent)
+[^dej]: [Wikipedia: Gheorghe Gheorghiu-Dej](https://en.wikipedia.org/wiki/Gheorghe_Gheorghiu-Dej) "He was the first communist leader of Romania from 1947 to 1965" (checked 2026-12-23 by agent)
+[^dej-dates]: [Wikipedia: Kingdom of Romania](https://en.wikipedia.org/wiki/Kingdom_of_Romania) "until 30 December 1947 with the abdication of King Michael I" (checked 2026-12-23 by agent)
+[^ceausescu]: [Wikipedia: Nicolae Ceaușescu](https://en.wikipedia.org/wiki/Nicolae_Ceau%C8%99escu) "was the second and last leader of the Socialist Republic of Romania as general secretary of the Romanian Communist Party from 1965 until his overthrow and execution in 1989" (checked 2026-12-23 by agent)
+[^ceausescu-dates]: [Wikipedia: Nicolae Ceaușescu](https://en.wikipedia.org/wiki/Nicolae_Ceau%C8%99escu) "General Secretary of the Romanian Communist Party In office 22 March 1965 – 22 December 1989" (checked 2026-12-23 by agent)
+[^constitution-1991]: [Wikipedia: Constitution of Romania](https://en.wikipedia.org/wiki/Constitution_of_Romania) "Adopted on 21 November 1991, it was approved on 8 December 1991 in a national referendum" (checked 2026-12-23 by agent)
+[^carol-i]: [Wikipedia: Prime Minister of Romania](https://en.wikipedia.org/wiki/Prime_Minister_of_Romania) "The 1866 Constitution confirmed that the prime minister served at the pleasure of the Prince, the latter being able to appoint and dismiss the former at any time and for any reason" (checked 2026-12-23 by agent)
+[^carol-i-dates]: [Wikipedia: Carol I of Romania](https://en.wikipedia.org/wiki/Carol_I_of_Romania) "King of Romania Reign 15 March 1881 – 10 October 1914" (checked 2026-12-23 by agent)
+[^king-names]: [Wikipedia: 1866 Constitution of Romania](https://en.wikipedia.org/wiki/1866_Constitution_of_Romania) "the Prince/King appointed the prime minister, who then organized elections" (checked 2026-12-23 by agent)
+[^carol-coup]: [Wikipedia: Carol II of Romania](https://en.wikipedia.org/wiki/Carol_II_of_Romania) "On 10 February 1938, Carol suspended the Constitution and seized emergency powers" (checked 2026-12-23 by agent)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15304810%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)

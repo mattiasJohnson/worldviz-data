@@ -21,7 +21,7 @@ A republic where the prime minister directs the government.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2020-01-13 |  | [^power] | agent |
+| = Head of government |  | 1964-09-21 |  | [^power][^since-1964] | agent |
 
 ## Head of state
 
@@ -226,3 +226,4 @@ A republic where the prime minister directs the government.[^power]
 [^wikidata-elections]: [Wikidata: presidential elections, Malta](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ233%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Malta](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ250177%20wd%3AQ168387%20wd%3AQ167796%20wd%3AQ167937%20wd%3AQ167699%20wd%3AQ167724%20wd%3AQ152511%20wd%3AQ57502%20wd%3AQ6762928%20wd%3AQ1508402%20wd%3AQ1647394%20wd%3AQ983140%20wd%3AQ167307%20wd%3AQ1043593%20wd%3AQ559545%20wd%3AQ57620%20wd%3AQ938224%20wd%3AQ37860840%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-labour-party]: [Wikipedia: Labour Party (Malta)](https://en.wikipedia.org/wiki/Labour_Party_%28Malta%29) "It sits on the centre-left of the political spectrum" (checked 2026-12-23 by agent)
+[^since-1964]: [Wikipedia: Prime Minister of Malta](https://en.wikipedia.org/wiki/Prime_Minister_of_Malta) "was retained largely unchanged in the 1964 independence constitution" (checked 2026-12-23 by agent)

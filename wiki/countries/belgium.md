@@ -20,7 +20,9 @@ A federal monarchy led by the prime minister.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2025-02-03 |  | [^power] | agent |
+| = Head of government |  | 1918-11 | 1940-05-28 | [^since-war][^power] | agent |
+| Alexander von Falkenhausen | German military governor | 1940-05 | 1944-07 | [^occupation][^falkenhausen] | agent |
+| = Head of government |  | 1944-09 |  | [^power] | agent |
 
 ## Head of state
 
@@ -331,3 +333,6 @@ A federal monarchy led by the prime minister.[^power]
 [^power]: [Wikipedia: Prime Minister of Belgium](https://en.wikipedia.org/wiki/Prime_Minister_of_Belgium) "the prime minister became reckoned as the country's most important political figure and de facto chief executive" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Belgium](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ202049%20wd%3AQ569138%20wd%3AQ721781%20wd%3AQ721772%20wd%3AQ721798%20wd%3AQ15956%20wd%3AQ705103%20wd%3AQ719483%20wd%3AQ14989%20wd%3AQ14990%20wd%3AQ14991%20wd%3AQ14992%20wd%3AQ14993%20wd%3AQ14994%20wd%3AQ14995%20wd%3AQ14996%20wd%3AQ665955%20wd%3AQ442578%20wd%3AQ14997%20wd%3AQ14998%20wd%3AQ14999%20wd%3AQ461753%20wd%3AQ705111%20wd%3AQ705128%20wd%3AQ221781%20wd%3AQ250021%20wd%3AQ15002%20wd%3AQ313809%20wd%3AQ349477%20wd%3AQ15056%20wd%3AQ12978%20wd%3AQ12981%20wd%3AQ15048%20wd%3AQ950958%20wd%3AQ18434995%20wd%3AQ476596%20wd%3AQ336599%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-new-flemish-alliance]: [Wikipedia: New Flemish Alliance](https://en.wikipedia.org/wiki/New_Flemish_Alliance) "Political position Centre-right to right-wing" (checked 2026-12-23 by agent)
+[^occupation]: [Wikipedia: German occupation of Belgium during World War II](https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II) "The Military Government was placed under the control of General Alexander von Falkenhausen" (checked 2026-12-23 by agent)
+[^falkenhausen]: [Wikipedia: Alexander von Falkenhausen](https://en.wikipedia.org/wiki/Alexander_von_Falkenhausen) "he was appointed military governor of Belgium in May 1940 ... After the failure of the 20 July Plot to kill Hitler in 1944, Falkenhausen was relieved of his command" (checked 2026-12-23 by agent)
+[^since-war]: [Wikipedia: Prime Minister of Belgium](https://en.wikipedia.org/wiki/Prime_Minister_of_Belgium) "With the expansion of voting rights after World War I ... The prime minister was now asserted as the actual head of government" (checked 2026-12-23 by agent)

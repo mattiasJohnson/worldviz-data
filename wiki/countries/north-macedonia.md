@@ -21,7 +21,7 @@ A republic where the prime minister and cabinet govern.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2024-06-23 |  | [^power] | agent |
+| = Head of government |  | 1991-11-20 |  | [^power][^since-1991] | agent |
 
 ## Head of state
 
@@ -272,3 +272,4 @@ A republic where the prime minister and cabinet govern.[^power]
 [^wikidata-elections]: [Wikidata: presidential elections, North Macedonia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ221%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, North Macedonia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153381%20wd%3AQ237782%20wd%3AQ1363047%20wd%3AQ157111%20wd%3AQ57436%20wd%3AQ15967423%20wd%3AQ12277168%20wd%3AQ1990673%20wd%3AQ956519%20wd%3AQ162983%20wd%3AQ965523%20wd%3AQ2529738%20wd%3AQ57766%20wd%3AQ22077723%20wd%3AQ220579%20wd%3AQ21467814%20wd%3AQ110288715%20wd%3AQ5860953%20wd%3AQ46675558%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-vmro-dpmne]: [Wikipedia: VMRO-DPMNE](https://en.wikipedia.org/wiki/VMRO-DPMNE) "is a conservative and the main centre-right to right-wing political party in North Macedonia" (checked 2026-12-23 by agent)
+[^since-1991]: [Wikipedia: Constitution of North Macedonia](https://en.wikipedia.org/wiki/Constitution_of_North_Macedonia) "It was adopted in the Parliament of the then-Republic of Macedonia on 17 November 1991." (checked 2026-12-23 by agent)

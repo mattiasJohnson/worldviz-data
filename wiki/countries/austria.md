@@ -21,7 +21,9 @@ A federal republic led by its chancellor.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2025-03-03 |  | [^power] | agent |
+| = Head of government |  | 1918-11-12 | 1938-03-13 | [^first-republic][^corporatist][^renner][^first-chancellor][^end-1938] | agent |
+| Adolf Hitler | Leader of Germany, which had annexed Austria | 1938-03-13 | 1945-04-27 | [^annexed][^declared] | agent |
+| = Head of government |  | 1946-06-28 |  | [^power][^control-loosened][^second-republic] | agent |
 
 ## Head of state
 
@@ -46,6 +48,7 @@ A federal republic led by its chancellor.[^power]
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
 | Karl Renner | Federal Chancellor | 1918-10-30 | 1919-10-21 | [^wikidata-p6-earlier] | feed:wikidata |
+| Karl Renner | Federal Chancellor | 1919-10-21 | 1920-07-07 | [^renner-1919] | agent |
 | Michael Mayr | Federal Chancellor | 1920-07-07 | 1921-06-21 | [^wikidata-p6-earlier] | feed:wikidata |
 | Johannes Schober | Federal Chancellor | 1921-06-21 | 1922-01-26 | [^wikidata-p6-earlier] | feed:wikidata |
 | Walter Breisky | Federal Chancellor | 1922-01-26 | 1922-01-27 | [^wikidata-p6-earlier] | feed:wikidata |
@@ -53,13 +56,16 @@ A federal republic led by its chancellor.[^power]
 | Ignaz Seipel | Federal Chancellor | 1922-05-31 | 1924-11-20 | [^wikidata-p6-earlier] | feed:wikidata |
 | Rudolf Ramek | Federal Chancellor | 1924-11-20 | 1926-10-20 | [^wikidata-p6-earlier] | feed:wikidata |
 | Ignaz Seipel | Federal Chancellor | 1926-10-20 | 1929-05-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ernst Streeruwitz | Federal Chancellor | 1929-05-04 | 1929-09-26 | [^streeruwitz] | agent |
 | Johannes Schober | Federal Chancellor | 1929-09-26 | 1930-09-25 | [^wikidata-p6-earlier] | feed:wikidata |
 | Carl Vaugoin | Federal Chancellor | 1930-09-30 | 1930-12-04 | [^wikidata-p6-earlier] | feed:wikidata |
 | Otto Ender | Federal Chancellor | 1930-12-04 | 1931-06-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Karl Buresch | Federal Chancellor | 1931-06-20 | 1932-05-20 | [^buresch] | agent |
 | Engelbert Dollfuss | Federal Chancellor | 1932-05-20 | 1934-07-25 | [^wikidata-p6-earlier] | feed:wikidata |
 | Kurt Schuschnigg | Federal Chancellor | 1934-07-29 | 1938-03-11 | [^wikidata-p6-earlier] | feed:wikidata |
 | Arthur Seyss-Inquart | Federal Chancellor | 1938-03-11 | 1938-03-13 | [^wikidata-p6-earlier] | feed:wikidata |
 | Karl Renner | Federal Chancellor | 1945-04-27 | 1945-12-20 | [^wikidata-p6] | feed:wikidata |
+| Leopold Figl | Federal Chancellor | 1945-12-20 | 1949-12-20 | [^figl] | agent |
 | Leopold Figl | Federal Chancellor | 1949-12-20 | 1953-02-25 | [^wikidata-p6] | feed:wikidata |
 | Julius Raab | Federal Chancellor | 1953-04-02 | 1961-04-11 | [^wikidata-p6] | feed:wikidata |
 | Alfons Gorbach | Federal Chancellor | 1961-04-11 | 1964-02-25 | [^wikidata-p6] | feed:wikidata |
@@ -323,3 +329,16 @@ A federal republic led by its chancellor.[^power]
 [^wikidata-parties]: [Wikidata: party membership of leaders, Austria](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ84254%20wd%3AQ84263%20wd%3AQ11726%20wd%3AQ11715%20wd%3AQ84204%20wd%3AQ72898%20wd%3AQ13014%20wd%3AQ72856%20wd%3AQ1260%20wd%3AQ78490%20wd%3AQ11753%20wd%3AQ11732%20wd%3AQ78557%20wd%3AQ15944%20wd%3AQ78720%20wd%3AQ11722%20wd%3AQ698104%20wd%3AQ11734%20wd%3AQ738635%20wd%3AQ650219%20wd%3AQ78539%20wd%3AQ29008%20wd%3AQ241131%20wd%3AQ44517%20wd%3AQ84190%20wd%3AQ158123%20wd%3AQ78538%20wd%3AQ2125645%20wd%3AQ260037%20wd%3AQ53282%20wd%3AQ89601%20wd%3AQ18135060%20wd%3AQ2262885%20wd%3AQ45808771%20wd%3AQ64168538%20wd%3AQ42860944%20wd%3AQ64576653%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-austrian-people-s-party]: [Wikipedia: Austrian People's Party](https://en.wikipedia.org/wiki/Austrian_People's_Party) "described as a catch-all party of the centre-right" (checked 2026-12-23 by agent)
 [^party-alexander-van-der-bellen]: [Wikipedia: Alexander Van der Bellen](https://en.wikipedia.org/wiki/Alexander_Van_der_Bellen) "Party Independent (2016–present)" (checked 2026-12-23 by agent)
+[^first-republic]: [Wikipedia: President of Austria](https://en.wikipedia.org/wiki/President_of_Austria) "During the early first republic, the president was an utterly powerless figurehead . After a 1929 amendment, the president's powers were greatly expanded on paper, but they were swiftly taken away again" (checked 2026-12-23 by agent)
+[^annexed]: [Wikipedia: Anschluss](https://en.wikipedia.org/wiki/Anschluss) "was the annexation of the Federal State of Austria into Nazi Germany on 12 March 1938" (checked 2026-12-23 by agent)
+[^second-republic]: [Wikipedia: President of Austria](https://en.wikipedia.org/wiki/President_of_Austria) "the president voluntarily chose to serve as a ceremonial and symbolic figurehead, allowing the chancellor to remain de facto chief executive instead" (checked 2026-12-23 by agent)
+[^declared]: [Wikipedia: Austria](https://en.wikipedia.org/wiki/Austria) "declared Austria's secession from the Third Reich by the Declaration of Independence on 27 April 1945" (checked 2026-12-23 by agent)
+[^corporatist]: [Wikipedia: President of Austria](https://en.wikipedia.org/wiki/President_of_Austria) "It was replaced by an authoritarian and corporatist system of government that concentrated power in the hands of the chancellor, not the president" (checked 2026-12-23 by agent)
+[^control-loosened]: [Wikipedia: Allied-occupied Austria](https://en.wikipedia.org/wiki/Allied-occupied_Austria) "On 28 June 1946, the Allies signed the Second Control Agreement which loosened their dominance over the Austrian government. The Parliament was de facto relieved of Allied control." (checked 2026-12-23 by agent)
+[^renner]: [Wikipedia: Republic of German-Austria](https://en.wikipedia.org/wiki/Republic_of_German-Austria) "The next day, 12 November, the National Assembly officially declared German-Austria a republic and named Social Democrat Karl Renner as provisional chancellor" (checked 2026-12-23 by agent)
+[^renner-1919]: [Wikipedia: Karl Renner](https://en.wikipedia.org/wiki/Karl_Renner) "In office 21 October 1919 – 7 July 1920" (checked 2026-12-23 by agent)
+[^streeruwitz]: [Wikipedia: Ernst Streeruwitz](https://en.wikipedia.org/wiki/Ernst_Streeruwitz) "Chancellor of Austria In office 4 May 1929 – 26 September 1929" (checked 2026-12-23 by agent)
+[^buresch]: [Wikipedia: Karl Buresch](https://en.wikipedia.org/wiki/Karl_Buresch) "Chancellor of Austria In office 20 June 1931 – 20 May 1932" (checked 2026-12-23 by agent)
+[^figl]: [Wikipedia: Leopold Figl](https://en.wikipedia.org/wiki/Leopold_Figl) "Chancellor of Austria In office 20 December 1945 – 2 April 1953" (checked 2026-12-23 by agent)
+[^first-chancellor]: [Wikipedia: Chancellor of Austria](https://en.wikipedia.org/wiki/Chancellor_of_Austria) "implemented as head of the executive branch of the First Austrian Republic" (checked 2026-12-23 by agent)
+[^end-1938]: [Wikipedia: Austria](https://en.wikipedia.org/wiki/Austria) "On 13 March 1938, Austria was annexed by the Third Reich and ceased to exist as an independent country" (checked 2026-12-23 by agent)

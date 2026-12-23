@@ -19,7 +19,8 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| Vladimir Putin | President, and Prime Minister from 2008 to 2012 | 1999 |  | [^power] | agent |
+| Boris Yeltsin | President | 1991-12-26 | 1999-12-31 | [^yeltsin][^yeltsin-dates] | agent |
+| Vladimir Putin | President, and Prime Minister from 2008 to 2012 | 1999-12-31 |  | [^power] | agent |
 
 ## Head of state
 
@@ -290,3 +291,5 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 [^election-2024-03-17]: [Wikipedia: 2024 Russian presidential election](https://en.wikipedia.org/wiki/2024_Russian_presidential_election) "held in Russia from 15 to 17 March 2024 ... The incumbent president Vladimir Putin won with 88% of the vote" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Russia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ34453%20wd%3AQ7747%20wd%3AQ23530%20wd%3AQ190884%20wd%3AQ270529%20wd%3AQ313989%20wd%3AQ62551%20wd%3AQ147425%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^party-mikhail-mishustin]: [Wikipedia: Mikhail Mishustin](https://en.wikipedia.org/wiki/Mikhail_Mishustin) "Party Independent" (checked 2026-12-23 by agent)
+[^yeltsin]: [Wikipedia: Boris Yeltsin](https://en.wikipedia.org/wiki/Boris_Yeltsin) "he then introduced a new constitution which significantly expanded the powers of the president" (checked 2026-12-23 by agent)
+[^yeltsin-dates]: [Wikipedia: Boris Yeltsin](https://en.wikipedia.org/wiki/Boris_Yeltsin) "10 July 1991 – 31 December 1999" (checked 2026-12-23 by agent)

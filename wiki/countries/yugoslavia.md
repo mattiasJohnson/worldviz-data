@@ -1,0 +1,66 @@
+---
+name: Yugoslavia
+map: 345
+from: 1918-12-01
+to: 2006-06-05
+wikidata: Q36704
+state_office: Q24944203
+government_office: Q1419999 Q24944206
+state_title: Head of state
+government_title: Prime Minister
+---
+
+# Yugoslavia
+
+A state of the southern Slavs, formed after the First World War. After it broke up, Serbia and Montenegro kept the name, and later a joint state, until 2006.[^about][^union-end]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Alexander I | King, ruling as dictator | 1929-01-06 | 1934-10-09 | [^alexander][^alexander-dates] | agent |
+| Prince Paul | Regent for the young Peter II | 1934-10-09 | 1941-03-27 | [^paul][^paul-dates] | agent |
+| Josip Broz Tito | Prime Minister, then President | 1945 | 1980-05-04 | [^tito][^tito-dates] | agent |
+| Presidency of Yugoslavia | One member from each republic and province, until 1988 also the party leader, with a chair that rotated each year | 1980-05-04 | 1991-05 | [^collective][^collective-end][^members] | agent |
+| Slobodan Milošević | President of Serbia, then of Yugoslavia | 1992-04-27 | 2000-10-07 | [^milosevic][^milosevic-dates] | agent |
+
+## Head of state
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Josip Broz Tito | Head of state | 1953-01-14 | 1980-05-04 | [^wikidata-p35-earlier] | feed:wikidata |
+| Dobrica Ćosić | Head of state | 1992-06-15 | 1993-06-01 | [^wikidata-p35-earlier] | feed:wikidata |
+| Slobodan Milošević | Head of state | 1997-07-23 | 2000-10-07 | [^wikidata-p35-earlier] | feed:wikidata |
+
+## Head of government
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Milenko Vesnić | Prime Minister | 1920-05-17 | 1921-01-01 | [^wikidata-p6-earlier] | feed:wikidata |
+| Anton Korošec | Prime Minister | 1928-07-28 | 1929-01-07 | [^wikidata-p6-earlier] | feed:wikidata |
+| Petar Živković | Prime Minister | 1929-01-07 | 1932-04-04 | [^wikidata-p6-earlier] | feed:wikidata |
+| Milan Stojadinović | Prime Minister | 1935-06-24 | 1939-02-05 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dragiša Cvetković | Prime Minister | 1939-02-05 | 1941-03-27 | [^wikidata-p6-earlier] | feed:wikidata |
+| Dušan Simović | Prime Minister | 1941-03-27 | 1942-01-11 | [^wikidata-p6-earlier] | feed:wikidata |
+| Slobodan Jovanović | Prime Minister | 1942-01-12 | 1943-06-26 | [^wikidata-p6-earlier] | feed:wikidata |
+| Miloš Trifunović | Prime Minister | 1943-06-26 | 1943-08-10 | [^wikidata-p6-earlier] | feed:wikidata |
+| Josip Broz Tito | Prime Minister | 1943-11-29 | 1963-06-29 | [^wikidata-p6-earlier] | feed:wikidata |
+| Milka Planinc | Prime Minister | 1982-05-16 | 1986-05-15 | [^wikidata-p6-earlier] | feed:wikidata |
+| Ante Marković | Prime Minister | 1989-03-16 | 1991-12-20 | [^wikidata-p6-earlier] | feed:wikidata |
+| Vuk Drašković | Prime Minister | 1999-01-18 | 1999-04-28 | [^wikidata-p6-earlier] | feed:wikidata |
+
+[^alexander]: [Wikipedia: Alexander I of Yugoslavia](https://en.wikipedia.org/wiki/Alexander_I_of_Yugoslavia) "renamed the state the Kingdom of Yugoslavia, and instituted a royal dictatorship" (checked 2026-12-23 by agent)
+[^alexander-dates]: [Wikipedia: Alexander I of Yugoslavia](https://en.wikipedia.org/wiki/Alexander_I_of_Yugoslavia) "King of Yugoslavia Reign 16 August 1921 – 9 October 1934" (checked 2026-12-23 by agent)
+[^paul]: [Wikipedia: Prince Paul of Yugoslavia](https://en.wikipedia.org/wiki/Prince_Paul_of_Yugoslavia) "As Prince Regent, Paul possessed very broad powers" (checked 2026-12-23 by agent)
+[^paul-dates]: [Wikipedia: Prince Paul of Yugoslavia](https://en.wikipedia.org/wiki/Prince_Paul_of_Yugoslavia) "Prince regent of Yugoslavia Regency 9 October 1934 – 27 March 1941" (checked 2026-12-23 by agent)
+[^tito]: [Wikipedia: Yugoslavia](https://en.wikipedia.org/wiki/Yugoslavia) "Partisan leader Josip Broz Tito ruled the country from 1944 until his death in 1980" (checked 2026-12-23 by agent)
+[^tito-dates]: [Wikipedia: Josip Broz Tito](https://en.wikipedia.org/wiki/Josip_Broz_Tito) "President of Yugoslavia In office 14 January 1953 – 4 May 1980 ... Prime Minister of Yugoslavia In office 29 November 1945 – 29 June 1963" (checked 2026-12-23 by agent)
+[^collective]: [Wikipedia: Presidency of the Socialist Federal Republic of Yugoslavia](https://en.wikipedia.org/wiki/Presidency_of_the_Socialist_Federal_Republic_of_Yugoslavia) "After his death in May 1980, his office was automatically abolished and the presidency began to function according to the constitution." (checked 2026-12-23 by agent)
+[^collective-end]: [Wikipedia: Presidency of the Socialist Federal Republic of Yugoslavia](https://en.wikipedia.org/wiki/Presidency_of_the_Socialist_Federal_Republic_of_Yugoslavia) "The rotating system jammed only in May 1991" (checked 2026-12-23 by agent)
+[^milosevic]: [Wikipedia: Serbia and Montenegro](https://en.wikipedia.org/wiki/Serbia_and_Montenegro) "the government of Milošević and his allies, who ran both Serbia and Montenegro as an effective dictatorship" (checked 2026-12-23 by agent)
+[^milosevic-dates]: [Wikipedia: Slobodan Milošević](https://en.wikipedia.org/wiki/Slobodan_Milo%C5%A1evi%C4%87) "President of the Federal Republic of Yugoslavia In office 23 July 1997 – 7 October 2000 ... President of the Republic of Serbia In office 11 January 1991 – 23 July 1997" (checked 2026-12-23 by agent)
+[^about]: [Wikipedia: Yugoslavia](https://en.wikipedia.org/wiki/Yugoslavia) "It came into existence following World War I , under the name of the Kingdom of Serbs, Croats and Slovenes" (checked 2026-12-23 by agent)
+[^union-end]: [Wikipedia: Serbia and Montenegro](https://en.wikipedia.org/wiki/Serbia_and_Montenegro) "known from 1992 to 2003 as the Federal Republic of Yugoslavia ( FRY ) and commonly referred to as Yugoslavia before 2003 ... Following the secession of Montenegro in June 2006" (checked 2026-12-23 by agent)
+[^members]: [Wikipedia: Presidency of the Socialist Federal Republic of Yugoslavia](https://en.wikipedia.org/wiki/Presidency_of_the_Socialist_Federal_Republic_of_Yugoslavia) "In 1974 the presidency was reduced to 9 members – one from each republic and autonomous province and, until 1988, President of the League of Communists of Yugoslavia ex officio" (checked 2026-12-23 by agent)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ24944203%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1419999%20wd%3AQ24944206%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)

@@ -21,7 +21,8 @@ A republic where the prime minister is in practice the most powerful office-hold
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| = Head of government |  | 2023-06-20 |  | [^power] | agent |
+| = Head of state |  | 1919-07-26 | 2000-03-01 | [^strong-president] | agent |
+| = Head of government |  | 2000-03-01 |  | [^power][^new-constitution] | agent |
 
 ## Head of state
 
@@ -378,3 +379,5 @@ A republic where the prime minister is in practice the most powerful office-hold
 [^wikidata-parties]: [Wikidata: party membership of leaders, Finland](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ214029%20wd%3AQ214009%20wd%3AQ209439%20wd%3AQ209441%20wd%3AQ209435%20wd%3AQ152306%20wd%3AQ202171%20wd%3AQ179858%20wd%3AQ29021%20wd%3AQ29230%20wd%3AQ29213%20wd%3AQ440166%20wd%3AQ471286%20wd%3AQ471237%20wd%3AQ959002%20wd%3AQ319444%20wd%3AQ609867%20wd%3AQ116190%20wd%3AQ548108%20wd%3AQ675250%20wd%3AQ455716%20wd%3AQ728861%20wd%3AQ383591%20wd%3AQ609638%20wd%3AQ1371055%20wd%3AQ471307%20wd%3AQ728501%20wd%3AQ728830%20wd%3AQ708371%20wd%3AQ708302%20wd%3AQ471269%20wd%3AQ402977%20wd%3AQ471278%20wd%3AQ449414%20wd%3AQ699071%20wd%3AQ351710%20wd%3AQ1397964%20wd%3AQ273324%20wd%3AQ29024%20wd%3AQ29110%20wd%3AQ229517%20wd%3AQ182043%20wd%3AQ105068%20wd%3AQ57638%20wd%3AQ1711532%20wd%3AQ11852228%20wd%3AQ16986436%20wd%3AQ6029546%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
 [^stands-national-coalition-party]: [Wikipedia: National Coalition Party](https://en.wikipedia.org/wiki/National_Coalition_Party) "a party on the centre-right, with catch-all characteristics" (checked 2026-12-23 by agent)
 [^party-alexander-stubb]: [Wikipedia: Alexander Stubb](https://en.wikipedia.org/wiki/Alexander_Stubb) "Party Independent (since 2024)" (checked 2026-12-23 by agent)
+[^strong-president]: [Wikipedia: President of Finland](https://en.wikipedia.org/wiki/President_of_Finland) "The presidential office was established in the Constitution Act of 1919 ... Finland has for most of its independence had a semi-presidential system in which the president had much authority and power over both foreign and domestic policy, but constitutional amendments adopted in 1991, 2000 and 2012 reduced the president's powers" (checked 2026-12-23 by agent)
+[^new-constitution]: [Wikipedia: Politics of Finland](https://en.wikipedia.org/wiki/Politics_of_Finland) "The current version of the constitution of Finland was written on 1 March 2000." (checked 2026-12-23 by agent)

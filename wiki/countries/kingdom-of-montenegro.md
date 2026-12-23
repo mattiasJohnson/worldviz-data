@@ -1,0 +1,25 @@
+---
+name: Kingdom of Montenegro
+map: 341
+from: 1886
+to: 1918-12-01
+wikidata: Q386496
+state_title: Monarch
+government_title: Prime Minister
+---
+
+# Kingdom of Montenegro
+
+Montenegro under Nicholas I, a principality that became a kingdom in 1910. Serbia absorbed it in 1918.[^about][^absorbed]
+
+## Real power
+
+| Name | Office | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Nicholas I | Prince, from 1910 King | 1886 | 1916-01-15 | [^nicholas][^nicholas-dates][^capitulation] | agent |
+
+[^nicholas]: [Wikipedia: Kingdom of Montenegro](https://en.wikipedia.org/wiki/Kingdom_of_Montenegro) "Officially it was a constitutional monarchy , but absolutist in practice." (checked 2026-12-23 by agent)
+[^nicholas-dates]: [Wikipedia: Nicholas I of Montenegro](https://en.wikipedia.org/wiki/Nicholas_I_of_Montenegro) "Prince of Montenegro Reign 13 August 1860 – 28 August 1910" (checked 2026-12-23 by agent)
+[^capitulation]: [Wikipedia: Prime Minister of Montenegro](https://en.wikipedia.org/wiki/Prime_Minister_of_Montenegro) "After the capitulation of Montenegro to the Central Powers on 15 January 1916" (checked 2026-12-23 by agent)
+[^about]: [Wikipedia: Kingdom of Montenegro](https://en.wikipedia.org/wiki/Kingdom_of_Montenegro) "proclaimed the Kingdom of Montenegro in Cetinje on 28 August 1910, elevating the country from the rank of a principality" (checked 2026-12-23 by agent)
+[^absorbed]: [Wikipedia: Kingdom of Serbia](https://en.wikipedia.org/wiki/Kingdom_of_Serbia) "On 28 November 1918, it absorbed the Kingdom of Montenegro at the Podgorica Assembly" (checked 2026-12-23 by agent)
