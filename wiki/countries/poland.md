@@ -267,6 +267,21 @@ A republic where the prime minister leads the government and the president also 
 | Natural gas, production | 5345000000 | cubic metres a year | 0.1 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 96720000 | tonnes a year | 1.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1922-12-09 | Gabriel Narutowicz | [^wikidata-elections] | feed:presidents |
+| 1922-12-20 | Stanisław Wojciechowski | [^wikidata-elections] | feed:presidents |
+| 1990-11-25 | Lech Wałęsa | [^wikidata-elections] | feed:presidents |
+| 1995-11-05 | Aleksander Kwaśniewski | [^wikidata-elections] | feed:presidents |
+| 2000-10-08 | Aleksander Kwaśniewski | [^wikidata-elections] | feed:presidents |
+| 2005-10-23 | Lech Kaczyński | [^wikidata-elections] | feed:presidents |
+| 2010-07-04 | Bronisław Komorowski | [^wikidata-elections] | feed:presidents |
+| 2015-05-10 | Andrzej Duda | [^wikidata-elections] | feed:presidents |
+| 2020-07-12 | Andrzej Duda | [^wikidata-elections] | feed:presidents |
+| 2025-06-01 | Karol Nawrocki | [^election-2025-06-01] | agent |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -299,3 +314,5 @@ A republic where the prime minister leads the government and the president also 
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3259469%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Poland](https://en.wikipedia.org/wiki/Politics_of_Poland) "Executive power is exercised, within the framework of a multi-party system, by the president and the Government, which consists of the Council of Ministers led by the prime minister." (checked 2026-12-23 by agent)
 [^strongest]: [Wikipedia: Prime Minister of Poland](https://en.wikipedia.org/wiki/Prime_Minister_of_Poland) "eliminating the ability of the president to fully disrupt the government, and further strengthening the prime minister's position" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Poland](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ36%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-2025-06-01]: [Wikipedia: 2025 Polish presidential election](https://en.wikipedia.org/wiki/2025_Polish_presidential_election) "a second round was held on 1 June 2025 ... The second round was won by ... Karol Nawrocki" (checked 2026-12-23 by agent)

@@ -312,6 +312,23 @@ A parliamentary republic where the prime minister and cabinet play the central r
 | Natural gas, production | 1323000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 10469000 | tonnes a year | 0.1 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1974-12-18 | Michail Stasinopoulos | [^wikidata-elections] | feed:presidents |
+| 1975-06-19 | Konstantinos Tsatsos | [^wikidata-elections] | feed:presidents |
+| 1980-05-05 | Konstantinos Karamanlis | [^wikidata-elections] | feed:presidents |
+| 1985-03-29 | Christos Sartzetakis | [^wikidata-elections] | feed:presidents |
+| 1990-05-04 | Konstantinos Karamanlis | [^wikidata-elections] | feed:presidents |
+| 1995-03-08 | Konstantinos Stephanopoulos | [^wikidata-elections] | feed:presidents |
+| 2000-02-08 | Konstantinos Stephanopoulos | [^wikidata-elections] | feed:presidents |
+| 2005-02-08 | Karolos Papoulias | [^wikidata-elections] | feed:presidents |
+| 2010-02-03 | Karolos Papoulias | [^wikidata-elections] | feed:presidents |
+| 2015-02-18 | Prokopis Pavlopoulos | [^wikidata-elections] | feed:presidents |
+| 2020-01-22 | Katerina Sakellaropoulou | [^election-2020-01-22] | agent |
+| 2025-02-12 | Konstantinos Tasoulas | [^election-2025-02-12] | agent |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -346,3 +363,6 @@ A parliamentary republic where the prime minister and cabinet play the central r
 [^mitsotakis]: [Wikipedia: Kyriakos Mitsotakis](https://en.wikipedia.org/wiki/Kyriakos_Mitsotakis) "On 8 July 2019, Greek President Prokopis Pavlopoulos accepted Tsipras's resignation and tasked Mitsotakis with forming a new government. Mitsotakis was sworn in as prime minister the same day as well." (checked 2026-12-23 by agent)
 [^tsipras]: [Wikipedia: Alexis Tsipras](https://en.wikipedia.org/wiki/Alexis_Tsipras) "In office 21 September 2015 – 8 July 2019" (checked 2026-12-23 by agent)
 [^sarmas]: [Wikipedia: Ioannis Sarmas](https://en.wikipedia.org/wiki/Ioannis_Sarmas) "Caretaker 25 May 2023 – 26 June 2023" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Greece](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ41%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-2020-01-22]: [Wikipedia: 2020 Greek presidential election](https://en.wikipedia.org/wiki/2020_Greek_presidential_election) "22 January 2020 for the President of the Hellenic Republic ... Katerina Sakellaropoulou won the election with 261 votes" (checked 2026-12-23 by agent)
+[^election-2025-02-12]: [Wikipedia: 2025 Greek presidential election](https://en.wikipedia.org/wiki/2025_Greek_presidential_election) "The fourth round was held on 12 February 2025, where Konstantinos Tasoulas was elected as President of Greece" (checked 2026-12-23 by agent)

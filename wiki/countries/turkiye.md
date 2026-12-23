@@ -261,6 +261,18 @@ A republic led by its president since the office of prime minister was abolished
 | Natural gas, production | 807281000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 82534000 | tonnes a year | 0.9 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1989-10-31 | Turgut Özal | [^wikidata-elections] | feed:presidents |
+| 1993-05-16 | Süleyman Demirel | [^wikidata-elections] | feed:presidents |
+| 2000-04-27 | Ahmet Necdet Sezer | [^wikidata-elections] | feed:presidents |
+| 2007-08-28 | Abdullah Gül | [^wikidata-elections] | feed:presidents |
+| 2014-08-10 | Recep Tayyip Erdoğan | [^wikidata-elections] | feed:presidents |
+| 2018-06-24 | Recep Tayyip Erdoğan | [^wikidata-elections] | feed:presidents |
+| 2023-05-28 | Recep Tayyip Erdoğan | [^election-2023-05-28] | agent |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -293,3 +305,5 @@ A republic led by its president since the office of prime minister was abolished
 [^power]: [Wikipedia: President of Turkey](https://en.wikipedia.org/wiki/President_of_Turkey) "abolished the office of prime minister, and vested the presidency with full executive powers, effective upon the 2018 general election" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: Next Turkish presidential election](https://en.wikipedia.org/wiki/Next_Turkish_presidential_election) "The next Turkish presidential election is scheduled to be held no later than 14 May 2028, as part of the general election for that year" (checked 2026-12-23 by agent)
 [^abolished]: [Wikipedia: Prime Minister of Turkey](https://en.wikipedia.org/wiki/Prime_Minister_of_Turkey) "Abolished 9 July 2018" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Türkiye](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ43%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-2023-05-28]: [Wikipedia: 2023 Turkish presidential election](https://en.wikipedia.org/wiki/2023_Turkish_presidential_election) "contested a run-off vote on 28 May ... Erdoğan would be re-elected to a third term with 52.2% of the vote in the runoff" (checked 2026-12-23 by agent)

@@ -278,6 +278,27 @@ A republic led in practice by the prime minister.[^power]
 | Tungsten, mine production | 700 | tonnes | 0.8 | 2025 | [^usgs-minerals] | feed:minerals |
 | Oil, production | 8000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1923-08-06 | Manuel Teixeira Gomes | [^wikidata-elections] | feed:presidents |
+| 1951-07-22 | Francisco Craveiro Lopes | [^wikidata-elections] | feed:presidents |
+| 1958-06-08 | Américo Tomás | [^wikidata-elections] | feed:presidents |
+| 1965-07-25 | Américo Tomás | [^wikidata-elections] | feed:presidents |
+| 1972-07-25 | Américo Tomás | [^wikidata-elections] | feed:presidents |
+| 1976-06-27 | António Ramalho Eanes | [^wikidata-elections] | feed:presidents |
+| 1980-12-07 | António Ramalho Eanes | [^wikidata-elections] | feed:presidents |
+| 1986-01-26 | Mário Soares | [^wikidata-elections] | feed:presidents |
+| 1991-01-13 | Mário Soares | [^wikidata-elections] | feed:presidents |
+| 1996-01-14 | Jorge Sampaio | [^wikidata-elections] | feed:presidents |
+| 2001-01-14 | Jorge Sampaio | [^wikidata-elections] | feed:presidents |
+| 2006-01-22 | Aníbal Cavaco Silva | [^wikidata-elections] | feed:presidents |
+| 2011-01-23 | Aníbal Cavaco Silva | [^wikidata-elections] | feed:presidents |
+| 2016-01-24 | Marcelo Rebelo de Sousa | [^wikidata-elections] | feed:presidents |
+| 2021-01-24 | Marcelo Rebelo de Sousa | [^wikidata-elections] | feed:presidents |
+| 2026-02-08 | António José Seguro | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -311,3 +332,4 @@ A republic led in practice by the prime minister.[^power]
 [^wikidata-p6]: [Wikidata: Portugal, head of government](https://www.wikidata.org/wiki/Q45#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1723031%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Portugal](https://en.wikipedia.org/wiki/Prime_Minister_of_Portugal) "the prime minister is the country's leading political figure and de facto chief executive" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Portugal](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ45%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

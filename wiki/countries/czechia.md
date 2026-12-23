@@ -182,6 +182,18 @@ A parliamentary republic where the government, led by the prime minister, has mo
 | Natural gas, production | 163333000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 31946000 | tonnes a year | 0.3 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1993-01-26 | Václav Havel | [^election-1993-01-26] | agent |
+| 1998-01-20 | Václav Havel | [^wikidata-elections] | feed:presidents |
+| 2003-02-28 | Václav Klaus | [^wikidata-elections] | feed:presidents |
+| 2008-02-09 | Václav Klaus | [^wikidata-elections] | feed:presidents |
+| 2013-01-26 | Miloš Zeman | [^wikidata-elections] | feed:presidents |
+| 2018-01-27 | Miloš Zeman | [^wikidata-elections] | feed:presidents |
+| 2023-01-28 | Petr Pavel | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -213,3 +225,5 @@ A parliamentary republic where the government, led by the prime minister, has mo
 [^wikidata-p6]: [Wikidata: Czechia, head of government](https://www.wikidata.org/wiki/Q213#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of the Czech Republic](https://en.wikipedia.org/wiki/Politics_of_the_Czech_Republic) "The majority of executive power is given to the Cabinet, which consists of the prime minister, deputy prime ministers and ministers" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2028 Czech presidential election](https://en.wikipedia.org/wiki/2028_Czech_presidential_election) "Presidential elections will be held in the Czech Republic no later than January 2028" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Czechia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ213%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-1993-01-26]: [Wikipedia: 1993 Czech presidential election](https://en.wikipedia.org/wiki/1993_Czech_presidential_election) "held in the Czech Republic on 26 January 1993 ... with Václav Havel emerging as the winner" (checked 2026-12-23 by agent)

@@ -254,6 +254,17 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 | Oil, production | 15000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Natural gas, production | 24186000000 | cubic metres a year | 0.6 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1968-03-26 | Zalman Shazar | [^wikidata-elections] | feed:presidents |
+| 1998-03-04 | Ezer Weizman | [^wikidata-elections] | feed:presidents |
+| 2000-07-31 | Moshe Katsav | [^wikidata-elections] | feed:presidents |
+| 2007-06-13 | Shimon Peres | [^wikidata-elections] | feed:presidents |
+| 2014-06-10 | Reuven Rivlin | [^wikidata-elections] | feed:presidents |
+| 2021-06-02 | Isaac Herzog | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -287,3 +298,4 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 [^wikidata-p35]: [Wikidata: Israel, head of state](https://www.wikidata.org/wiki/Q801#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Israel, head of government](https://www.wikidata.org/wiki/Q801#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Israel](https://en.wikipedia.org/wiki/Prime_Minister_of_Israel) "the president's role is mostly ceremonial, while the prime minister is vested with de jure and de facto executive authority" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Israel](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ801%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

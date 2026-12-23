@@ -335,6 +335,27 @@ A federal republic where the prime minister governs and the president is the nom
 | Natural gas, production | 35168000000 | cubic metres a year | 0.8 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 1020000000 | tonnes a year | 10.9 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1952-05-02 | Rajendra Prasad | [^wikidata-elections] | feed:presidents |
+| 1957-05-06 | Rajendra Prasad | [^wikidata-elections] | feed:presidents |
+| 1962-05-07 | Sarvepalli Radhakrishnan | [^wikidata-elections] | feed:presidents |
+| 1967-05-06 | Zakir Husain | [^wikidata-elections] | feed:presidents |
+| 1969-08-16 | V. V. Giri | [^wikidata-elections] | feed:presidents |
+| 1974-08-17 | Fakhruddin Ali Ahmed | [^wikidata-elections] | feed:presidents |
+| 1977-08-06 | Neelam Sanjiva Reddy | [^wikidata-elections] | feed:presidents |
+| 1982-07-12 | Zail Singh | [^wikidata-elections] | feed:presidents |
+| 1987-07-16 | Ramaswamy Venkataraman | [^wikidata-elections] | feed:presidents |
+| 1992-07-24 | Shankar Dayal Sharma | [^wikidata-elections] | feed:presidents |
+| 1997-07-17 | K. R. Narayanan | [^wikidata-elections] | feed:presidents |
+| 2002-07-15 | A. P. J. Abdul Kalam | [^wikidata-elections] | feed:presidents |
+| 2007-07-19 | Pratibha Patil | [^wikidata-elections] | feed:presidents |
+| 2012-07-19 | Pranab Mukherjee | [^wikidata-elections] | feed:presidents |
+| 2017-07-17 | Ram Nath Kovind | [^wikidata-elections] | feed:presidents |
+| 2022-07-18 | Droupadi Murmu | [^election-2022-07-18] | agent |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -364,3 +385,5 @@ A federal republic where the prime minister governs and the president is the nom
 [^wikidata-p35]: [Wikidata: India, head of state](https://www.wikidata.org/wiki/Q668#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: India, head of government](https://www.wikidata.org/wiki/Q668#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of India](https://en.wikipedia.org/wiki/Prime_Minister_of_India) "Executive authority is vested in the prime minister and the Union Council of Ministers, despite the President of India being the nominal head of state." (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, India](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ668%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-2022-07-18]: [Wikipedia: 2022 Indian presidential election](https://en.wikipedia.org/wiki/2022_Indian_presidential_election) "held on 18 July 2022 to elect the president of India ... Droupadi Murmu won the election" (checked 2026-12-23 by agent)

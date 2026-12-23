@@ -218,6 +218,15 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 | Natural gas, production | 336605000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 33219000 | tonnes a year | 0.4 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2008-02-03 | Boris Tadić | [^wikidata-elections] | feed:presidents |
+| 2012-05-06 | Tomislav Nikolić | [^wikidata-elections] | feed:presidents |
+| 2017-04-02 | Aleksandar Vučić | [^wikidata-elections] | feed:presidents |
+| 2022-04-03 | Aleksandar Vučić | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -257,3 +266,4 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 [^resigned]: [Wikipedia: Aleksandar Vučić](https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87) "He resigned on 27 September 2026, during the campaign for the parliamentary election" (checked 2026-12-23 by agent)
 [^election-called]: [Wikipedia: 2026 Serbian presidential election](https://en.wikipedia.org/wiki/2026_Serbian_presidential_election) "A presidential election will be held in Serbia on 27 December 2026" (checked 2026-12-23 by agent)
 [^list-lost]: [Wikipedia: 2026 Serbian parliamentary election](https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election) "Early parliamentary elections were held in Serbia on 25 October 2026" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Serbia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ403%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

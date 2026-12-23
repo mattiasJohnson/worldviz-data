@@ -257,6 +257,46 @@ A federal republic where the president is both head of state and head of governm
 | Natural gas, production | 1072000000000 | cubic metres a year | 25.9 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 534234000 | tonnes a year | 5.7 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1888-11-06 | Benjamin Harrison | [^wikidata-elections] | feed:presidents |
+| 1892-11-08 | Grover Cleveland | [^wikidata-elections] | feed:presidents |
+| 1896-11-03 | William McKinley | [^wikidata-elections] | feed:presidents |
+| 1900-11-06 | William McKinley | [^wikidata-elections] | feed:presidents |
+| 1904-11-08 | Theodore Roosevelt | [^wikidata-elections] | feed:presidents |
+| 1908-11-03 | William Howard Taft | [^wikidata-elections] | feed:presidents |
+| 1912-11-05 | Woodrow Wilson | [^wikidata-elections] | feed:presidents |
+| 1916-11-07 | Woodrow Wilson | [^wikidata-elections] | feed:presidents |
+| 1920-11-02 | Warren G. Harding | [^wikidata-elections] | feed:presidents |
+| 1924-11-04 | Calvin Coolidge | [^wikidata-elections] | feed:presidents |
+| 1928-11-06 | Herbert Hoover | [^wikidata-elections] | feed:presidents |
+| 1932-11-08 | Franklin D. Roosevelt | [^wikidata-elections] | feed:presidents |
+| 1936-11-03 | Franklin D. Roosevelt | [^wikidata-elections] | feed:presidents |
+| 1940-11-05 | Franklin D. Roosevelt | [^wikidata-elections] | feed:presidents |
+| 1944-11-07 | Franklin D. Roosevelt | [^wikidata-elections] | feed:presidents |
+| 1948-11-02 | Harry S. Truman | [^wikidata-elections] | feed:presidents |
+| 1952-11-04 | Dwight D. Eisenhower | [^wikidata-elections] | feed:presidents |
+| 1956-11-06 | Dwight D. Eisenhower | [^wikidata-elections] | feed:presidents |
+| 1960-11-08 | John F. Kennedy | [^wikidata-elections] | feed:presidents |
+| 1964-11-03 | Lyndon B. Johnson | [^wikidata-elections] | feed:presidents |
+| 1968-11-05 | Richard Nixon | [^wikidata-elections] | feed:presidents |
+| 1972-11-07 | Richard Nixon | [^wikidata-elections] | feed:presidents |
+| 1976-11-02 | Jimmy Carter | [^wikidata-elections] | feed:presidents |
+| 1980-11-04 | Ronald Reagan | [^wikidata-elections] | feed:presidents |
+| 1984-11-06 | Ronald Reagan | [^wikidata-elections] | feed:presidents |
+| 1988-11-08 | George H. W. Bush | [^wikidata-elections] | feed:presidents |
+| 1992-11-03 | Bill Clinton | [^wikidata-elections] | feed:presidents |
+| 1996-11-05 | Bill Clinton | [^wikidata-elections] | feed:presidents |
+| 2000-11-07 | George W. Bush | [^wikidata-elections] | feed:presidents |
+| 2004-11-02 | George W. Bush | [^wikidata-elections] | feed:presidents |
+| 2008-11-04 | Barack Obama | [^wikidata-elections] | feed:presidents |
+| 2012-11-06 | Barack Obama | [^wikidata-elections] | feed:presidents |
+| 2016-11-08 | Donald Trump | [^wikidata-elections] | feed:presidents |
+| 2020-11-03 | Joe Biden | [^wikidata-elections] | feed:presidents |
+| 2024-11-05 | Donald Trump | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -293,3 +333,4 @@ A federal republic where the president is both head of state and head of governm
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^roosevelt]: [Wikipedia: President of the United States](https://en.wikipedia.org/wiki/President_of_the_United_States) "Historians believe Roosevelt permanently changed the political system by strengthening the presidency" (checked 2026-12-23 by agent)
 [^roosevelt-start]: [Wikipedia: Theodore Roosevelt](https://en.wikipedia.org/wiki/Theodore_Roosevelt) "In office September 14, 1901 – March 4, 1909" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, United States](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ30%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

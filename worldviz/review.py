@@ -23,6 +23,8 @@ def reasons(old: Page | None, new: Page | None, today: str) -> list[str]:
     for section in set(old.tables) | set(new.tables):
         if section == "Disputed places" and old.tables.get(section) != new.tables.get(section):
             out.append(f"{new.name}: disputed places change")
+        elif section == "Presidential elections" and [(x["Date"], x["Winner"]) for x in old.tables.get(section, [])] != [(x["Date"], x["Winner"]) for x in new.tables.get(section, [])]:
+            out.append(f"{new.name}: the winner of a presidential election changes or is new")
         elif own(old, section) != own(new, section):
             out.append(f"{new.name}: rows written by an agent or a person change in {section}")
         gone = len(old.tables.get(section, [])) - len(new.tables.get(section, []))

@@ -260,6 +260,27 @@ A republic where the prime minister is in practice the most powerful office-hold
 | Oil, production | 8000 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 811000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1919-07-25 | Kaarlo Juho Ståhlberg | [^wikidata-elections] | feed:presidents |
+| 1925-01-15 | Lauri Kristian Relander | [^wikidata-elections] | feed:presidents |
+| 1940-12-19 | Risto Ryti | [^wikidata-elections] | feed:presidents |
+| 1943-02-15 | Risto Ryti | [^wikidata-elections] | feed:presidents |
+| 1946-03-09 | Juho Kusti Paasikivi | [^wikidata-elections] | feed:presidents |
+| 1962-01-15 | Urho Kekkonen | [^wikidata-elections] | feed:presidents |
+| 1968-01-15 | Urho Kekkonen | [^wikidata-elections] | feed:presidents |
+| 1978-01-15 | Urho Kekkonen | [^wikidata-elections] | feed:presidents |
+| 1982-01-17 | Mauno Koivisto | [^wikidata-elections] | feed:presidents |
+| 1988-02-01 | Mauno Koivisto | [^wikidata-elections] | feed:presidents |
+| 1994-02-06 | Martti Ahtisaari | [^wikidata-elections] | feed:presidents |
+| 2000-02-06 | Tarja Halonen | [^election-2000-02-06] | agent |
+| 2006-01-29 | Tarja Halonen | [^election-2006-01-29] | agent |
+| 2012-02-05 | Sauli Niinistö | [^election-2012-02-05] | agent |
+| 2018-01-28 | Sauli Niinistö | [^wikidata-elections] | feed:presidents |
+| 2024-02-11 | Alexander Stubb | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -290,3 +311,7 @@ A republic where the prime minister is in practice the most powerful office-hold
 [^wikidata-p6]: [Wikidata: Finland, head of government](https://www.wikidata.org/wiki/Q33#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ738695%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Finland](https://en.wikipedia.org/wiki/Prime_Minister_of_Finland) "is in practice the most powerful office-holder" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Finland](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ33%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-2000-02-06]: [Wikipedia: 2000 Finnish presidential election](https://en.wikipedia.org/wiki/2000_Finnish_presidential_election) "held in Finland on 16 January 2000, with a second round on 6 February ... The result was a victory for Tarja Halonen" (checked 2026-12-23 by agent)
+[^election-2006-01-29]: [Wikipedia: 2006 Finnish presidential election](https://en.wikipedia.org/wiki/2006_Finnish_presidential_election) "held in Finland on 15 and 29 January 2006 which resulted in the re-election of Tarja Halonen as President of Finland" (checked 2026-12-23 by agent)
+[^election-2012-02-05]: [Wikipedia: 2012 Finnish presidential election](https://en.wikipedia.org/wiki/2012_Finnish_presidential_election) "a second round was held on 5 February ... Niinistö won the second round with 63% of the vote" (checked 2026-12-23 by agent)

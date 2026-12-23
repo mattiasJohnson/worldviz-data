@@ -11,7 +11,7 @@ from datetime import date
 from . import check, nightly, verify
 from .model import ROOT, load_all, save
 
-FEEDS = ["wikidata", "worldbank", "ipu", "electricity", "minerals", "eurostat", "german_states", "factbook", "trade"]
+FEEDS = ["wikidata", "presidents", "worldbank", "ipu", "electricity", "minerals", "eurostat", "german_states", "factbook", "trade"]
 
 
 def cmd_check(_) -> int:

@@ -251,6 +251,15 @@ A federal republic led by its president.[^power]
 | Natural gas, production | 33118000000 | cubic metres a year | 0.8 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 6296000 | tonnes a year | 0.1 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 2006-07-02 | Felipe Calderón | [^wikidata-elections] | feed:presidents |
+| 2012-07-01 | Enrique Peña Nieto | [^wikidata-elections] | feed:presidents |
+| 2018-07-01 | Andrés Manuel López Obrador | [^wikidata-elections] | feed:presidents |
+| 2024-06-02 | Claudia Sheinbaum | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -284,3 +293,4 @@ A federal republic led by its president.[^power]
 [^power]: [Wikipedia: President of Mexico](https://en.wikipedia.org/wiki/President_of_Mexico) "The president is vested with the "Supreme Executive Power of the Union". ... For the first 71 years after the enactment of the 1917 Constitution, the president exercised nearly absolute control over the country." (checked 2026-12-23 by agent)
 [^maximato]: [Wikipedia: Maximato](https://en.wikipedia.org/wiki/Maximato) "the Maximato was the period in which Calles continued to exercise power and exert influence without holding the presidency" (checked 2026-12-23 by agent)
 [^cardenas]: [Wikipedia: President of Mexico](https://en.wikipedia.org/wiki/President_of_Mexico) "had hoped to control things from behind the scenes as he had for the previous five years. When Cárdenas showed he would rule in name and fact" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Mexico](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ96%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

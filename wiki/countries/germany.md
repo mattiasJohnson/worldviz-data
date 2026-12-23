@@ -207,6 +207,28 @@ This page covers the Federal Republic, founded in 1949.
 | Natural gas, production | 4337000000 | cubic metres a year | 0.1 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 109741000 | tonnes a year | 1.2 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1949-09-12 | Theodor Heuss | [^wikidata-elections] | feed:presidents |
+| 1954-07-17 | Theodor Heuss | [^wikidata-elections] | feed:presidents |
+| 1959-07-01 | Heinrich Lübke | [^wikidata-elections] | feed:presidents |
+| 1964-07-01 | Heinrich Lübke | [^wikidata-elections] | feed:presidents |
+| 1969-03-05 | Gustav Heinemann | [^wikidata-elections] | feed:presidents |
+| 1974-05-23 | Walter Scheel | [^wikidata-elections] | feed:presidents |
+| 1979-05-23 | Karl Carstens | [^wikidata-elections] | feed:presidents |
+| 1984-05-23 | Richard von Weizsäcker | [^wikidata-elections] | feed:presidents |
+| 1989-05-23 | Richard von Weizsäcker | [^wikidata-elections] | feed:presidents |
+| 1994-05-23 | Roman Herzog | [^wikidata-elections] | feed:presidents |
+| 1999-05-23 | Johannes Rau | [^wikidata-elections] | feed:presidents |
+| 2004-05-23 | Horst Köhler | [^wikidata-elections] | feed:presidents |
+| 2009-05-23 | Horst Köhler | [^wikidata-elections] | feed:presidents |
+| 2010-06-30 | Christian Wulff | [^wikidata-elections] | feed:presidents |
+| 2012-03-18 | Joachim Gauck | [^wikidata-elections] | feed:presidents |
+| 2017-02-12 | Frank-Walter Steinmeier | [^wikidata-elections] | feed:presidents |
+| 2022-02-13 | Frank-Walter Steinmeier | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -238,3 +260,4 @@ This page covers the Federal Republic, founded in 1949.
 [^power-first]: [Wikipedia: Konrad Adenauer](https://en.wikipedia.org/wiki/Konrad_Adenauer) "Adenauer was elected Chancellor (head of government) on 15 September 1949" (checked 2026-12-23 by agent)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^states]: [Wikipedia: States of Germany](https://en.wikipedia.org/wiki/States_of_Germany) "The Federal Republic of Germany is a federation consisting of sixteen states" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Germany](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ183%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

@@ -235,6 +235,21 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 | Natural gas, production | 1612000000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 4293000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1990-08-03 | Árpád Göncz | [^election-1990-08-03] | agent |
+| 1995-06-19 | Árpád Göncz | [^election-1995-06-19] | agent |
+| 2000-06-05 | Ferenc Mádl | [^wikidata-elections] | feed:presidents |
+| 2005-06-07 | László Sólyom | [^wikidata-elections] | feed:presidents |
+| 2010-06-29 | Pál Schmitt | [^wikidata-elections] | feed:presidents |
+| 2012-05-02 | János Áder | [^wikidata-elections] | feed:presidents |
+| 2017-03-13 | János Áder | [^wikidata-elections] | feed:presidents |
+| 2022-03-10 | Katalin Novák | [^wikidata-elections] | feed:presidents |
+| 2024-02-26 | Tamás Sulyok | [^wikidata-elections] | feed:presidents |
+| 2026-08-11 | András Baka | [^election-2026-08-11] | agent |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -266,3 +281,7 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3315094%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ520765%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Hungary](https://en.wikipedia.org/wiki/Politics_of_Hungary) "the president is the head of state and holds a largely ceremonial position" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Hungary](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ28%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-1990-08-03]: [Wikipedia: 1990 Hungarian presidential election](https://en.wikipedia.org/wiki/1990_Hungarian_presidential_election) "held in Hungary on 3 August 1990 ... Árpád Göncz was elected as president" (checked 2026-12-23 by agent)
+[^election-1995-06-19]: [Wikipedia: 1995 Hungarian presidential election](https://en.wikipedia.org/wiki/1995_Hungarian_presidential_election) "held in Hungary on 19 June 1995 ... Incumbent President Árpád Göncz was re-elected for a second term" (checked 2026-12-23 by agent)
+[^election-2026-08-11]: [Wikipedia: 2026 Hungarian presidential election](https://en.wikipedia.org/wiki/2026_Hungarian_presidential_election) "held in Hungary on 11 August 2026 ... András Baka ... was elected with a two-thirds majority" (checked 2026-12-23 by agent)

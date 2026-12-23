@@ -228,6 +228,20 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 | Natural gas, production | 613447000000 | cubic metres a year | 14.8 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 531130000 | tonnes a year | 5.7 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1991-06-12 | Boris Yeltsin | [^election-1991-06-12] | agent |
+| 1996-06-16 | Boris Yeltsin | [^wikidata-elections] | feed:presidents |
+| 1996-07-03 | Boris Yeltsin | [^election-1996-07-03] | agent |
+| 2000-03-26 | Vladimir Putin | [^wikidata-elections] | feed:presidents |
+| 2004-03-14 | Vladimir Putin | [^wikidata-elections] | feed:presidents |
+| 2008-03-02 | Dmitry Medvedev | [^wikidata-elections] | feed:presidents |
+| 2012-03-04 | Vladimir Putin | [^wikidata-elections] | feed:presidents |
+| 2018-03-18 | Vladimir Putin | [^wikidata-elections] | feed:presidents |
+| 2024-03-17 | Vladimir Putin | [^election-2024-03-17] | agent |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -256,3 +270,7 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 [^wikidata-p35]: [Wikidata: Russia, head of state](https://www.wikidata.org/wiki/Q159#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Russia, head of government](https://www.wikidata.org/wiki/Q159#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Russia](https://en.wikipedia.org/wiki/President_of_Russia) "The current president is Vladimir Putin, who has been the de facto leader of the federation since 1999." (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Russia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ159%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-1991-06-12]: [Wikipedia: 1991 Russian presidential election](https://en.wikipedia.org/wiki/1991_Russian_presidential_election) "on 12 June 1991 ... The result was a victory for Boris Yeltsin" (checked 2026-12-23 by agent)
+[^election-1996-07-03]: [Wikipedia: 1996 Russian presidential election](https://en.wikipedia.org/wiki/1996_Russian_presidential_election) "with a second round being held on 3 July 1996 ... It resulted in a victory for the incumbent Russian president Boris Yeltsin" (checked 2026-12-23 by agent)
+[^election-2024-03-17]: [Wikipedia: 2024 Russian presidential election](https://en.wikipedia.org/wiki/2024_Russian_presidential_election) "held in Russia from 15 to 17 March 2024 ... The incumbent president Vladimir Putin won with 88% of the vote" (checked 2026-12-23 by agent)

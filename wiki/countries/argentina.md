@@ -254,6 +254,29 @@ A federal republic led by a president who is both head of state and head of gove
 | Natural gas, production | 43690000000 | cubic metres a year | 1.1 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 869000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1904-06-12 | Manuel Quintana | [^wikidata-elections] | feed:presidents |
+| 1910-04-12 | Roque Sáenz Peña | [^wikidata-elections] | feed:presidents |
+| 1916-04-02 | Hipólito Yrigoyen | [^wikidata-elections] | feed:presidents |
+| 1922-04-02 | Marcelo Torcuato de Alvear | [^wikidata-elections] | feed:presidents |
+| 1928-04-01 | Hipólito Yrigoyen | [^wikidata-elections] | feed:presidents |
+| 1931-11-08 | Agustín Pedro Justo | [^wikidata-elections] | feed:presidents |
+| 1937-09-05 | Roberto Marcelino Ortiz | [^wikidata-elections] | feed:presidents |
+| 1973-09-23 | Juan Perón | [^wikidata-elections] | feed:presidents |
+| 1983-10-30 | Raúl Alfonsín | [^wikidata-elections] | feed:presidents |
+| 1989-05-14 | Carlos Menem | [^wikidata-elections] | feed:presidents |
+| 1995-05-14 | Carlos Menem | [^wikidata-elections] | feed:presidents |
+| 1999-10-24 | Fernando de la Rúa | [^wikidata-elections] | feed:presidents |
+| 2003-04-27 | Néstor Kirchner | [^wikidata-elections] | feed:presidents |
+| 2007-10-28 | Cristina Fernández de Kirchner | [^wikidata-elections] | feed:presidents |
+| 2011-10-23 | Cristina Fernández de Kirchner | [^wikidata-elections] | feed:presidents |
+| 2015-11-24 | Mauricio Macri | [^wikidata-elections] | feed:presidents |
+| 2019-10-27 | Alberto Fernández | [^wikidata-elections] | feed:presidents |
+| 2023-11-19 | Javier Milei | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -282,3 +305,4 @@ A federal republic led by a president who is both head of state and head of gove
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ12969145%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Argentina](https://en.wikipedia.org/wiki/President_of_Argentina) "Under the national constitution, the president is also the chief executive of the federal government" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2027 Argentine general election](https://en.wikipedia.org/wiki/2027_Argentine_general_election) "General elections are scheduled to take place in Argentina on 24 October 2027" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Argentina](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ414%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

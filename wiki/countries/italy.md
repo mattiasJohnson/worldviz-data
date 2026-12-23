@@ -240,6 +240,26 @@ A parliamentary republic led in practice by the prime minister.[^power]
 | Natural gas, production | 2778000000 | cubic metres a year | 0.1 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 1572000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1946-06-28 | Enrico De Nicola | [^wikidata-elections] | feed:presidents |
+| 1947-06-26 | Enrico De Nicola | [^wikidata-elections] | feed:presidents |
+| 1948-05-11 | Luigi Einaudi | [^wikidata-elections] | feed:presidents |
+| 1955-04-29 | Giovanni Gronchi | [^wikidata-elections] | feed:presidents |
+| 1962-05-06 | Antonio Segni | [^wikidata-elections] | feed:presidents |
+| 1964-12-28 | Giuseppe Saragat | [^wikidata-elections] | feed:presidents |
+| 1971-12-24 | Giovanni Leone | [^wikidata-elections] | feed:presidents |
+| 1978-07-08 | Sandro Pertini | [^wikidata-elections] | feed:presidents |
+| 1985-06-24 | Francesco Cossiga | [^wikidata-elections] | feed:presidents |
+| 1992-05-25 | Oscar Luigi Scalfaro | [^wikidata-elections] | feed:presidents |
+| 1999-05-13 | Carlo Azeglio Ciampi | [^wikidata-elections] | feed:presidents |
+| 2006-05-10 | Giorgio Napolitano | [^wikidata-elections] | feed:presidents |
+| 2013-04-20 | Giorgio Napolitano | [^wikidata-elections] | feed:presidents |
+| 2015-01-31 | Sergio Mattarella | [^wikidata-elections] | feed:presidents |
+| 2022-01-24 | Sergio Mattarella | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -268,3 +288,4 @@ A parliamentary republic led in practice by the prime minister.[^power]
 [^wikidata-p35]: [Wikidata: Italy, head of state](https://www.wikidata.org/wiki/Q38#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Italy, head of government](https://www.wikidata.org/wiki/Q38#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Italy](https://en.wikipedia.org/wiki/Prime_Minister_of_Italy) "In practice, the prime minister is the country's political leader and de facto chief executive." (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Italy](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ38%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

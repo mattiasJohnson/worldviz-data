@@ -357,6 +357,37 @@ A republic where the president holds the leading role and appoints the prime min
 | Natural gas, production | 17928000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 2157000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1887-12-03 | Sadi Carnot | [^wikidata-elections] | feed:presidents |
+| 1894-06-27 | Jean Casimir-Perier | [^wikidata-elections] | feed:presidents |
+| 1895-01-17 | Félix Faure | [^wikidata-elections] | feed:presidents |
+| 1899-02-18 | Émile Loubet | [^wikidata-elections] | feed:presidents |
+| 1906-01-17 | Armand Fallières | [^wikidata-elections] | feed:presidents |
+| 1913-01-17 | Raymond Poincaré | [^wikidata-elections] | feed:presidents |
+| 1920-01-17 | Paul Deschanel | [^wikidata-elections] | feed:presidents |
+| 1920-09-23 | Alexandre Millerand | [^wikidata-elections] | feed:presidents |
+| 1924-06-13 | Gaston Doumergue | [^wikidata-elections] | feed:presidents |
+| 1931-05-13 | Paul Doumer | [^wikidata-elections] | feed:presidents |
+| 1932-05-10 | Albert Lebrun | [^wikidata-elections] | feed:presidents |
+| 1939-04-05 | Albert Lebrun | [^wikidata-elections] | feed:presidents |
+| 1947-01-16 | Vincent Auriol | [^wikidata-elections] | feed:presidents |
+| 1953-12-23 | René Coty | [^wikidata-elections] | feed:presidents |
+| 1958-12-21 | Charles de Gaulle | [^wikidata-elections] | feed:presidents |
+| 1965-12-19 | Charles de Gaulle | [^wikidata-elections] | feed:presidents |
+| 1969-06-15 | Georges Pompidou | [^wikidata-elections] | feed:presidents |
+| 1974-05-19 | Valéry Giscard d'Estaing | [^wikidata-elections] | feed:presidents |
+| 1981-05-10 | François Mitterrand | [^wikidata-elections] | feed:presidents |
+| 1988-05-08 | François Mitterrand | [^wikidata-elections] | feed:presidents |
+| 1995-05-07 | Jacques Chirac | [^wikidata-elections] | feed:presidents |
+| 2002-05-05 | Jacques Chirac | [^wikidata-elections] | feed:presidents |
+| 2007-05-06 | Nicolas Sarkozy | [^wikidata-elections] | feed:presidents |
+| 2012-05-06 | François Hollande | [^wikidata-elections] | feed:presidents |
+| 2017-05-07 | Emmanuel Macron | [^wikidata-elections] | feed:presidents |
+| 2022-04-24 | Emmanuel Macron | [^election-2022-04-24] | agent |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -394,3 +425,5 @@ A republic where the president holds the leading role and appoints the prime min
 [^chirac]: [Wikipedia: Jacques Chirac](https://en.wikipedia.org/wiki/Jacques_Chirac) "Prime Minister of France In office 20 March 1986 – 10 May 1988" (checked 2026-12-23 by agent)
 [^balladur]: [Wikipedia: Édouard Balladur](https://en.wikipedia.org/wiki/%C3%89douard_Balladur) "Prime Minister of France In office 29 March 1993 – 17 May 1995" (checked 2026-12-23 by agent)
 [^jospin]: [Wikipedia: Lionel Jospin](https://en.wikipedia.org/wiki/Lionel_Jospin) "Prime Minister of France In office 2 June 1997 – 6 May 2002" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, France](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ142%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-2022-04-24]: [Wikipedia: 2022 French presidential election](https://en.wikipedia.org/wiki/2022_French_presidential_election) "held in France on 10 and 24 April 2022 ... incumbent Emmanuel Macron defeated Marine Le Pen and was re-elected as President of France" (checked 2026-12-23 by agent)

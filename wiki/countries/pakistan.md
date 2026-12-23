@@ -249,6 +249,20 @@ A federal republic with a parliamentary government,[^republic] where the head of
 | Natural gas, production | 27476000000 | cubic metres a year | 0.7 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 13765000 | tonnes a year | 0.1 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1965-02-02 | Ayub Khan | [^wikidata-elections] | feed:presidents |
+| 1993-11-13 | Farooq Leghari | [^election-1993-11-13] | agent |
+| 1997-12-31 | Rafiq Tarar | [^election-1997-12-31] | agent |
+| 2004-01-01 | Pervez Musharraf | [^wikidata-elections] | feed:presidents |
+| 2007-10-06 | Pervez Musharraf | [^wikidata-elections] | feed:presidents |
+| 2008-09-06 | Asif Ali Zardari | [^wikidata-elections] | feed:presidents |
+| 2013-07-30 | Mamnoon Hussain | [^wikidata-elections] | feed:presidents |
+| 2018-09-04 | Arif Alvi | [^wikidata-elections] | feed:presidents |
+| 2024-03-09 | Asif Ali Zardari | [^election-2024-03-09] | agent |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -281,3 +295,7 @@ A federal republic with a parliamentary government,[^republic] where the head of
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ735575%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Chief of the Army Staff (Pakistan)](https://en.wikipedia.org/wiki/Chief_of_the_Army_Staff_%28Pakistan%29) "the position is seen as the most powerful office in the country. ... The incumbent COAS is Asim Munir, serving in this capacity since 29 November 2022." (checked 2026-12-23 by agent)
 [^republic]: [Wikipedia: Pakistan](https://en.wikipedia.org/wiki/Pakistan) "Pakistan operates as a democratic parliamentary federal republic" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Pakistan](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ843%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-1993-11-13]: [Wikipedia: 1993 Pakistani presidential election](https://en.wikipedia.org/wiki/1993_Pakistani_presidential_election) "held in Pakistan on 13 November 1993 ... The election resulted in Farooq Leghari ... emerging victorious" (checked 2026-12-23 by agent)
+[^election-1997-12-31]: [Wikipedia: 1997 Pakistani presidential election](https://en.wikipedia.org/wiki/1997_Pakistani_presidential_election) "held on 31 December 1997 in Pakistan ... Muhammad Rafiq Tarar ... won the election with 374 votes" (checked 2026-12-23 by agent)
+[^election-2024-03-09]: [Wikipedia: 2024 Pakistani presidential election](https://en.wikipedia.org/wiki/2024_Pakistani_presidential_election) "held in Pakistan on 9 March 2024 ... Asif Ali Zardari of the Pakistan People's Party was elected as 14th President of Pakistan" (checked 2026-12-23 by agent)

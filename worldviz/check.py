@@ -49,7 +49,7 @@ def check_page(page: Page) -> tuple[list[str], list[str]]:
     for section, rows in page.tables.items():
         seen = set()
         for row in rows:
-            at = f"{section}, {row.get('Name') or row.get('Election') or row.get('Party') or row.get('Group') or row.get('Fact') or row.get('Resource') or row.get('Place')}"
+            at = f"{section}, {row.get('Name') or row.get('Election') or row.get('Party') or row.get('Group') or row.get('Fact') or row.get('Resource') or row.get('Place') or row.get('Date')}"
             for col in TABLES[section]:
                 if not row[col] and col not in OPTIONAL and not (section == "People" and col == "Year"):
                     err.append(f"{at}: '{col}' is empty")
@@ -70,6 +70,8 @@ def check_page(page: Page) -> tuple[list[str], list[str]]:
                         err.append(f"{at}: '{col}' is in the future")
             if row.get("From") and row.get("To") and before(row["To"], row["From"]):
                 err.append(f"{at}: ends before it starts")
+            if section == "Presidential elections" and (not real_date(row["Date"]) or row["Date"] > today):
+                err.append(f"{at}: 'Date' must be a day that has passed: {row['Date']}")
             if section == "Upcoming elections":
                 if not real_date(row["Date"]):
                     err.append(f"{at}: 'Date' is not a date: {row['Date']}")

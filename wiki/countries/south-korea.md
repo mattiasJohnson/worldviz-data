@@ -202,6 +202,31 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 | Natural gas, production | 55127000 | cubic metres a year |  | 2021 | [^factbook] | feed:factbook |
 | Coal, production | 16081000 | tonnes a year | 0.2 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1952-08-05 | Syngman Rhee | [^wikidata-elections] | feed:presidents |
+| 1956-05-15 | Syngman Rhee | [^wikidata-elections] | feed:presidents |
+| 1960-08-12 | Yun Po-sun | [^wikidata-elections] | feed:presidents |
+| 1963-10-15 | Park Chung Hee | [^wikidata-elections] | feed:presidents |
+| 1967-05-03 | Park Chung Hee | [^wikidata-elections] | feed:presidents |
+| 1971-04-27 | Park Chung Hee | [^wikidata-elections] | feed:presidents |
+| 1972-12-23 | Park Chung Hee | [^wikidata-elections] | feed:presidents |
+| 1978-07-06 | Park Chung Hee | [^wikidata-elections] | feed:presidents |
+| 1979-12-06 | Choi Kyu-hah | [^wikidata-elections] | feed:presidents |
+| 1980-08-27 | Chun Doo-hwan | [^wikidata-elections] | feed:presidents |
+| 1981-02-25 | Chun Doo-hwan | [^wikidata-elections] | feed:presidents |
+| 1987-12-16 | Roh Tae-woo | [^wikidata-elections] | feed:presidents |
+| 1992-12-18 | Kim Young-sam | [^wikidata-elections] | feed:presidents |
+| 1997-12-19 | Kim Dae-jung | [^wikidata-elections] | feed:presidents |
+| 2002-12-19 | Roh Moo-hyun | [^wikidata-elections] | feed:presidents |
+| 2007-12-19 | Lee Myung-bak | [^wikidata-elections] | feed:presidents |
+| 2012-12-19 | Park Geun-hye | [^wikidata-elections] | feed:presidents |
+| 2017-05-09 | Moon Jae-in | [^wikidata-elections] | feed:presidents |
+| 2022-03-09 | Yoon Suk Yeol | [^wikidata-elections] | feed:presidents |
+| 2025-06-03 | Lee Jae Myung | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -234,3 +259,4 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 [^power]: [Wikipedia: President of South Korea](https://en.wikipedia.org/wiki/President_of_South_Korea) "The President of South Korea wields significant power with limited checks and balances" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2030 South Korean presidential election](https://en.wikipedia.org/wiki/2030_South_Korean_presidential_election) "Presidential elections are scheduled to be held in South Korea on 27 March 2030" (checked 2026-12-23 by agent)
 [^pm]: [Wikipedia: Prime Minister of South Korea](https://en.wikipedia.org/wiki/Prime_Minister_of_South_Korea) "The prime minister is appointed by the president of the Republic of Korea, with the National Assembly's approval." (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, South Korea](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ884%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

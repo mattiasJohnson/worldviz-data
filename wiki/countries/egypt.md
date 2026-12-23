@@ -219,6 +219,20 @@ A republic led by its president.[^power]
 | Natural gas, production | 57181000000 | cubic metres a year | 1.4 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 69000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1956-06-23 | Gamal Abdel Nasser | [^wikidata-elections] | feed:presidents |
+| 1958-02-21 | Gamal Abdel Nasser | [^wikidata-elections] | feed:presidents |
+| 1970-10-15 | Anwar Sadat | [^wikidata-elections] | feed:presidents |
+| 1999-09-26 | Hosni Mubarak | [^wikidata-elections] | feed:presidents |
+| 2005-09-07 | Hosni Mubarak | [^wikidata-elections] | feed:presidents |
+| 2012-06-16 | Mohamed Morsi | [^wikidata-elections] | feed:presidents |
+| 2014-05-28 | Abdel Fattah el-Sisi | [^wikidata-elections] | feed:presidents |
+| 2018-03-26 | Abdel Fattah el-Sisi | [^wikidata-elections] | feed:presidents |
+| 2023-12-10 | Abdel Fattah el-Sisi | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -247,3 +261,4 @@ A republic led by its president.[^power]
 [^wikidata-p6]: [Wikidata: Egypt, head of government](https://www.wikidata.org/wiki/Q79#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1571396%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Egypt](https://en.wikipedia.org/wiki/President_of_Egypt) "the president is also the Supreme Commander of the Armed Forces and head of the executive branch of the Egyptian government" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Egypt](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ79%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

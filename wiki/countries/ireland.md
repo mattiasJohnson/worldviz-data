@@ -215,6 +215,24 @@ A republic led by the taoiseach, its head of government.[^power]
 | Oil, production | 600 | barrels a day | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Natural gas, production | 1165000000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1945-06-14 | Seán T. O'Kelly | [^wikidata-elections] | feed:presidents |
+| 1952-06-25 | Seán T. O'Kelly | [^wikidata-elections] | feed:presidents |
+| 1959-06-17 | Éamon de Valera | [^wikidata-elections] | feed:presidents |
+| 1966-06-01 | Éamon de Valera | [^wikidata-elections] | feed:presidents |
+| 1973-05-30 | Erskine Hamilton Childers | [^wikidata-elections] | feed:presidents |
+| 1974-12-19 | Cearbhall Ó Dálaigh | [^wikidata-elections] | feed:presidents |
+| 1983-11-23 | Patrick Hillery | [^wikidata-elections] | feed:presidents |
+| 1990-11-07 | Mary Robinson | [^wikidata-elections] | feed:presidents |
+| 1997-10-30 | Mary McAleese | [^wikidata-elections] | feed:presidents |
+| 2004-10-22 | Mary McAleese | [^wikidata-elections] | feed:presidents |
+| 2011-10-27 | Michael D. Higgins | [^wikidata-elections] | feed:presidents |
+| 2018-10-26 | Michael D. Higgins | [^wikidata-elections] | feed:presidents |
+| 2025-10-24 | Catherine Connolly | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -246,3 +264,4 @@ A republic led by the taoiseach, its head of government.[^power]
 [^wikidata-p6]: [Wikidata: Ireland, head of government](https://www.wikidata.org/wiki/Q27#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Taoiseach)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ191827%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Taoiseach](https://en.wikipedia.org/wiki/Taoiseach) "The modern position of taoiseach was established by the 1937 Constitution of Ireland and is the most powerful role in Irish politics." (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Ireland](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ27%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

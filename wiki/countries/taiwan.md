@@ -157,6 +157,26 @@ A democracy led by its president, who appoints the premier. China claims it: see
 | Natural gas, production | 60761000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 5212000 | tonnes a year | 0.1 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1954-03-22 | Chiang Kai-shek | [^wikidata-elections] | feed:presidents |
+| 1960-03-21 | Chiang Kai-shek | [^wikidata-elections] | feed:presidents |
+| 1966-03-21 | Chiang Kai-shek | [^wikidata-elections] | feed:presidents |
+| 1972-03-21 | Chiang Kai-shek | [^wikidata-elections] | feed:presidents |
+| 1978-03-21 | Chiang Ching-kuo | [^wikidata-elections] | feed:presidents |
+| 1984-03-21 | Chiang Ching-kuo | [^wikidata-elections] | feed:presidents |
+| 1990-03-21 | Lee Teng-hui | [^wikidata-elections] | feed:presidents |
+| 1996-03-23 | Lee Teng-hui | [^wikidata-elections] | feed:presidents |
+| 2000-03-18 | Chen Shui-bian | [^wikidata-elections] | feed:presidents |
+| 2004-03-20 | Chen Shui-bian | [^wikidata-elections] | feed:presidents |
+| 2008-03-22 | Ma Ying-jeou | [^wikidata-elections] | feed:presidents |
+| 2012-01-14 | Ma Ying-jeou | [^election-2012-01-14] | agent |
+| 2016-01-16 | Tsai Ing-wen | [^wikidata-elections] | feed:presidents |
+| 2020-01-11 | Tsai Ing-wen | [^wikidata-elections] | feed:presidents |
+| 2024-01-13 | Lai Ching-te | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -171,3 +191,5 @@ A democracy led by its president, who appoints the premier. China claims it: see
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Premier)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ702650%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Taiwan](https://en.wikipedia.org/wiki/Taiwan) "This legacy has resulted in executive powers currently being concentrated in the office of the president rather than the premier." (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2028 Taiwanese presidential election](https://en.wikipedia.org/wiki/2028_Taiwanese_presidential_election) "Presidential elections are scheduled to be held in Taiwan during 2028" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Taiwan](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ865%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-2012-01-14]: [Wikipedia: 2012 Taiwanese presidential election](https://en.wikipedia.org/wiki/2012_Taiwanese_presidential_election) "held in Taiwan on 14 January 2012 ... Incumbent Ma Ying-jeou was re-elected as President" (checked 2026-12-23 by agent)

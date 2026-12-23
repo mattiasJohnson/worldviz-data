@@ -60,6 +60,8 @@ def merge(page: Page, section: str, feed: str, rows: list[dict], refs: list[Ref]
         merged = kept[:above] + new + kept[above:]
         if "From" in TABLES[section]:
             merged.sort(key=lambda r: (r["From"], r.get("Chamber", ""), -int(r["Seats"]) if r.get("Seats", "").isdigit() else 0))
+        if section == "Presidential elections":
+            merged.sort(key=lambda r: r["Date"])
         page.tables[section] = merged
         for ref in refs:
             uses = lambda table: [r for r in table if f"[^{ref.id}]" in r["Ref"]]

@@ -216,6 +216,17 @@ A republic where both the president and the prime minister have power, and the p
 | Natural gas, production | 17681000000 | cubic metres a year | 0.4 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 19603000 | tonnes a year | 0.2 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1994-07-10 | Leonid Kuchma | [^wikidata-elections] | feed:presidents |
+| 1999-10-31 | Leonid Kuchma | [^wikidata-elections] | feed:presidents |
+| 2004-12-26 | Viktor Yushchenko | [^wikidata-elections] | feed:presidents |
+| 2010-02-07 | Viktor Yanukovych | [^wikidata-elections] | feed:presidents |
+| 2014-05-25 | Petro Poroshenko | [^wikidata-elections] | feed:presidents |
+| 2019-04-21 | Volodymyr Zelenskyy | [^wikidata-elections] | feed:presidents |
+
 [^factbook]: [CIA World Factbook, final edition: Ukraine](https://github.com/factbook/factbook.json/blob/master/europe/up.json) (checked 2026-12-23 by feed:factbook)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
@@ -238,3 +249,4 @@ A republic where both the president and the prime minister have power, and the p
 [^wikidata-p6]: [Wikidata: Ukraine, head of government](https://www.wikidata.org/wiki/Q212#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1145714%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Ukraine](https://en.wikipedia.org/wiki/President_of_Ukraine) "the post of president is generally thought of as the more powerful role" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Ukraine](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ212%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)

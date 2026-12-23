@@ -364,6 +364,38 @@ A federal republic led by its president.[^power]
 | Natural gas, production | 22702000000 | cubic metres a year | 0.5 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 15556000 | tonnes a year | 0.2 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1891-02-11 | Deodoro da Fonseca | [^wikidata-elections] | feed:presidents |
+| 1894-03-01 | Prudente de Morais | [^wikidata-elections] | feed:presidents |
+| 1898-03-01 | Campos Sales | [^wikidata-elections] | feed:presidents |
+| 1902-03-01 | Rodrigues Alves | [^wikidata-elections] | feed:presidents |
+| 1906-03-01 | Afonso Pena | [^wikidata-elections] | feed:presidents |
+| 1910-03-01 | Hermes da Fonseca | [^wikidata-elections] | feed:presidents |
+| 1914-03-01 | Venceslau Brás | [^wikidata-elections] | feed:presidents |
+| 1919-04-13 | Epitácio Pessoa | [^wikidata-elections] | feed:presidents |
+| 1922-03-01 | Artur Bernardes | [^wikidata-elections] | feed:presidents |
+| 1926-03-01 | Washington Luís | [^wikidata-elections] | feed:presidents |
+| 1950-10-03 | Getúlio Vargas | [^wikidata-elections] | feed:presidents |
+| 1955-10-03 | Juscelino Kubitschek | [^wikidata-elections] | feed:presidents |
+| 1960-10-03 | Jânio Quadros | [^wikidata-elections] | feed:presidents |
+| 1964-04-11 | Humberto de Alencar Castelo Branco | [^wikidata-elections] | feed:presidents |
+| 1966-10-03 | Artur da Costa e Silva | [^wikidata-elections] | feed:presidents |
+| 1969-10-25 | Emílio Garrastazu Médici | [^wikidata-elections] | feed:presidents |
+| 1974-01-15 | Ernesto Geisel | [^wikidata-elections] | feed:presidents |
+| 1989-11-15 | Fernando Collor de Mello | [^wikidata-elections] | feed:presidents |
+| 1994-10-03 | Fernando Henrique Cardoso | [^wikidata-elections] | feed:presidents |
+| 1998-10-04 | Fernando Henrique Cardoso | [^wikidata-elections] | feed:presidents |
+| 2002-10-27 | Luiz Inácio Lula da Silva | [^election-2002-10-27] | agent |
+| 2006-10-29 | Luiz Inácio Lula da Silva | [^wikidata-elections] | feed:presidents |
+| 2010-10-31 | Dilma Rousseff | [^wikidata-elections] | feed:presidents |
+| 2014-10-26 | Dilma Rousseff | [^wikidata-elections] | feed:presidents |
+| 2018-10-28 | Jair Bolsonaro | [^wikidata-elections] | feed:presidents |
+| 2022-10-30 | Luiz Inácio Lula da Silva | [^wikidata-elections] | feed:presidents |
+| 2026-10-25 | Luiz Inácio Lula da Silva | [^wikidata-elections] | feed:presidents |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -396,3 +428,5 @@ A federal republic led by its president.[^power]
 [^wikidata-p6]: [Wikidata: Brazil, head of government](https://www.wikidata.org/wiki/Q155#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ5176750%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Brazil](https://en.wikipedia.org/wiki/Politics_of_Brazil) "Brazil is a federal presidential constitutional republic" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Brazil](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ155%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-2002-10-27]: [Wikipedia: 2002 Brazilian general election](https://en.wikipedia.org/wiki/2002_Brazilian_general_election) "General elections were held in Brazil on 6 October 2002, with a second round of the presidential election on 27 October ... In the runoff, Lula defeated Serra by a landslide" (checked 2026-12-23 by agent)

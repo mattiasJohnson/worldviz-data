@@ -237,6 +237,20 @@ A republic where the prime minister runs the government and the president has a 
 | Natural gas, production | 9632000000 | cubic metres a year | 0.2 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 14752000 | tonnes a year | 0.2 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1990-05-20 | Ion Iliescu | [^wikidata-elections] | feed:presidents |
+| 1992-10-11 | Ion Iliescu | [^wikidata-elections] | feed:presidents |
+| 1996-11-17 | Emil Constantinescu | [^wikidata-elections] | feed:presidents |
+| 2000-12-10 | Ion Iliescu | [^wikidata-elections] | feed:presidents |
+| 2004-12-12 | Traian Băsescu | [^wikidata-elections] | feed:presidents |
+| 2009-12-06 | Traian Băsescu | [^wikidata-elections] | feed:presidents |
+| 2014-11-16 | Klaus Iohannis | [^wikidata-elections] | feed:presidents |
+| 2019-11-24 | Klaus Iohannis | [^wikidata-elections] | feed:presidents |
+| 2025-05-18 | Nicușor Dan | [^election-2025-05-18] | agent |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -266,3 +280,5 @@ A republic where the prime minister runs the government and the president has a 
 [^wikidata-p6]: [Wikidata: Romania, head of government](https://www.wikidata.org/wiki/Q218#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Romania](https://en.wikipedia.org/wiki/Prime_Minister_of_Romania) "As head of the government, the prime minister is charged with directing the internal policy of the country and leads the public administration." (checked 2026-12-23 by agent)
 [^symbolic]: [Wikipedia: Politics of Romania](https://en.wikipedia.org/wiki/Politics_of_Romania) "the President , according to the Constitution, holds a more symbolic role" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Romania](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ218%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-2025-05-18]: [Wikipedia: 2025 Romanian presidential election](https://en.wikipedia.org/wiki/2025_Romanian_presidential_election) "held in Romania on 4 May 2025, with a second round on 18 May 2025 ... Nicușor Dan and George Simion were the two candidates who advanced to the second round, in which the former was victorious" (checked 2026-12-23 by agent)

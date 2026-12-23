@@ -218,6 +218,23 @@ A federal republic led by its chancellor.[^power]
 | Natural gas, production | 548976000 | cubic metres a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 | Coal, production | 1288000 | tonnes a year | 0.0 | 2023 | [^factbook] | feed:factbook |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1963-04-28 | Adolf Schärf | [^wikidata-elections] | feed:presidents |
+| 1965-05-23 | Franz Jonas | [^wikidata-elections] | feed:presidents |
+| 1971-04-25 | Franz Jonas | [^wikidata-elections] | feed:presidents |
+| 1974-06-23 | Rudolf Kirchschläger | [^wikidata-elections] | feed:presidents |
+| 1980-05-18 | Rudolf Kirchschläger | [^wikidata-elections] | feed:presidents |
+| 1986-06-08 | Kurt Waldheim | [^wikidata-elections] | feed:presidents |
+| 1992-05-24 | Thomas Klestil | [^wikidata-elections] | feed:presidents |
+| 1998-04-19 | Thomas Klestil | [^wikidata-elections] | feed:presidents |
+| 2004-04-25 | Heinz Fischer | [^wikidata-elections] | feed:presidents |
+| 2010-04-25 | Heinz Fischer | [^wikidata-elections] | feed:presidents |
+| 2016-12-04 | Alexander Van der Bellen | [^wikidata-elections] | feed:presidents |
+| 2022-10-09 | Alexander Van der Bellen | [^election-2022-10-09] | agent |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -251,3 +268,5 @@ A federal republic led by its chancellor.[^power]
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Federal Chancellor)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1006398%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Austria](https://en.wikipedia.org/wiki/Austria) "a popularly elected president as head of state and a chancellor as head of government and chief executive" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: 2028 Austrian presidential election](https://en.wikipedia.org/wiki/2028_Austrian_presidential_election) "Presidential elections will likely be held in Austria in 2028" (checked 2026-12-23 by agent)
+[^wikidata-elections]: [Wikidata: presidential elections, Austria](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ40%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
+[^election-2022-10-09]: [Wikipedia: 2022 Austrian presidential election](https://en.wikipedia.org/wiki/2022_Austrian_presidential_election) "held in Austria on 9 October 2022 ... Van der Bellen was re-elected in the first round" (checked 2026-12-23 by agent)
