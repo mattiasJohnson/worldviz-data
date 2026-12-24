@@ -109,10 +109,10 @@ A republic where the top offices are divided between religious groups: the presi
 | Omar Karami | Dignity Movement |  |  | [^wikidata-parties] | feed:parties |
 | Rafic Hariri | Future Movement |  |  | [^wikidata-parties] | feed:parties |
 | Saad Hariri | Future Movement |  |  | [^wikidata-parties] | feed:parties |
-| Camille Chamoun | Constitutional Bloc | 1934 | 1958 | [^wikidata-parties] | feed:parties |
-| Riad Al Solh | Constitutional Bloc | 1934 | 1951 | [^wikidata-parties] | feed:parties |
 | Joseph Aoun | Independent |  |  | [^party-joseph-aoun] | agent |
 | Nawaf Salam | Independent |  |  | [^party-nawaf-salam] | agent |
+| Camille Chamoun | Constitutional Bloc | 1934 | 1958 | [^wikidata-parties] | feed:parties |
+| Riad Al Solh | Constitutional Bloc | 1934 | 1951 | [^wikidata-parties] | feed:parties |
 
 ## Parliament
 

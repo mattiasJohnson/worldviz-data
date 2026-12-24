@@ -2,13 +2,180 @@
 
 Written by `python3 -m worldviz update`. The wiki's row was kept each time.
 
+- Afghanistan, Head of state: kept [Mohammad Nadir Shah, King, 1929-10-15, 1933-11-08] by agent; wikidata says [Habibullah Kalakani, 1929-01-17, 1929-10-16, Supreme Leader]
+- Afghanistan, Head of state: kept [Mohammad Nadir Shah, King, 1929-10-15, 1933-11-08] by agent; wikidata says [Mohammad Nadir Shah, 1929-10-16, 1929-10-16, Supreme Leader]
+- Afghanistan, Head of state: kept [Mohammad Najibullah, President, 1987-11-30, 1992-04-16] by agent; wikidata says [Mohammad Najibullah, 1987-11-30, 1992-04-28, Supreme Leader]
+- Albania, Head of state: Wikidata has no end date for Ilir Meta, who was followed by Bajram Begaj, so that entry was left out
+- Albania, Head of government: Wikidata's entry for Edi Rama has no start date, so it was left out
+- Albania, Head of government: kept [Sali Berisha, Prime Minister, 2005-09-11, 2013-09-11] by agent; wikidata says [Sali Berisha, 2005-09-11, 2013-09-15, Prime Minister]
+- Albania, Head of government: kept [Edi Rama, Prime Minister, 2013-09-11] by agent; wikidata says [Edi Rama, 2013-09-15, Prime Minister]
+- Algeria, Head of state: kept [Liamine Zéroual, President, 1994-01-31, 1999-04-27] by agent; wikidata says [Liamine Zéroual, 1995-11-16, 1999-04-27, President]
+- Antigua and Barbuda, Head of government: Wikidata's entry for Gaston Browne has no start date, so it was left out
 - Australia, Head of state: Wikidata has no end date for Peter Cosgrove, who was followed by Charles III, so that entry was left out
+- Azerbaijan, Head of government: kept [Novruz Mammadov, Prime Minister, 2018-04-21, 2019-10-08] by agent; wikidata says [Novruz Mammadov, 2018-04-21, 2018-10-08, Prime Minister]
+- Azerbaijan, Head of government: kept [Novruz Mammadov, Prime Minister, 2018-04-21, 2019-10-08] by agent; wikidata says [Ali Asadov, 2018-10-08, Prime Minister]
+- Barbados, Head of state: kept [Sandra Mason, President, 2021-11-30, 2025-11-30] by agent; wikidata says [Sandra Mason, 2021-11-30, President]
+- Benin, Head of state: kept [Mathieu Kérékou, President, 1972-10-26, 1991-04-04] by agent; wikidata says [Mathieu Kérékou, 1990-03-01, 1991-04-04, President]
+- Benin, Head of government: kept [Mathieu Kérékou, President, 1972-10-26, 1990-03-12] by agent; wikidata says [Mathieu Kérékou, 1990-03-01, 1991-04-04, President]
+- Bosnia and Herzegovina, Head of government: kept [Zoran Tegeltija, Chairman of the Council of Ministers, 2019-12-23, 2023-01-25] by agent; wikidata says [Zoran Tegeltija, 2019-12-05, 2022-12-28, Chair of the Council of Ministers]
+- Bosnia and Herzegovina, Head of government: kept [Zoran Tegeltija, Chairman of the Council of Ministers, 2019-12-23, 2023-01-25] by agent; wikidata says [Borjana Krišto, 2022-12-28, Chair of the Council of Ministers]
+- Brunei, Head of state: Wikidata's entry for Hassanal Bolkiah has no start date, so it was left out
+- Brunei, Head of government: Wikidata's entry for Hassanal Bolkiah has no start date, so it was left out
+- Bulgaria, Head of state: Wikidata has no end date for Rumen Radev, who was followed by Iliana Iotova, so that entry was left out
+- Bulgaria, Head of government: Wikidata has no end date for Kiril Petkov, who was followed by Galab Donev, so that entry was left out
+- Bulgaria, Head of government: kept [Rosen Zhelyazkov, Prime Minister, 2025-01-16, 2026-02-19] by agent; wikidata says [Rosen Zhelyazkov, 2025-01-16, 2026-05-08, Prime Minister]
+- Burkina Faso, Head of government: kept [Apollinaire J. Kyélem de Tambèla, Prime Minister, 2022-10-21, 2024-12-06] by agent; wikidata says [Apollinaire J. Kyélem de Tambèla, 2022-01-23, Prime Minister]
+- Burundi, Head of government: kept [Gervais Ndirakobuca, Prime Minister, 2022-09-07, 2025-08-05] by agent; wikidata says [Gervais Ndirakobuca, 2023-09-07, Prime Minister]
+- Cambodia, Head of government: Wikidata's entry for Hun Manet has no start date, so it was left out
+- Central African Republic, Head of state: Wikidata's entry for François Bozizé has no start date, so it was left out
+- Chad, Head of state: Wikidata's entry for Mahamat Déby has no start date, so it was left out
+- Chad, Head of government: kept [Allamaye Halina, Prime Minister, 2024-05-23] by agent; wikidata says [Allamaye Halina, 2024-05-23, 2025-01-11, Prime Minister]
+- Chile, Head of state: kept [Augusto Pinochet, President (de facto), 1974-12-17, 1990-03-11] by agent; wikidata says [Augusto Pinochet, 1981-03-11, 1990-03-11, President]
+- Chile, Head of government: kept [Augusto Pinochet, President (de facto), 1974-12-17, 1990-03-11] by agent; wikidata says [Augusto Pinochet, 1981-03-11, 1990-03-11, President]
+- DR Congo, Head of government: kept [Sylvestre Ilunga, Prime Minister, 2019-09-07, 2021-04-26] by agent; wikidata says [Sylvestre Ilunga, 2019-09-07, Prime Minister]
+- Ecuador, Head of state: kept [Jamil Mahuad, President, 1998-08-10, 2000-01-21] by agent; wikidata says [Jamil Mahuad, 1997-08-10, 2000-01-21, President]
+- Ecuador, Head of government: kept [Jamil Mahuad, President, 1998-08-10, 2000-01-21] by agent; wikidata says [Jamil Mahuad, 1997-08-10, 2000-01-21, President]
+- Estonia, Head of government: Wikidata has no end date for Kaja Kallas, who was followed by Kristen Michal, so that entry was left out
+- Ethiopia, Head of government: kept [Abiy Ahmed, Prime Minister, 2018-04-02] by agent; wikidata says [Abiy Ahmed, 2018-04, Prime Minister]
+- Fiji, Head of state: kept [Wiliame Katonivere, President, 2021-11-12, 2024-11-12] by agent; wikidata says [Wiliame Katonivere, 2021-11-12, President]
+- Fiji, Head of government: kept [Sitiveni Rabuka, Prime Minister, 1992-06-02, 1999-05-19] by agent; wikidata says [Kamisese Mara, 1993-12-16, 1994-01-18, Prime Minister]
+- Ghana, Head of government: kept [Kofi Abrefa Busia, Prime Minister, 1969-10-01, 1972-01-13] by agent; wikidata says [Akwasi Afrifa, 1969-04-02, 1970-08-07, President]
+- Ghana, Head of government: kept [Kofi Abrefa Busia, Prime Minister, 1969-10-01, 1972-01-13] by agent; wikidata says [Nii Amaa Ollennu, 1970-08-07, 1970-08-31, President]
+- Ghana, Head of government: kept [Kofi Abrefa Busia, Prime Minister, 1969-10-01, 1972-01-13] by agent; wikidata says [Edward Akufo-Addo, 1970-08-31, 1972-01-13, President]
 - Greece, Head of government: kept [Alexis Tsipras, Prime Minister, 2015-09-21, 2019-07-08] by agent; wikidata says [Alexis Tsipras, 2015-09-21, 2019-06-08, Prime Minister]
 - Greece, Head of government: kept [Alexis Tsipras, Prime Minister, 2015-09-21, 2019-07-08] by agent; wikidata says [Kyriakos Mitsotakis, 2019-06-08, Prime Minister]
+- Grenada, Head of government: kept [Tillman Thomas, Prime Minister, 2008-07-09, 2013-02-20] by agent; wikidata says [Tillman Thomas, 2008-07-09, 2013, Prime Minister]
+- Grenada, Head of government: kept [Keith Mitchell, Prime Minister, 2013-02-20, 2022-06-24] by agent; wikidata says [Keith Mitchell, 2013, 2022, Prime Minister]
+- Grenada, Head of government: kept [Dickon Mitchell, Prime Minister, 2022-06-24] by agent; wikidata says [Dickon Mitchell, 2022, Prime Minister]
+- Guinea-Bissau, Head of government: kept [Rui Duarte de Barros, Prime Minister, 2023-12-20, 2025-08-07] by agent; wikidata says [Rui Duarte de Barros, 2023-12-21, Prime Minister]
+- Guyana, Head of state: kept [Donald Ramotar, President, 2011-12-03, 2015-05-16] by agent; wikidata says [Donald Ramotar, 2011-12-01, 2015-05-01, President]
+- Guyana, Head of state: kept [Donald Ramotar, President, 2011-12-03, 2015-05-16] by agent; wikidata says [David A. Granger, 2015-05-01, 2020-08-02, President]
+- Haiti, Head of state: kept [Transitional Presidential Council, Council acting as president, 2024-04-25, 2026-02-07] by agent; wikidata says [Transitional Presidential Council, 2024-04-25, President]
 - Hungary, Head of state: Wikidata has no end date for Tamás Sulyok, who was followed by Ágnes Forsthoffer, so that entry was left out
+- Iceland, Head of government: kept [Geir Hallgrímsson, Prime Minister, 1974-08-28, 1978-09-01] by agent; wikidata says [Geir Hallgrímsson, 1974-10-29, 1978-10-09, Prime Minister]
+- Iceland, Head of government: kept [Sigmundur Davíð Gunnlaugsson, Prime Minister, 2013-05-23, 2016-04-07] by agent; wikidata says [Sigmundur Davíð Gunnlaugsson, 2013-05, 2017-04, Prime Minister]
+- Iraq, Head of state: kept [Abdul Latif Rashid, President, 2022-10-17, 2026-04-12] by agent; wikidata says [Nizar Amidi, 2022-10-17, President]
+- Iraq, Head of government: kept [Nouri al-Maliki, Prime Minister, 2006-05-20, 2014-09-08] by agent; wikidata says [Nouri al-Maliki, 2007-05-20, 2014-09-08, Prime Minister]
+- Iraq, Head of government: kept [Mohammed Shia' al-Sudani, Prime Minister, 2022-10-27, 2026-05-14] by agent; wikidata says [Mohammed Shia' al-Sudani, 2022-10-27, Prime Minister]
+- Jamaica, Head of government: Wikidata's entry for Andrew Holness has no start date, so it was left out
+- Jordan, Head of state: Wikidata's entry for Abdullah II has no start date, so it was left out
+- Kosovo, Head of state: kept [Albulena Haxhiu, Acting President, 2026-04-04, 2026-10-07] by agent; wikidata says [Albulena Haxhiu, 2026-04-04, President]
+- Kuwait, Head of government: Wikidata's entry for Sabah Al-Khalid Al-Sabah has no start date, so it was left out
+- Laos, Head of state: Wikidata's entry for Thongloun Sisoulith has no start date, so it was left out
+- Laos, Head of government: kept [Sonexay Siphandone, Prime Minister, 2022-12-30, 2026-10-05] by agent; wikidata says [Sonexay Siphandone, 2022-12-30, Prime Minister]
+- Libya, Head of state: kept [Nouri Abusahmain, President of the General National Congress (disputed from August 2014), 2013-06-25, 2016-04-05] by agent; wikidata says [Fayez al-Sarraj, 2016-03-30, 2021-03-15, President]
+- Liechtenstein, Head of government: Wikidata's entry for Josef Hoop has no start date, so it was left out
+- Liechtenstein, Head of government: Wikidata's entry for Alexander Frick has no start date, so it was left out
+- Liechtenstein, Head of government: Wikidata's entry for Gerard Batliner has no start date, so it was left out
+- Liechtenstein, Head of government: Wikidata's entry for Alfred Hilbe has no start date, so it was left out
+- Liechtenstein, Head of government: Wikidata's entry for Walter Kieber has no start date, so it was left out
+- Luxembourg, Head of state: kept [Henri, Grand Duke, 2000-10-07, 2025-10-03] by agent; wikidata says [Henri, Grand Duke, 2000-10-07, 2025-10-03, Grand Duke]
+- Luxembourg, Head of government: Wikidata's entry for Gaspard-Théodore-Ignace de la Fontaine has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Jean-Jacques Willmar has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Charles-Mathias Simons has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Victor de Tornaco has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Emmanuel Servais has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Félix de Blochausen has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Édouard Thilges has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Paul Eyschen has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Mathias Mongenast has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Hubert Loutsch has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Victor Thorn has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Léon Kauffman has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Émile Reuter has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Pierre Prüm has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Joseph Bech has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Pierre Dupong has no start date, so it was left out
+- Luxembourg, Head of government: Wikidata's entry for Pierre Frieden has no start date, so it was left out
+- Madagascar, Head of state: Wikidata has no end date for Andry Rajoelina, who was followed by Michael Randrianirina, so that entry was left out
+- Malawi, Head of state: Wikidata's entry for Peter Mutharika has no start date, so it was left out
+- Malawi, Head of state: kept [Lazarus Chakwera, President, 2020-06-28, 2025-10-04] by agent; wikidata says [Lazarus Chakwera, 2020-06-28, President]
+- Malawi, Head of government: Wikidata's entry for Lazarus Chakwera has no start date, so it was left out
+- Malawi, Head of government: kept [Lazarus Chakwera, President, 2020-06-28, 2025-10-04] by agent; wikidata says [Lazarus Chakwera, 2020-06-28, President]
+- Malaysia, Head of government: kept [Tunku Abdul Rahman, Prime Minister, 1957-08-31, 1970-09-22] by agent; wikidata says [Tunku Abdul Rahman, 1963-09-16, 1970-09-22, Prime Minister]
+- Mali, Head of government: kept [Choguel Kokalla Maïga, Prime Minister, 2021-06-06, 2024-11-20] by agent; wikidata says [Choguel Kokalla Maïga, 2021-06-06, 2022-08-21, Prime Minister]
+- Mali, Head of government: kept [Choguel Kokalla Maïga, Prime Minister, 2021-06-06, 2024-11-20] by agent; wikidata says [Abdoulaye Maiga, 2022-08-21, Prime Minister]
+- Malta, Head of government: kept [Joseph Muscat, Prime Minister, 2013-03-11, 2020-01-13] by agent; wikidata says [Joseph Muscat, 2013, 2020, Prime Minister]
+- Malta, Head of government: kept [Robert Abela, Prime Minister, 2020-01-13] by agent; wikidata says [Robert Abela, 2020, Prime Minister]
+- Mauritius, Head of government: kept [Pravind Jugnauth, Prime Minister, 2017-01-23, 2024-11-12] by agent; wikidata says [Pravind Jugnauth, 2017-01-23, Prime Minister]
 - Mexico, Head of state: Wikidata's entry for Felipe Calderón has no start date, so it was left out
 - Mexico, Head of government: Wikidata's entry for Felipe Calderón has no start date, so it was left out
+- Micronesia, Head of state: kept [Wesley Simina, President, 2023-05-11] by agent; wikidata says [Wesley Simina, 2023, President]
+- Micronesia, Head of government: kept [Wesley Simina, President, 2023-05-11] by agent; wikidata says [Wesley Simina, 2023, President]
+- Mongolia, Head of state: kept [Ukhnaagiin Khürelsükh, President, 2021-06-25, 2026-11-19] by agent; wikidata says [Ukhnaagiin Khürelsükh, 2021-06-25, President]
+- Mongolia, Head of government: kept [Sükhbaataryn Batbold, Prime Minister, 2009-10-29, 2012-08-10] by agent; wikidata says [Sanjiin Bayar, 2009-10-29, 2012-08-10, Prime Minister]
+- Mongolia, Head of government: kept [Chimediin Saikhanbileg, Prime Minister, 2014-11-21, 2016-07-07] by agent; wikidata says [Chimediin Saikhanbileg, 2014-11-21, 2016-06-08, Prime Minister]
+- Mongolia, Head of government: kept [Chimediin Saikhanbileg, Prime Minister, 2014-11-21, 2016-07-07] by agent; wikidata says [Jargaltulgyn Erdenebat, 2016-06-08, 2017-10-04, Prime Minister]
+- Mozambique, Head of state: kept [Joaquim Chissano, President, 1986-11-06, 2005-02-02] by agent; wikidata says [Joaquim Chissano, 1990-12-01, 2005-02-02, President]
+- Mozambique, Head of government: kept [Joaquim Chissano, President, 1986-11-06, 2005-02-02] by agent; wikidata says [Joaquim Chissano, 1990-12-01, 2005-02-02, President]
+- Myanmar, Head of state: kept [Than Shwe, Chairman of the State Law and Order Restoration Council, 1992-04-23, 1997-11-15] by agent; wikidata says [Than Shwe, 1992-04-23, 2011-03, President]
+- Myanmar, Head of state: kept [Thein Sein, President, 2011-03-30, 2016-03-30] by agent; wikidata says [Thein Sein, 2011-03, 2016-03, President]
+- Myanmar, Head of state: kept [Htin Kyaw, President, 2016-03-30, 2018-03-21] by agent; wikidata says [Htin Kyaw, 2016-03, 2018-03, President]
+- Myanmar, Head of state: kept [Win Myint, President, 2018-03-30, 2021-02-01] by agent; wikidata says [Win Myint, 2018-03, 2021-02-01, President]
+- Myanmar, Head of state: kept [Myint Swe, Acting President, 2021-02-01, 2025-08-07] by agent; wikidata says [Myint Swe, 2021-02-01, President]
+- Myanmar, Head of government: kept [Thein Sein, Prime Minister, 2007-10-24, 2011-03-30] by agent; wikidata says [Thein Sein, 2007, 2011, Prime Minister]
+- Myanmar, Head of government: kept [Min Aung Hlaing, Prime Minister, 2021-08-01, 2025-07-31] by agent; wikidata says [Min Aung Hlaing, 2021-02-01, Prime Minister]
+- Nauru, Head of state: Wikidata has no end date for René Harris, who was followed by René Harris, so that entry was left out
+- Nauru, Head of state: Wikidata has no end date for Derog Gioura, who was followed by Bernard Dowiyogo, so that entry was left out
+- Nauru, Head of state: Wikidata has no end date for Sprent Dabwido, who was followed by Baron Waqa, so that entry was left out
+- Nauru, Head of state: Wikidata has no end date for Lionel Aingimea, who was followed by Russ Kun, so that entry was left out
+- Nauru, Head of state: Wikidata has no end date for Russ Kun, who was followed by David Adeang, so that entry was left out
+- Nauru, Head of state: kept [Bernard Dowiyogo, President, 1976-12-22, 1978-04-19] by agent; wikidata says [Bernard Dowiyogo, 1976-12-22, 1978-12-19, President]
+- Nauru, Head of state: kept [Bernard Dowiyogo, President, 1989-12-12, 1995-11-22] by agent; wikidata says [Bernard Dowiyogo, 1989, 1995, President]
+- Nauru, Head of state: kept [René Harris, President, 2003-08-08, 2004-06-22] by agent; wikidata says [René Harris, 2003, 2004, President]
+- Nauru, Head of state: kept [René Harris, President, 2003-08-08, 2004-06-22] by agent; wikidata says [Ludwig Scotty, 2004-06-01, 2007-12, President]
+- Nauru, Head of state: kept [Marcus Stephen, President, 2007-12-19, 2011-11-10] by agent; wikidata says [Marcus Stephen, 2007, 2011, President]
+- Nauru, Head of state: kept [Baron Waqa, President, 2013-06-11, 2019-08-27] by agent; wikidata says [Baron Waqa, 2013, 2019, President]
+- Nauru, Head of government: Wikidata has no end date for René Harris, who was followed by René Harris, so that entry was left out
+- Nauru, Head of government: Wikidata has no end date for Derog Gioura, who was followed by Bernard Dowiyogo, so that entry was left out
+- Nauru, Head of government: Wikidata has no end date for Sprent Dabwido, who was followed by Baron Waqa, so that entry was left out
+- Nauru, Head of government: Wikidata has no end date for Lionel Aingimea, who was followed by Russ Kun, so that entry was left out
+- Nauru, Head of government: Wikidata has no end date for Russ Kun, who was followed by David Adeang, so that entry was left out
+- Nauru, Head of government: kept [Bernard Dowiyogo, President, 1976-12-22, 1978-04-19] by agent; wikidata says [Bernard Dowiyogo, 1976-12-22, 1978-12-19, President]
+- Nauru, Head of government: kept [Bernard Dowiyogo, President, 1989-12-12, 1995-11-22] by agent; wikidata says [Bernard Dowiyogo, 1989, 1995, President]
+- Nauru, Head of government: kept [René Harris, President, 2003-08-08, 2004-06-22] by agent; wikidata says [René Harris, 2003, 2004, President]
+- Nauru, Head of government: kept [René Harris, President, 2003-08-08, 2004-06-22] by agent; wikidata says [Ludwig Scotty, 2004-06-01, 2007-12, President]
+- Nauru, Head of government: kept [Marcus Stephen, President, 2007-12-19, 2011-11-10] by agent; wikidata says [Marcus Stephen, 2007, 2011, President]
+- Nauru, Head of government: kept [Baron Waqa, President, 2013-06-11, 2019-08-27] by agent; wikidata says [Baron Waqa, 2013, 2019, President]
+- Nepal, Head of state: kept [Bidya Devi Bhandari, President, 2015-10-29, 2023-03-13] by agent; wikidata says [Bidya Devi Bhandari, 2015-10-29, 2023, President]
+- Nepal, Head of state: kept [Ram Chandra Paudel, President, 2023-03-13] by agent; wikidata says [Ram Chandra Paudel, 2023, President]
+- Nepal, Head of government: kept [K. P. Sharma Oli, Prime Minister, 2018-02-15, 2021-07-13] by agent; wikidata says [K. P. Sharma Oli, 2018-02-15, 2022-12-26, Prime Minister]
+- Nepal, Head of government: kept [Pushpa Kamal Dahal, Prime Minister, 2022-12-26, 2024-07-15] by agent; wikidata says [Pushpa Kamal Dahal, 2022-12-26, Prime Minister]
+- New Zealand, Head of state: kept [George VI, Monarch, 1936-12-11, 1952-02-06] by agent; wikidata says [Edward VIII, 1936-01-21, 1936-12-12, Monarch]
+- New Zealand, Head of state: kept [George VI, Monarch, 1936-12-11, 1952-02-06] by agent; wikidata says [George VI, 1947, 1952-02-06, Monarch]
+- Nicaragua, Head of state: kept [Daniel Ortega, President, 2007-01-10, 2025-02-18] by agent; wikidata says [Daniel Ortega, 2007-01-10, President]
+- Nicaragua, Head of government: kept [Daniel Ortega, President, 2007-01-10, 2025-02-18] by agent; wikidata says [Daniel Ortega, 2007-01-10, President]
 - North Korea, Head of government: Wikidata has no end date for Kim Jae-ryong, who was followed by Pak Thae-song, so that entry was left out
+- Palestine, Head of government: Wikidata's entry for Mohammad Mustafa (politician) has no start date, so it was left out
+- Palestine, Head of government: kept [Mohammad Shtayyeh, Prime Minister, 2019-04-13, 2024-03-31] by agent; wikidata says [Mohammad Shtayyeh, 2019-03-10, Prime Minister]
+- Paraguay, Head of state: Wikidata's entry for Santiago Peña has no start date, so it was left out
+- Paraguay, Head of state: kept [Santiago Peña, President, 2023-08-15, 2026-11-06] by agent; wikidata says [Santiago Peña, 2023-08-15, 2026-11-05, President]
+- Paraguay, Head of state: kept [Pedro Alliana, President, 2026-11-06] by agent; wikidata says [Pedro Alliana, 2026-11-07, President]
+- Paraguay, Head of government: Wikidata's entry for Santiago Peña has no start date, so it was left out
+- Paraguay, Head of government: kept [Santiago Peña, President, 2023-08-15, 2026-11-06] by agent; wikidata says [Santiago Peña, 2023-08-15, 2026-11-05, President]
+- Paraguay, Head of government: kept [Pedro Alliana, President, 2026-11-06] by agent; wikidata says [Pedro Alliana, 2026-11-07, President]
+- Qatar, Head of state: kept [Khalifa bin Hamad Al Thani, Emir, 1972-02-22, 1995-06-27] by agent; wikidata says [Khalifa bin Hamad Al Thani, 1972-02-22, 1995, Emir]
+- Qatar, Head of state: kept [Hamad bin Khalifa Al Thani, Emir, 1995-06-27, 2013-06-25] by agent; wikidata says [Hamad bin Khalifa Al Thani, 1995, 2013, Emir]
+- Qatar, Head of government: Wikidata's entry for Khalid bin Khalifa bin Abdul Aziz Al Thani has an unusable name, so it was left out
+- Qatar, Head of government: kept [Mohammed bin Abdulrahman Al Thani, Prime Minister, 2023-03-07] by agent; wikidata says [Mohammed bin Abdulrahman bin Jassim Al Thani, 2023, Prime Minister]
+- Saint Kitts and Nevis, Head of government: kept [Timothy Harris, Prime Minister, 2015-02-18, 2022-08-06] by agent; wikidata says [Timothy Harris, 2015-02-18, 2022, Prime Minister]
+- Saint Kitts and Nevis, Head of government: kept [Terrance Drew, Prime Minister, 2022-08-06] by agent; wikidata says [Terrance Drew, 2022, Prime Minister]
+- Saint Vincent and the Grenadines, Head of government: Wikidata's entry for Godwin Friday has no start date, so it was left out
+- Saint Vincent and the Grenadines, Head of government: kept [Ralph Gonsalves, Prime Minister, 2001-03-29, 2025-11-28] by agent; wikidata says [Ralph Gonsalves, 2001-03-28, Prime Minister]
+- Samoa, Head of state: Wikidata has no end date for Tuilaʻepa Saʻilele Malielegaoi, who was followed by Tui Ātua Tupua Tamasese Efi, so that entry was left out
+- Samoa, Head of government: Wikidata has no end date for Tuilaʻepa Saʻilele Malielegaoi, who was followed by Fiamē Naomi Mataʻafa, so that entry was left out
+- Samoa, Head of government: kept [Fiamē Naomi Mataʻafa, Prime Minister, 2021-05-24, 2025-09-16] by agent; wikidata says [Fiamē Naomi Mataʻafa, 2021-05-24, Prime Minister]
+- Senegal, Head of government: kept [Amadou Ba, Prime Minister, 2022-09-17, 2024-03-06] by agent; wikidata says [Macky Sall, 2019-05-14, 2024-04-02, Prime Minister]
+- Senegal, Head of government: kept [Ousmane Sonko, Prime Minister, 2024-04-03, 2026-05-22] by agent; wikidata says [Bassirou Diomaye Faye, 2024-04-02, Prime Minister]
+- Solomon Islands, Head of government: Wikidata's entry for Manasseh Sogavare has no start date, so it was left out
+- Solomon Islands, Head of government: kept [Jeremiah Manele, Prime Minister, 2024-05-02, 2026-05-15] by agent; wikidata says [Jeremiah Manele, 2024-05-02, Prime Minister]
+- South Sudan, Head of state: Wikidata's entry for Salva Kiir has no start date, so it was left out
+- South Sudan, Head of state: kept [Salva Kiir, President, 2011-07-09] by agent; wikidata says [Salva Kiir, 2005-07-09, President]
+- South Sudan, Head of government: Wikidata's entry for Salva Kiir has no start date, so it was left out
+- South Sudan, Head of government: kept [Salva Kiir, President, 2011-07-09] by agent; wikidata says [Salva Kiir, 2005-07-09, President]
+- Sri Lanka, Head of state: kept [Mahinda Rajapaksa, President, 2005-11-19, 2015-01-09] by agent; wikidata says [Mahinda Rajapaksa, 2005, 2015-01-09, President]
+- Sri Lanka, Head of government: kept [Mahinda Rajapaksa, President, 2005-11-19, 2015-01-09] by agent; wikidata says [Mahinda Rajapaksa, 2005, 2015-01-09, President]
+- Sudan, Head of government: kept [Abdalla Hamdok, Prime Minister, 2019-08-21, 2021-10-25] by agent; wikidata says [Abdalla Hamdok, 2019-08-21, Prime Minister]
 - Sweden, Head of government: kept [Ingvar Carlsson, Prime Minister, 1986-03-12, 1991-10-04] by agent; wikidata says [Ingvar Carlsson, 1990-02-27, 1991-10-04, Prime Minister]
 - Sweden, Head of government: kept [Carl Bildt, Prime Minister, 1991-10-04, 1994-10-07] by agent; wikidata says [Carl Bildt, 1991-10-14, 1994-10-07, Prime Minister]
 - Sweden, Head of government: kept [Stefan Löfven, Prime Minister, 2014-10-03, 2021-11-30] by agent; wikidata says [Stefan Löfven, 2014-10-03, 2021-10-30, Prime Minister]
@@ -19,14 +186,73 @@ Written by `python3 -m worldviz update`. The wiki's row was kept each time.
 - Taiwan, Head of government: Wikidata's entry for Chang Chun-hsiung has no start date, so it was left out
 - Taiwan, Head of government: Wikidata's entry for Frank Hsieh has no start date, so it was left out
 - Taiwan, Head of government: Wikidata's entry for Vincent Siew has no start date, so it was left out
+- Tajikistan, Head of state: Wikidata's entry for Emomali Rahmon has no start date, so it was left out
+- Tajikistan, Head of state: kept [Emomali Rahmon, President, 1994-11-16] by agent; wikidata says [Emomali Rahmon, 1994-11-19, President]
+- Tanzania, Head of government: Wikidata's entry for Samia Suluhu Hassan has no start date, so it was left out
+- Thailand, Head of government: Wikidata has no end date for Paetongtarn Shinawatra, who was followed by Phumtham Wechayachai, so that entry was left out
+- Thailand, Head of government: kept [Prem Tinsulanonda, Prime Minister, 1980-03-03, 1988-08-04] by agent; wikidata says [Prem Tinsulanonda, 1986-08-05, 1988-04-29, Prime Minister]
+- Thailand, Head of government: kept [Anand Panyarachun, Prime Minister, 1992-06-10, 1992-09-23] by agent; wikidata says [Anand Panyarachun, 1992-06-10, 1992-10-01, Prime Minister]
+- Thailand, Head of government: kept [Anand Panyarachun, Prime Minister, 1992-06-10, 1992-09-23] by agent; wikidata says [Chuan Leekpai, 1992-09-20, 1995-07-13, Prime Minister]
+- Thailand, Head of government: kept [Chuan Leekpai, Prime Minister, 1992-09-23, 1995-07-13] by agent; wikidata says [Chuan Leekpai, 1992-09-23, 1995-05-19, Prime Minister]
+- Thailand, Head of government: kept [Thaksin Shinawatra, Prime Minister, 2001-02-09, 2006-09-19] by agent; wikidata says [Thaksin Shinawatra, 2001-02-09, 2005-03-11, Prime Minister]
+- Thailand, Head of government: kept [Samak Sundaravej, Prime Minister, 2008-01-29, 2008-09-09] by agent; wikidata says [Samak Sundaravej, 2008-02-06, 2008-09-08, Prime Minister]
+- Thailand, Head of government: kept [Paetongtarn Shinawatra, Prime Minister, 2024-08-16, 2025-08-29] by agent; wikidata says [Paetongtarn Shinawatra, 2024-08-16, 2025-07-01, Prime Minister]
+- Thailand, Head of government: kept [Paetongtarn Shinawatra, Prime Minister, 2024-08-16, 2025-08-29] by agent; wikidata says [Suriya Juangroongruangkit, 2025-07-01, 2025-07-03, Prime Minister]
+- Thailand, Head of government: kept [Paetongtarn Shinawatra, Prime Minister, 2024-08-16, 2025-08-29] by agent; wikidata says [Phumtham Wechayachai, 2025-07-03, Prime Minister]
+- Timor-Leste, Head of government: kept [Mari Alkatiri, Prime Minister, 2017-09-15, 2018-06-22] by agent; wikidata says [Mari Alkatiri, 2017-09-15, 2018, Prime Minister]
+- Timor-Leste, Head of government: kept [Taur Matan Ruak, Prime Minister, 2018-06-22, 2023-07-01] by agent; wikidata says [Taur Matan Ruak, 2018, 2023, Prime Minister]
+- Timor-Leste, Head of government: kept [Xanana Gusmão, Prime Minister, 2023-07-01] by agent; wikidata says [Xanana Gusmão, 2023, Prime Minister]
 - Türkiye, Head of government: Wikidata's entry for Erdal İnönü has no start date, so it was left out
 - Türkiye, Head of government: Wikidata's entry for Yıldırım Akbulut has no start date, so it was left out
 - Türkiye, Head of government: Wikidata's entry for Turgut Özal has no start date, so it was left out
 - Türkiye, Head of government: Wikidata's entry for Bülend Ulusu has no start date, so it was left out
 - Türkiye, Head of government: Wikidata's entry for Süleyman Demirel has no start date, so it was left out
+- Turkmenistan, Head of state: Wikidata's entry for Saparmurat Niyazov has no start date, so it was left out
+- Turkmenistan, Head of government: Wikidata's entry for Saparmurat Niyazov has no start date, so it was left out
+- United Arab Emirates, Head of government: Wikidata's entry for Mohammed bin Rashid Al Maktoum has no start date, so it was left out
 - United Kingdom, Head of state: Wikidata's entry for George V has no start date, so it was left out
+- Uzbekistan, Head of government: kept [Abdulhashim Mutalov, Prime Minister, 1992-01-08, 1995-12-21] by agent; wikidata says [Islam Karimov, 1991-09-01, 2016-09-02, Prime Minister]
+- Uzbekistan, Head of government: kept [Abdulla Aripov, Prime Minister, 2016-12-14] by agent; wikidata says [Shavkat Mirziyoyev, 2016-12-14, Prime Minister]
+- Vanuatu, Head of state: Wikidata's entry for Baldwin Lonsdale has no start date, so it was left out
+- Vanuatu, Head of government: kept [Bob Loughman, Prime Minister, 2020-04-20, 2022-11-04] by agent; wikidata says [Bob Loughman, 2020-04-20, Prime Minister]
+- Venezuela, Head of state: kept [Octavio Lepage, Acting President, 1993-05-21, 1993-06-05] by agent; wikidata says [Octavio Lepage, 1993-05-21, 1994-06-05, President]
+- Venezuela, Head of state: kept [Delcy Rodríguez, Acting President, 2026-01-05] by agent; wikidata says [Delcy Rodríguez, 2026-01-03, President]
+- Venezuela, Head of government: kept [Octavio Lepage, Acting President, 1993-05-21, 1993-06-05] by agent; wikidata says [Octavio Lepage, 1993-05-21, 1994-06-05, President]
+- Venezuela, Head of government: kept [Delcy Rodríguez, Acting President, 2026-01-05] by agent; wikidata says [Delcy Rodríguez, 2026-01-03, President]
+- Vietnam, Head of state: kept [Tô Lâm, President, 2024-05-22, 2024-10-21] by agent; wikidata says [Tô Lâm, 2024-05-22, President]
+- Vietnam, Head of government: kept [Phạm Minh Chính, Prime Minister, 2021-04-05, 2026-04-07] by agent; wikidata says [Phạm Minh Chính, 2021-04-05, Prime Minister]
+- Yemen, Head of state: kept [Ali Abdullah Saleh, President, 1990-05-22, 2012-02-25] by agent; wikidata says [Ali Abdullah Saleh, 1990, 2011, President]
+- Yemen, Head of state: kept [Abdrabbuh Mansur Hadi, President, 2012-02-25, 2022-04-07] by agent; wikidata says [Abdrabbuh Mansour Hadi, 2012, 2022-04-07, President]
+- Yemen, Head of government: kept [Salem Saleh bin Braik, Prime Minister, 2025-05-03, 2026-01-15] by agent; wikidata says [Salem Saleh bin Braik, 2025-05-03, Prime Minister]
+- Austria-Hungary, Presidential elections: not asked yet, because Wikidata was too busy
+- Czechoslovakia, Presidential elections: not asked yet, because Wikidata was too busy
+- East Germany, Presidential elections: not asked yet, because Wikidata was too busy
+- Germany before 1945, Presidential elections: not asked yet, because Wikidata was too busy
+- Kingdom of Montenegro, Presidential elections: not asked yet, because Wikidata was too busy
+- Kingdom of Serbia, Presidential elections: not asked yet, because Wikidata was too busy
+- Ottoman Empire, Presidential elections: not asked yet, because Wikidata was too busy
+- Russian Empire, Presidential elections: not asked yet, because Wikidata was too busy
+- Soviet Russia, Presidential elections: not asked yet, because Wikidata was too busy
+- Yugoslavia, Presidential elections: not asked yet, because Wikidata was too busy
+- Turkmenistan, Leaders' parties: Wikidata names two parties at once for Gurbanguly Berdimuhamedow, so that was left out
+- Armenia, Parliament: Parline lists 105 seats for 2017-04-02 but only 101 were elected, so that election was left out
 - Australia, Parliament: Parline lists 151 seats for 2019-05-18 but only 150 were elected, so that election was left out
+- Bangladesh, Parliament: Parline lists 350 seats for 2014-01-05 but only 300 were elected, so that election was left out
+- Bangladesh, Parliament: Parline lists 350 seats for 2024-01-07 but only 300 were elected, so that election was left out
 - Canada, Parliament: Parline lists 338 seats for 2015-10-19 but only 308 were elected, so that election was left out
+- Comoros, Parliament: Parline lists 33 seats for 2015-01-25 but only 24 were elected, so that election was left out
 - Egypt, Parliament: Parline lists 596 seats for 2015-10-17 but only 568 were elected, so that election was left out
 - Egypt, Parliament: Parline lists 592 seats for 2020-10-24 but only 568 were elected, so that election was left out
+- Kazakhstan, Parliament: Parline lists 107 seats for 2021-01-10 but only 98 were elected, so that election was left out
+- Kiribati, Parliament: Parline lists 45 seats for 2015-12-30 but only 44 were elected, so that election was left out
+- Malta, Parliament: Parline lists 67 seats for 2017-06-03 but only 65 were elected, so that election was left out
+- Mauritius, Parliament: Parline lists 69 seats for 2014-12-10 but only 62 were elected, so that election was left out
+- Mauritius, Parliament: Parline lists 70 seats for 2019-11-07 but only 62 were elected, so that election was left out
+- Philippines, Parliament: Parline lists 318 seats for 2025-05-12 but only 317 were elected, so that election was left out
+- Samoa, Parliament: Parline lists 50 seats for 2016-03-04 but only 49 were elected, so that election was left out
+- Samoa, Parliament: Parline lists 54 seats for 2021-04-09 but only 51 were elected, so that election was left out
+- Sierra Leone, Parliament: Parline lists 132 seats for 2018-03-07 but only 124 were elected, so that election was left out
+- Singapore, Parliament: Parline lists 92 seats for 2015-09-11 but only 89 were elected, so that election was left out
+- Tanzania, Parliament: Parline lists 387 seats for 2025-10-29 but only 377 were elected, so that election was left out
+- Uganda, Parliament: Parline lists 431 seats for 2016-02-18 but only 427 were elected, so that election was left out
 - Thuringia, Parliament: left as it was, because Wikipedia's row does not add up. Thuringia: the parties add up to 85 seats, not 88

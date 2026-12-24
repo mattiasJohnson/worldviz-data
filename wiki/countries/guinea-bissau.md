@@ -101,9 +101,9 @@ A country led by a general, Horta Inta-A Na Man, as transitional president since
 | Artur Sanhá | Party for Social Renewal |  |  | [^wikidata-parties] | feed:parties |
 | Aristides Gomes | Republican Party for Independence and Development |  |  | [^wikidata-parties] | feed:parties |
 | Nuno Gomes Nabiam | Assembly of the People United |  |  | [^wikidata-parties] | feed:parties |
+| Ilídio Vieira Té | Party for Social Renewal |  |  | [^party-ilidio-vieira-te] | agent |
 | Kumba Yala | Party for Social Renewal | 1992 |  | [^wikidata-parties] | feed:parties |
 | João Bernardo Vieira | Independent | 2005 |  | [^wikidata-parties] | feed:parties |
-| Ilídio Vieira Té | Party for Social Renewal |  |  | [^party-ilidio-vieira-te] | agent |
 
 ## Party positions
 

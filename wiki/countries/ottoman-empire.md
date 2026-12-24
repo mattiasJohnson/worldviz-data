@@ -60,6 +60,15 @@ The empire that came before modern Turkey. The sultanate ended in 1922.[^about]
 | Damat Ferid Pasha | Grand Vizier | 1920-04-05 | 1920-10-21 | [^wikidata-p6-earlier] | feed:wikidata |
 | Ahmet Tevfik Pasha | Grand Vizier | 1920-10-21 | 1922-11-01 | [^wikidata-p6-earlier] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Kâmil Pasha | Freedom and Accord Party |  | 1919 | [^wikidata-parties] | feed:parties |
+| Mahmud Shevket Pasha | Committee of Union and Progress |  | 1918 | [^wikidata-parties] | feed:parties |
+| Said Halim Pasha | Committee of Union and Progress |  | 1918 | [^wikidata-parties] | feed:parties |
+| Talaat Pasha | Committee of Union and Progress |  | 1918 | [^wikidata-parties] | feed:parties |
+
 [^hamid]: [Wikipedia: Abdul Hamid II](https://en.wikipedia.org/wiki/Abdul_Hamid_II) "from 1876 to 1909, and the last sultan to exert effective control over the fracturing state" (checked 2026-12-23 by agent)
 [^hamid-end]: [Wikipedia: Committee of Union and Progress](https://en.wikipedia.org/wiki/Committee_of_Union_and_Progress) "In 1908 the Unionists revolted in the Young Turk Revolution , and forced Abdul Hamid to re-instate the Constitution" (checked 2026-12-23 by agent)
 [^pashas]: [Wikipedia: Three Pashas](https://en.wikipedia.org/wiki/Three_Pashas) "The triumvirate consisted of Mehmed Talaat Pasha , the Grand Vizier (prime minister) and Minister of the Interior ; Ismail Enver Pasha , the Minister of War and Commander-in-Chief to the Sultan; and Ahmed Djemal Pasha" (checked 2026-12-23 by agent)
@@ -70,3 +79,4 @@ The empire that came before modern Turkey. The sultanate ended in 1922.[^about]
 [^irade]: [Wikipedia: Abdul Hamid II](https://en.wikipedia.org/wiki/Abdul_Hamid_II) "On 24 July an irade announced the restoration of the suspended constitution of 1876" (checked 2026-12-23 by agent)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Sultan)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15315411%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Grand Vizier)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15063567%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Ottoman Empire](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ367997%20wd%3AQ722306%20wd%3AQ2034890%20wd%3AQ315888%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)

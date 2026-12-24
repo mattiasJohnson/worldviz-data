@@ -81,8 +81,8 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 | Bouasone Bouphavanh | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
 | Thongsing Thammavong | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
 | Phankham Viphavanh | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
-| Khamtai Siphandone | Lao People's Revolutionary Party | 1955 | 2006 | [^wikidata-parties] | feed:parties |
 | Saleumxay Kommasith | Lao People's Revolutionary Party |  |  | [^party-saleumxay-kommasith] | agent |
+| Khamtai Siphandone | Lao People's Revolutionary Party | 1955 | 2006 | [^wikidata-parties] | feed:parties |
 
 ## Parliament
 

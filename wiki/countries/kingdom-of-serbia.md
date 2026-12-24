@@ -40,6 +40,17 @@ Serbia before it became part of Yugoslavia on 1 December 1918.[^about]
 | Marko Trifković | Prime Minister | 1912-07-01 | 1912-09-12 | [^wikidata-p6-earlier] | feed:wikidata |
 | Nikola Pašić | Prime Minister | 1912-09-12 | 1918-12-01 | [^pasic-1912] | agent |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Milutin Garašanin | Serbian Progressive Party |  |  | [^wikidata-parties] | feed:parties |
+| Jovan Ristić | Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Nikola Pašić | People's Radical Party |  | 1945-11-30 | [^wikidata-parties] | feed:parties |
+| Lazar Dokić | People's Radical Party |  | 1945-11-30 | [^wikidata-parties] | feed:parties |
+| Petar Velimirović | People's Radical Party |  | 1945-11-30 | [^wikidata-parties] | feed:parties |
+| Marko Trifković | People's Radical Party |  | 1945-11-30 | [^wikidata-parties] | feed:parties |
+
 [^parliamentary]: [Wikipedia: Peter I of Serbia](https://en.wikipedia.org/wiki/Peter_I_of_Serbia) "parliamentary democracy that, in spite of certain influence of military cliques in political life, functioned properly ... The governments were chosen from the parliamentary majority" (checked 2026-12-23 by agent)
 [^occupied]: [Wikipedia: Serbian campaign](https://en.wikipedia.org/wiki/Serbian_campaign) "Mackensen declared an end to the campaign on 24 November 1915. Serbia was then occupied and divided" (checked 2026-12-23 by agent)
 [^about]: [Wikipedia: Kingdom of Serbia](https://en.wikipedia.org/wiki/Kingdom_of_Serbia) "On 1 December 1918, Serbia united with the newly created State of Slovenes, Croats, and Serbs to form a new southern Slav state" (checked 2026-12-23 by agent)
@@ -52,3 +63,4 @@ Serbia before it became part of Yugoslavia on 1 December 1918.[^about]
 [^pasic-1906]: [Wikipedia: Nikola Pašić](https://en.wikipedia.org/wiki/Nikola_Pa%C5%A1i%C4%87) "In office 29 April 1906 – 20 July 1908" (checked 2026-12-23 by agent)
 [^pasic-1909]: [Wikipedia: Nikola Pašić](https://en.wikipedia.org/wiki/Nikola_Pa%C5%A1i%C4%87) "In office 24 October 1909 – 4 July 1911" (checked 2026-12-23 by agent)
 [^pasic-1912]: [Wikipedia: Nikola Pašić](https://en.wikipedia.org/wiki/Nikola_Pa%C5%A1i%C4%87) "Prime Minister of Serbia In office 12 September 1912 – 1 December 1918" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Kingdom of Serbia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ3858110%20wd%3AQ391573%20wd%3AQ313843%20wd%3AQ5623169%20wd%3AQ435932%20wd%3AQ11770378%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)

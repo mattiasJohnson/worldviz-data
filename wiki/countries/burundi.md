@@ -96,8 +96,8 @@ A republic where the president appoints military commanders, provincial governor
 | Anatole Kanyenkiko | Union for National Progress |  |  | [^wikidata-parties] | feed:parties |
 | Antoine Nduwayo | Union for National Progress |  |  | [^wikidata-parties] | feed:parties |
 | Pascal-Firmin Ndimira | Union for National Progress |  |  | [^wikidata-parties] | feed:parties |
-| Cyprien Ntaryamira | Front for Democracy in Burundi | 1986 |  | [^wikidata-parties] | feed:parties |
 | Évariste Ndayishimiye | CNDD–FDD |  |  | [^party-evariste-ndayishimiye] | agent |
+| Cyprien Ntaryamira | Front for Democracy in Burundi | 1986 |  | [^wikidata-parties] | feed:parties |
 
 ## Party positions
 

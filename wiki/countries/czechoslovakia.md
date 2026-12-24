@@ -72,6 +72,31 @@ A former state that split into Czechia and Slovakia at the end of 1992.[^about]
 | Marián Čalfa | Prime Minister | 1989-12-07 | 1992-07-02 | [^wikidata-p6] | feed:wikidata |
 | Jan Stráský | Prime Minister | 1992-07-02 | 1992-12-31 | [^wikidata-p6] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Edvard Beneš | Czech National Social Party |  |  | [^wikidata-parties] | feed:parties |
+| Emil Hácha | National Partnership |  | 1945-05 | [^wikidata-parties] | feed:parties |
+| Klement Gottwald | Communist Party of Czechoslovakia |  | 1992-04-23 | [^wikidata-parties] | feed:parties |
+| Antonín Novotný | Communist Party of Czechoslovakia |  | 1992-04-23 | [^wikidata-parties] | feed:parties |
+| Ludvík Svoboda | Communist Party of Czechoslovakia |  | 1992-04-23 | [^wikidata-parties] | feed:parties |
+| Vlastimil Tusar | Social Democracy |  |  | [^wikidata-parties] | feed:parties |
+| Antonín Švehla | Republican Party of Farmers and Peasants |  | 1938 | [^wikidata-parties] | feed:parties |
+| Jan Malypetr | Republican Party of Farmers and Peasants |  | 1938 | [^wikidata-parties] | feed:parties |
+| Jan Syrový | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Jan Šrámek | KDU-ČSL |  |  | [^wikidata-parties] | feed:parties |
+| Viliam Široký | Communist Party of Czechoslovakia |  | 1992-04-23 | [^wikidata-parties] | feed:parties |
+| Jozef Lenárt | Communist Party of Czechoslovakia |  | 1992-04-23 | [^wikidata-parties] | feed:parties |
+| Lubomír Štrougal | Communist Party of Czechoslovakia |  | 1992-04-23 | [^wikidata-parties] | feed:parties |
+| František Udržal | Republican Party of Farmers and Peasants | 1897 | 1938 | [^wikidata-parties] | feed:parties |
+| Antonín Zápotocký | Communist Party of Czechoslovakia | 1921 | 1992-04-23 | [^wikidata-parties] | feed:parties |
+| Gustáv Husák | Communist Party of Czechoslovakia | 1933 | 1992-04-23 | [^wikidata-parties] | feed:parties |
+| Oldřich Černík | Communist Party of Czechoslovakia | 1945 | 1970 | [^wikidata-parties] | feed:parties |
+| Ladislav Adamec | Communist Party of Czechoslovakia | 1946 | 1992-04-23 | [^wikidata-parties] | feed:parties |
+| Václav Havel | Civic Forum | 1989 | 1991 | [^wikidata-parties] | feed:parties |
+| Jan Stráský | Civic Democratic Party | 1991 | 1998 | [^wikidata-parties] | feed:parties |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -102,3 +127,4 @@ A former state that split into Czechia and Slovakia at the end of 1992.[^about]
 [^wikidata-p35]: [Wikidata: Czechoslovakia, head of state](https://www.wikidata.org/wiki/Q33946#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Czechoslovakia, head of government](https://www.wikidata.org/wiki/Q33946#P6) (checked 2026-12-23 by feed:wikidata)
 [^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "Treaty disestablished 1 July 1991 ... the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of ... Czechoslovak Republic" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Czechoslovakia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ152274%20wd%3AQ156502%20wd%3AQ296054%20wd%3AQ371854%20wd%3AQ156494%20wd%3AQ310000%20wd%3AQ157651%20wd%3AQ36233%20wd%3AQ2666912%20wd%3AQ164312%20wd%3AQ2756999%20wd%3AQ1682037%20wd%3AQ974542%20wd%3AQ694849%20wd%3AQ1399968%20wd%3AQ465455%20wd%3AQ555701%20wd%3AQ683269%20wd%3AQ725653%20wd%3AQ983583%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)

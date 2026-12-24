@@ -82,7 +82,7 @@ A republic where the prime minister runs the government and the president has a 
 | Titu Maiorescu | Prime Minister | 1912 | 1913 | [^wikidata-p6-earlier] | feed:wikidata |
 | Ion I. C. Brătianu | Prime Minister | 1914-01-16 | 1918-02-09 | [^wikidata-p6-earlier] | feed:wikidata |
 | Alexandru Averescu | Prime Minister | 1918-02-09 | 1918-03-15 | [^wikidata-p6-earlier] | feed:wikidata |
-| Alexandru Marghiloman | Prime Minister | 1918-03-05 | 1918-10-23 | [^wikidata-p6-earlier] | feed:wikidata |
+| Alexandru Marghiloman | Prime Minister | 1918-03-18 | 1918-10-23 | [^wikidata-p6-earlier] | feed:wikidata |
 | Ion I. C. Brătianu | Prime Minister | 1918-11-29 | 1919-10-01 | [^wikidata-p6-earlier] | feed:wikidata |
 | Artur Văitoianu | Prime Minister | 1919-10-01 | 1919-12-09 | [^wikidata-p6-earlier] | feed:wikidata |
 | Alexandru Vaida-Voevod | Prime Minister | 1919-12-01 | 1920-03-12 | [^wikidata-p6-earlier] | feed:wikidata |
@@ -160,12 +160,21 @@ A republic where the prime minister runs the government and the president has a 
 | Ioan Emanoil Florescu | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
 | Dimitrie Sturdza | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
 | Petre S. Aurelian | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Gheorghe Grigore Cantacuzino | Conservative Party |  | 1918 | [^wikidata-parties] | feed:parties |
+| Petre P. Carp | Conservative Party |  | 1918 | [^wikidata-parties] | feed:parties |
+| Ion I. C. Brătianu | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Titu Maiorescu | Conservative Party |  | 1918 | [^wikidata-parties] | feed:parties |
+| Alexandru Averescu | People's Party |  | 1938 | [^wikidata-parties] | feed:parties |
+| Artur Văitoianu | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
 | Take Ionescu | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Vintilă Brătianu | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
+| Iuliu Maniu | National Peasants' Party |  | 1947-07-29 | [^wikidata-parties] | feed:parties |
 | Nicolae Iorga | Democratic Nationalist Party |  | 1946 | [^wikidata-parties] | feed:parties |
 | Ion G. Duca | National Liberal Party |  | 1947 | [^wikidata-parties] | feed:parties |
 | Gheorghe Tătărescu | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
 | Patriarch Miron | National Renaissance Front |  | 1940-09-06 | [^wikidata-parties] | feed:parties |
 | Constantin Argetoianu | National Renaissance Front |  | 1940-09-06 | [^wikidata-parties] | feed:parties |
+| Ion Antonescu | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Constantin Sănătescu | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Manea Mănescu | Romanian Communist Party |  | 1989-12-22 | [^wikidata-parties] | feed:parties |
 | Ilie Verdeț | Romanian Communist Party |  | 1989-12-22 | [^wikidata-parties] | feed:parties |
@@ -174,7 +183,9 @@ A republic where the prime minister runs the government and the president has a 
 | Radu Vasile | Christian Democratic National Peasants' Party |  | 2000 | [^wikidata-parties] | feed:parties |
 | Mugur Isărescu | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Victor Ponta | Social Democratic Party |  | 2017 | [^wikidata-parties] | feed:parties |
+| Sorin Cîmpeanu | Alliance of Liberals and Democrats |  | 2017 | [^wikidata-parties] | feed:parties |
 | Dacian Cioloș | Independent |  | 2018-12 | [^wikidata-parties] | feed:parties |
+| Mihai Fifor | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
 | Viorica Dăncilă | Social Democratic Party |  | 2022 | [^wikidata-parties] | feed:parties |
 | Florin Cîțu | National Liberal Party |  |  | [^wikidata-parties] | feed:parties |
 | Luca Niculescu | Independent |  |  | [^wikidata-parties] | feed:parties |
@@ -401,7 +412,7 @@ A republic where the prime minister runs the government and the president has a 
 [^symbolic]: [Wikipedia: Politics of Romania](https://en.wikipedia.org/wiki/Politics_of_Romania) "the President , according to the Constitution, holds a more symbolic role" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Romania](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ218%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2025-05-18]: [Wikipedia: 2025 Romanian presidential election](https://en.wikipedia.org/wiki/2025_Romanian_presidential_election) "held in Romania on 4 May 2025, with a second round on 18 May 2025 ... Nicușor Dan and George Simion were the two candidates who advanced to the second round, in which the former was victorious" (checked 2026-12-23 by agent)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Romania](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ612177%20wd%3AQ317313%20wd%3AQ362380%20wd%3AQ294072%20wd%3AQ309993%20wd%3AQ80504%20wd%3AQ189575%20wd%3AQ701484%20wd%3AQ18538164%20wd%3AQ11163124%20wd%3AQ153047%20wd%3AQ928939%20wd%3AQ539251%20wd%3AQ538455%20wd%3AQ711113%20wd%3AQ554730%20wd%3AQ1119350%20wd%3AQ1243658%20wd%3AQ313581%20wd%3AQ1377596%20wd%3AQ1842040%20wd%3AQ2268352%20wd%3AQ1127788%20wd%3AQ368100%20wd%3AQ380909%20wd%3AQ322985%20wd%3AQ513406%20wd%3AQ316823%20wd%3AQ126660%20wd%3AQ126671%20wd%3AQ370856%20wd%3AQ357004%20wd%3AQ255022%20wd%3AQ271966%20wd%3AQ207473%20wd%3AQ267857%20wd%3AQ57692%20wd%3AQ929248%20wd%3AQ19003460%20wd%3AQ12735517%20wd%3AQ9368300%20wd%3AQ671955%20wd%3AQ28035183%20wd%3AQ28950289%20wd%3AQ21179176%20wd%3AQ1151156%20wd%3AQ121140873%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Romania](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ612177%20wd%3AQ317313%20wd%3AQ362380%20wd%3AQ294072%20wd%3AQ309993%20wd%3AQ80504%20wd%3AQ189575%20wd%3AQ701484%20wd%3AQ18538164%20wd%3AQ11163124%20wd%3AQ153047%20wd%3AQ928939%20wd%3AQ539251%20wd%3AQ538455%20wd%3AQ711113%20wd%3AQ554730%20wd%3AQ1119350%20wd%3AQ2002136%20wd%3AQ438418%20wd%3AQ462175%20wd%3AQ342564%20wd%3AQ58285%20wd%3AQ111805%20wd%3AQ1243658%20wd%3AQ1827008%20wd%3AQ462164%20wd%3AQ313581%20wd%3AQ1377596%20wd%3AQ1842040%20wd%3AQ2268352%20wd%3AQ1127788%20wd%3AQ152030%20wd%3AQ368100%20wd%3AQ380909%20wd%3AQ322985%20wd%3AQ513406%20wd%3AQ316823%20wd%3AQ126660%20wd%3AQ126671%20wd%3AQ370856%20wd%3AQ357004%20wd%3AQ255022%20wd%3AQ271966%20wd%3AQ207473%20wd%3AQ267857%20wd%3AQ1151156%20wd%3AQ57692%20wd%3AQ21095867%20wd%3AQ929248%20wd%3AQ19003460%20wd%3AQ12735517%20wd%3AQ30349022%20wd%3AQ9368300%20wd%3AQ671955%20wd%3AQ28950289%20wd%3AQ28035183%20wd%3AQ21179176%20wd%3AQ121140873%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)
 [^carol]: [Wikipedia: Carol II of Romania](https://en.wikipedia.org/wiki/Carol_II_of_Romania) "Carol established a royal dictatorship in 1938 by suspending the 1923 constitution , abolishing all political parties" (checked 2026-12-23 by agent)
 [^carol-dates]: [Wikipedia: Carol II of Romania](https://en.wikipedia.org/wiki/Carol_II_of_Romania) "King of Romania Reign 8 June 1930 – 6 September 1940" (checked 2026-12-23 by agent)
 [^antonescu]: [Wikipedia: Kingdom of Romania](https://en.wikipedia.org/wiki/Kingdom_of_Romania) "only to become a military dictatorship under Ion Antonescu in 1940 after the forced abdication of King Carol II, with his successor, King Michael I being a figurehead with no effective political power" (checked 2026-12-23 by agent)
@@ -415,7 +426,7 @@ A republic where the prime minister runs the government and the president has a 
 [^carol-i-dates]: [Wikipedia: Carol I of Romania](https://en.wikipedia.org/wiki/Carol_I_of_Romania) "King of Romania Reign 15 March 1881 – 10 October 1914" (checked 2026-12-23 by agent)
 [^king-names]: [Wikipedia: 1866 Constitution of Romania](https://en.wikipedia.org/wiki/1866_Constitution_of_Romania) "the Prince/King appointed the prime minister, who then organized elections" (checked 2026-12-23 by agent)
 [^carol-coup]: [Wikipedia: Carol II of Romania](https://en.wikipedia.org/wiki/Carol_II_of_Romania) "On 10 February 1938, Carol suspended the Constitution and seized emergency powers" (checked 2026-12-23 by agent)
-[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15304810%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15304810%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-24 by feed:wikidata)
 [^worldbank-growth]: [World Bank: GDP growth, Romania](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-inflation]: [World Bank: Inflation, Romania](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-unemployment]: [World Bank: Unemployment, Romania](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=RO) (checked 2026-12-23 by feed:worldbank)

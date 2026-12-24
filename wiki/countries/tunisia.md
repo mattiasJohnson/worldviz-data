@@ -89,6 +89,7 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 | Elyes Fakhfakh | Democratic Forum for Labour and Liberties |  |  | [^wikidata-parties] | feed:parties |
 | Najla Bouden | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Ahmed Hachani | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Kais Saied | Independent |  |  | [^party-kais-saied] | agent |
 | Zine El Abidine Ben Ali | Socialist Destourian Party | 1986 | 1988 | [^wikidata-parties] | feed:parties |
 | Zine El Abidine Ben Ali | Democratic Constitutional Rally | 1988 | 2011 | [^wikidata-parties] | feed:parties |
 | Hamed Karoui | Democratic Constitutional Rally | 1988 | 2011 | [^wikidata-parties] | feed:parties |
@@ -96,7 +97,6 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 | Beji Caid Essebsi | Nidaa Tounes | 2012 | 2019 | [^wikidata-parties] | feed:parties |
 | Youssef Chahed | Nidaa Tounes | 2012 | 2019 | [^wikidata-parties] | feed:parties |
 | Youssef Chahed | Tahya Tounes | 2019 |  | [^wikidata-parties] | feed:parties |
-| Kais Saied | Independent |  |  | [^party-kais-saied] | agent |
 
 ## Parliament
 

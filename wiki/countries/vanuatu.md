@@ -116,9 +116,9 @@ A republic where the prime minister and the council of ministers govern, while t
 | Charlot Salwai | Reunification Movement for Change |  |  | [^wikidata-parties] | feed:parties |
 | Bob Loughman | Vanua'aku Pati |  |  | [^wikidata-parties] | feed:parties |
 | Ishmael Kalsakau | Union of Moderate Parties |  |  | [^wikidata-parties] | feed:parties |
+| Jotham Napat | Leaders Party of Vanuatu |  |  | [^party-jotham-napat] | agent |
 | Maxime Carlot Korman | Vanuatu Republican Party | 1998 |  | [^wikidata-parties] | feed:parties |
 | Sato Kilman | People's Progressive Party | 2001 |  | [^wikidata-parties] | feed:parties |
-| Jotham Napat | Leaders Party of Vanuatu |  |  | [^party-jotham-napat] | agent |
 
 ## Party positions
 

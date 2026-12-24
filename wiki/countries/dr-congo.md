@@ -39,7 +39,6 @@ A republic where the elected president commands the armed forces and appoints go
 | Joseph Kasa-Vubu | President | 1960-07-01 | 1965-11-24 | [^wikidata-p35-earlier] | feed:wikidata |
 | Mobutu Sese Seko | President | 1965-11-24 | 1997-05-16 | [^wikidata-p35-earlier] | feed:wikidata |
 | Laurent-Désiré Kabila | President | 1997-05-16 | 2001-01-16 | [^wikidata-p35-earlier] | feed:wikidata |
-| Eddy Kapend | President | 2001-01-16 | 2001-01-17 | [^wikidata-p35-earlier] | feed:wikidata |
 | Joseph Kabila | President | 2001-01-26 | 2019-01-24 | [^wikidata-p35] | feed:wikidata |
 | Félix Tshisekedi | President | 2019-01-24 |  | [^wikidata-p35] | feed:wikidata |
 
@@ -361,7 +360,7 @@ A republic where the elected president commands the armed forces and appoints go
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, DR Congo](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=CD) (checked 2026-12-23 by feed:worldbank)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: DR Congo, head of state](https://www.wikidata.org/wiki/Q974#P35) (checked 2026-12-23 by feed:wikidata)
-[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3409199%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3409199%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-24 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: DR Congo, head of government](https://www.wikidata.org/wiki/Q974#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3401753%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^sylvestre-ilunga]: [Wikipedia: Sylvestre Ilunga](https://en.wikipedia.org/wiki/Sylvestre_Ilunga) "Prime Minister of the Democratic Republic of the Congo In office 7 September 2019 – 26 April 2021" (checked 2026-12-23 by agent)

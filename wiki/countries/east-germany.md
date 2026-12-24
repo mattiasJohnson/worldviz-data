@@ -48,6 +48,19 @@ A former state that joined West Germany on 3 October 1990. The leader of the Soc
 | Lothar de Maizière | Chairman of the Council of Ministers | 1990 | 1990 | [^wikidata-p6] | feed:wikidata |
 | Lothar de Maizière | Chairman of the Council of Ministers | 1990-04-12 | 1990-10-02 | [^wikidata-p6-earlier] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Willi Stoph | Socialist Unity Party of Germany |  | 1989-12-16 | [^wikidata-parties] | feed:parties |
+| Erich Honecker | Socialist Unity Party of Germany |  | 1989-10-18 | [^wikidata-parties] | feed:parties |
+| Egon Krenz | Socialist Unity Party of Germany |  | 1989-12-16 | [^wikidata-parties] | feed:parties |
+| Sabine Bergmann-Pohl | Christian Democratic Union of Germany |  |  | [^wikidata-parties] | feed:parties |
+| Horst Sindermann | Socialist Unity Party of Germany |  | 1989-12-16 | [^wikidata-parties] | feed:parties |
+| Lothar de Maizière | Christian Democratic Union |  | 1990-10-03 | [^wikidata-parties] | feed:parties |
+| Walter Ulbricht | Socialist Unity Party of Germany | 1946 | 1973 | [^wikidata-parties] | feed:parties |
+| Hans Modrow | Party of Democratic Socialism | 1989 | 2007 | [^wikidata-parties] | feed:parties |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -68,3 +81,4 @@ A former state that joined West Germany on 3 October 1990. The leader of the Soc
 [^wikidata-p6]: [Wikidata: East Germany, head of government](https://www.wikidata.org/wiki/Q16957#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Chairman of the Council of Ministers)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2335229%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of ... German Democratic Republic (officially withdrew on 24 September 1990" (checked 2026-12-23 by agent)
+[^wikidata-parties]: [Wikidata: party membership of leaders, East Germany](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ2628%20wd%3AQ2610%20wd%3AQ2607%20wd%3AQ2602%20wd%3AQ57232%20wd%3AQ57896%20wd%3AQ57241%20wd%3AQ57412%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)

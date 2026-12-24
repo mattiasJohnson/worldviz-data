@@ -166,6 +166,21 @@ A parliamentary republic led in practice by the prime minister.[^power]
 | Giuseppe Saragat | Italian Democratic Socialist Party |  | 1998 | [^wikidata-parties] | feed:parties |
 | Giovanni Leone | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
 | Sandro Pertini | Italian Socialist Party |  | 1994-11-12 | [^wikidata-parties] | feed:parties |
+| Agostino Depretis | Historical Left |  | 1922 | [^wikidata-parties] | feed:parties |
+| Francesco Crispi | Historical Left |  | 1922 | [^wikidata-parties] | feed:parties |
+| Antonio Starabba, Marchese di Rudinì | Historical Right |  | 1912 | [^wikidata-parties] | feed:parties |
+| Luigi Pelloux | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Giuseppe Saracco | Historical Left |  | 1922 | [^wikidata-parties] | feed:parties |
+| Giuseppe Zanardelli | Historical Left |  | 1922 | [^wikidata-parties] | feed:parties |
+| Tommaso Tittoni | Historical Right |  | 1912 | [^wikidata-parties] | feed:parties |
+| Alessandro Fortis | Historical Left |  | 1922 | [^wikidata-parties] | feed:parties |
+| Luigi Luzzatti | Historical Right |  | 1912 | [^wikidata-parties] | feed:parties |
+| Antonio Salandra | Italian Liberal Party |  | 1994-02-06 | [^wikidata-parties] | feed:parties |
+| Paolo Boselli | Italian Liberal Party |  | 1994-02-06 | [^wikidata-parties] | feed:parties |
+| Francesco Saverio Nitti | Italian Radical Party |  | 1922-04-26 | [^wikidata-parties] | feed:parties |
+| Luigi Facta | Italian Liberal Party |  | 1994-02-06 | [^wikidata-parties] | feed:parties |
+| Pietro Badoglio | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ferruccio Parri | Action Party |  | 1947-04-25 | [^wikidata-parties] | feed:parties |
 | Giuseppe Pella | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
 | Amintore Fanfani | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
 | Mario Scelba | Christian Democracy |  | 1994-01-18 | [^wikidata-parties] | feed:parties |
@@ -182,6 +197,9 @@ A parliamentary republic led in practice by the prime minister.[^power]
 | Lamberto Dini | The People of Freedom |  | 2013-11-16 | [^wikidata-parties] | feed:parties |
 | Giuseppe Conte | Independent |  | 2021 | [^wikidata-parties] | feed:parties |
 | Mario Draghi | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Ivanoe Bonomi | Italian Reformist Socialist Party | 1912 | 1924 | [^wikidata-parties] | feed:parties |
+| Benito Mussolini | National Fascist Party | 1921 | 1943 | [^wikidata-parties] | feed:parties |
+| Ivanoe Bonomi | Labour Democratic Party | 1943 | 1947 | [^wikidata-parties] | feed:parties |
 | Francesco Cossiga | Christian Democracy | 1945 | 1994-01-18 | [^wikidata-parties] | feed:parties |
 | Ciriaco De Mita | Christian Democracy | 1956 | 1994 | [^wikidata-parties] | feed:parties |
 | Silvio Berlusconi | Forza Italia | 1994-01-18 | 2009-03-27 | [^wikidata-parties] | feed:parties |
@@ -402,7 +420,7 @@ A parliamentary republic led in practice by the prime minister.[^power]
 [^power]: [Wikipedia: Prime Minister of Italy](https://en.wikipedia.org/wiki/Prime_Minister_of_Italy) "In practice, the prime minister is the country's political leader and de facto chief executive." (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Italy](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ38%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^election-2022-01-29]: [Wikipedia: 2022 Italian presidential election](https://en.wikipedia.org/wiki/2022_Italian_presidential_election) "held in Rome between 24 and 29 January 2022 ... culminating in incumbent president Sergio Mattarella being confirmed for a second term" (checked 2026-12-23 by agent)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Italy](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153832%20wd%3AQ1245%20wd%3AQ1242%20wd%3AQ1241%20wd%3AQ1240%20wd%3AQ1238%20wd%3AQ1235%20wd%3AQ1233%20wd%3AQ1230%20wd%3AQ1220%20wd%3AQ3956186%20wd%3AQ320963%20wd%3AQ273228%20wd%3AQ367342%20wd%3AQ366104%20wd%3AQ314004%20wd%3AQ171834%20wd%3AQ316288%20wd%3AQ312058%20wd%3AQ434786%20wd%3AQ332709%20wd%3AQ192818%20wd%3AQ336259%20wd%3AQ316226%20wd%3AQ202209%20wd%3AQ11860%20wd%3AQ208100%20wd%3AQ47602%20wd%3AQ47904%20wd%3AQ674957%20wd%3AQ47563%20wd%3AQ1071031%20wd%3AQ53844829%20wd%3AQ294460%20wd%3AQ451791%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Italy](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153832%20wd%3AQ1245%20wd%3AQ1242%20wd%3AQ1241%20wd%3AQ1240%20wd%3AQ1238%20wd%3AQ1235%20wd%3AQ1233%20wd%3AQ1230%20wd%3AQ1220%20wd%3AQ3956186%20wd%3AQ356711%20wd%3AQ332626%20wd%3AQ605268%20wd%3AQ534227%20wd%3AQ739031%20wd%3AQ552220%20wd%3AQ537144%20wd%3AQ728920%20wd%3AQ710026%20wd%3AQ354715%20wd%3AQ471232%20wd%3AQ367132%20wd%3AQ313717%20wd%3AQ431330%20wd%3AQ23559%20wd%3AQ200085%20wd%3AQ471315%20wd%3AQ320963%20wd%3AQ273228%20wd%3AQ367342%20wd%3AQ366104%20wd%3AQ314004%20wd%3AQ171834%20wd%3AQ316288%20wd%3AQ312058%20wd%3AQ434786%20wd%3AQ332709%20wd%3AQ192818%20wd%3AQ336259%20wd%3AQ316226%20wd%3AQ202209%20wd%3AQ11860%20wd%3AQ208100%20wd%3AQ47602%20wd%3AQ47904%20wd%3AQ674957%20wd%3AQ47563%20wd%3AQ1071031%20wd%3AQ53844829%20wd%3AQ294460%20wd%3AQ451791%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)
 [^stands-brothers-of-italy]: [Wikipedia: Brothers of Italy](https://en.wikipedia.org/wiki/Brothers_of_Italy) "have variously described FdI's political position as right-wing, radical right, as well as far-right" (checked 2026-12-23 by agent)
 [^kingdom]: [Wikipedia: Kingdom of Italy](https://en.wikipedia.org/wiki/Kingdom_of_Italy) "The King of Italy was formally the holder of state power, but he could only exercise the right of legislation in conjunction with the national parliament, and the government was de facto responsible to parliament." (checked 2026-12-23 by agent)
 [^mussolini]: [Wikipedia: Prime Minister of Italy](https://en.wikipedia.org/wiki/Prime_Minister_of_Italy) "From 1925 to 1943 during the Italian fascist regime, the position was transformed into the dictatorial position ... held by Benito Mussolini" (checked 2026-12-23 by agent)

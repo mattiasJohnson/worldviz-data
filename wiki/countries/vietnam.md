@@ -90,10 +90,10 @@ A one-party state, where the general secretary of the Communist Party is the cou
 | Phan Văn Khải | Communist Party of Vietnam |  |  | [^wikidata-parties] | feed:parties |
 | Nguyễn Tấn Dũng | Communist Party of Vietnam |  |  | [^wikidata-parties] | feed:parties |
 | Phạm Minh Chính | Communist Party of Vietnam |  |  | [^wikidata-parties] | feed:parties |
+| Lê Minh Hưng | Communist Party of Vietnam |  |  | [^party-le-minh-hung] | agent |
 | Nguyễn Hữu Thọ | Communist Party of Vietnam | 1949 |  | [^wikidata-parties] | feed:parties |
 | Đặng Thị Ngọc Thịnh | Communist Party of Vietnam | 1979-11-19 |  | [^wikidata-parties] | feed:parties |
 | Tô Lâm | Communist Party of Vietnam | 1981 |  | [^wikidata-parties] | feed:parties |
-| Lê Minh Hưng | Communist Party of Vietnam |  |  | [^party-le-minh-hung] | agent |
 
 ## Parliament
 

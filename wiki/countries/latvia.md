@@ -92,8 +92,19 @@ A republic where the prime minister and cabinet govern, while the president's ro
 
 | Name | Party | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Pauls Kalniņš | Latvian Social Democratic Workers' Party |  | 1934-05 | [^wikidata-parties] | feed:parties |
+| Gustavs Zemgals | Democratic Centre |  | 1934 | [^wikidata-parties] | feed:parties |
+| Alberts Kviesis | Latvian Peasant Union |  | 1934 | [^wikidata-parties] | feed:parties |
 | Valdis Zatlers | Reform Party |  | 2015 | [^wikidata-parties] | feed:parties |
 | Raimonds Vējonis | Latvian Green Party |  |  | [^wikidata-parties] | feed:parties |
+| Zigfrīds Anna Meierovics | Latvian Peasant Union |  | 1934 | [^wikidata-parties] | feed:parties |
+| Jānis Pauļuks | Latvian Peasant Union |  | 1934 | [^wikidata-parties] | feed:parties |
+| Hugo Celmiņš | Latvian Peasant Union |  | 1934 | [^wikidata-parties] | feed:parties |
+| Arturs Alberings | Latvian Peasant Union |  | 1934 | [^wikidata-parties] | feed:parties |
+| Marģers Skujenieks | Latvian Social Democratic Workers' Party |  | 1934-05 | [^wikidata-parties] | feed:parties |
+| Pēteris Juraševskis | Democratic Centre |  | 1934 | [^wikidata-parties] | feed:parties |
+| Ādolfs Bļodnieks | New Farmers-Small Landowners Party |  |  | [^wikidata-parties] | feed:parties |
+| Augusts Kirhenšteins | Communist Party of the Soviet Union |  | 1991-08-29 | [^wikidata-parties] | feed:parties |
 | Ivars Godmanis | Latvian Way |  | 2007-08-25 | [^wikidata-parties] | feed:parties |
 | Māris Gailis | Latvian Way |  | 2007-08-25 | [^wikidata-parties] | feed:parties |
 | Andris Šķēle | People's Party |  | 2011 | [^wikidata-parties] | feed:parties |
@@ -316,7 +327,7 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ369500%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Latvia](https://en.wikipedia.org/wiki/Politics_of_Latvia) "the prime minister is the head of government ... The President holds a primarily ceremonial role as Head of State. Executive power is exercised by the government." (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Latvia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ211%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Latvia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ182673%20wd%3AQ2416022%20wd%3AQ210822%20wd%3AQ710198%20wd%3AQ511905%20wd%3AQ523755%20wd%3AQ471678%20wd%3AQ540255%20wd%3AQ210715%20wd%3AQ57630%20wd%3AQ3089345%20wd%3AQ6112509%20wd%3AQ3736499%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Latvia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ2093627%20wd%3AQ366054%20wd%3AQ382253%20wd%3AQ182673%20wd%3AQ2416022%20wd%3AQ199410%20wd%3AQ1717942%20wd%3AQ1342222%20wd%3AQ1390195%20wd%3AQ1390224%20wd%3AQ1390299%20wd%3AQ336034%20wd%3AQ769953%20wd%3AQ210822%20wd%3AQ710198%20wd%3AQ511905%20wd%3AQ523755%20wd%3AQ471678%20wd%3AQ540255%20wd%3AQ210715%20wd%3AQ57630%20wd%3AQ3089345%20wd%3AQ6112509%20wd%3AQ3736499%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)
 [^party-edgars-rinkevics]: [Wikipedia: Edgars Rinkēvičs](https://en.wikipedia.org/wiki/Edgars_Rink%C4%93vi%C4%8Ds) "Party Independent (2023–present)" (checked 2026-12-23 by agent)
 [^party-andris-kulbergs]: [Wikipedia: Andris Kulbergs](https://en.wikipedia.org/wiki/Andris_Kulbergs) "Party Independent Other political affiliations United List" (checked 2026-12-23 by agent)
 [^ulmanis]: [Wikipedia: Kārlis Ulmanis](https://en.wikipedia.org/wiki/K%C4%81rlis_Ulmanis) "On the night of 15–16 May 1934, with the support of Minister of War Jānis Balodis , Ulmanis proclaimed a state of war and dissolved all political parties and the Saeima (parliament)." (checked 2026-12-23 by agent)

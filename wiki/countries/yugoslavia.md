@@ -49,6 +49,24 @@ A state of the southern Slavs, formed after the First World War. After it broke 
 | Ante Marković | Prime Minister | 1989-03-16 | 1991-12-20 | [^wikidata-p6-earlier] | feed:wikidata |
 | Vuk Drašković | Prime Minister | 1999-01-18 | 1999-04-28 | [^wikidata-p6-earlier] | feed:wikidata |
 
+## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Dobrica Ćosić | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Milenko Vesnić | People's Radical Party |  | 1945-11-30 | [^wikidata-parties] | feed:parties |
+| Anton Korošec | Slovene People's Party |  | 1945 | [^wikidata-parties] | feed:parties |
+| Petar Živković | Yugoslav National Party |  | 1941 | [^wikidata-parties] | feed:parties |
+| Dragiša Cvetković | Yugoslav Radical Union |  | 1941 | [^wikidata-parties] | feed:parties |
+| Dušan Simović | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Slobodan Jovanović | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Miloš Trifunović | People's Radical Party |  | 1945-11-30 | [^wikidata-parties] | feed:parties |
+| Milka Planinc | League of Communists of Yugoslavia |  | 1990 | [^wikidata-parties] | feed:parties |
+| Ante Marković | League of Communists of Yugoslavia |  | 1991-01-22 | [^wikidata-parties] | feed:parties |
+| Josip Broz Tito | League of Communists of Yugoslavia | 1920 | 1980-05-04 | [^wikidata-parties] | feed:parties |
+| Vuk Drašković | Serbian Renewal Movement | 1990-03-14 |  | [^wikidata-parties] | feed:parties |
+| Slobodan Milošević | Socialist Party of Serbia | 1990-07-17 |  | [^wikidata-parties] | feed:parties |
+
 [^alexander]: [Wikipedia: Alexander I of Yugoslavia](https://en.wikipedia.org/wiki/Alexander_I_of_Yugoslavia) "renamed the state the Kingdom of Yugoslavia, and instituted a royal dictatorship" (checked 2026-12-23 by agent)
 [^alexander-dates]: [Wikipedia: Alexander I of Yugoslavia](https://en.wikipedia.org/wiki/Alexander_I_of_Yugoslavia) "King of Yugoslavia Reign 16 August 1921 – 9 October 1934" (checked 2026-12-23 by agent)
 [^paul]: [Wikipedia: Prince Paul of Yugoslavia](https://en.wikipedia.org/wiki/Prince_Paul_of_Yugoslavia) "As Prince Regent, Paul possessed very broad powers" (checked 2026-12-23 by agent)
@@ -64,3 +82,4 @@ A state of the southern Slavs, formed after the First World War. After it broke 
 [^members]: [Wikipedia: Presidency of the Socialist Federal Republic of Yugoslavia](https://en.wikipedia.org/wiki/Presidency_of_the_Socialist_Federal_Republic_of_Yugoslavia) "In 1974 the presidency was reduced to 9 members – one from each republic and autonomous province and, until 1988, President of the League of Communists of Yugoslavia ex officio" (checked 2026-12-23 by agent)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ24944203%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1419999%20wd%3AQ24944206%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Yugoslavia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ9161%20wd%3AQ369612%20wd%3AQ47139%20wd%3AQ1438435%20wd%3AQ515684%20wd%3AQ955605%20wd%3AQ905523%20wd%3AQ219017%20wd%3AQ89188%20wd%3AQ16087374%20wd%3AQ236899%20wd%3AQ317547%20wd%3AQ162740%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)

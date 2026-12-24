@@ -113,9 +113,9 @@ A republic where the prime minister manages the government. The president's role
 | K. P. Sharma Oli | Communist Party of Nepal |  |  | [^wikidata-parties] | feed:parties |
 | Sushila Karki | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Balen Shah | Rastriya Swatantra Party |  |  | [^wikidata-parties] | feed:parties |
+| Ram Chandra Paudel | Nepali Congress |  | 2023 | [^party-ram-chandra-paudel] | agent |
 | Man Mohan Adhikari | Communist Party of Nepal | 1949 |  | [^wikidata-parties] | feed:parties |
 | Pushpa Kamal Dahal | Communist Party of Nepal | 1994 | 2025-11-04 | [^wikidata-parties] | feed:parties |
-| Ram Chandra Paudel | Nepali Congress |  | 2023 | [^party-ram-chandra-paudel] | agent |
 | Ram Chandra Paudel | Independent | 2023 |  | [^party-ram-chandra-paudel] | agent |
 
 ## Party positions

@@ -115,9 +115,9 @@ A republic where the prime minister heads the government.[^power] The president 
 | Jargaltulgyn Erdenebat | Mongolian People's Party |  |  | [^wikidata-parties] | feed:parties |
 | Luvsannamsrain Oyun-Erdene | Mongolian People's Party |  |  | [^wikidata-parties] | feed:parties |
 | Gombojavyn Zandanshatar | Mongolian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Sandagiin Byambatsogt | Mongolian People's Party |  |  | [^party-sandagiin-byambatsogt] | agent |
 | Sükhbaataryn Yanjmaa | Mongolian People's Party | 1923 |  | [^wikidata-parties] | feed:parties |
 | Norovyn Altankhuyag | Democratic Party | 2000-12-06 | 2019 | [^wikidata-parties] | feed:parties |
-| Sandagiin Byambatsogt | Mongolian People's Party |  |  | [^party-sandagiin-byambatsogt] | agent |
 | Nyam-Osoryn Uchral | Mongolian People's Party | 2009 |  | [^party-nyam-osoryn-uchral] | agent |
 
 ## Party positions

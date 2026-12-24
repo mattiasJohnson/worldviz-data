@@ -132,9 +132,31 @@ A monarchy governed by the prime minister.[^power]
 | Name | Party | From | To | Ref | By |
 |---|---|---|---|---|---|
 | Francisco Franco | FET y de las JONS |  | 1977 | [^wikidata-parties] | feed:parties |
+| Práxedes Mateo Sagasta | Liberal Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Antonio Cánovas del Castillo | Conservative Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Marcelo Azcárraga | Conservative Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Francisco Silvela | Conservative Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Raimundo Fernández-Villaverde | Conservative Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Eugenio Montero Ríos | Liberal Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Segismundo Moret | Liberal Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| José López Domínguez | Liberal Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| José Canalejas y Méndez | Liberal Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Manuel García Prieto, Marquis of Alhucemas | Liberal Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Eduardo Dato | Conservative Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Joaquín Sánchez de Toca | Conservative Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Manuel Allendesalazar | Conservative Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Niceto Alcalá-Zamora | Liberal Republican Right |  | 1936 | [^wikidata-parties] | feed:parties |
+| Manuel Azaña | Republican Left |  | 1959 | [^wikidata-parties] | feed:parties |
+| Alejandro Lerroux | Radical Republican Party |  | 1936 | [^wikidata-parties] | feed:parties |
+| Diego Martínez Barrio | Radical Republican Party |  | 1936 | [^wikidata-parties] | feed:parties |
+| Panteleimon Ponomarenko | Communist Party of the Soviet Union |  | 1991-08-29 | [^wikidata-parties] | feed:parties |
+| Rodolfo Llopis | Spanish Socialist Workers' Party |  |  | [^wikidata-parties] | feed:parties |
 | Torcuato Fernández-Miranda | FET y de las JONS |  | 1977 | [^wikidata-parties] | feed:parties |
 | Carlos Arias Navarro | FET y de las JONS |  | 1977 | [^wikidata-parties] | feed:parties |
 | Fernando de Santiago | FET y de las JONS |  | 1977 | [^wikidata-parties] | feed:parties |
+| Francisco Largo Caballero | Spanish Socialist Workers' Party | 1893 |  | [^wikidata-parties] | feed:parties |
+| Miguel Primo de Rivera | Patriotic Union | 1924 | 1930 | [^wikidata-parties] | feed:parties |
+| Juan Negrín | Spanish Socialist Workers' Party | 1929 | 1946 | [^wikidata-parties] | feed:parties |
 | Luis Carrero Blanco | FET y de las JONS | 1937 | 1977 | [^wikidata-parties] | feed:parties |
 | Felipe González | Spanish Socialist Workers' Party | 1964 |  | [^wikidata-parties] | feed:parties |
 | Leopoldo Calvo-Sotelo | Union of the Democratic Centre | 1977 | 1983 | [^wikidata-parties] | feed:parties |
@@ -385,7 +407,7 @@ A monarchy governed by the prime minister.[^power]
 [^wikidata-p6]: [Wikidata: Spain, head of government](https://www.wikidata.org/wiki/Q29#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ844587%20wd%3AQ16020745%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Spain](https://en.wikipedia.org/wiki/Prime_Minister_of_Spain) "As chief executive, the prime minister also advises the monarch on the exercise of their royal prerogatives." (checked 2026-12-23 by agent)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Spain](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ29179%20wd%3AQ313117%20wd%3AQ645325%20wd%3AQ365172%20wd%3AQ547426%20wd%3AQ273129%20wd%3AQ156799%20wd%3AQ55637%20wd%3AQ41395%20wd%3AQ10819%20wd%3AQ6070218%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Spain](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ29179%20wd%3AQ379779%20wd%3AQ336901%20wd%3AQ1243898%20wd%3AQ1236383%20wd%3AQ959509%20wd%3AQ662588%20wd%3AQ562515%20wd%3AQ1236352%20wd%3AQ365309%20wd%3AQ562507%20wd%3AQ365162%20wd%3AQ1232321%20wd%3AQ542706%20wd%3AQ192894%20wd%3AQ313785%20wd%3AQ203708%20wd%3AQ451370%20wd%3AQ518982%20wd%3AQ312040%20wd%3AQ312757%20wd%3AQ941748%20wd%3AQ1118477%20wd%3AQ313117%20wd%3AQ645325%20wd%3AQ365172%20wd%3AQ547426%20wd%3AQ273129%20wd%3AQ156799%20wd%3AQ55637%20wd%3AQ41395%20wd%3AQ10819%20wd%3AQ6070218%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)
 [^stands-spanish-socialist-workers-party]: [Wikipedia: Spanish Socialist Workers' Party](https://en.wikipedia.org/wiki/Spanish_Socialist_Workers'_Party) "is a centre-left and social democratic political party in Spain" (checked 2026-12-23 by agent)
 [^primo]: [Wikipedia: Miguel Primo de Rivera](https://en.wikipedia.org/wiki/Miguel_Primo_de_Rivera) "staged a military coup d'état on 13 September 1923 ... His dictatorial rule" (checked 2026-12-23 by agent)
 [^primo-dates]: [Wikipedia: Miguel Primo de Rivera](https://en.wikipedia.org/wiki/Miguel_Primo_de_Rivera) "Prime Minister of Spain In office 15 September 1923 – 28 January 1930" (checked 2026-12-23 by agent)

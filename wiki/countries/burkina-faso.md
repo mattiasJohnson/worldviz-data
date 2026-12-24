@@ -83,11 +83,11 @@ A country ruled by a military junta since September 2022, led by Captain Ibrahim
 | Luc-Adolphe Tiao | Congress for Democracy and Progress |  |  | [^wikidata-parties] | feed:parties |
 | Paul Kaba Thieba | People's Movement for Progress |  |  | [^wikidata-parties] | feed:parties |
 | Christophe Joseph Marie Dabiré | Congress for Democracy and Progress |  |  | [^wikidata-parties] | feed:parties |
+| Rimtalba Jean Emmanuel Ouédraogo | Independent |  |  | [^party-rimtalba-jean-emmanuel-ouedraogo] | agent |
 | Blaise Compaoré | Union of Burkinabé Communists | 1984 | 1989 | [^wikidata-parties] | feed:parties |
 | Blaise Compaoré | Organization for Popular Democracy – Labour Movement | 1989 | 1996 | [^wikidata-parties] | feed:parties |
 | Blaise Compaoré | Congress for Democracy and Progress | 1996 |  | [^wikidata-parties] | feed:parties |
 | Roch Marc Christian Kaboré | People's Movement for Progress | 2014 |  | [^wikidata-parties] | feed:parties |
-| Rimtalba Jean Emmanuel Ouédraogo | Independent |  |  | [^party-rimtalba-jean-emmanuel-ouedraogo] | agent |
 
 ## Parliament
 

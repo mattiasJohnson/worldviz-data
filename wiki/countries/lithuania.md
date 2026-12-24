@@ -101,10 +101,26 @@ A republic where the president and the government share executive power. The pri
 
 | Name | Party | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Antanas Smetona | Lithuanian Nationalist and Republican Union |  | 2022-04-21 | [^wikidata-parties] | feed:parties |
+| Aleksandras Stulginskis | Lithuanian Christian Democrats |  | 2008-04-17 | [^wikidata-parties] | feed:parties |
+| Kazys Grinius | Lithuanian Popular Peasants' Union |  | 1936 | [^wikidata-parties] | feed:parties |
+| Jonas Staugaitis | Lithuanian Farmers and Greens Union |  |  | [^wikidata-parties] | feed:parties |
+| Antanas Merkys | Lithuanian Nationalist and Republican Union |  | 2022-04-21 | [^wikidata-parties] | feed:parties |
+| Justas Paleckis | Communist Party of the Soviet Union |  | 1991-08-29 | [^wikidata-parties] | feed:parties |
 | Algirdas Brazauskas | Social Democratic Party of Lithuania |  |  | [^wikidata-parties] | feed:parties |
 | Rolandas Paksas | Order and Justice |  | 2020-06-06 | [^wikidata-parties] | feed:parties |
 | Artūras Paulauskas | New Union |  | 2011-07-09 | [^wikidata-parties] | feed:parties |
 | Gitanas Nausėda | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Augustinas Voldemaras | Party of National Progress |  | 1926 | [^wikidata-parties] | feed:parties |
+| Mykolas Sleževičius | Lithuanian Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Pranas Dovydaitis | Lithuanian Christian Democrats |  | 2008-04-17 | [^wikidata-parties] | feed:parties |
+| Ernestas Galvanauskas | Peasant Union |  | 1922-11-24 | [^wikidata-parties] | feed:parties |
+| Antanas Tumėnas | Lithuanian Christian Democratic Party |  | 2001 | [^wikidata-parties] | feed:parties |
+| Vytautas Petrulis | Lithuanian Christian Democrats |  | 2008-04-17 | [^wikidata-parties] | feed:parties |
+| Leonas Bistras | Lithuanian Christian Democrats |  | 2008-04-17 | [^wikidata-parties] | feed:parties |
+| Vladas Mironas | Lithuanian Nationalist and Republican Union |  | 2022-04-21 | [^wikidata-parties] | feed:parties |
+| Kazimira Prunskienė | Lithuanian People's Party |  |  | [^wikidata-parties] | feed:parties |
+| Albertas Šimėnas | Homeland Union |  |  | [^wikidata-parties] | feed:parties |
 | Aleksandras Abišala | Sąjūdis |  | 1993 | [^wikidata-parties] | feed:parties |
 | Bronislovas Lubys | Democratic Labour Party of Lithuania |  | 2001 | [^wikidata-parties] | feed:parties |
 | Adolfas Šleževičius | Democratic Labour Party of Lithuania |  | 2001 | [^wikidata-parties] | feed:parties |
@@ -346,7 +362,7 @@ A republic where the president and the government share executive power. The pri
 [^power]: [Wikipedia: Politics of Lithuania](https://en.wikipedia.org/wiki/Politics_of_Lithuania) "Executive power is exercised by the president and the Government, which is headed by the prime minister ... oversees foreign and security policy" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Lithuania 4 13 Oct 2024 8 Oct 2028 5 12 May 2024 13 May 2029" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Lithuania](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ37%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Lithuania](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ212751%20wd%3AQ296956%20wd%3AQ356704%20wd%3AQ9268379%20wd%3AQ2001278%20wd%3AQ734808%20wd%3AQ364965%20wd%3AQ1376624%20wd%3AQ270360%20wd%3AQ57663%20wd%3AQ204847%20wd%3AQ117150%20wd%3AQ118937%20wd%3AQ394006%20wd%3AQ1797508%20wd%3AQ437096%20wd%3AQ12655545%20wd%3AQ1563291%20wd%3AQ124516173%20wd%3AQ1936326%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Lithuania](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ296950%20wd%3AQ380985%20wd%3AQ356670%20wd%3AQ540268%20wd%3AQ571011%20wd%3AQ1285663%20wd%3AQ212751%20wd%3AQ296956%20wd%3AQ356704%20wd%3AQ9268379%20wd%3AQ381418%20wd%3AQ28909%20wd%3AQ1376440%20wd%3AQ1356637%20wd%3AQ571054%20wd%3AQ1383884%20wd%3AQ740255%20wd%3AQ2033994%20wd%3AQ257779%20wd%3AQ2060714%20wd%3AQ2001278%20wd%3AQ734808%20wd%3AQ364965%20wd%3AQ1376624%20wd%3AQ270360%20wd%3AQ57663%20wd%3AQ204847%20wd%3AQ117150%20wd%3AQ118937%20wd%3AQ394006%20wd%3AQ1797508%20wd%3AQ437096%20wd%3AQ12655545%20wd%3AQ1563291%20wd%3AQ124516173%20wd%3AQ1936326%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)
 [^stands-social-democratic-party-of-lithuania]: [Wikipedia: Social Democratic Party of Lithuania](https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Lithuania) "is a centre-left and social democratic political party in Lithuania" (checked 2026-12-23 by agent)
 [^interwar]: [Wikipedia: Constitution of Lithuania](https://en.wikipedia.org/wiki/Constitution_of_Lithuania) "the Constituent Assembly adopted another temporary constitutional act on 10 June 1920, confirming Lithuania as a parliamentary republic" (checked 2026-12-23 by agent)
 [^smetona]: [Wikipedia: 1926 Lithuanian coup d'état](https://en.wikipedia.org/wiki/1926_Lithuanian_coup_d%27%C3%A9tat) "The 1926 Lithuanian coup d'état ... replaced the democratically elected government with an authoritarian regime led by Antanas Smetona" (checked 2026-12-23 by agent)

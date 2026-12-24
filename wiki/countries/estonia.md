@@ -95,9 +95,19 @@ A republic where the prime minister and cabinet govern.[^power]
 
 | Name | Party | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Konstantin Päts | Farmers' Assemblies |  | 1935 | [^wikidata-parties] | feed:parties |
 | Lennart Meri | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Alar Karis | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Ülle Madise | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Otto Strandman | Estonian Labour Party |  | 1932 | [^wikidata-parties] | feed:parties |
+| Jaan Tõnisson | National Centre Party |  | 1935 | [^wikidata-parties] | feed:parties |
+| Ado Birk | Estonian People's Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Juhan Kukk | Estonian Labour Party |  | 1932 | [^wikidata-parties] | feed:parties |
+| Friedrich Akel | Christian People's Party |  | 1931 | [^wikidata-parties] | feed:parties |
+| Jüri Jaakson | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
+| Jaan Teemant | Farmers' Assemblies |  | 1935 | [^wikidata-parties] | feed:parties |
+| Kaarel Eenpalu | National Front for the Implementation of the Constitution |  |  | [^wikidata-parties] | feed:parties |
+| Johannes Vares | Communist Party of the Soviet Union |  | 1991-08-29 | [^wikidata-parties] | feed:parties |
 | Andres Tarand | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
 | Taavi Rõivas | Estonian Reform Party |  |  | [^wikidata-parties] | feed:parties |
 | Tiit Vähi | Estonian Coalition Party | 1991 | 1999 | [^wikidata-parties] | feed:parties |
@@ -305,7 +315,7 @@ A republic where the prime minister and cabinet govern.[^power]
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ737115%20wd%3AQ493018%20wd%3AQ12372127%20wd%3AQ7241200%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Estonia](https://en.wikipedia.org/wiki/Politics_of_Estonia) "Executive power is exercised by the government, which is led by the prime minister." (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Estonia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ191%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Estonia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ153149%20wd%3AQ194000%20wd%3AQ57289%20wd%3AQ12358575%20wd%3AQ16407395%20wd%3AQ725427%20wd%3AQ307473%20wd%3AQ463099%20wd%3AQ470939%20wd%3AQ156469%20wd%3AQ312894%20wd%3AQ57640%20wd%3AQ3785077%20wd%3AQ2621730%20wd%3AQ11869065%20wd%3AQ1789192%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Estonia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ299114%20wd%3AQ153149%20wd%3AQ194000%20wd%3AQ57289%20wd%3AQ12358575%20wd%3AQ16407395%20wd%3AQ887019%20wd%3AQ710956%20wd%3AQ300781%20wd%3AQ887260%20wd%3AQ571670%20wd%3AQ887247%20wd%3AQ887238%20wd%3AQ126704%20wd%3AQ709956%20wd%3AQ725427%20wd%3AQ307473%20wd%3AQ463099%20wd%3AQ470939%20wd%3AQ156469%20wd%3AQ312894%20wd%3AQ57640%20wd%3AQ3785077%20wd%3AQ2621730%20wd%3AQ11869065%20wd%3AQ1789192%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)
 [^interwar]: [Wikipedia: Prime Minister of Estonia](https://en.wikipedia.org/wiki/Prime_Minister_of_Estonia) "The 1920 Constitution set up a head of government whose position called the State Elder" (checked 2026-12-23 by agent)
 [^pats]: [Wikipedia: Konstantin Päts](https://en.wikipedia.org/wiki/Konstantin_P%C3%A4ts) "Päts ruled as Prime Minister in duties of the State Elder (1934–1937) and President-Regent (1937–1938)" (checked 2026-12-23 by agent)
 [^constitution-1992]: [Wikipedia: Constitution of Estonia](https://en.wikipedia.org/wiki/Constitution_of_Estonia) "The present Constitution was enacted after a referendum on 28 June 1992." (checked 2026-12-23 by agent)

@@ -86,8 +86,8 @@ A republic where the president is head of state, head of government and commande
 | S. W. R. D. Bandaranaike | Sri Lanka Freedom Party |  |  | [^wikidata-parties] | feed:parties |
 | Wijeyananda Dahanayake | Sri Lanka Freedom Party |  |  | [^wikidata-parties] | feed:parties |
 | Sirimavo Bandaranaike | Sri Lanka Freedom Party |  |  | [^wikidata-parties] | feed:parties |
-| D. B. Wijetunga | United National Party | 1946 |  | [^wikidata-parties] | feed:parties |
 | Anura Kumara Dissanayake | National People's Power |  |  | [^party-anura-kumara-dissanayake] | agent |
+| D. B. Wijetunga | United National Party | 1946 |  | [^wikidata-parties] | feed:parties |
 
 ## Party positions
 
