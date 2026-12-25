@@ -110,7 +110,6 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 | Suchinda Kraprayoon | Civil Peace Party |  |  | [^wikidata-parties] | feed:parties |
 | Chuan Leekpai | Democrat Party |  |  | [^wikidata-parties] | feed:parties |
 | Banharn Silpa-archa | Thai Nation Party |  | 2008-12-02 | [^wikidata-parties] | feed:parties |
-| Chavalit Yongchaiyudh | Pheu Thai Party |  |  | [^wikidata-parties] | feed:parties |
 | Sonthi Boonyaratglin | Matubhum Party |  |  | [^wikidata-parties] | feed:parties |
 | Samak Sundaravej | People's Power Party |  | 2008-12-02 | [^wikidata-parties] | feed:parties |
 | Abhisit Vejjajiva | Democrat Party |  |  | [^wikidata-parties] | feed:parties |
@@ -119,6 +118,7 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 | Thawan Thamrongnawasawat | Khana Ratsadon | 1932 | 1947-11-08 | [^wikidata-parties] | feed:parties |
 | Thanom Kittikachorn | United Thai People's Party | 1968 | 1971 | [^wikidata-parties] | feed:parties |
 | Kukrit Pramoj | Social Action Party | 1974 | 1991 | [^wikidata-parties] | feed:parties |
+| Chavalit Yongchaiyudh | New Aspiration Party | 1990 | 2002 | [^wikidata-parties] | feed:parties |
 | Thaksin Shinawatra | Thai Rak Thai Party | 1998 | 2006 | [^wikidata-parties] | feed:parties |
 | Yingluck Shinawatra | Pheu Thai Party | 2008 |  | [^wikidata-parties] | feed:parties |
 | Phumtham Wechayachai | Pheu Thai Party | 2012 |  | [^wikidata-parties] | feed:parties |
@@ -357,7 +357,7 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 [^phumtham-wechayachai]: [Wikipedia: Phumtham Wechayachai](https://en.wikipedia.org/wiki/Phumtham_Wechayachai) "Acting Prime Minister of Thailand In office 3 July 2025 – 7 September 2025" (checked 2026-12-23 by agent)
 [^anutin-charnvirakul]: [Wikipedia: Anutin Charnvirakul](https://en.wikipedia.org/wiki/Anutin_Charnvirakul) "32nd Prime Minister of Thailand Incumbent Assumed office 7 September 2025" (checked 2026-12-23 by agent)
 [^anand-panyarachun]: [Wikipedia: Anand Panyarachun](https://en.wikipedia.org/wiki/Anand_Panyarachun) "18th Prime Minister of Thailand In office 10 June 1992 – 23 September 1992" (checked 2026-12-23 by agent)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Thailand](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ301290%20wd%3AQ152777%20wd%3AQ719235%20wd%3AQ1373905%20wd%3AQ982335%20wd%3AQ439990%20wd%3AQ975621%20wd%3AQ714042%20wd%3AQ959588%20wd%3AQ561177%20wd%3AQ379827%20wd%3AQ701841%20wd%3AQ485702%20wd%3AQ959614%20wd%3AQ464301%20wd%3AQ111980%20wd%3AQ1068511%20wd%3AQ164373%20wd%3AQ334722%20wd%3AQ243623%20wd%3AQ174267%20wd%3AQ57670%20wd%3AQ2108126%20wd%3AQ15724737%20wd%3AQ118213697%20wd%3AQ13018661%20wd%3AQ13026319%20wd%3AQ16139757%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Thailand](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ301290%20wd%3AQ152777%20wd%3AQ719235%20wd%3AQ1373905%20wd%3AQ982335%20wd%3AQ439990%20wd%3AQ975621%20wd%3AQ714042%20wd%3AQ959588%20wd%3AQ561177%20wd%3AQ379827%20wd%3AQ701841%20wd%3AQ485702%20wd%3AQ959614%20wd%3AQ464301%20wd%3AQ111980%20wd%3AQ1068511%20wd%3AQ164373%20wd%3AQ334722%20wd%3AQ243623%20wd%3AQ174267%20wd%3AQ57670%20wd%3AQ2108126%20wd%3AQ15724737%20wd%3AQ118213697%20wd%3AQ13018661%20wd%3AQ13026319%20wd%3AQ16139757%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-25 by feed:parties)
 [^power]: [Wikipedia: Politics of Thailand](https://en.wikipedia.org/wiki/Politics_of_Thailand) "the prime minister is the head of government and a hereditary monarch is head of state" (checked 2026-12-23 by agent)
 [^stands-bhumjaithai-party]: [Wikipedia: Bhumjaithai Party](https://en.wikipedia.org/wiki/Bhumjaithai_Party) "Political position Centre-right to right-wing" (checked 2026-12-23 by agent)
 [^senate-2017]: [Wikipedia: Politics of Thailand](https://en.wikipedia.org/wiki/Politics_of_Thailand) "Under the 2017 constitution , the senate was appointed by the NCPO and would select the prime minister alongside the House of Representatives" (checked 2026-12-23 by agent)
