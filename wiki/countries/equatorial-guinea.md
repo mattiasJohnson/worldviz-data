@@ -67,10 +67,10 @@ An authoritarian state.[^authoritarian] The constitution gives President Teodoro
 | Vicente Ehate Tomi | Democratic Party of Equatorial Guinea |  |  | [^wikidata-parties] | feed:parties |
 | Francisco Pascual Obama Asue | Democratic Party of Equatorial Guinea |  |  | [^wikidata-parties] | feed:parties |
 | Manuela Roka Botey | Democratic Party of Equatorial Guinea |  |  | [^wikidata-parties] | feed:parties |
+| Manuel Osa Nsue Nsua | Democratic Party of Equatorial Guinea |  |  | [^party-manuel-osa-nsue-nsua] | agent |
 | Francisco Macías Nguema | Popular Idea of Equatorial Guinea | 1968 | 1970 | [^wikidata-parties] | feed:parties |
 | Francisco Macías Nguema | United National Workers' Party | 1970 | 1979 | [^wikidata-parties] | feed:parties |
 | Teodoro Obiang Nguema Mbasogo | Democratic Party of Equatorial Guinea | 1987 |  | [^party-teodoro-obiang-nguema-mbasogo] | agent |
-| Manuel Osa Nsue Nsua | Democratic Party of Equatorial Guinea |  |  | [^party-manuel-osa-nsue-nsua] | agent |
 
 ## Party positions
 

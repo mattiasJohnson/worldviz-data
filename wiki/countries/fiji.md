@@ -74,10 +74,10 @@ A republic where the cabinet holds executive power, led by the prime minister.[^
 | Tevita Momoedonu | Fiji Labour Party |  |  | [^wikidata-parties] | feed:parties |
 | Laisenia Qarase | Soqosoqo Duavata ni Lewenivanua |  | 2013-01 | [^wikidata-parties] | feed:parties |
 | Sitiveni Rabuka | Soqosoqo ni Vakavulewa ni Taukei | 1991 | 2006 | [^party-sitiveni-rabuka] | agent |
-| Sitiveni Rabuka | People's Alliance | 2021 |  | [^party-sitiveni-rabuka] | agent |
 | Naiqama Lalabalavu | Social Democratic Liberal Party | 2014 | 2024 | [^party-naiqama-lalabalavu] | agent |
 | Sitiveni Rabuka | Social Democratic Liberal Party | 2014 | 2015 | [^party-sitiveni-rabuka] | agent |
 | Sitiveni Rabuka | Social Democratic Liberal Party | 2016 | 2020 | [^party-sitiveni-rabuka] | agent |
+| Sitiveni Rabuka | People's Alliance | 2021 |  | [^party-sitiveni-rabuka] | agent |
 
 ## Party positions
 
@@ -245,7 +245,7 @@ A republic where the cabinet holds executive power, led by the prime minister.[^
 [^wiliame-katonivere]: [Wikipedia: Wiliame Katonivere](https://en.wikipedia.org/wiki/Wiliame_Katonivere) "6th President of Fiji In office 12 November 2021 – 12 November 2024" (checked 2026-12-23 by agent)
 [^naiqama-lalabalavu]: [Wikipedia: Naiqama Lalabalavu](https://en.wikipedia.org/wiki/Naiqama_Lalabalavu) "7th President of Fiji Incumbent Assumed office 12 November 2024" (checked 2026-12-23 by agent)
 [^sitiveni-rabuka]: [Wikipedia: Sitiveni Rabuka](https://en.wikipedia.org/wiki/Sitiveni_Rabuka) "Prime Minister of Fiji ... In office 2 June 1992 – 19 May 1999" (checked 2026-12-23 by agent)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Fiji](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ469507%20wd%3AQ57830%20wd%3AQ373605%20wd%3AQ5541411%20wd%3AQ109012733%20wd%3AQ6959729%20wd%3AQ2097052%20wd%3AQ558880%20wd%3AQ3519293%20wd%3AQ473214%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Fiji](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ469507%20wd%3AQ57830%20wd%3AQ373605%20wd%3AQ5541411%20wd%3AQ109012733%20wd%3AQ2097052%20wd%3AQ558880%20wd%3AQ3519293%20wd%3AQ473214%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-26 by feed:parties)
 [^power]: [Wikipedia: Politics of Fiji](https://en.wikipedia.org/wiki/Politics_of_Fiji) "Actual executive power is in the hands of the cabinet , presided over by the prime minister" (checked 2026-12-23 by agent)
 [^party-sitiveni-rabuka]: [Wikipedia: Sitiveni Rabuka](https://en.wikipedia.org/wiki/Sitiveni_Rabuka) "Party People's Alliance (since 2021) Other political affiliations SVT (1991–2006) SODELPA (2014–2015; 2016–2020)" (checked 2026-12-23 by agent)
 [^party-naiqama-lalabalavu]: [Wikipedia: Naiqama Lalabalavu](https://en.wikipedia.org/wiki/Naiqama_Lalabalavu) "Party SVT (1999-2001) CAMV (2001-2006) Soqosoqo Duavata ni Lewenivanua (2006) SODELPA (2014-2024)" (checked 2026-12-23 by agent)

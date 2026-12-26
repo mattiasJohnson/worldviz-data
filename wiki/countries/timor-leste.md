@@ -63,9 +63,9 @@ A republic where the prime minister heads the government. The president's execut
 | Estanislau da Silva | Fretilin |  |  | [^wikidata-parties] | feed:parties |
 | Rui Maria de Araújo | Fretilin |  |  | [^wikidata-parties] | feed:parties |
 | José Ramos-Horta | Fretilin |  | 1988 | [^party-jose-ramos-horta] | agent |
+| Xanana Gusmão | National Congress for Timorese Reconstruction |  |  | [^party-xanana-gusmao] | agent |
 | José Ramos-Horta | Independent | 1988 | 2022 | [^party-jose-ramos-horta] | agent |
 | José Ramos-Horta | National Congress for Timorese Reconstruction | 2022 |  | [^party-jose-ramos-horta] | agent |
-| Xanana Gusmão | National Congress for Timorese Reconstruction |  |  | [^party-xanana-gusmao] | agent |
 
 ## Party positions
 
@@ -262,7 +262,7 @@ A republic where the prime minister heads the government. The president's execut
 [^taur-matan-ruak]: [Wikipedia: Taur Matan Ruak](https://en.wikipedia.org/wiki/Taur_Matan_Ruak) "9th Prime Minister of Timor-Leste In office 22 June 2018 – 1 July 2023" (checked 2026-12-23 by agent)
 [^xanana-gusmao]: [Wikipedia: Xanana Gusmão](https://en.wikipedia.org/wiki/Xanana_Gusm%C3%A3o) "11th Prime Minister of Timor-Leste Incumbent Assumed office 1 July 2023" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Timor-Leste](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ574%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Timor-Leste](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ11665%20wd%3AQ57519%20wd%3AQ897790%20wd%3AQ11664%20wd%3AQ727119%20wd%3AQ1647887%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Timor-Leste](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57519%20wd%3AQ897790%20wd%3AQ11664%20wd%3AQ727119%20wd%3AQ1647887%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-26 by feed:parties)
 [^power]: [Wikipedia: Politics of Timor-Leste](https://en.wikipedia.org/wiki/Politics_of_Timor-Leste) "whereby the prime minister of Timor-Leste is the head of government ... The head of state of the East Timorese republic is the president , who is directly elected by popular vote for a five-year term, and whose executive powers are somewhat limited by the constitution" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Timor-Leste 5 21 May 2023 May 2028 5 19 Mar 2022 Mar 2027" (checked 2026-12-23 by agent)
 [^party-jose-ramos-horta]: [Wikipedia: José Ramos-Horta](https://en.wikipedia.org/wiki/Jos%C3%A9_Ramos-Horta) "Party CNRT (2022–present) Other political affiliations Fretilin (until 1988) Independent (1988–2022)" (checked 2026-12-23 by agent)

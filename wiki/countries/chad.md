@@ -88,10 +88,10 @@ A republic with a strong president, who dominates the political system.[^power]
 | Albert Pahimi Padacké | National Rally of Chadian Democrats |  |  | [^wikidata-parties] | feed:parties |
 | Saleh Kebzabo | National Union for Democracy and Renewal |  |  | [^wikidata-parties] | feed:parties |
 | Succès Masra | Les Transformateurs |  |  | [^wikidata-parties] | feed:parties |
+| Allamaye Halina | Independent |  |  | [^party-allamaye-halina] | agent |
 | François Tombalbaye | National Movement for the Cultural and Social Revolution | 1973 | 1975 | [^wikidata-parties] | feed:parties |
 | Hissène Habré | Armed Forces of the North | 1976 | 1984 | [^wikidata-parties] | feed:parties |
 | Mahamat Déby | Patriotic Salvation Movement | 2022 |  | [^party-mahamat-deby] | agent |
-| Allamaye Halina | Independent |  |  | [^party-allamaye-halina] | agent |
 
 ## Parliament
 
@@ -309,7 +309,7 @@ A republic with a strong president, who dominates the political system.[^power]
 [^power]: [Wikipedia: Chad](https://en.wikipedia.org/wiki/Chad) "Chad is a presidential republic with a strong executive branch headed by the president, who dominates the political system" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Chad 5 29 Dec 2024 Feb 2030 5 6 May 2024 May 2029" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Chad](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ657%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Chad](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ297812%20wd%3AQ548636%20wd%3AQ310886%20wd%3AQ57350%20wd%3AQ449364%20wd%3AQ717952%20wd%3AQ1371488%20wd%3AQ1371523%20wd%3AQ58117%20wd%3AQ344743%20wd%3AQ959485%20wd%3AQ57872%20wd%3AQ3661283%20wd%3AQ15221749%20wd%3AQ4710950%20wd%3AQ7403916%20wd%3AQ106598060%20wd%3AQ126086566%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Chad](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ297812%20wd%3AQ548636%20wd%3AQ310886%20wd%3AQ57350%20wd%3AQ449364%20wd%3AQ717952%20wd%3AQ1371488%20wd%3AQ1371523%20wd%3AQ58117%20wd%3AQ344743%20wd%3AQ959485%20wd%3AQ57872%20wd%3AQ3661283%20wd%3AQ15221749%20wd%3AQ4710950%20wd%3AQ7403916%20wd%3AQ106598060%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-26 by feed:parties)
 [^party-mahamat-deby]: [Wikipedia: Mahamat Déby](https://en.wikipedia.org/wiki/Mahamat_D%C3%A9by) "Party MPS (since 2022)" (checked 2026-12-23 by agent)
 [^party-allamaye-halina]: [Wikipedia: Allamaye Halina](https://en.wikipedia.org/wiki/Allamaye_Halina) "Party Independent" (checked 2026-12-23 by agent)
 [^worldbank-growth]: [World Bank: GDP growth, Chad](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TD) (checked 2026-12-23 by feed:worldbank)

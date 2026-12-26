@@ -63,9 +63,9 @@ A republic where the president appoints the ministers, and the prime minister se
 | Akejan Kajegeldin | Alliance of People's Unity of Kazakhstan |  |  | [^wikidata-parties] | feed:parties |
 | Nurlan Balgimbayev | People's Union of Kazakhstan Unity |  |  | [^wikidata-parties] | feed:parties |
 | Älihan Smaiylov | Amanat |  | 2026-06-12 | [^wikidata-parties] | feed:parties |
+| Oljas Bektenov | Independent |  |  | [^party-oljas-bektenov] | agent |
 | Kassym-Jomart Tokayev | Amanat | 1999 | 2022 | [^party-kassym-jomart-tokayev] | agent |
 | Kassym-Jomart Tokayev | Independent | 2022 |  | [^party-kassym-jomart-tokayev] | agent |
-| Oljas Bektenov | Independent |  |  | [^party-oljas-bektenov] | agent |
 
 ## Parliament
 
@@ -285,7 +285,7 @@ A republic where the president appoints the ministers, and the prime minister se
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^karim-massimov]: [Wikipedia: Karim Massimov](https://en.wikipedia.org/wiki/Karim_Massimov) "7th Prime Minister of Kazakhstan ... In office 10 January 2007 – 24 September 2012" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Kazakhstan](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ232%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Kazakhstan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57394%20wd%3AQ417490%20wd%3AQ2628417%20wd%3AQ56825894%20wd%3AQ124436646%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Kazakhstan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57394%20wd%3AQ417490%20wd%3AQ2628417%20wd%3AQ56825894%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-26 by feed:parties)
 [^power]: [Wikipedia: Politics of Kazakhstan](https://en.wikipedia.org/wiki/Politics_of_Kazakhstan) "The Council of Ministers is also appointed by the president ... The prime minister, who serves at the pleasure of the president, chairs the Cabinet of Ministers and serves as Kazakhstan's head of government" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Kazakhstan 5 23 Aug 2026 Jun 2031 7 20 Nov 2022 Nov 2029" (checked 2026-12-23 by agent)
 [^party-kassym-jomart-tokayev]: [Wikipedia: Kassym-Jomart Tokayev](https://en.wikipedia.org/wiki/Kassym-Jomart_Tokayev) "Party Independent (1991–1999, 2022–present) Other political affiliations CPSU (before 1991) Amanat (1999–2022)" (checked 2026-12-23 by agent)

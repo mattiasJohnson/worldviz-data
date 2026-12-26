@@ -39,7 +39,6 @@ A republic where the president is head of state and chief executive.[^power]
 | Ferhat Abbas | President | 1962-09-25 | 1963-09-15 | [^wikidata-p35-earlier] | feed:wikidata |
 | Ahmed Ben Bella | President | 1963-09-15 | 1965-06-19 | [^wikidata-p35-earlier] | feed:wikidata |
 | Houari Boumédiène | President | 1965-06-20 | 1978-12-27 | [^wikidata-p35-earlier] | feed:wikidata |
-| El-Ouali Mustapha Sayed | President | 1976-02-27 | 1976-06-09 | [^wikidata-p35-earlier] | feed:wikidata |
 | Rabah Bitat | President | 1978-12-27 | 1979-02-09 | [^wikidata-p35-earlier] | feed:wikidata |
 | Chadli Bendjedid | President | 1979-02-09 | 1992-01-11 | [^wikidata-p35-earlier] | feed:wikidata |
 | Abdelmalek Benhabyles | President | 1992-01-11 | 1992-01-14 | [^wikidata-p35-earlier] | feed:wikidata |
@@ -87,7 +86,6 @@ A republic where the president is head of state and chief executive.[^power]
 |---|---|---|---|---|---|
 | Abderrahmane Farès | National Liberation Front |  |  | [^wikidata-parties] | feed:parties |
 | Houari Boumédiène | National Liberation Front |  |  | [^wikidata-parties] | feed:parties |
-| El-Ouali Mustapha Sayed | Polisario Front |  |  | [^wikidata-parties] | feed:parties |
 | Rabah Bitat | National Liberation Front |  |  | [^wikidata-parties] | feed:parties |
 | Chadli Bendjedid | National Liberation Front |  |  | [^wikidata-parties] | feed:parties |
 | Ali Kafi | National Liberation Front |  |  | [^wikidata-parties] | feed:parties |
@@ -110,11 +108,11 @@ A republic where the president is head of state and chief executive.[^power]
 | Sabri Boukadoum | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Abdelaziz Djerad | National Liberation Front |  |  | [^wikidata-parties] | feed:parties |
 | Aymen Benabderrahmane | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Sifi Ghrieb | Independent |  |  | [^party-sifi-ghrieb] | agent |
 | Ahmed Ben Bella | National Liberation Front | 1954 | 1965 | [^wikidata-parties] | feed:parties |
 | Ferhat Abbas | National Liberation Front | 1956 | 1963 | [^wikidata-parties] | feed:parties |
-| Ahmed Ouyahia | Democratic National Rally | 1997 |  | [^wikidata-parties] | feed:parties |
 | Abdelmadjid Tebboune | National Liberation Front | 1991 | 2019 | [^party-abdelmadjid-tebboune] | agent |
-| Sifi Ghrieb | Independent |  |  | [^party-sifi-ghrieb] | agent |
+| Ahmed Ouyahia | Democratic National Rally | 1997 |  | [^wikidata-parties] | feed:parties |
 
 ## Parliament
 
@@ -341,14 +339,14 @@ A republic where the president is head of state and chief executive.[^power]
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Algeria](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=DZ) (checked 2026-12-23 by feed:worldbank)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Algeria, head of state](https://www.wikidata.org/wiki/Q262#P35) (checked 2026-12-23 by feed:wikidata)
-[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2914452%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2914452%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-26 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Algeria, head of government](https://www.wikidata.org/wiki/Q262#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ182762%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^liamine-zeroual]: [Wikipedia: Liamine Zéroual](https://en.wikipedia.org/wiki/Liamine_Z%C3%A9roual) "President of Algeria In office 31 January 1994 – 27 April 1999" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: President of Algeria](https://en.wikipedia.org/wiki/President_of_Algeria) "is the head of state and chief executive of Algeria" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Algeria 5 2 Jul 2026 Jul 2031 5 7 Sep 2024 Sep 2029" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Algeria](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ262%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Algeria](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ317893%20wd%3AQ193043%20wd%3AQ179908%20wd%3AQ310855%20wd%3AQ285662%20wd%3AQ327414%20wd%3AQ314688%20wd%3AQ327129%20wd%3AQ327127%20wd%3AQ57308%20wd%3AQ2821079%20wd%3AQ2821166%20wd%3AQ2679301%20wd%3AQ327007%20wd%3AQ307892%20wd%3AQ1371504%20wd%3AQ327010%20wd%3AQ327019%20wd%3AQ1370888%20wd%3AQ1371423%20wd%3AQ327016%20wd%3AQ57613%20wd%3AQ307857%20wd%3AQ57901%20wd%3AQ3572799%20wd%3AQ20109520%20wd%3AQ62635974%20wd%3AQ80100650%20wd%3AQ96612848%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Algeria](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ317893%20wd%3AQ193043%20wd%3AQ179908%20wd%3AQ310855%20wd%3AQ327414%20wd%3AQ314688%20wd%3AQ327129%20wd%3AQ327127%20wd%3AQ57308%20wd%3AQ2821079%20wd%3AQ2679301%20wd%3AQ327007%20wd%3AQ307892%20wd%3AQ1371504%20wd%3AQ327010%20wd%3AQ327019%20wd%3AQ1370888%20wd%3AQ1371423%20wd%3AQ327016%20wd%3AQ57613%20wd%3AQ307857%20wd%3AQ57901%20wd%3AQ3572799%20wd%3AQ20109520%20wd%3AQ62635974%20wd%3AQ80100650%20wd%3AQ96612848%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-26 by feed:parties)
 [^party-abdelmadjid-tebboune]: [Wikipedia: Abdelmadjid Tebboune](https://en.wikipedia.org/wiki/Abdelmadjid_Tebboune) "Party National Liberation Front (1991–2019)" (checked 2026-12-23 by agent)
 [^party-sifi-ghrieb]: [Wikipedia: Sifi Ghrieb](https://en.wikipedia.org/wiki/Sifi_Ghrieb) "Party Independent" (checked 2026-12-23 by agent)
 [^worldbank-growth]: [World Bank: GDP growth, Algeria](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=DZ) (checked 2026-12-23 by feed:worldbank)

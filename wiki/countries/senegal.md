@@ -80,8 +80,8 @@ A republic where executive power is concentrated in the president.[^power]
 | Mahammed Dionne | Alliance for the Republic |  |  | [^wikidata-parties] | feed:parties |
 | Ousmane Sonko | PASTEF |  |  | [^wikidata-parties] | feed:parties |
 | Bassirou Diomaye Faye | PASTEF |  | 2026 | [^party-bassirou-diomaye-faye] | agent |
-| Bassirou Diomaye Faye | Independent | 2026 |  | [^party-bassirou-diomaye-faye] | agent |
 | Ahmadou Al Aminou Lo | Independent |  |  | [^party-ahmadou-al-aminou-lo] | agent |
+| Bassirou Diomaye Faye | Independent | 2026 |  | [^party-bassirou-diomaye-faye] | agent |
 
 ## Parliament
 
@@ -301,7 +301,7 @@ A republic where executive power is concentrated in the president.[^power]
 [^power]: [Wikipedia: Politics of Senegal](https://en.wikipedia.org/wiki/Politics_of_Senegal) "The President of Senegal serves as the head of state and the head of government, with concentrated executive power" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Senegal 5 17 Nov 2024 Dec 2029 5 24 Mar 2024 Apr 2029" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Senegal](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ1041%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Senegal](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ219728%20wd%3AQ106963%20wd%3AQ124382437%20wd%3AQ739956%20wd%3AQ468055%20wd%3AQ1951094%20wd%3AQ948078%20wd%3AQ468561%20wd%3AQ1656918%20wd%3AQ561533%20wd%3AQ2415495%20wd%3AQ17320405%20wd%3AQ56312650%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Senegal](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ219728%20wd%3AQ106963%20wd%3AQ739956%20wd%3AQ468055%20wd%3AQ1951094%20wd%3AQ948078%20wd%3AQ468561%20wd%3AQ1656918%20wd%3AQ561533%20wd%3AQ2415495%20wd%3AQ17320405%20wd%3AQ56312650%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-26 by feed:parties)
 [^party-bassirou-diomaye-faye]: [Wikipedia: Bassirou Diomaye Faye](https://en.wikipedia.org/wiki/Bassirou_Diomaye_Faye) "Party Independent (2026–present) Other political affiliations PASTEF (2024–2026)" (checked 2026-12-23 by agent)
 [^party-ahmadou-al-aminou-lo]: [Wikipedia: Ahmadou Al Aminou Lo](https://en.wikipedia.org/wiki/Ahmadou_Al_Aminou_Lo) "Party Independent" (checked 2026-12-23 by agent)
 [^worldbank-growth]: [World Bank: GDP growth, Senegal](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SN) (checked 2026-12-23 by feed:worldbank)

@@ -54,9 +54,9 @@ A republic where the constitution gives the president supreme executive power. T
 | Nigmatilla Yuldashev | Milliy Tiklanish |  |  | [^wikidata-parties] | feed:parties |
 | Abdulhashim Mutalov | People's Democratic Party of Uzbekistan |  |  | [^wikidata-parties] | feed:parties |
 | Shavkat Mirziyoyev | Self-Sacrifice National Democratic Party |  | 2008 | [^party-shavkat-mirziyoyev] | agent |
+| Abdulla Aripov | New Uzbekistan Party |  |  | [^party-abdulla-aripov][^party-renamed] | agent |
 | Shavkat Mirziyoyev | Milliy Tiklanish | 2008 | 2016 | [^party-shavkat-mirziyoyev] | agent |
 | Shavkat Mirziyoyev | New Uzbekistan Party | 2016 |  | [^party-shavkat-mirziyoyev][^party-renamed] | agent |
-| Abdulla Aripov | New Uzbekistan Party |  |  | [^party-abdulla-aripov][^party-renamed] | agent |
 
 ## Party positions
 
@@ -264,7 +264,7 @@ A republic where the constitution gives the president supreme executive power. T
 [^shavkat-mirziyoyev]: [Wikipedia: Shavkat Mirziyoyev](https://en.wikipedia.org/wiki/Shavkat_Mirziyoyev) "3rd Prime Minister of Uzbekistan In office 12 December 2003 – 14 December 2016" (checked 2026-12-23 by agent)
 [^abdulla-aripov]: [Wikipedia: Abdulla Aripov](https://en.wikipedia.org/wiki/Abdulla_Aripov) "4th Prime Minister of Uzbekistan Incumbent Assumed office 14 December 2016" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Uzbekistan](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ265%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Uzbekistan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ20533811%20wd%3AQ57808%20wd%3AQ317879%20wd%3AQ28002959%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Uzbekistan](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ20533811%20wd%3AQ317879%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-26 by feed:parties)
 [^power]: [Wikipedia: Politics of Uzbekistan](https://en.wikipedia.org/wiki/Politics_of_Uzbekistan) "is the head of state and is granted supreme executive power by the constitution ... The president is empowered to appoint the prime minister and full cabinet of ministers" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Uzbekistan 5 27 Oct 2024 Oct 2029 7 9 Jul 2023 Jul 2030" (checked 2026-12-23 by agent)
 [^party-shavkat-mirziyoyev]: [Wikipedia: Shavkat Mirziyoyev](https://en.wikipedia.org/wiki/Shavkat_Mirziyoyev) "Party UzLiDeP (2016–present) Other political affiliations CPU (until 1991) FMDP (1991–2008) OʻzMTDP (2008–2016)" (checked 2026-12-23 by agent)
