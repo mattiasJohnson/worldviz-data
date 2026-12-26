@@ -260,7 +260,7 @@ In practice a one-party state, governed by the Rwandan Patriotic Front and its l
 [^factbook]: [CIA World Factbook, final edition: Rwanda](https://github.com/factbook/factbook.json/blob/master/africa/rw.json) (checked 2026-12-23 by feed:factbook)
 [^ipu-2013-09-16]: [IPU Parline: Rwanda, election of 2013-09-16](https://data.ipu.org/parliament/RW/RW-LC01/election/RW-LC01-E20130916) (checked 2026-12-23 by feed:ipu)
 [^ipu-2018-09-03]: [IPU Parline: Rwanda, election of 2018-09-03](https://data.ipu.org/parliament/RW/RW-LC01/election/RW-LC01-E20180903) (checked 2026-12-23 by feed:ipu)
-[^ipu-2024-07-15]: [IPU Parline: Rwanda, election of 2024-07-15](https://data.ipu.org/parliament/RW/RW-LC01/election/RW-LC01-E20240715) (checked 2026-12-25 by feed:ipu)
+[^ipu-2024-07-15]: [IPU Parline: Rwanda, election of 2024-07-15](https://data.ipu.org/parliament/RW/RW-LC01/election/RW-LC01-E20240715) (checked 2026-12-26 by feed:ipu)
 [^ipu-next]: [IPU Parline: Rwanda, next expected election](https://data.ipu.org/parliament/RW/RW-LC01/election/RW-LC01-E20240715) (checked 2026-12-23 by feed:ipu)
 [^worldbank-gdp]: [World Bank: GDP, Rwanda](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=RW) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Rwanda](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=RW) (checked 2026-12-23 by feed:worldbank)

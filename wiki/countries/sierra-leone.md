@@ -42,7 +42,7 @@ A republic where the president is both head of state and head of government.[^po
 | Yahya Kanu | President | 1992-04-29 | 1992-05-01 | [^wikidata-p35-earlier] | feed:wikidata |
 | Valentine Strasser | President | 1992-05-01 | 1996-01-16 | [^wikidata-p35-earlier] | feed:wikidata |
 | Julius Maada Bio | President | 1996-01-16 | 1996-03-29 | [^wikidata-p35-earlier] | feed:wikidata |
-| Ahmad Tejan Kabbah | President | 1996-03-29 | 1997-05-25 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ahmad Tejan Kabbah | President | 1996-03-29 | 1998-02-06 | [^wikidata-p35-earlier] | feed:wikidata |
 | Johnny Paul Koroma | President | 1997-05-25 | 1998-02-06 | [^wikidata-p35-earlier] | feed:wikidata |
 | Ahmad Tejan Kabbah | President | 1998-03-10 | 2007-09-17 | [^wikidata-p35-earlier] | feed:wikidata |
 | Ernest Bai Koroma | President | 2007-09-17 | 2018-04-04 | [^wikidata-p35] | feed:wikidata |
@@ -60,7 +60,7 @@ A republic where the president is both head of state and head of government.[^po
 | Yahya Kanu | President | 1992-04-29 | 1992-05-01 | [^wikidata-p35-earlier] | feed:wikidata |
 | Valentine Strasser | President | 1992-05-01 | 1996-01-16 | [^wikidata-p35-earlier] | feed:wikidata |
 | Julius Maada Bio | President | 1996-01-16 | 1996-03-29 | [^wikidata-p35-earlier] | feed:wikidata |
-| Ahmad Tejan Kabbah | President | 1996-03-29 | 1997-05-25 | [^wikidata-p35-earlier] | feed:wikidata |
+| Ahmad Tejan Kabbah | President | 1996-03-29 | 1998-02-06 | [^wikidata-p35-earlier] | feed:wikidata |
 | Johnny Paul Koroma | President | 1997-05-25 | 1998-02-06 | [^wikidata-p35-earlier] | feed:wikidata |
 | Ahmad Tejan Kabbah | President | 1998-03-10 | 2007-09-17 | [^wikidata-p35-earlier] | feed:wikidata |
 | Ernest Bai Koroma | President | 2007-09-17 | 2018-04-04 | [^wikidata-p35] | feed:wikidata |
@@ -247,7 +247,7 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Sierra Leone](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=SL) (checked 2026-12-23 by feed:worldbank)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Sierra Leone, head of state](https://www.wikidata.org/wiki/Q1044#P35) (checked 2026-12-23 by feed:wikidata)
-[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ890010%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
+[^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ890010%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-26 by feed:wikidata)
 [^milton-margai]: [Wikipedia: Milton Margai](https://en.wikipedia.org/wiki/Milton_Margai) "Prime Minister of Sierra Leone In office 27 April 1961 – 28 April 1964" (checked 2026-12-23 by agent)
 [^albert-margai]: [Wikipedia: Albert Margai](https://en.wikipedia.org/wiki/Albert_Margai) "Prime Minister of Sierra Leone In office 28 April 1964 – 21 March 1967" (checked 2026-12-23 by agent)
 [^siaka-stevens]: [Wikipedia: Siaka Stevens](https://en.wikipedia.org/wiki/Siaka_Stevens) "Prime Minister of Sierra Leone In office 26 April 1968 – 21 April 1971" (checked 2026-12-23 by agent)
