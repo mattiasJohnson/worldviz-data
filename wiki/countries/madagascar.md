@@ -86,12 +86,14 @@ A republic whose president, Michael Randrianirina, took office in October 2025 a
 | Jean-Jacques Rasolondraibe | Malagasy Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
 | Charles Rabemananjara | Tiako i Madagasikara |  |  | [^wikidata-parties] | feed:parties |
 | Monja Roindefo | Madagascar for the Malagasy |  |  | [^wikidata-parties] | feed:parties |
+| Cécile Manorohanta | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Albert Camille Vital | Parti Hiaraka Isika |  |  | [^wikidata-parties] | feed:parties |
 | Omer Beriziky | Economic Liberalism and Democratic Action for National Recovery |  |  | [^wikidata-parties] | feed:parties |
 | Roger Kolo | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Jean Ravelonarivo | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Olivier Mahafaly Solonandrasana | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Christian Ntsay | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Herintsalama Rajaonarivelo | Independent |  |  | [^wikidata-parties] | feed:parties |
 
 ## Parliament
 
@@ -300,7 +302,7 @@ A republic whose president, Michael Randrianirina, took office in October 2025 a
 [^power]: [Wikipedia: Michael Randrianirina](https://en.wikipedia.org/wiki/Michael_Randrianirina) "In October 2025, as head of CAPSAT, Randrianirina joined the coup d'état against Rajoelina ... CAPSAT overthrew Rajoelina, who fled the country, and Randrianirina was inaugurated as President of Madagascar on 17 October" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Madagascar 5 29 May 2024 Jul 2029 5 16 Nov 2023 Sep 2027" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Madagascar](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ1019%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Madagascar](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ315944%20wd%3AQ315953%20wd%3AQ727140%20wd%3AQ155554%20wd%3AQ57363%20wd%3AQ984519%20wd%3AQ468825%20wd%3AQ6064077%20wd%3AQ455641%20wd%3AQ2724337%20wd%3AQ2080781%20wd%3AQ57859%20wd%3AQ16326590%20wd%3AQ18785199%20wd%3AQ23782689%20wd%3AQ54806925%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Madagascar](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ315944%20wd%3AQ315953%20wd%3AQ727140%20wd%3AQ155554%20wd%3AQ57363%20wd%3AQ984519%20wd%3AQ468825%20wd%3AQ6064077%20wd%3AQ455641%20wd%3AQ2724337%20wd%3AQ2067151%20wd%3AQ2080781%20wd%3AQ57859%20wd%3AQ16326590%20wd%3AQ18785199%20wd%3AQ23782689%20wd%3AQ54806925%20wd%3AQ136542212%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-27 by feed:parties)
 [^worldbank-growth]: [World Bank: GDP growth, Madagascar](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-inflation]: [World Bank: Inflation, Madagascar](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-unemployment]: [World Bank: Unemployment, Madagascar](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MG) (checked 2026-12-23 by feed:worldbank)

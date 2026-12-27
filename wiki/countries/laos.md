@@ -72,6 +72,7 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 | Souphanouvong | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
 | Phoumi Vongvichit | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
 | Kaysone Phomvihane | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Nouhak Phoumsavanh | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
 | Choummaly Sayasone | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
 | Bounnhang Vorachit | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
 | Thongloun Sisoulith | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
@@ -81,6 +82,7 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 | Bouasone Bouphavanh | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
 | Thongsing Thammavong | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
 | Phankham Viphavanh | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
+| Sonexay Siphandone | Lao People's Revolutionary Party |  |  | [^wikidata-parties] | feed:parties |
 | Saleumxay Kommasith | Lao People's Revolutionary Party |  |  | [^party-saleumxay-kommasith] | agent |
 | Khamtai Siphandone | Lao People's Revolutionary Party | 1955 | 2006 | [^wikidata-parties] | feed:parties |
 
@@ -261,7 +263,7 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 [^sisavang-vatthana]: [Wikipedia: Sisavang Vatthana](https://en.wikipedia.org/wiki/Sisavang_Vatthana) "King of Laos Reign 29 October 1959 – 2 December 1975" (checked 2026-12-23 by agent)
 [^sonexay-siphandone]: [Wikipedia: Sonexay Siphandone](https://en.wikipedia.org/wiki/Sonexay_Siphandone) "19th Prime Minister of Laos In office 30 December 2022 – 5 October 2026" (checked 2026-12-23 by agent)
 [^saleumxay-kommasith]: [Wikipedia: Saleumxay Kommasith](https://en.wikipedia.org/wiki/Saleumxay_Kommasith) "20th Prime Minister of Laos Incumbent Assumed office 5 October 2026" (checked 2026-12-23 by agent)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Laos](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ320103%20wd%3AQ878933%20wd%3AQ320100%20wd%3AQ360138%20wd%3AQ57444%20wd%3AQ470024%20wd%3AQ58323%20wd%3AQ469498%20wd%3AQ2196351%20wd%3AQ986768%20wd%3AQ354684%20wd%3AQ57826%20wd%3AQ7180477%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Laos](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ320103%20wd%3AQ878933%20wd%3AQ320100%20wd%3AQ380421%20wd%3AQ360138%20wd%3AQ57444%20wd%3AQ470024%20wd%3AQ58323%20wd%3AQ469498%20wd%3AQ2196351%20wd%3AQ986768%20wd%3AQ354684%20wd%3AQ57826%20wd%3AQ7180477%20wd%3AQ104914585%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-27 by feed:parties)
 [^power]: [Wikipedia: Thongloun Sisoulith](https://en.wikipedia.org/wiki/Thongloun_Sisoulith) "on 15 January 2021, he was elected the party's general secretary, and hence the de facto leader of Laos" (checked 2026-12-23 by agent)
 [^party-saleumxay-kommasith]: [Wikipedia: Saleumxay Kommasith](https://en.wikipedia.org/wiki/Saleumxay_Kommasith) "Party Lao People's Revolutionary Party" (checked 2026-12-23 by agent)
 [^worldbank-growth]: [World Bank: GDP growth, Laos](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LA) (checked 2026-12-23 by feed:worldbank)

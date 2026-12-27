@@ -178,6 +178,8 @@ A republic led by a president who is both head of state and head of government.[
 | Hernando Siles | Nationalist Party |  | 1930 | [^wikidata-parties] | feed:parties |
 | Daniel Salamanca | Genuine Republican Party |  |  | [^wikidata-parties] | feed:parties |
 | José Luis Tejada Sorzano | Liberal Party |  | 1978 | [^wikidata-parties] | feed:parties |
+| David Toro | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Gualberto Villarroel | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Enrique Hertzog | Socialist Republican Union Party |  | 1978 | [^wikidata-parties] | feed:parties |
 | Mamerto Urriolagoitía | Socialist Republican Union Party |  | 1978 | [^wikidata-parties] | feed:parties |
 | Víctor Paz Estenssoro | Revolutionary Nationalist Movement |  |  | [^wikidata-parties] | feed:parties |
@@ -186,6 +188,7 @@ A republic led by a president who is both head of state and head of government.[
 | Luis Adolfo Siles Salinas | Social Democratic Party |  |  | [^wikidata-parties] | feed:parties |
 | Hugo Banzer | Nationalist Democratic Action |  |  | [^wikidata-parties] | feed:parties |
 | Juan Pereda | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Alberto Natusch | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Celso Torrelio | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Jaime Paz Zamora | Revolutionary Left Movement |  |  | [^wikidata-parties] | feed:parties |
 | Gonzalo Sánchez de Lozada | Revolutionary Nationalist Movement |  |  | [^wikidata-parties] | feed:parties |
@@ -194,6 +197,7 @@ A republic led by a president who is both head of state and head of government.[
 | Eduardo Rodríguez Veltzé | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Evo Morales | Movimiento al Socialismo |  |  | [^wikidata-parties] | feed:parties |
 | Jeanine Áñez | Social Democratic Movement |  |  | [^wikidata-parties] | feed:parties |
+| Rodrigo Paz | Christian Democratic Party |  |  | [^wikidata-parties] | feed:parties |
 | Lidia Gueiler | Revolutionary Party of the National Left – Gueiler | 1979 | 1980 | [^wikidata-parties] | feed:parties |
 | Luis Arce | Movimiento al Socialismo | 2020 | 2023 | [^wikidata-parties] | feed:parties |
 
@@ -414,7 +418,7 @@ A republic led by a president who is both head of state and head of government.[
 [^wikidata-p6]: [Wikidata: Bolivia, head of government](https://www.wikidata.org/wiki/Q750#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ373548%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Bolivia](https://en.wikipedia.org/wiki/Politics_of_Bolivia) "the president is head of state, head of government" (checked 2026-12-23 by agent)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Bolivia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ3309369%20wd%3AQ2742696%20wd%3AQ734690%20wd%3AQ3138065%20wd%3AQ3309340%20wd%3AQ3306291%20wd%3AQ811928%20wd%3AQ3309336%20wd%3AQ886300%20wd%3AQ738270%20wd%3AQ2511035%20wd%3AQ195495%20wd%3AQ3306306%20wd%3AQ312055%20wd%3AQ1780127%20wd%3AQ332074%20wd%3AQ886540%20wd%3AQ269039%20wd%3AQ2566177%20wd%3AQ466098%20wd%3AQ886293%20wd%3AQ555207%20wd%3AQ379645%20wd%3AQ468805%20wd%3AQ312668%20wd%3AQ312761%20wd%3AQ42410%20wd%3AQ16581287%20wd%3AQ16149892%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Bolivia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ3309369%20wd%3AQ2742696%20wd%3AQ734690%20wd%3AQ3138065%20wd%3AQ3309340%20wd%3AQ3306291%20wd%3AQ811928%20wd%3AQ3309336%20wd%3AQ886300%20wd%3AQ738270%20wd%3AQ2511035%20wd%3AQ3292030%20wd%3AQ886495%20wd%3AQ195495%20wd%3AQ3306306%20wd%3AQ312055%20wd%3AQ1780127%20wd%3AQ332074%20wd%3AQ886540%20wd%3AQ269039%20wd%3AQ2566177%20wd%3AQ886490%20wd%3AQ466098%20wd%3AQ886293%20wd%3AQ555207%20wd%3AQ379645%20wd%3AQ468805%20wd%3AQ312668%20wd%3AQ312761%20wd%3AQ42410%20wd%3AQ16581287%20wd%3AQ16149892%20wd%3AQ110520817%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-27 by feed:parties)
 [^wikidata-elections]: [Wikidata: presidential elections, Bolivia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ750%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^worldbank-growth]: [World Bank: GDP growth, Bolivia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-inflation]: [World Bank: Inflation, Bolivia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BO) (checked 2026-12-23 by feed:worldbank)

@@ -63,10 +63,15 @@ An absolute monarchy where the king holds executive authority over all branches 
 
 | Name | Party | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Makhosini Dlamini | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Maphevu Dlamini | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Mabandla Dlamini | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Barnabas Sibusiso Dlamini | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Themba Dlamini | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Ambrose Mandvulo Dlamini | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Themba Masuku | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Cleopas Dlamini | Independent |  |  | [^wikidata-parties] | feed:parties |
+| Mgwagwa Gamedze | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Russell Dlamini | Independent |  |  | [^party-russell-dlamini] | agent |
 
 ## Memberships
@@ -218,7 +223,7 @@ An absolute monarchy where the king holds executive authority over all branches 
 [^wikidata-p6]: [Wikidata: Eswatini, head of government](https://www.wikidata.org/wiki/Q1050#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30101440%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Mswati III](https://en.wikipedia.org/wiki/Mswati_III) "He is the head of an absolute monarchy, holding executive authority over all branches of government" (checked 2026-12-23 by agent)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Eswatini](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ57715%20wd%3AQ57973856%20wd%3AQ16973942%20wd%3AQ107600891%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Eswatini](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ489144%20wd%3AQ338030%20wd%3AQ1882346%20wd%3AQ57715%20wd%3AQ331724%20wd%3AQ57973856%20wd%3AQ16973942%20wd%3AQ107600891%20wd%3AQ108461966%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-27 by feed:parties)
 [^party-russell-dlamini]: [Wikipedia: Russell Dlamini](https://en.wikipedia.org/wiki/Russell_Dlamini) "Party Independent" (checked 2026-12-23 by agent)
 [^worldbank-growth]: [World Bank: GDP growth, Eswatini](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SZ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-inflation]: [World Bank: Inflation, Eswatini](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SZ) (checked 2026-12-23 by feed:worldbank)
