@@ -103,6 +103,14 @@ A former state that split into Czechia and Slovakia at the end of 1992.[^about]
 |---|---|---|---|---|---|
 | Warsaw Pact | founding member | 1955-05-14 | 1991-07-01 | [^in-warsaw-pact] | agent |
 
+## Presidential elections
+
+| Date | Winner | Ref | By |
+|---|---|---|---|
+| 1920-05-27 | Tomáš Masaryk | [^wikidata-elections] | feed:presidents |
+| 1927-05-27 | Tomáš Masaryk | [^wikidata-elections] | feed:presidents |
+| 1934-05-24 | Tomáš Masaryk | [^wikidata-elections] | feed:presidents |
+
 [^neurath]: [Wikipedia: Konstantin von Neurath](https://en.wikipedia.org/wiki/Konstantin_von_Neurath) "Neurath served as Reich Protector of Bohemia and Moravia between 1939 and 1943, but his authority was only nominal after September 1941." (checked 2026-12-23 by agent)
 [^neurath-dates]: [Wikipedia: Konstantin von Neurath](https://en.wikipedia.org/wiki/Konstantin_von_Neurath) "Protector of Bohemia and Moravia In office 21 March 1939 – 24 August 1943" (checked 2026-12-23 by agent)
 [^heydrich]: [Wikipedia: Reinhard Heydrich](https://en.wikipedia.org/wiki/Reinhard_Heydrich) "Heydrich was appointed Deputy Reich Protector of the Protectorate of Bohemia and Moravia (the part of Czechoslovakia incorporated into the Reich on 15 March 1939) and assumed control of the territory" (checked 2026-12-23 by agent)
@@ -128,3 +136,4 @@ A former state that split into Czechia and Slovakia at the end of 1992.[^about]
 [^wikidata-p6]: [Wikidata: Czechoslovakia, head of government](https://www.wikidata.org/wiki/Q33946#P6) (checked 2026-12-23 by feed:wikidata)
 [^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "Treaty disestablished 1 July 1991 ... the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of ... Czechoslovak Republic" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Czechoslovakia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ152274%20wd%3AQ156502%20wd%3AQ296054%20wd%3AQ371854%20wd%3AQ156494%20wd%3AQ310000%20wd%3AQ157651%20wd%3AQ36233%20wd%3AQ2666912%20wd%3AQ164312%20wd%3AQ2756999%20wd%3AQ1682037%20wd%3AQ974542%20wd%3AQ694849%20wd%3AQ1399968%20wd%3AQ465455%20wd%3AQ555701%20wd%3AQ683269%20wd%3AQ725653%20wd%3AQ983583%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)
+[^wikidata-elections]: [Wikidata: presidential elections, Czechoslovakia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ33946%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-25 by feed:presidents)
