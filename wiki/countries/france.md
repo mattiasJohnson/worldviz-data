@@ -512,7 +512,7 @@ A republic where the president holds the leading role and appoints the prime min
 
 | Election | Level | Date | Certainty | Ref | By |
 |---|---|---|---|---|---|
-| President | national | 2027-04-18 | confirmed | [^election-president] | agent |
+| President | national | 2027-04-11 | confirmed | [^election-president] | agent |
 | Parliament | national | 2029-06 | expected | [^ipu-next] | feed:ipu |
 
 [^factbook]: [CIA World Factbook, final edition: France](https://github.com/factbook/factbook.json/blob/master/europe/fr.json) (checked 2026-12-23 by feed:factbook)
@@ -540,7 +540,7 @@ A republic where the president holds the leading role and appoints the prime min
 [^wikidata-p6]: [Wikidata: France, head of government](https://www.wikidata.org/wiki/Q142#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3409212%20wd%3AQ1587677%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of France](https://en.wikipedia.org/wiki/President_of_France) "The Constitution of the Fifth Republic, adopted in 1958, greatly increased the president's powers." (checked 2026-12-23 by agent)
-[^election-president]: [Wikipedia: 2027 French presidential election](https://en.wikipedia.org/wiki/2027_French_presidential_election) "Presidential elections are scheduled to be held in France on 18 April 2027, with a second round on 2 May if no candidate secures a majority vote" (checked 2026-12-23 by agent)
+[^election-president]: [Wikipedia: 2027 French presidential election](https://en.wikipedia.org/wiki/2027_French_presidential_election) "Presidential elections are scheduled to be held in France on 11 April 2027, with a second round on 25 April if no candidate secures a majority vote"
 [^cohabitation]: [Wikipedia: Cohabitation (government)](https://en.wikipedia.org/wiki/Cohabitation_%28government%29) "Cohabitation took place in France in 1986–1988, 1993–1995, and 1997–2002." (checked 2026-12-23 by agent)
 [^chirac]: [Wikipedia: Jacques Chirac](https://en.wikipedia.org/wiki/Jacques_Chirac) "Prime Minister of France In office 20 March 1986 – 10 May 1988" (checked 2026-12-23 by agent)
 [^balladur]: [Wikipedia: Édouard Balladur](https://en.wikipedia.org/wiki/%C3%89douard_Balladur) "Prime Minister of France In office 29 March 1993 – 17 May 1995" (checked 2026-12-23 by agent)

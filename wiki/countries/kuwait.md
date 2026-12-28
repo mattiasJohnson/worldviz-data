@@ -46,8 +46,7 @@ A monarchy where the emir holds the most powerful office.[^power] The royal gove
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| Abdullah Al-Salim Al-Sabah | Prime Minister | 1962-01-17 | 1963-01-26 | [^wikidata-p6-earlier] | feed:wikidata |
-| Jaber Al-Ahmad Al-Sabah | Prime Minister | 1962-01-17 | 1963-02-02 | [^wikidata-p6-earlier] | feed:wikidata |
+| Abdullah Al-Salim Al-Sabah | Prime Minister | 1962-01-17 | 1963-01-26 | [^abdullah-pm] | agent |
 | Sabah Al-Salim Al-Sabah | Prime Minister | 1963-02-02 | 1965-11-24 | [^wikidata-p6-earlier] | feed:wikidata |
 | Jaber Al-Ahmad Al-Sabah | Prime Minister | 1965-11-30 | 1978-02-08 | [^wikidata-p6-earlier] | feed:wikidata |
 | Saad Al-Salim Al-Sabah | Prime Minister | 1978-02-08 | 2003-07-13 | [^wikidata-p6-earlier] | feed:wikidata |
@@ -234,3 +233,4 @@ A monarchy where the emir holds the most powerful office.[^power] The royal gove
 [^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "It was founded on 14 September 1960 in Baghdad by the first five members: Iran , Iraq , Kuwait , Saudi Arabia and Venezuela ... Kuwait Middle East Since 1960" (checked 2026-12-23 by agent)
 [^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Kuwait ( 1961-07-20 ) 20 July 1961" (checked 2026-12-23 by agent)
 [^in-gulf-cooperation-council]: [Wikipedia: Gulf Cooperation Council](https://en.wikipedia.org/wiki/Gulf_Cooperation_Council) "comprising Bahrain , Kuwait , Oman , Qatar , Saudi Arabia , and the United Arab Emirates ... The Charter of the GCC was signed on 25 May 1981, formally establishing the institution ... The signatory states on the founding document are the only current members of the GCC" (checked 2026-12-23 by agent)
+[^abdullah-pm]: [Wikipedia: Prime Minister of Kuwait](https://en.wikipedia.org/wiki/Prime_Minister_of_Kuwait) "1 Abdullah Al-Salim Al-Sabah (1895–1965) 17 January 1962 26 January 1963"
