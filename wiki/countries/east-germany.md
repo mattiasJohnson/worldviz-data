@@ -71,7 +71,7 @@ A former state that joined West Germany on 3 October 1990. The leader of the Soc
 [^ulbricht-dates]: [Wikipedia: Walter Ulbricht](https://en.wikipedia.org/wiki/Walter_Ulbricht) "First Secretary of the Socialist Unity Party In office 25 July 1950 – 3 May 1971" (checked 2026-12-23 by agent)
 [^honecker]: [Wikipedia: Erich Honecker](https://en.wikipedia.org/wiki/Erich_Honecker) "As the leader of East Germany, Honecker was viewed as a dictator." (checked 2026-12-23 by agent)
 [^honecker-dates]: [Wikipedia: Erich Honecker](https://en.wikipedia.org/wiki/Erich_Honecker) "General Secretary of the Socialist Unity Party In office 3 May 1971 – 18 October 1989" (checked 2026-12-23 by agent)
-[^krenz]: [Wikipedia: Egon Krenz](https://en.wikipedia.org/wiki/Egon_Krenz) "he succeeded him in 1989 amid protests against the regime" (checked 2026-12-23 by agent)
+[^krenz]: [Wikipedia: Egon Krenz](https://en.wikipedia.org/wiki/Egon_Krenz) "He succeeded Erich Honecker as General Secretary of the ruling Socialist Unity Party of Germany (SED) on 18 October 1989" (checked 2026-12-28 by agent)
 [^krenz-dates]: [Wikipedia: Egon Krenz](https://en.wikipedia.org/wiki/Egon_Krenz) "General Secretary of the Socialist Unity Party In office 18 October 1989 – 3 December 1989" (checked 2026-12-23 by agent)
 [^modrow]: [Wikipedia: Hans Modrow](https://en.wikipedia.org/wiki/Hans_Modrow) "he was the de facto leader of East Germany through the winter of 1989–90" (checked 2026-12-23 by agent)
 [^maiziere]: [Wikipedia: Lothar de Maizière](https://en.wikipedia.org/wiki/Lothar_de_Maizi%C3%A8re) "he served as the head of the first and only democratically elected government of East Germany , holding this office during the final months before German reunification" (checked 2026-12-23 by agent)

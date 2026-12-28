@@ -310,4 +310,4 @@ A republic where both the president and the prime minister have power, and the p
 [^worldbank-urban]: [World Bank: Living in towns and cities, Ukraine](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=UA) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Ukraine](https://data.worldbank.org/indicator/SM.POP.NETM?locations=UA) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Ukraine](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=UA) (checked 2026-12-23 by feed:worldbank)
-[^military-2025]: [Wikipedia: List of countries with highest military expenditures](https://en.wikipedia.org/wiki/List_of_countries_with_highest_military_expenditures) "Rank Country % of GDP Military spending 2025 (US$ bn) 1 Ukraine 39.56% 84.1" (checked 2026-12-23 by agent)
+[^military-2025]: [Wikipedia: List of countries with highest military expenditures](https://en.wikipedia.org/wiki/List_of_countries_with_highest_military_expenditures) "Rank Country % of GDP Spending 2025 (US$ bn) 1 Ukraine 39.56% 84.1" (checked 2026-12-28 by agent)
