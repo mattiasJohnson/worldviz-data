@@ -181,10 +181,15 @@ A republic where the president is head of state and of the government.[^power] A
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 7343064 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.66 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 37.65 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 5.97 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 31.91 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.6 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.4 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 14.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 99.24 | percent of people aged 15 and over | 2009 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 92.03 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 34.75 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 1815 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -194,12 +199,22 @@ A republic where the president is head of state and of the government.[^power] A
 |---|---|---|---|---|---|
 | GDP | 22623752095 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 3081 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 57851956230 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 7878 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 1555 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 6065757632 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 14840274240 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 11.1 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 8.21 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 3.53 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 11.51 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 27.5 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 2.2 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 38.72 | percent of GDP | 2024 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 8 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 26.46 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 13.7 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 51.19 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -250,6 +265,7 @@ A republic where the president is head of state and of the government.[^power] A
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 707.87 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 72 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 40.69 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -333,3 +349,19 @@ A republic where the president is head of state and of the government.[^power] A
 [^in-shanghai-cooperation-organisation]: [Wikipedia: Shanghai Cooperation Organisation](https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation) "Country Accession started Member since China — 15 June 2001 Kazakhstan Kyrgyzstan Russia Tajikistan Uzbekistan" (checked 2026-12-23 by agent)
 [^in-csto]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "On 15 May 1992, six post-Soviet states belonging to the Commonwealth of Independent States — Russia, Armenia, Kazakhstan, Kyrgyzstan, Tajikistan, and Uzbekistan—signed the Collective Security Treaty" (checked 2026-12-23 by agent)
 [^in-eurasian-economic-union]: [Wikipedia: Eurasian Economic Union](https://en.wikipedia.org/wiki/Eurasian_Economic_Union) "Kyrgyzstan 12 August 2015" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Kyrgyzstan](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Kyrgyzstan](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Kyrgyzstan](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Kyrgyzstan](https://data.worldbank.org/indicator/SI.POV.GINI?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Kyrgyzstan](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Kyrgyzstan](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Kyrgyzstan](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Kyrgyzstan](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Kyrgyzstan](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Kyrgyzstan](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Kyrgyzstan](https://data.worldbank.org/indicator/SP.POP.GROW?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Kyrgyzstan](https://data.worldbank.org/indicator/EN.POP.DNST?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Kyrgyzstan](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Kyrgyzstan](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Kyrgyzstan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Kyrgyzstan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KG) (checked 2026-12-28 by feed:worldbank)

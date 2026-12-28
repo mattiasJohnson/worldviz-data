@@ -126,10 +126,15 @@ A one-party state. The most powerful office is first secretary of the Communist 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 10937203 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.39 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 105.78 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 17.04 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 15.02 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.45 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.26 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 6.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 97.65 | percent of people aged 15 and over | 2019 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 70.48 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 77.23 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -22244 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -139,11 +144,16 @@ A one-party state. The most powerful office is first secretary of the Communist 
 |---|---|---|---|---|---|
 | GDP | 107352000000 | US dollars | 2020 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 9605 | US dollars | 2020 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP per person at constant prices | 7381 | constant 2015 US dollars | 2024 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 8769000000 | US dollars | 2020 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 8067000000 | US dollars | 2020 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | -1.06 | percent in a year | 2024 | [^worldbank-growth] | feed:worldbank |
 | Unemployment | 1.75 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.57 | percent of GDP | 2020 | [^worldbank-resource-income] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.24 | percent of GDP | 2024 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 23.85 | percent of GDP | 2024 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 10.68 | percent of GDP | 2024 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 73.39 | percent of GDP | 2024 | [^worldbank-services] | feed:worldbank |
 | Inflation | 76.1 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Trade
@@ -195,6 +205,7 @@ A one-party state. The most powerful office is first secretary of the Communist 
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 777.37 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 95.04 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 69.26 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -269,3 +280,14 @@ A one-party state. The most powerful office is first secretary of the Communist 
 [^leader-batista]: [Wikipedia: Fulgencio Batista](https://en.wikipedia.org/wiki/Fulgencio_Batista) "From 1934 to 1940 he was the de facto leader of Cuba" (checked 2026-12-23 by agent)
 [^leader-fidel]: [Wikipedia: Fidel Castro](https://en.wikipedia.org/wiki/Fidel_Castro) "He served as prime minister from 1959 to 1976, president from 1976 to 2008 ... In 2006, Castro transferred his responsibilities to Vice President Raúl Castro, who was elected to the presidency by the National Assembly in 2008" (checked 2026-12-23 by agent)
 [^leader-raul]: [Wikipedia: Raúl Castro](https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro) "served as the leader of Cuba from 2008 to 2021 ... Raúl Castro remained First Secretary of the Central Committee of the Communist Party , and hence the de facto leader of Cuba, until he resigned on 19 April 2021" (checked 2026-12-23 by agent)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Cuba](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CU) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Cuba](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=CU) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Cuba](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=CU) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Cuba](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=CU) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Cuba](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=CU) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Cuba](https://data.worldbank.org/indicator/SP.POP.GROW?locations=CU) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Cuba](https://data.worldbank.org/indicator/EN.POP.DNST?locations=CU) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Cuba](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=CU) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Cuba](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CU) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Cuba](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CU) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Cuba](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CU) (checked 2026-12-28 by feed:worldbank)

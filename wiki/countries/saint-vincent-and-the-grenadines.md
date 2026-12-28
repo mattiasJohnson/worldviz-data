@@ -100,10 +100,14 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 99924 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.69 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 258.65 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 12.25 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 20.87 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.76 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.38 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 10.2 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 76.19 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 47.98 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -714 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -113,10 +117,18 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|
 | GDP | 1195514815 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 11964 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 1932726256 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 19342 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 9757 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | GDP growth | 1.21 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 0.82 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 18 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.02 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Central government debt | 53.7 | percent of GDP | 2009 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 3.49 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 13.71 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 3.13 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 66.01 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 | Exports of goods and services | 425182000 | US dollars | 2024 | [^factbook] | feed:factbook |
 | Imports of goods and services | 641179000 | US dollars | 2024 | [^factbook] | feed:factbook |
 
@@ -169,6 +181,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 627.63 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 1.31 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -220,3 +233,16 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^worldbank-urban]: [World Bank: Living in towns and cities, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=VC) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SM.POP.NETM?locations=VC) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=VC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SP.POP.GROW?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/EN.POP.DNST?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=VC) (checked 2026-12-28 by feed:worldbank)

@@ -118,10 +118,14 @@ A republic where the prime minister leads the government.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 65871 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.51 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 88.16 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 13.2 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 17.61 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.48 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.29 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 33.3 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 82.05 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 73.99 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -242 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -131,9 +135,16 @@ A republic where the prime minister leads the government.[^power]
 |---|---|---|---|---|---|
 | GDP | 738200000 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 11207 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 1286852494 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 19536 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 9563 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | GDP growth | 3.72 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.53 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Income from natural resources | 0.03 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 12.21 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 13.94 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 4.65 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 56.22 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 | Exports of goods and services | 212753000 | US dollars | 2024 | [^factbook] | feed:factbook |
 | Imports of goods and services | 387532000 | US dollars | 2024 | [^factbook] | feed:factbook |
 
@@ -186,6 +197,7 @@ A republic where the prime minister leads the government.[^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 624.57 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 1.27 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -246,3 +258,15 @@ A republic where the prime minister leads the government.[^power]
 [^worldbank-urban]: [World Bank: Living in towns and cities, Dominica](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=DM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Dominica](https://data.worldbank.org/indicator/SM.POP.NETM?locations=DM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Dominica](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=DM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Dominica](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=DM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Dominica](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=DM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Dominica](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=DM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Dominica](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=DM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Dominica](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=DM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Dominica](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=DM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Dominica](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=DM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Dominica](https://data.worldbank.org/indicator/SP.POP.GROW?locations=DM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Dominica](https://data.worldbank.org/indicator/EN.POP.DNST?locations=DM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Dominica](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=DM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Dominica](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=DM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Dominica](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=DM) (checked 2026-12-28 by feed:worldbank)

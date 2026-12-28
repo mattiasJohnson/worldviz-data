@@ -18,7 +18,9 @@ from .model import DATA, DELEGATES, LEADER, ROOT, TABLES, Page, cells, key_count
 # The website's own files live in a repository of their own, which normally sits beside this one.
 VIEW = Path(os.environ.get("WORLDVIZ_VIEW") or next((p for n in ("WorldViz", "worldviz") if (p := ROOT.parent / n / "view").is_dir()), ROOT.parent / "WorldViz" / "view"))
 DIST = Path(os.environ.get("WORLDVIZ_DIST") or VIEW.parent / "dist")
-PEOPLE = ("population", "over-65", "under-15", "fertility", "life-expectancy", "urban", "migration")  # series for the People view; energy-* and electricity-* are Energy, military-* is Defence, the rest economy
+# World Bank demographics go to the People view; energy-* and electricity-*
+# are Energy, military-* is Defence, and the rest are Economy.
+PEOPLE = tuple(file for file, _, section, _, _ in worldbank.WANTED if section == "Demographics")
 SHOWN = {"Real power": "real", "Head of state": "state", "Head of government": "gov"}
 esc = lambda s: html.escape(str(s), quote=True)
 

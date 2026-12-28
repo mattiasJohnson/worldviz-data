@@ -125,10 +125,15 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 9082690 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.55 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 44.99 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 18.28 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 15.89 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.22 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 74.37 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 1.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 99.87 | percent of people aged 15 and over | 2019 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 95.53 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 79.49 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -3020 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -138,12 +143,22 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 |---|---|---|---|---|---|
 | GDP | 93397215864 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 10283 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 269546931346 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 29677 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 6941 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 51443726734 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 53261674554 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 1.3 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 6.6 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 3.38 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 1.86 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 24.4 | index from 0 to 100 | 2020 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0 | percent of population | 2020 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 33.24 | percent of GDP | 2019 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 6.9 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 31.58 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 20.51 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 49.98 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -204,6 +219,7 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 | Electricity from gas | 54.5 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 4 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 2965 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 78.34 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 71.14 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -278,3 +294,19 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 [^in-shanghai-cooperation-organisation]: [Wikipedia: Shanghai Cooperation Organisation](https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation) "Country Accession started Member since ... Belarus 16 September 2022 4 July 2024" (checked 2026-12-23 by agent)
 [^in-csto]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "Belarus Minsk 00 9,155,000 207,595 km (80,153 sq mi) 31 December 1993" (checked 2026-12-23 by agent)
 [^in-eurasian-economic-union]: [Wikipedia: Eurasian Economic Union](https://en.wikipedia.org/wiki/Eurasian_Economic_Union) "Belarus 1 January 2015" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Belarus](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Belarus](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Belarus](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Belarus](https://data.worldbank.org/indicator/SI.POV.GINI?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Belarus](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Belarus](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Belarus](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Belarus](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Belarus](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Belarus](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Belarus](https://data.worldbank.org/indicator/SP.POP.GROW?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Belarus](https://data.worldbank.org/indicator/EN.POP.DNST?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Belarus](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Belarus](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Belarus](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Belarus](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BY) (checked 2026-12-28 by feed:worldbank)

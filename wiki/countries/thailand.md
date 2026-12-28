@@ -226,10 +226,15 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 71619863 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.07 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 140.28 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 16.02 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 14.41 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.2 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.56 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 7.7 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 98.19 | percent of people aged 15 and over | 2025 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 92.26 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 62.8 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 27509 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -239,12 +244,22 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 |---|---|---|---|---|---|
 | GDP | 576949980155 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 8056 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 1606540315715 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 22431 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 6783 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 410818522225 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 388562941810 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 2.44 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | -0.13 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 0.78 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 1.82 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 33.3 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 61.86 | percent of GDP | 2024 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 8.75 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 31.08 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 23.75 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 60.17 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -295,6 +310,7 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1835 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 79.11 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 57.27 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -370,3 +386,19 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 [^worldbank-migration]: [World Bank: Net migration, Thailand](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TH) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Thailand](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TH) (checked 2026-12-23 by feed:worldbank)
 [^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "ASEAN was founded on 8 August 1967 with five member states: Indonesia , Malaysia , the Philippines , Singapore , and Thailand ... Thailand Bangkok 513,115 65,339,612 126 1,329,324 0.798 Thai baht (THB; ฿) Thai Vajiralongkorn Anutin Charnvirakul 8 August 1967" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Thailand](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Thailand](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Thailand](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Thailand](https://data.worldbank.org/indicator/SI.POV.GINI?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Thailand](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Thailand](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Thailand](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Thailand](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Thailand](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Thailand](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Thailand](https://data.worldbank.org/indicator/SP.POP.GROW?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Thailand](https://data.worldbank.org/indicator/EN.POP.DNST?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Thailand](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Thailand](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Thailand](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Thailand](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TH) (checked 2026-12-28 by feed:worldbank)

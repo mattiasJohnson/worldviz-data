@@ -169,10 +169,15 @@ A country led by a general, Horta Inta-A Na Man, as transitional president since
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 2249515 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2.16 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 78.28 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 3.24 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 38.33 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.76 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 64.25 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 42.1 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 63.93 | percent of people aged 15 and over | 2022 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 29.78 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 46.65 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -1373 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -182,12 +187,21 @@ A country led by a general, Horta Inta-A Na Man, as transitional president since
 |---|---|---|---|---|---|
 | GDP | 2525431818 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 1123 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 6309311453 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 2805 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 813.97 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 350538749 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 682862070 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 5.74 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 0.87 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 2.67 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 10.43 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 33.4 | index from 0 to 100 | 2021 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 39.9 | percent of population | 2021 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 40.74 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 15.67 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 8.52 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 39.04 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -248,6 +262,7 @@ A country led by a general, Horta Inta-A Na Man, as transitional president since
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 100 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 43.7 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 65.47 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 0.16 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -312,3 +327,18 @@ A country led by a general, Horta Inta-A Na Man, as transitional president since
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Guinea-Bissau](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GW) (checked 2026-12-23 by feed:worldbank)
 [^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Guinea-Bissau 1973-11-19" (checked 2026-12-23 by agent)
 [^african-union-suspended]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "Suspended again on 29 November 2025" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Guinea-Bissau](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Guinea-Bissau](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Guinea-Bissau](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Guinea-Bissau](https://data.worldbank.org/indicator/SI.POV.GINI?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Guinea-Bissau](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Guinea-Bissau](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Guinea-Bissau](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Guinea-Bissau](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Guinea-Bissau](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Guinea-Bissau](https://data.worldbank.org/indicator/SP.POP.GROW?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Guinea-Bissau](https://data.worldbank.org/indicator/EN.POP.DNST?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Guinea-Bissau](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Guinea-Bissau](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Guinea-Bissau](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Guinea-Bissau](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GW) (checked 2026-12-28 by feed:worldbank)

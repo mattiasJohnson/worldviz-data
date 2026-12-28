@@ -129,10 +129,14 @@ A principality where the prince holds most of the power to govern.[^power] The m
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 38341 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.75 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 18537 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 36.01 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 13.77 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.1 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 86.5 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 2.2 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 99.04 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 100 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 100 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -142,9 +146,18 @@ A principality where the prince holds most of the power to govern.[^power] The m
 |---|---|---|---|---|---|
 | GDP | 11974544304 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 312317 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP per person at constant prices | 254670 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | GDP growth | 1.75 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Value added by industry including construction | 8.64 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by services | 91.36 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 | Inflation | 5.9 | percent in a year | 2022 | [^factbook] | feed:factbook |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 
 ## Upcoming elections
 
@@ -176,3 +189,11 @@ A principality where the prince holds most of the power to govern.[^power] The m
 [^worldbank-resource-income]: [World Bank: Income from natural resources, Monaco](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MC) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-urban]: [World Bank: Living in towns and cities, Monaco](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MC) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Monaco](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Monaco](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=MC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Monaco](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=MC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Monaco](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=MC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Monaco](https://data.worldbank.org/indicator/SP.POP.GROW?locations=MC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Monaco](https://data.worldbank.org/indicator/EN.POP.DNST?locations=MC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Monaco](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=MC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Monaco](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Monaco](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MC) (checked 2026-12-28 by feed:worldbank)

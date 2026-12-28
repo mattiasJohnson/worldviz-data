@@ -270,10 +270,15 @@ A republic where the prime minister holds executive power and heads the cabinet.
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 47020774 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2.1 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 106.06 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 3.45 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 36.03 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.22 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.42 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 20.1 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 85.6 | percent of people aged 15 and over | 2025 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 81.47 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 69.94 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -1064 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -283,12 +288,22 @@ A republic where the prime minister holds executive power and heads the cabinet.
 |---|---|---|---|---|---|
 | GDP | 229225210892 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 4875 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 516594811500 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 10987 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 3609 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 97159166156 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 99255828672 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | -2.16 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 0.3 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 15.48 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 43.45 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 29.8 | index from 0 to 100 | 2023 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.5 | percent of population | 2023 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 29.56 | percent of GDP | 2018 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 3.79 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 50.37 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 4.43 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 58.01 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -349,6 +364,7 @@ A republic where the prime minister holds executive power and heads the cabinet.
 | Electricity from gas | 53 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 45.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1540 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 97.71 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -223.33 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -420,3 +436,19 @@ A republic where the prime minister holds executive power and heads the cabinet.
 [^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "It was founded on 14 September 1960 in Baghdad by the first five members: Iran , Iraq , Kuwait , Saudi Arabia and Venezuela ... Iraq Middle East Since 1960" (checked 2026-12-23 by agent)
 [^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Iraq ( 1945-03-22 ) 22 March 1945 ... The founding members were Egypt , Iraq , Lebanon , Syria , Saudi Arabia , Jordan (entering under the name of Transjordan ), and Yemen (which from 1967 was generally known under the name North Yemen )" (checked 2026-12-23 by agent)
 [^leader-saddam]: [Wikipedia: Saddam Hussein](https://en.wikipedia.org/wiki/Saddam_Hussein) "In office 16 July 1979 – 9 April 2003 ... Saddam formally took power, although he had already been the de facto head of Iraq for several years" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Iraq](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Iraq](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Iraq](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Iraq](https://data.worldbank.org/indicator/SI.POV.GINI?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Iraq](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Iraq](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Iraq](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Iraq](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Iraq](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Iraq](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Iraq](https://data.worldbank.org/indicator/SP.POP.GROW?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Iraq](https://data.worldbank.org/indicator/EN.POP.DNST?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Iraq](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Iraq](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Iraq](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Iraq](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)

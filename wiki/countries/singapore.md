@@ -132,10 +132,15 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 6111175 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.22 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 8329 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 14.21 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 11.69 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 0.97 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.35 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 2.2 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 97.65 | percent of people aged 15 and over | 2021 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 97.37 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 100 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 16892 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -145,12 +150,20 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 |---|---|---|---|---|---|
 | GDP | 603869516999 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 98814 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 853074881927 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 139593 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 70684 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 1073990898314 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 860239550270 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 5.03 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 0.9 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 2.82 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Central government debt | 167.8 | percent of GDP | 2024 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 0.02 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 22.67 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 17.43 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 71.59 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -201,6 +214,7 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 5246 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 97.25 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 293.87 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -267,3 +281,17 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Singapore](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SG) (checked 2026-12-23 by feed:worldbank)
 [^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "ASEAN was founded on 8 August 1967 with five member states: Indonesia , Malaysia , the Philippines , Singapore , and Thailand ... Singapore dollar (SGD; S$) English , Malay , Mandarin , and Tamil Tharman Shanmugaratnam Lawrence Wong 8 August 1967" (checked 2026-12-23 by agent)
 [^leader-lee]: [Wikipedia: Lee Kuan Yew](https://en.wikipedia.org/wiki/Lee_Kuan_Yew) "first prime minister of Singapore from 1959 to 1990. A member of the People's Action Party (PAP), his authoritarian governance oversaw the transformation of post-independence Singapore" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Singapore](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Singapore](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Singapore](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Singapore](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Singapore](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Singapore](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Singapore](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Singapore](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Singapore](https://data.worldbank.org/indicator/SP.POP.GROW?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Singapore](https://data.worldbank.org/indicator/EN.POP.DNST?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Singapore](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Singapore](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Singapore](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Singapore](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)

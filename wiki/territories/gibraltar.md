@@ -52,10 +52,13 @@ factbook: europe/gi.json
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 40126 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2.01 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 3933 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 17.84 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 17.59 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.89 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.63 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Using the internet | 94.44 | percent of population | 2016 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 100 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 549 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -63,6 +66,7 @@ factbook: europe/gi.json
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 3234 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 99.98 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 16.15 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -90,3 +94,7 @@ factbook: europe/gi.json
 [^worldbank-urban]: [World Bank: Living in towns and cities, Gibraltar](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GI) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Gibraltar](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GI) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Gibraltar](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Gibraltar](https://data.worldbank.org/indicator/SP.POP.GROW?locations=GI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Gibraltar](https://data.worldbank.org/indicator/EN.POP.DNST?locations=GI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Gibraltar](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Gibraltar](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GI) (checked 2026-12-28 by feed:worldbank)

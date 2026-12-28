@@ -168,10 +168,14 @@ This page covers the Federal Republic, founded in 1949.
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 83522129 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.01 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 239.01 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 23.7 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 13.89 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.36 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 80.79 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 3.1 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 94.58 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 82.14 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -334072 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -181,12 +185,22 @@ This page covers the Federal Republic, founded in 1949.
 |---|---|---|---|---|---|
 | GDP | 5118495916655 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 61283 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 5310246607109 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 63579 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 44643 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 2052030167542 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 1938669129229 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 0.23 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.17 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 3.71 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.08 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 33.7 | index from 0 to 100 | 2022 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.7 | percent of population | 2022 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 20.85 | percent of GDP | 1990 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 0.86 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 24.83 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 17.38 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 63.61 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -237,6 +251,7 @@ This page covers the Federal Republic, founded in 1949.
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 2874 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 77.28 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 70.26 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -342,3 +357,18 @@ This page covers the Federal Republic, founded in 1949.
 [^in-european-union-start]: [Wikipedia: European Economic Community](https://en.wikipedia.org/wiki/European_Economic_Community) "Treaty signed 25 March 1957 • Established 1 January 1958 ... among its six founding members : Belgium , France , Italy , Luxembourg , the Netherlands and West Germany" (checked 2026-12-23 by agent)
 [^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "The informal gathering of senior financial officials from the United States, United Kingdom, West Germany , Japan, and France became known as the 'Group of Five' ... France hosted a three-day summit in November 1975 , inviting the Group of Five plus Italy ... 1st 15–17 November 1975 France" (checked 2026-12-23 by agent)
 [^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Germany](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Germany](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Germany](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Germany](https://data.worldbank.org/indicator/SI.POV.GINI?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Germany](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Germany](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Germany](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Germany](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Germany](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Germany](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Germany](https://data.worldbank.org/indicator/SP.POP.GROW?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Germany](https://data.worldbank.org/indicator/EN.POP.DNST?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Germany](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Germany](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=DE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Germany](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=DE) (checked 2026-12-28 by feed:worldbank)

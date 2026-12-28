@@ -183,10 +183,14 @@ A constitutional monarchy where the prime minister is head of government and the
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 5324700 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.65 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 20.09 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 17.61 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 17.88 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.57 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.01 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 4 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 93.52 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 84 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 17403 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -196,12 +200,20 @@ A constitutional monarchy where the prime minister is head of government and the
 |---|---|---|---|---|---|
 | GDP | 264057413740 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 49591 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 256824472388 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 48233 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 41336 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 64603559667 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 67872925251 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 0.46 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.84 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 5.08 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 1.49 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Central government debt | 55.65 | percent of GDP | 2025 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 4.01 | percent of GDP | 2023 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 19.44 | percent of GDP | 2023 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 8.27 | percent of GDP | 2023 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 68.23 | percent of GDP | 2023 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -252,6 +264,7 @@ A constitutional monarchy where the prime minister is head of government and the
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 3572 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 52.77 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 35.16 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -318,3 +331,16 @@ A constitutional monarchy where the prime minister is head of government and the
 [^worldbank-urban]: [World Bank: Living in towns and cities, New Zealand](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NZ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, New Zealand](https://data.worldbank.org/indicator/SM.POP.NETM?locations=NZ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, New Zealand](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=NZ) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, New Zealand](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, New Zealand](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, New Zealand](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, New Zealand](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, New Zealand](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, New Zealand](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, New Zealand](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, New Zealand](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, New Zealand](https://data.worldbank.org/indicator/SP.POP.GROW?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, New Zealand](https://data.worldbank.org/indicator/EN.POP.DNST?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, New Zealand](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, New Zealand](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, New Zealand](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NZ) (checked 2026-12-28 by feed:worldbank)

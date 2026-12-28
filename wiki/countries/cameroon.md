@@ -135,10 +135,15 @@ A republic led by the president. The prime minister is head of government in nam
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 29879337 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2.56 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 61.61 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 2.82 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 41.12 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.26 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 63.97 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 40.2 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 72.55 | percent of people aged 15 and over | 2018 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 46.26 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 55.67 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -15379 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -148,12 +153,22 @@ A republic led by the president. The prime minister is head of government in nam
 |---|---|---|---|---|---|
 | GDP | 59240956794 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 1983 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 148161140934 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 4959 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 1494 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 8948350476 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 11115283426 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 3.46 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 3.4 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 3.6 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 5.53 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 42.2 | index from 0 to 100 | 2021 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 26.7 | percent of population | 2021 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 79.46 | percent of GDP | 1999 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 18.89 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 22.67 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 13.32 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 50.63 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -214,6 +229,7 @@ A republic led by the president. The prime minister is head of government in nam
 | Electricity from gas | 22 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 4.8 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 72 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 329.79 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 22.57 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -26.45 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -283,3 +299,19 @@ A republic led by the president. The prime minister is head of government in nam
 [^worldbank-migration]: [World Bank: Net migration, Cameroon](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Cameroon](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CM) (checked 2026-12-23 by feed:worldbank)
 [^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Cameroon 1963-05-25" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Cameroon](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Cameroon](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Cameroon](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Cameroon](https://data.worldbank.org/indicator/SI.POV.GINI?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Cameroon](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Cameroon](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Cameroon](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Cameroon](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Cameroon](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Cameroon](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Cameroon](https://data.worldbank.org/indicator/SP.POP.GROW?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Cameroon](https://data.worldbank.org/indicator/EN.POP.DNST?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Cameroon](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Cameroon](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Cameroon](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Cameroon](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CM) (checked 2026-12-28 by feed:worldbank)

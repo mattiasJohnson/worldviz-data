@@ -215,10 +215,15 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 10122800 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.2 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 462.21 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 12.69 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 27.16 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.87 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.2 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 2.7 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 91.75 | percent of people aged 15 and over | 1983 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 88.18 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 91.58 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 11466 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -228,12 +233,22 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 |---|---|---|---|---|---|
 | GDP | 616594871569 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 60911 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 490514656456 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 48456 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 42826 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 173682188752 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 157421800124 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 3.49 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 3.04 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 3.49 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.44 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 38.3 | index from 0 to 100 | 2022 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.4 | percent of population | 2022 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 88.31 | percent of GDP | 1999 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.29 | percent of GDP | 2024 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 17.23 | percent of GDP | 2024 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 11.24 | percent of GDP | 2024 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 72.85 | percent of GDP | 2024 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -284,6 +299,7 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 2443 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 95.55 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 4.74 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -366,3 +382,19 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Israel](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=IL) (checked 2026-12-23 by feed:worldbank)
 [^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... Israel 90" (checked 2026-12-23 by agent)
 [^power-pm]: [Wikipedia: Prime Minister of Israel](https://en.wikipedia.org/wiki/Prime_Minister_of_Israel) "the president's role is mostly ceremonial, while the prime minister is vested with de jure and de facto executive authority ... The office of Prime Minister came into existence on 14 May 1948" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Israel](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Israel](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Israel](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Israel](https://data.worldbank.org/indicator/SI.POV.GINI?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Israel](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Israel](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Israel](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Israel](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Israel](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Israel](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Israel](https://data.worldbank.org/indicator/SP.POP.GROW?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Israel](https://data.worldbank.org/indicator/EN.POP.DNST?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Israel](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Israel](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Israel](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Israel](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IL) (checked 2026-12-28 by feed:worldbank)

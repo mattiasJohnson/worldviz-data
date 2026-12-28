@@ -14,7 +14,7 @@ from pathlib import Path
 from unittest import mock
 
 from worldviz import build, check, due, htmltext, inbox, merge, model, nightly, review, verify
-from worldviz.feeds import factbook, german_states, minerals, parties, presidents, trade, wikidata
+from worldviz.feeds import factbook, german_states, minerals, parties, presidents, trade, wikidata, worldbank
 from worldviz.model import Page, Ref, holder, load, load_all, parse, render
 
 PAGE = """---
@@ -242,6 +242,45 @@ class Feeds(unittest.TestCase):
         self.assertEqual(dict(got["1", "Exports", "partner"]), {"2": 5.0, "3": 2.5})
         self.assertEqual(dict(got["1", "Exports", "product"]), {"01": 7.5})
         self.assertNotIn(("8", "Exports", "partner"), got)
+
+
+class WorldBankIndicators(unittest.TestCase):
+    def test_new_indicators_are_routed_to_the_right_map_data(self):
+        names = {file: section for file, _, section, _, _ in worldbank.WANTED}
+        self.assertEqual(len(names), len(worldbank.WANTED))
+        self.assertEqual(set(build.PEOPLE), {file for file, section in names.items() if section == "Demographics"})
+        self.assertIn("population-density", build.PEOPLE)
+        self.assertIn("infant-mortality", build.PEOPLE)
+        self.assertIn("literacy", build.PEOPLE)
+        self.assertNotIn("gdp-per-person-ppp", build.PEOPLE)
+        self.assertEqual(names["energy-electricity-access"], "Energy")
+
+    def test_new_indicator_keeps_zero_and_omits_missing_or_pre_state_years(self):
+        p = page()
+        p.meta.update({"iso2": "TL", "iso3": "TST", "from": "2000"})
+        wanted = [r for r in worldbank.WANTED if r[0] == "poverty"]
+        reply = [{"pages": 1}, [
+            {"countryiso3code": "TST", "date": "1999", "value": 20},
+            {"countryiso3code": "TST", "date": "2022", "value": 2.45},
+            {"countryiso3code": "TST", "date": "2023", "value": 0},
+            {"countryiso3code": "TST", "date": "2024", "value": None},
+        ]]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "series").mkdir()
+            with mock.patch.object(model, "DATA", root), mock.patch.object(build, "DATA", root), \
+                    mock.patch.object(worldbank, "WANTED", wanted), mock.patch.object(worldbank, "get_json", return_value=reply):
+                self.assertEqual(worldbank.run([p], "2026-12-28"), [])
+                row = p.tables["Economy"][0]
+                self.assertEqual((row["Year"], row["Value"], row["By"]), ("2023", "0", "feed:worldbank"))
+                ref = p.refs["worldbank-poverty"]
+                self.assertEqual(ref.url, "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=TL")
+                self.assertEqual(ref.checked, "2026-12-28")
+                series = build.series(lambda n: n == "poverty")["testland"]["poverty"]
+                self.assertEqual(series["rows"], [[2022, 2.45], [2023, 0.0]])
+                self.assertEqual(series["source"], ref.url)
+                self.assertEqual(series["retrieved"], ref.checked)
+                self.assertEqual(check.check_series(root / "series"), [])
 
 
 class Presidents(unittest.TestCase):

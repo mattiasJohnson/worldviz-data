@@ -130,10 +130,15 @@ A republic where the president is both head of state and head of government.[^po
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 8819794 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2.04 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 119.73 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 3.28 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 37.65 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.7 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 61.96 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 54.6 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 42.89 | percent of people aged 15 and over | 2025 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 25.1 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 45.93 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -11309 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -143,12 +148,21 @@ A republic where the president is both head of state and head of government.[^po
 |---|---|---|---|---|---|
 | GDP | 7464157904 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 846.3 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 28013754385 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 3176 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 1166 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 1559342046 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 2105266493 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 4.61 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 7.49 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 3.15 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 9.04 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 35.7 | index from 0 to 100 | 2018 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 41.5 | percent of population | 2018 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 29.54 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 25.7 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 6.96 | percent of GDP | 2024 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 41.6 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -209,6 +223,7 @@ A republic where the president is both head of state and head of government.[^po
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 4.8 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 39.2 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Carbon dioxide per person | 0.17 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
@@ -264,3 +279,18 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-migration]: [World Bank: Net migration, Sierra Leone](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SL) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Sierra Leone](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SL) (checked 2026-12-23 by feed:worldbank)
 [^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Sierra Leone 1963-05-25" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Sierra Leone](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Sierra Leone](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Sierra Leone](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Sierra Leone](https://data.worldbank.org/indicator/SI.POV.GINI?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Sierra Leone](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Sierra Leone](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Sierra Leone](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Sierra Leone](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Sierra Leone](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Sierra Leone](https://data.worldbank.org/indicator/SP.POP.GROW?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Sierra Leone](https://data.worldbank.org/indicator/EN.POP.DNST?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Sierra Leone](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Sierra Leone](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Sierra Leone](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Sierra Leone](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SL) (checked 2026-12-28 by feed:worldbank)

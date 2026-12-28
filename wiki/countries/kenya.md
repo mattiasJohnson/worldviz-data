@@ -151,10 +151,15 @@ A republic where the president is both head of state and head of government.[^po
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 57532493 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.93 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 97.15 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 3.02 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 36.26 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.17 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 63.83 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 34.2 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 82.23 | percent of people aged 15 and over | 2000 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 34.98 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 32.21 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -27330 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -164,12 +169,21 @@ A republic where the president is both head of state and head of government.[^po
 |---|---|---|---|---|---|
 | GDP | 135941278879 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 2363 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 344930410880 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 5995 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 1908 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 21429875347 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 29576712519 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 4.63 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 4.07 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 5.45 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 1.23 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 38.5 | index from 0 to 100 | 2022 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 45.5 | percent of population | 2022 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 23.16 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 16.27 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 7.12 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 55.05 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -230,6 +244,7 @@ A republic where the president is both head of state and head of government.[^po
 | Electricity from gas | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 10 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 77 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 563.48 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 19.39 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 22.39 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -287,3 +302,18 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-migration]: [World Bank: Net migration, Kenya](https://data.worldbank.org/indicator/SM.POP.NETM?locations=KE) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Kenya](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KE) (checked 2026-12-23 by feed:worldbank)
 [^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Kenya 1963-12-13" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Kenya](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Kenya](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Kenya](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Kenya](https://data.worldbank.org/indicator/SI.POV.GINI?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Kenya](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Kenya](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Kenya](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Kenya](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Kenya](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Kenya](https://data.worldbank.org/indicator/SP.POP.GROW?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Kenya](https://data.worldbank.org/indicator/EN.POP.DNST?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Kenya](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Kenya](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Kenya](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Kenya](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KE) (checked 2026-12-28 by feed:worldbank)

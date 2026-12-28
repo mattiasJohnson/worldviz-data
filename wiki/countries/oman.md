@@ -89,10 +89,15 @@ An absolute monarchy where all power rests in the end with the sultan.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 5494691 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 3.96 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 17.06 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 2.69 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 24.32 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.51 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 80.25 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 8.3 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 97.36 | percent of people aged 15 and over | 2024 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 95.25 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 79.48 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 113734 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -102,12 +107,19 @@ An absolute monarchy where all power rests in the end with the sultan.[^power]
 |---|---|---|---|---|---|
 | GDP | 109726984321 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 19970 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 198373244428 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 36103 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 17055 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 66248168740 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 53205941136 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 2.32 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 0.97 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 3.25 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 29.21 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 2.83 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 52.42 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 9 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 47.38 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -168,6 +180,7 @@ An absolute monarchy where all power rests in the end with the sultan.[^power]
 | Electricity from gas | 91.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 3.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 5422 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 99.03 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -202.7 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -219,3 +232,16 @@ An absolute monarchy where all power rests in the end with the sultan.[^power]
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Oman](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=OM) (checked 2026-12-23 by feed:worldbank)
 [^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Oman ( 1971-09-29 ) 29 September 1971" (checked 2026-12-23 by agent)
 [^in-gulf-cooperation-council]: [Wikipedia: Gulf Cooperation Council](https://en.wikipedia.org/wiki/Gulf_Cooperation_Council) "comprising Bahrain , Kuwait , Oman , Qatar , Saudi Arabia , and the United Arab Emirates ... The Charter of the GCC was signed on 25 May 1981, formally establishing the institution ... The signatory states on the founding document are the only current members of the GCC" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Oman](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=OM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Oman](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=OM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Oman](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=OM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Oman](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=OM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Oman](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=OM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Oman](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=OM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Oman](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=OM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Oman](https://data.worldbank.org/indicator/SP.POP.GROW?locations=OM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Oman](https://data.worldbank.org/indicator/EN.POP.DNST?locations=OM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Oman](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=OM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Oman](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=OM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Oman](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=OM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Oman](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=OM) (checked 2026-12-28 by feed:worldbank)

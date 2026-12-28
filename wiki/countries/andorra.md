@@ -110,10 +110,14 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 82904 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.17 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 175.08 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 16.56 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 11.62 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.09 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 84.19 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 2.4 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 94.4 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 88.95 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 843 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -123,8 +127,16 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 |---|---|---|---|---|---|
 | GDP | 4571685777 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 55144 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 5636896018 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 67993 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 42320 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | GDP growth | 3.87 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Central government debt | 39.98 | percent of GDP | 2024 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 0.48 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 12.81 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 3.13 | percent of GDP | 2024 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 77.89 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 | Exports of goods and services | 3169000000 | US dollars | 2023 | [^factbook] | feed:factbook |
 | Imports of goods and services | 2716000000 | US dollars | 2023 | [^factbook] | feed:factbook |
 | Inflation | 6.2 | percent in a year | 2022 | [^factbook] | feed:factbook |
@@ -174,6 +186,12 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 | Imports | product | Meat | 45356446 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Woven clothes | 43594980 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -206,3 +224,16 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 [^worldbank-resource-income]: [World Bank: Income from natural resources, Andorra](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=AD) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-urban]: [World Bank: Living in towns and cities, Andorra](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AD) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Andorra](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Andorra](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Andorra](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Andorra](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Andorra](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Andorra](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Andorra](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Andorra](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Andorra](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Andorra](https://data.worldbank.org/indicator/SP.POP.GROW?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Andorra](https://data.worldbank.org/indicator/EN.POP.DNST?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Andorra](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Andorra](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Andorra](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AD) (checked 2026-12-28 by feed:worldbank)

@@ -162,10 +162,15 @@ A republic where the government holds executive power. The president has an impo
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 2377108 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -1.04 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 83.5 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 16.86 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 19.53 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.73 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.33 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 15.1 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 99.36 | percent of people aged 15 and over | 2014 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 77.37 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 43.73 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -29766 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -175,12 +180,22 @@ A republic where the government holds executive power. The president has an impo
 |---|---|---|---|---|---|
 | GDP | 20351796275 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 8562 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 40334767222 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 16968 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 3991 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 6462088524 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 12397142178 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 2.42 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 7.76 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 1.5 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.24 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 26.8 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 37.48 | percent of GDP | 2024 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 7.38 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 16.92 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 7.41 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 61.46 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -241,6 +256,7 @@ A republic where the government holds executive power. The president has an impo
 | Electricity from gas | 85.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 3.6 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1432 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 82.37 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 85.12 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -309,3 +325,19 @@ A republic where the government holds executive power. The president has an impo
 [^worldbank-urban]: [World Bank: Living in towns and cities, Moldova](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MD) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Moldova](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MD) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Moldova](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MD) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Moldova](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Moldova](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Moldova](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Moldova](https://data.worldbank.org/indicator/SI.POV.GINI?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Moldova](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Moldova](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Moldova](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Moldova](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Moldova](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Moldova](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Moldova](https://data.worldbank.org/indicator/SP.POP.GROW?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Moldova](https://data.worldbank.org/indicator/EN.POP.DNST?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Moldova](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Moldova](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Moldova](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Moldova](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MD) (checked 2026-12-28 by feed:worldbank)
