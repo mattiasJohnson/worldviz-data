@@ -193,10 +193,14 @@ A federal republic where the president is both head of state and head of governm
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 341784857 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.52 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 37.17 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 18.39 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 17.1 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.63 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.89 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 5.5 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 94.69 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 80.19 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 1230663 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -206,12 +210,22 @@ A federal republic where the president is both head of state and head of governm
 |---|---|---|---|---|---|
 | GDP | 30769700000000 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 90027 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 26293957026094 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 76931 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 67946 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 3215368000000 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 4113828000000 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 2.16 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.95 | percent in a year | 2024 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 4.2 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 1.28 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 41.8 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 1.1 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 117.61 | percent of GDP | 2025 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 0.94 | percent of GDP | 2024 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 17.34 | percent of GDP | 2024 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 9.88 | percent of GDP | 2024 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 78.27 | percent of GDP | 2024 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -262,6 +276,7 @@ A federal republic where the president is both head of state and head of governm
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 6454 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 80.93 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -9.78 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -412,3 +427,18 @@ A federal republic where the president is both head of state and head of governm
 [^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "The informal gathering of senior financial officials from the United States, United Kingdom, West Germany , Japan, and France became known as the 'Group of Five' ... France hosted a three-day summit in November 1975 , inviting the Group of Five plus Italy ... 1st 15–17 November 1975 France" (checked 2026-12-23 by agent)
 [^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
 [^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... United States 3,700" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, United States](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, United States](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, United States](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), United States](https://data.worldbank.org/indicator/SI.POV.GINI?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), United States](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, United States](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, United States](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, United States](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, United States](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, United States](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, United States](https://data.worldbank.org/indicator/SP.POP.GROW?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, United States](https://data.worldbank.org/indicator/EN.POP.DNST?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, United States](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, United States](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, United States](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=US) (checked 2026-12-28 by feed:worldbank)

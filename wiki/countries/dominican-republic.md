@@ -175,10 +175,15 @@ A republic led by a president who is both head of state and head of government.[
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 11520487 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.81 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 237.1 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 8.19 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 26.2 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.22 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 73.87 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 27.7 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 94.35 | percent of people aged 15 and over | 2025 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 91 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 72.52 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -35306 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -188,12 +193,22 @@ A republic led by a president who is both head of state and head of government.[
 |---|---|---|---|---|---|
 | GDP | 127407463759 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 11059 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 282751254571 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 24543 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 9287 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 30119023791 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 35489329537 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 2.12 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 3.87 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 5.09 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 2.08 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 39 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.8 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 16.42 | percent of GDP | 1999 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 4.6 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 28.42 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 12.26 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 60.1 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -244,6 +259,7 @@ A republic led by a president who is both head of state and head of government.[
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 99.5 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 953.99 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 89.93 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 94.2 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -312,3 +328,19 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-migration]: [World Bank: Net migration, Dominican Republic](https://data.worldbank.org/indicator/SM.POP.NETM?locations=DO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Dominican Republic](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=DO) (checked 2026-12-23 by feed:worldbank)
 [^leader-trujillo]: [Wikipedia: Rafael Trujillo](https://en.wikipedia.org/wiki/Rafael_Trujillo) "dictator who ruled the Dominican Republic from August 1930 until his assassination in May 1961" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Dominican Republic](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Dominican Republic](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Dominican Republic](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Dominican Republic](https://data.worldbank.org/indicator/SI.POV.GINI?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Dominican Republic](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Dominican Republic](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Dominican Republic](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Dominican Republic](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Dominican Republic](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Dominican Republic](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Dominican Republic](https://data.worldbank.org/indicator/SP.POP.GROW?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Dominican Republic](https://data.worldbank.org/indicator/EN.POP.DNST?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Dominican Republic](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Dominican Republic](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Dominican Republic](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Dominican Republic](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=DO) (checked 2026-12-28 by feed:worldbank)

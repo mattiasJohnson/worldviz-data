@@ -93,10 +93,15 @@ A republic where the president is both head of state and head of government.[^po
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 136488 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.45 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 165.87 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 4.38 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 34.36 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.12 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 66.6 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 38.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 98.61 | percent of people aged 15 and over | 2020 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 89.44 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 63.39 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -462 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -106,11 +111,20 @@ A republic where the president is both head of state and head of government.[^po
 |---|---|---|---|---|---|
 | GDP | 382771503 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 2804 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 455369909 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 3336 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 2091 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 25796019 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 371252360 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 5.27 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 6.51 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Income from natural resources | 0.04 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 24.7 | index from 0 to 100 | 2023 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.9 | percent of population | 2023 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 23.66 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 12.47 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 4.64 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 63.48 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -161,6 +175,7 @@ A republic where the president is both head of state and head of government.[^po
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 97.7 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 107.77 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 0.59 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -220,3 +235,18 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-urban]: [World Bank: Living in towns and cities, Kiribati](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KI) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Kiribati](https://data.worldbank.org/indicator/SM.POP.NETM?locations=KI) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Kiribati](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Kiribati](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Kiribati](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Kiribati](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Kiribati](https://data.worldbank.org/indicator/SI.POV.GINI?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Kiribati](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Kiribati](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Kiribati](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Kiribati](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Kiribati](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Kiribati](https://data.worldbank.org/indicator/SP.POP.GROW?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Kiribati](https://data.worldbank.org/indicator/EN.POP.DNST?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Kiribati](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Kiribati](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Kiribati](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Kiribati](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KI) (checked 2026-12-28 by feed:worldbank)

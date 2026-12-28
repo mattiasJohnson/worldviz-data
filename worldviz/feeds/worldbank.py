@@ -9,24 +9,43 @@ from ..net import get_json
 WANTED = [
     ("gdp", "NY.GDP.MKTP.CD", "Economy", "GDP", "US dollars"),
     ("gdp-per-person", "NY.GDP.PCAP.CD", "Economy", "GDP per person", "US dollars"),
+    ("gdp-ppp", "NY.GDP.MKTP.PP.KD", "Economy", "GDP at purchasing power parity", "constant 2021 international dollars"),
+    ("gdp-per-person-ppp", "NY.GDP.PCAP.PP.KD", "Economy", "GDP per person at purchasing power parity", "constant 2021 international dollars"),
+    ("gdp-per-person-real", "NY.GDP.PCAP.KD", "Economy", "GDP per person at constant prices", "constant 2015 US dollars"),
     ("exports", "NE.EXP.GNFS.CD", "Economy", "Exports of goods and services", "US dollars"),
     ("imports", "NE.IMP.GNFS.CD", "Economy", "Imports of goods and services", "US dollars"),
     ("growth", "NY.GDP.MKTP.KD.ZG", "Economy", "GDP growth", "percent in a year"),
     ("inflation", "FP.CPI.TOTL.ZG", "Economy", "Inflation", "percent in a year"),
     ("unemployment", "SL.UEM.TOTL.ZS", "Economy", "Unemployment", "percent of the labour force"),
     ("resource-income", "NY.GDP.TOTL.RT.ZS", "Economy", "Income from natural resources", "percent of GDP"),
+    ("gini", "SI.POV.GINI", "Economy", "Income or consumption inequality (Gini index)", "index from 0 to 100"),
+    ("poverty", "SI.POV.DDAY", "Economy", "Living on less than 3 international dollars a day (2021 PPP)", "percent of population"),
+    ("government-debt", "GC.DOD.TOTL.GD.ZS", "Economy", "Central government debt", "percent of GDP"),
+    ("agriculture", "NV.AGR.TOTL.ZS", "Economy", "Value added by agriculture, forestry and fishing", "percent of GDP"),
+    ("industry", "NV.IND.TOTL.ZS", "Economy", "Value added by industry including construction", "percent of GDP"),
+    ("manufacturing", "NV.IND.MANF.ZS", "Economy", "Value added by manufacturing", "percent of GDP"),
+    ("services", "NV.SRV.TOTL.ZS", "Economy", "Value added by services", "percent of GDP"),
     ("population", "SP.POP.TOTL", "Demographics", "Population", "people"),
+    ("population-growth", "SP.POP.GROW", "Demographics", "Population growth", "percent in a year"),
+    ("population-density", "EN.POP.DNST", "Demographics", "Population density", "people per square kilometre of land"),
     ("over-65", "SP.POP.65UP.TO.ZS", "Demographics", "Aged 65 and over", "percent"),
     ("under-15", "SP.POP.0014.TO.ZS", "Demographics", "Aged under 15", "percent"),
     ("fertility", "SP.DYN.TFRT.IN", "Demographics", "Births per woman", "children"),
     ("life-expectancy", "SP.DYN.LE00.IN", "Demographics", "Life expectancy at birth", "years"),
+    ("infant-mortality", "SP.DYN.IMRT.IN", "Demographics", "Infant mortality", "deaths per 1000 live births"),
+    ("literacy", "SE.ADT.LITR.ZS", "Demographics", "Adult literacy", "percent of people aged 15 and over"),
+    ("internet-use", "IT.NET.USER.ZS", "Demographics", "Using the internet", "percent of population"),
     ("urban", "SP.URB.TOTL.IN.ZS", "Demographics", "Living in towns and cities", "percent"),
     ("migration", "SM.POP.NETM", "Demographics", "Net migration", "people in a year"),
+    ("energy-electricity-access", "EG.ELC.ACCS.ZS", "Energy", "Access to electricity", "percent of population"),
     ("energy-use", "EG.USE.PCAP.KG.OE", "Energy", "Energy use per person", "kg of oil equivalent"),
     ("energy-fossil", "EG.USE.COMM.FO.ZS", "Energy", "Energy from fossil fuels", "percent of energy use"),
     ("energy-imported", "EG.IMP.CONS.ZS", "Energy", "Energy imported, net", "percent of energy use"),
     ("energy-co2", "EN.GHG.CO2.PC.CE.AR5", "Energy", "Carbon dioxide per person", "tonnes in a year"),
 ]
+
+# Values outside these limits are mistakes at the source, such as Somalia's debt of 1220628% of GDP, and are left out.
+LIMITS = {"government-debt": (0, 500)}
 
 
 def number(v: float) -> str:
@@ -46,8 +65,9 @@ def run(pages, today: str) -> list[str]:
         reply = get_json(url)
         if len(reply) < 2 or reply[0]["pages"] > 1:
             raise ValueError(f"unexpected reply for {code}: {str(reply)[:200]}")
+        low, high = LIMITS.get(file, (float("-inf"), float("inf")))
         for r in reply[1] or []:
-            if r["value"] is not None and int(r["date"]) >= int(by_iso[r["countryiso3code"]].meta["from"][:4]):
+            if r["value"] is not None and low <= r["value"] <= high and int(r["date"]) >= int(by_iso[r["countryiso3code"]].meta["from"][:4]):
                 found.setdefault(file, {}).setdefault(r["countryiso3code"], []).append((r["date"], r["value"]))
     facts: dict = {}
     for file, code, section, fact, unit in WANTED:

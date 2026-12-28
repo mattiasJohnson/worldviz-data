@@ -236,10 +236,15 @@ A republic led by a president who is both head of state and head of government.[
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 53425635 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.01 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 47.67 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 10.2 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 19.99 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.63 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.91 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 10.5 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 95.49 | percent of people aged 15 and over | 2025 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 79.35 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 78.78 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 129139 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -249,12 +254,22 @@ A republic led by a president who is both head of state and head of government.[
 |---|---|---|---|---|---|
 | GDP | 457095462916 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 8556 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 1002556228560 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 18765 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 6971 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 68616994701 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 93321570151 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 2.57 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 5.14 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 8.29 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 5.32 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 54.4 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 8.5 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 71.2 | percent of GDP | 2024 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 9.96 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 21.76 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 9.9 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 58.5 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -305,6 +320,7 @@ A republic led by a president who is both head of state and head of government.[
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 98.9 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 843.88 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 76.2 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -147.15 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -399,3 +415,19 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-urban]: [World Bank: Living in towns and cities, Colombia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Colombia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Colombia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Colombia](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Colombia](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Colombia](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Colombia](https://data.worldbank.org/indicator/SI.POV.GINI?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Colombia](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Colombia](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Colombia](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Colombia](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Colombia](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Colombia](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Colombia](https://data.worldbank.org/indicator/SP.POP.GROW?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Colombia](https://data.worldbank.org/indicator/EN.POP.DNST?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Colombia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Colombia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Colombia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Colombia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CO) (checked 2026-12-28 by feed:worldbank)

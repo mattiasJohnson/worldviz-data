@@ -112,10 +112,15 @@ A republic where the prime minister and cabinet govern, and the president acts o
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 282623 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.06 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 655.38 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 17.09 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 17.06 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.71 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.33 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 9.1 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 99.27 | percent of people aged 15 and over | 1970 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 70.36 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 59.7 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -87 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -125,10 +130,20 @@ A republic where the prime minister and cabinet govern, and the president acts o
 |---|---|---|---|---|---|
 | GDP | 8016550000 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 28365 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 6256518376 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 22137 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 23025 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | GDP growth | 2.75 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 0.85 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 6.52 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.33 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 34.1 | index from 0 to 100 | 2016 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 1.7 | percent of population | 2016 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 125.03 | percent of GDP | 2016 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.55 | percent of GDP | 2024 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 12.21 | percent of GDP | 2024 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 4.95 | percent of GDP | 2024 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 75.84 | percent of GDP | 2024 | [^worldbank-services] | feed:worldbank |
 | Imports of goods and services | 2120000000 | US dollars | 2021 | [^factbook] | feed:factbook |
 
 ## Trade
@@ -180,6 +195,7 @@ A republic where the prime minister and cabinet govern, and the president acts o
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1478 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 2.52 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -239,3 +255,19 @@ A republic where the prime minister and cabinet govern, and the president acts o
 [^worldbank-urban]: [World Bank: Living in towns and cities, Barbados](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BB) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Barbados](https://data.worldbank.org/indicator/SM.POP.NETM?locations=BB) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Barbados](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=BB) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Barbados](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Barbados](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Barbados](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Barbados](https://data.worldbank.org/indicator/SI.POV.GINI?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Barbados](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Barbados](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Barbados](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Barbados](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Barbados](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Barbados](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Barbados](https://data.worldbank.org/indicator/SP.POP.GROW?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Barbados](https://data.worldbank.org/indicator/EN.POP.DNST?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Barbados](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Barbados](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Barbados](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Barbados](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BB) (checked 2026-12-28 by feed:worldbank)

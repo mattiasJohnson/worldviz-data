@@ -105,10 +105,15 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 94209 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.46 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 212.97 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 12.34 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 17.47 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.58 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.77 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 7 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 98.95 | percent of people aged 15 and over | 2001 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 72.73 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 24.33 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 12 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -118,11 +123,18 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|
 | GDP | 2249425926 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 23877 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 2804414522 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 29768 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 18598 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 1021455556 | US dollars | 2022 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 1175559259 | US dollars | 2022 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 2.07 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 1.37 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.61 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 17.39 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 2.3 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 69.43 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -173,6 +185,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1787 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 3.8 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -223,3 +236,16 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^worldbank-urban]: [World Bank: Living in towns and cities, Antigua and Barbuda](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Antigua and Barbuda](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Antigua and Barbuda](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Antigua and Barbuda](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Antigua and Barbuda](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Antigua and Barbuda](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Antigua and Barbuda](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Antigua and Barbuda](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Antigua and Barbuda](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Antigua and Barbuda](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Antigua and Barbuda](https://data.worldbank.org/indicator/SP.POP.GROW?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Antigua and Barbuda](https://data.worldbank.org/indicator/EN.POP.DNST?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Antigua and Barbuda](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Antigua and Barbuda](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Antigua and Barbuda](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Antigua and Barbuda](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AG) (checked 2026-12-28 by feed:worldbank)

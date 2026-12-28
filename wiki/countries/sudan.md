@@ -132,10 +132,15 @@ A country at war since April 2023 between two factions of its military governmen
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 51662147 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2.38 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 27.01 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 3.39 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 40.21 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.26 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 66.52 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 42.9 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 53.52 | percent of people aged 15 and over | 2008 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 18.6 | percent of population | 2017 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 34.93 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 291469 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -145,12 +150,21 @@ A country at war since April 2023 between two factions of its military governmen
 |---|---|---|---|---|---|
 | GDP | 60162634574 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 1165 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 96783124223 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 1873 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 582.11 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 663619144 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 769412869 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 3.06 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 138.81 | percent in a year | 2022 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 7.53 | percent of the labour force | 2022 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 12.75 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 34.2 | index from 0 to 100 | 2014 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 10.1 | percent of population | 2014 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 29.36 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 33.65 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 5.13 | percent of GDP | 2009 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 36.99 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -211,6 +225,7 @@ A country at war since April 2023 between two factions of its military governmen
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 20.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 66 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 358.53 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 21.69 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 15.28 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -279,3 +294,18 @@ A country at war since April 2023 between two factions of its military governmen
 [^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Sudan 1963-05-25" (checked 2026-12-23 by agent)
 [^african-union-suspended]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "Suspended again on 25 October 2021" (checked 2026-12-23 by agent)
 [^leader-bashir]: [Wikipedia: Omar al-Bashir](https://en.wikipedia.org/wiki/Omar_al-Bashir) "In office 16 October 1993 – 11 April 2019 ... served as head of state of Sudan under various titles from 1989 until 2019 ... has ruled Sudan for a quarter-century" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Sudan](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Sudan](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Sudan](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Sudan](https://data.worldbank.org/indicator/SI.POV.GINI?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Sudan](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Sudan](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Sudan](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Sudan](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Sudan](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Sudan](https://data.worldbank.org/indicator/SP.POP.GROW?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Sudan](https://data.worldbank.org/indicator/EN.POP.DNST?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Sudan](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Sudan](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Sudan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Sudan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)

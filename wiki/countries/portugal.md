@@ -287,10 +287,15 @@ A republic led in practice by the prime minister.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 11405627 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.97 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 123.31 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 24.94 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 12.71 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.41 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.38 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 2.7 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 96.77 | percent of people aged 15 and over | 2021 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 89.45 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 61.5 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 16472 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -300,12 +305,22 @@ A republic led in practice by the prime minister.[^power]
 |---|---|---|---|---|---|
 | GDP | 348643001618 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 30568 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 462298511002 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 40532 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 21754 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 151306752318 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 148724695650 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 1.88 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.34 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 6.16 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.29 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 33.9 | index from 0 to 100 | 2023 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.4 | percent of population | 2023 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 5.66 | percent of GDP | 1994 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.95 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 18.15 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 11.23 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 66.17 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -356,6 +371,7 @@ A republic led in practice by the prime minister.[^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1721 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 58.54 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 74.23 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -457,3 +473,19 @@ A republic led in practice by the prime minister.[^power]
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Portugal](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=PT) (checked 2026-12-23 by feed:worldbank)
 [^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Portugal Lisbon 24 August 1949" (checked 2026-12-23 by agent)
 [^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Portugal PT 1 January 1986" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Portugal](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Portugal](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Portugal](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Portugal](https://data.worldbank.org/indicator/SI.POV.GINI?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Portugal](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Portugal](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Portugal](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Portugal](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Portugal](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Portugal](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Portugal](https://data.worldbank.org/indicator/SP.POP.GROW?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Portugal](https://data.worldbank.org/indicator/EN.POP.DNST?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Portugal](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Portugal](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Portugal](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Portugal](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)

@@ -27,7 +27,7 @@ python3 -m worldviz update    # fetch the public databases
 python3 -m worldviz verify    # are the quoted words still on the source pages?
 ```
 
-How to update the data, by hand or with an agent: [AGENTS.md](AGENTS.md). What each source allows: [LICENCES.md](LICENCES.md).
+How to update the data, by hand or with an agent: [AGENTS.md](AGENTS.md). What each source allows: [LICENCES.md](LICENCES.md). For new indicators, their definitions and sources, and the next data gaps, see [DATA-GAPS.md](DATA-GAPS.md).
 
 ## Every week
 

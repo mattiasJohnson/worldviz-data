@@ -108,10 +108,15 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 41773878 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2.89 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 76.87 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 2.55 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 41.02 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.5 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 69.44 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 33.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 37.09 | percent of people aged 15 and over | 1994 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 17.49 | percent of population | 2019 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 37.03 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -16291 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -121,12 +126,18 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 |---|---|---|---|---|---|
 | GDP | 21606160663 | US dollars | 2018 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 633.89 | US dollars | 2018 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP per person at constant prices | 1079 | constant 2015 US dollars | 2018 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 1891857549 | US dollars | 2018 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 10224406925 | US dollars | 2018 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 0.75 | percent in a year | 2018 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 8.1 | percent in a year | 2014 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 17.32 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 4.88 | percent of GDP | 2018 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 36.7 | index from 0 to 100 | 2014 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 33.3 | percent of population | 2014 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 28.75 | percent of GDP | 2018 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 25.44 | percent of GDP | 2018 | [^worldbank-industry] | feed:worldbank |
+| Value added by services | 41.81 | percent of GDP | 2018 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -187,6 +198,7 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 | Electricity from gas | 1.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 87.6 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 86.3 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 149.19 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 96.25 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 71.66 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -241,3 +253,15 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 [^worldbank-migration]: [World Bank: Net migration, Yemen](https://data.worldbank.org/indicator/SM.POP.NETM?locations=YE) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Yemen](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=YE) (checked 2026-12-23 by feed:worldbank)
 [^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Yemen ( 1945-03-22 ) 22 March 1945 ... The founding members were Egypt , Iraq , Lebanon , Syria , Saudi Arabia , Jordan (entering under the name of Transjordan ), and Yemen (which from 1967 was generally known under the name North Yemen )" (checked 2026-12-23 by agent)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Yemen](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=YE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Yemen](https://data.worldbank.org/indicator/SI.POV.GINI?locations=YE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Yemen](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=YE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Yemen](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=YE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Yemen](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=YE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Yemen](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=YE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Yemen](https://data.worldbank.org/indicator/SP.POP.GROW?locations=YE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Yemen](https://data.worldbank.org/indicator/EN.POP.DNST?locations=YE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Yemen](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=YE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Yemen](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=YE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Yemen](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=YE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Yemen](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=YE) (checked 2026-12-28 by feed:worldbank)

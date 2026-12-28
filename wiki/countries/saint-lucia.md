@@ -111,10 +111,15 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 180149 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.23 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 294.66 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 9.96 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 17.25 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.39 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.85 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 15.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 92.45 | percent of people aged 15 and over | 2016 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 68.21 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 29.1 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -23 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -124,10 +129,20 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|
 | GDP | 2656448148 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 14746 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 4414185489 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 24503 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 12094 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | GDP growth | -0.57 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.03 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 9.45 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.01 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 43.7 | index from 0 to 100 | 2015 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.1 | percent of population | 2015 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 45.86 | percent of GDP | 2010 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.66 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 10.69 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 3.58 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 72.28 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 | Exports of goods and services | 1600000000 | US dollars | 2024 | [^factbook] | feed:factbook |
 | Imports of goods and services | 1446000000 | US dollars | 2024 | [^factbook] | feed:factbook |
 
@@ -180,6 +195,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 763 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 1.71 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -229,3 +245,19 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^worldbank-urban]: [World Bank: Living in towns and cities, Saint Lucia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=LC) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Saint Lucia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LC) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Saint Lucia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=LC) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Saint Lucia](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Saint Lucia](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Saint Lucia](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Saint Lucia](https://data.worldbank.org/indicator/SI.POV.GINI?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Saint Lucia](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Saint Lucia](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Saint Lucia](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Saint Lucia](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Saint Lucia](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Saint Lucia](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Saint Lucia](https://data.worldbank.org/indicator/SP.POP.GROW?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Saint Lucia](https://data.worldbank.org/indicator/EN.POP.DNST?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Saint Lucia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Saint Lucia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Saint Lucia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Saint Lucia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LC) (checked 2026-12-28 by feed:worldbank)

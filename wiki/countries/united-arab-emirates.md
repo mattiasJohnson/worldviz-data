@@ -94,10 +94,15 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 11513149 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 4.68 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 154.69 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 1.79 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 15.98 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.21 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.07 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 3.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 98.85 | percent of people aged 15 and over | 2025 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 100 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 85.96 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 158634 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -107,12 +112,22 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 |---|---|---|---|---|---|
 | GDP | 614398363861 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 53365 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 833611055511 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 72405 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 43219 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 752256255332 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 627046970728 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 6.23 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 1.25 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 2.17 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 17.63 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 26.4 | index from 0 to 100 | 2018 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0 | percent of population | 2018 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 1.8 | percent of GDP | 2013 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 0.7 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 40.93 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 9.23 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 58.37 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -171,6 +186,7 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 | Electricity from gas | 68.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 8838 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 87.84 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -139.64 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -228,3 +244,19 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 [^left-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "announced it was withdrawing from OPEC and OPEC+ in effective May 1, 2026" (checked 2026-12-23 by agent)
 [^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "United Arab Emirates ( 1971-12-06 ) 6 December 1971" (checked 2026-12-23 by agent)
 [^in-gulf-cooperation-council]: [Wikipedia: Gulf Cooperation Council](https://en.wikipedia.org/wiki/Gulf_Cooperation_Council) "comprising Bahrain , Kuwait , Oman , Qatar , Saudi Arabia , and the United Arab Emirates ... The Charter of the GCC was signed on 25 May 1981, formally establishing the institution ... The signatory states on the founding document are the only current members of the GCC" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, United Arab Emirates](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, United Arab Emirates](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, United Arab Emirates](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), United Arab Emirates](https://data.worldbank.org/indicator/SI.POV.GINI?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), United Arab Emirates](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, United Arab Emirates](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, United Arab Emirates](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, United Arab Emirates](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, United Arab Emirates](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, United Arab Emirates](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, United Arab Emirates](https://data.worldbank.org/indicator/SP.POP.GROW?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, United Arab Emirates](https://data.worldbank.org/indicator/EN.POP.DNST?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, United Arab Emirates](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, United Arab Emirates](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, United Arab Emirates](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, United Arab Emirates](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)

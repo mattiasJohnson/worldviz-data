@@ -159,10 +159,15 @@ A republic where executive power is concentrated in the president.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 18931966 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2.3 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 96.1 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 3.65 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 37.74 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.77 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 68.92 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 28.9 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 50.36 | percent of people aged 15 and over | 2023 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 62.26 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 55.77 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -12636 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -172,12 +177,21 @@ A republic where executive power is concentrated in the president.[^power]
 |---|---|---|---|---|---|
 | GDP | 42486288398 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 2244 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 100051190084 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 5285 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 1892 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 13044236507 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 14237501239 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 6.47 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 1.46 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 2.73 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 4.4 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 36.2 | index from 0 to 100 | 2021 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 17.9 | percent of population | 2021 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 16.12 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 25.62 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 10.51 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 50.85 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -238,6 +252,7 @@ A republic where executive power is concentrated in the president.[^power]
 | Electricity from gas | 0.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 1.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 78.6 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 82.9 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 323.64 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 68.45 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 76.37 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -312,3 +327,18 @@ A republic where executive power is concentrated in the president.[^power]
 [^worldbank-migration]: [World Bank: Net migration, Senegal](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SN) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Senegal](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SN) (checked 2026-12-23 by feed:worldbank)
 [^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Senegal 1963-05-25" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Senegal](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Senegal](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Senegal](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Senegal](https://data.worldbank.org/indicator/SI.POV.GINI?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Senegal](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Senegal](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Senegal](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Senegal](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Senegal](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Senegal](https://data.worldbank.org/indicator/SP.POP.GROW?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Senegal](https://data.worldbank.org/indicator/EN.POP.DNST?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Senegal](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Senegal](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Senegal](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Senegal](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SN) (checked 2026-12-28 by feed:worldbank)

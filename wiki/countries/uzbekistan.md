@@ -121,10 +121,15 @@ A republic where the constitution gives the president supreme executive power. T
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 37053428 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.88 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 82.92 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 6.07 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 31.29 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.49 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.53 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 12.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 100 | percent of people aged 15 and over | 2022 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 89.51 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 51.02 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -6987 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -134,12 +139,21 @@ A republic where the constitution gives the president supreme executive power. T
 |---|---|---|---|---|---|
 | GDP | 169071621508 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 4563 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 494251970967 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 13339 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 5634 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 32401305558 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 52561044014 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 7.83 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 8.8 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 4.62 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 20.47 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 32.7 | index from 0 to 100 | 2025 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 2.3 | percent of population | 2025 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 16.5 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 32.75 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 20.33 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 46.92 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -190,6 +204,7 @@ A republic where the constitution gives the president supreme executive power. T
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1503 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 97.92 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 27.65 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -281,3 +296,18 @@ A republic where the constitution gives the president supreme executive power. T
 [^in-shanghai-cooperation-organisation]: [Wikipedia: Shanghai Cooperation Organisation](https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation) "Country Accession started Member since China — 15 June 2001 Kazakhstan Kyrgyzstan Russia Tajikistan Uzbekistan" (checked 2026-12-23 by agent)
 [^in-csto]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "On 15 May 1992, six post-Soviet states belonging to the Commonwealth of Independent States — Russia, Armenia, Kazakhstan, Kyrgyzstan, Tajikistan, and Uzbekistan—signed the Collective Security Treaty ... On 2 April 1999, six of the nine—all but Azerbaijan, Georgia, and Uzbekistan—agreed" (checked 2026-12-23 by agent)
 [^in-csto-again]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "Uzbekistan Tashkent 15 May 1992 16 August 2006 19 December 2012 Membership suspended" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Uzbekistan](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Uzbekistan](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Uzbekistan](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Uzbekistan](https://data.worldbank.org/indicator/SI.POV.GINI?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Uzbekistan](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Uzbekistan](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Uzbekistan](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Uzbekistan](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Uzbekistan](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Uzbekistan](https://data.worldbank.org/indicator/SP.POP.GROW?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Uzbekistan](https://data.worldbank.org/indicator/EN.POP.DNST?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Uzbekistan](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Uzbekistan](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Uzbekistan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=UZ) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Uzbekistan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=UZ) (checked 2026-12-28 by feed:worldbank)

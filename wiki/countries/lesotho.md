@@ -137,10 +137,15 @@ A monarchy where the prime minister leads the government, which holds executive 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 2363325 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.1 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 76.99 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 3.88 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 34.1 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.66 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 57.8 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 56.3 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 90.45 | percent of people aged 15 and over | 2024 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 51.8 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 44.67 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -5192 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -150,12 +155,22 @@ A monarchy where the prime minister leads the government, which holds executive 
 |---|---|---|---|---|---|
 | GDP | 2518975653 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 1066 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 6549362874 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 2771 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 1040 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 1274732884 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 2688125782 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 3.87 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 4.27 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 16.32 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 4.32 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 44.9 | index from 0 to 100 | 2017 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 41.9 | percent of population | 2017 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 2.99 | percent of GDP | 2020 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 6.56 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 26.9 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 12.07 | percent of GDP | 2024 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 53.61 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -216,6 +231,7 @@ A monarchy where the prime minister leads the government, which holds executive 
 | Electricity from gas | 0 | percent | 2022 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2022 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 0 | percent | 2022 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 60.6 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 9.73 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 0.43 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -270,3 +286,19 @@ A monarchy where the prime minister leads the government, which holds executive 
 [^worldbank-migration]: [World Bank: Net migration, Lesotho](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Lesotho](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=LS) (checked 2026-12-23 by feed:worldbank)
 [^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Lesotho 1966-10-31" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Lesotho](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Lesotho](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Lesotho](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Lesotho](https://data.worldbank.org/indicator/SI.POV.GINI?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Lesotho](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Lesotho](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Lesotho](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Lesotho](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Lesotho](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Lesotho](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Lesotho](https://data.worldbank.org/indicator/SP.POP.GROW?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Lesotho](https://data.worldbank.org/indicator/EN.POP.DNST?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Lesotho](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Lesotho](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Lesotho](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Lesotho](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LS) (checked 2026-12-28 by feed:worldbank)

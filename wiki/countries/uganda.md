@@ -154,10 +154,15 @@ A republic that President Yoweri Museveni has ruled since 1986. Our source descr
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 51384894 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2.7 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 249.43 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 2.23 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 43.11 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.17 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 68.49 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 35.9 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 74.29 | percent of people aged 15 and over | 2024 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 8.95 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 31.94 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -119059 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -167,12 +172,22 @@ A republic that President Yoweri Museveni has ruled since 1986. Our source descr
 |---|---|---|---|---|---|
 | GDP | 61985829290 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 1206 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 153146480646 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 2980 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 1021 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 13289512671 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 17826764689 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 6.33 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 3.58 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 2.75 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 7.48 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 38.2 | index from 0 to 100 | 2023 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 54.4 | percent of population | 2023 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 54.43 | percent of GDP | 2024 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 26.13 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 24.27 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 14.47 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 42.09 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -233,6 +248,7 @@ A republic that President Yoweri Museveni has ruled since 1986. Our source descr
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 2.9 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 55.3 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 503.23 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 9.39 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 9.79 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -296,3 +312,19 @@ A republic that President Yoweri Museveni has ruled since 1986. Our source descr
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Uganda](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=UG) (checked 2026-12-23 by feed:worldbank)
 [^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Uganda 1963-05-25" (checked 2026-12-23 by agent)
 [^leader-amin]: [Wikipedia: Idi Amin](https://en.wikipedia.org/wiki/Idi_Amin) "dictator who served as the third president of Uganda from 1971 until his overthrow in 1979" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Uganda](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Uganda](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Uganda](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Uganda](https://data.worldbank.org/indicator/SI.POV.GINI?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Uganda](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Uganda](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Uganda](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Uganda](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Uganda](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Uganda](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Uganda](https://data.worldbank.org/indicator/SP.POP.GROW?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Uganda](https://data.worldbank.org/indicator/EN.POP.DNST?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Uganda](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Uganda](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Uganda](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Uganda](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=UG) (checked 2026-12-28 by feed:worldbank)

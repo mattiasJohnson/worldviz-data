@@ -158,10 +158,15 @@ A republic where the president holds executive power and is both head of state a
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 116786962 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.81 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 388.52 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 5.72 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 27.14 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.89 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 69.95 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 21.7 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 98.47 | percent of people aged 15 and over | 2020 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 67.26 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 55.77 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -149315 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -171,12 +176,22 @@ A republic where the president holds executive power and is both head of state a
 |---|---|---|---|---|---|
 | GDP | 487086127339 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 4171 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 1255173174968 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 10748 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 4066 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 129323005924 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 196019389377 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 4.4 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 1.66 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 2.23 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 1.97 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 39.3 | index from 0 to 100 | 2023 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 5.3 | percent of population | 2023 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 43.43 | percent of GDP | 2014 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 8.59 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 26.99 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 15.33 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 64.42 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -227,6 +242,7 @@ A republic where the president holds executive power and is both head of state a
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 94.8 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 612.34 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 68.57 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 57.75 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -312,3 +328,19 @@ A republic where the president holds executive power and is both head of state a
 [^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "ASEAN was founded on 8 August 1967 with five member states: Indonesia , Malaysia , the Philippines , Singapore , and Thailand ... Philippines Manila 343,448 103,371,800 295 1,000,617 0.720 Philippine peso (PHP; ₱) Filipino and English Bongbong Marcos 8 August 1967" (checked 2026-12-23 by agent)
 [^house-2025]: [Wikipedia: House of Representatives of the Philippines](https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines) "Seats 318 representatives 254 congressional district representatives 64 party-list representatives By party By majority, minority, and independents Political groups Majority (286) Lakas (73) NUP (54) PFP (52) Party-lists (43) NPC (36) Nacionalista (17) Liberal (3) MKTZNU (2) 1CEBU (1) CDP (1) LDP (1) Navoteño (1) PDP (1) Independent (1) Minority (27) Party-lists (20) Liberal (3) NUP (2) Lakas (1) Nacionalista (1) Independent (5) HTL (3) Lakas (1) Party-list (1) ... Last election May 12, 2025" (checked 2026-12-23 by agent)
 [^leader-marcos]: [Wikipedia: Ferdinand Marcos](https://en.wikipedia.org/wiki/Ferdinand_Marcos) "tenth president of the Philippines from 1965 to 1986 ... People Power Revolution of February 1986, which ultimately removed him from power after two decades" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Philippines](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Philippines](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Philippines](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Philippines](https://data.worldbank.org/indicator/SI.POV.GINI?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Philippines](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Philippines](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Philippines](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Philippines](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Philippines](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Philippines](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Philippines](https://data.worldbank.org/indicator/SP.POP.GROW?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Philippines](https://data.worldbank.org/indicator/EN.POP.DNST?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Philippines](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Philippines](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Philippines](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Philippines](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)

@@ -155,10 +155,14 @@ A republic where the prime minister and cabinet govern.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 2132979 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.26 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 105.66 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 22.21 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 14.48 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.52 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.29 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 1.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 91.57 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 55.99 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 2711 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -168,12 +172,22 @@ A republic where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|
 | GDP | 80421666007 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 37704 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 105645098568 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 49529 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 26603 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 62696516610 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 58318938206 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 1.54 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.37 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 3.17 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.19 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 24.7 | index from 0 to 100 | 2023 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0 | percent of population | 2023 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 16.24 | percent of GDP | 1994 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.62 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 28.06 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 18.43 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 58.07 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -234,6 +248,7 @@ A republic where the prime minister and cabinet govern.[^power]
 | Electricity from gas | 6.4 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 14.7 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 2999 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 59.6 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 45.99 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -302,3 +317,18 @@ A republic where the prime minister and cabinet govern.[^power]
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Slovenia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=SI) (checked 2026-12-23 by feed:worldbank)
 [^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Bulgaria , Estonia , Latvia , Lithuania , Romania , Slovakia , and Slovenia (2004) ... Romania Bucharest 29 March 2004 0 19,328,560 238,391 km (92,043 sq mi) 2.25 403,395 Romanian Slovakia Bratislava 00 5,447,622 49,035 km (18,933 sq mi) 2.0 147,031 Slovak Slovenia" (checked 2026-12-23 by agent)
 [^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Slovenia SI 1 May 2004" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Slovenia](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Slovenia](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Slovenia](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Slovenia](https://data.worldbank.org/indicator/SI.POV.GINI?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Slovenia](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Slovenia](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Slovenia](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Slovenia](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Slovenia](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Slovenia](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Slovenia](https://data.worldbank.org/indicator/SP.POP.GROW?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Slovenia](https://data.worldbank.org/indicator/EN.POP.DNST?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Slovenia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Slovenia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Slovenia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SI) (checked 2026-12-28 by feed:worldbank)

@@ -223,10 +223,15 @@ A republic led by a president who is both head of state and head of government.[
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 11005850 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.65 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 96.75 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 4.54 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 30.26 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.48 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 73.04 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 12.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 88.25 | percent of people aged 15 and over | 2024 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 58.62 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 59.25 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -4778 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -236,12 +241,21 @@ A republic led by a president who is both head of state and head of government.[
 |---|---|---|---|---|---|
 | GDP | 39601409103 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 3598 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 74027183433 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 6726 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 2628 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 13857222810 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 22380972289 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 3.75 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 4.6 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 4.92 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 1.22 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 45.7 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 15.7 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 13.32 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 25.39 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 14.97 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 57.57 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -292,6 +306,7 @@ A republic led by a president who is both head of state and head of government.[
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 95.5 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 585.76 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 61.61 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 62.5 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -363,3 +378,18 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-urban]: [World Bank: Living in towns and cities, Honduras](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=HN) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Honduras](https://data.worldbank.org/indicator/SM.POP.NETM?locations=HN) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Honduras](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=HN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Honduras](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Honduras](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Honduras](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Honduras](https://data.worldbank.org/indicator/SI.POV.GINI?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Honduras](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Honduras](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Honduras](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Honduras](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Honduras](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Honduras](https://data.worldbank.org/indicator/SP.POP.GROW?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Honduras](https://data.worldbank.org/indicator/EN.POP.DNST?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Honduras](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Honduras](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Honduras](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Honduras](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=HN) (checked 2026-12-28 by feed:worldbank)

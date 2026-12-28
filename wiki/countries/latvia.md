@@ -194,10 +194,15 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 1852831 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.9 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 30.04 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 22.2 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 15.19 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.24 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.43 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 2.2 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 99.9 | percent of people aged 15 and over | 2011 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 94.43 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 68.63 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -7330 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -207,12 +212,22 @@ A republic where the prime minister and cabinet govern, while the president's ro
 |---|---|---|---|---|---|
 | GDP | 49328176525 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 26623 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 72095376881 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 38911 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 16940 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 29926491487 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 32685847029 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 2.44 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 3.75 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 6.57 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 1.17 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 34 | index from 0 to 100 | 2023 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.4 | percent of population | 2023 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 7.45 | percent of GDP | 1994 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 3.95 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 18.42 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 9.84 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 63.32 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -273,6 +288,7 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Electricity from gas | 26.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 0.8 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 2259 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 49.66 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 30.56 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -344,3 +360,19 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Latvia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=LV) (checked 2026-12-23 by feed:worldbank)
 [^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "Latvia Riga 29 March 2004" (checked 2026-12-23 by agent)
 [^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Latvia LV 1 May 2004" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Latvia](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Latvia](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Latvia](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Latvia](https://data.worldbank.org/indicator/SI.POV.GINI?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Latvia](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Latvia](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Latvia](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Latvia](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Latvia](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Latvia](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Latvia](https://data.worldbank.org/indicator/SP.POP.GROW?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Latvia](https://data.worldbank.org/indicator/EN.POP.DNST?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Latvia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Latvia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Latvia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Latvia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)

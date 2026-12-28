@@ -101,10 +101,15 @@ A parliamentary democracy where the prime minister is head of government. The he
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 219306 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.59 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 78.42 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 6.07 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 38.06 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.8 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.83 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 12.3 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 97.99 | percent of people aged 15 and over | 2019 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 21.2 | percent of population | 2014 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 17.51 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -2815 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -114,12 +119,21 @@ A parliamentary democracy where the prime minister is head of government. The he
 |---|---|---|---|---|---|
 | GDP | 1287936622 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 5873 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 1746427429 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 7963 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 5056 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 355715052 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 553949848 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 4.2 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.21 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 5 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.28 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 38.7 | index from 0 to 100 | 2013 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 4.5 | percent of population | 2013 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 9.09 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 10.17 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 4.92 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 72.09 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -170,6 +184,7 @@ A parliamentary democracy where the prime minister is head of government. The he
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 307.28 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 1.6 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -228,3 +243,18 @@ A parliamentary democracy where the prime minister is head of government. The he
 [^worldbank-migration]: [World Bank: Net migration, Samoa](https://data.worldbank.org/indicator/SM.POP.NETM?locations=WS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Samoa](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=WS) (checked 2026-12-23 by feed:worldbank)
 [^assembly-2025]: [Wikipedia: 2025 Samoan general election](https://en.wikipedia.org/wiki/2025_Samoan_general_election) "All 51 directly elected seats ... General elections were held in Samoa on 29 August 2025 ... FAST won a majority of seats, securing 30. The HRPP won 14 seats. Three SUP and four independent candidates were also successful" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Samoa](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Samoa](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Samoa](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Samoa](https://data.worldbank.org/indicator/SI.POV.GINI?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Samoa](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Samoa](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Samoa](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Samoa](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Samoa](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Samoa](https://data.worldbank.org/indicator/SP.POP.GROW?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Samoa](https://data.worldbank.org/indicator/EN.POP.DNST?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Samoa](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Samoa](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Samoa](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Samoa](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=WS) (checked 2026-12-28 by feed:worldbank)

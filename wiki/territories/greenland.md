@@ -43,10 +43,13 @@ factbook: north-america/gl.json
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 56831 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.01 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 0.14 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 11.53 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 20.74 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.71 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 70.27 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Using the internet | 69.48 | percent of population | 2017 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 88.57 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -265 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -56,10 +59,17 @@ factbook: north-america/gl.json
 |---|---|---|---|---|---|
 | GDP | 3326543974 | US dollars | 2023 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 58499 | US dollars | 2023 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 4039549554 | constant 2021 international dollars | 2023 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 71038 | constant 2021 international dollars | 2023 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 49930 | constant 2015 US dollars | 2023 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 1357184773 | US dollars | 2023 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 1699579793 | US dollars | 2023 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 0.87 | percent in a year | 2023 | [^worldbank-growth] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2020 | [^worldbank-resource-income] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 16.56 | percent of GDP | 2023 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 18.45 | percent of GDP | 2023 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 2.72 | percent of GDP | 2023 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 60.99 | percent of GDP | 2023 | [^worldbank-services] | feed:worldbank |
 | Inflation | 1.2 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Energy
@@ -76,6 +86,7 @@ factbook: north-america/gl.json
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 16.7 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Carbon dioxide per person | 10.45 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^governed]: [Wikipedia: Greenland](https://en.wikipedia.org/wiki/Greenland) "Unification with Denmark 14 January 1814 ... Greenland is an autonomous territory of the Kingdom of Denmark" (checked 2026-12-23 by agent)
@@ -95,3 +106,14 @@ factbook: north-america/gl.json
 [^worldbank-urban]: [World Bank: Living in towns and cities, Greenland](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GL) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Greenland](https://data.worldbank.org/indicator/SM.POP.NETM?locations=GL) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Greenland](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GL) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Greenland](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=GL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Greenland](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=GL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Greenland](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=GL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Greenland](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=GL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Greenland](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=GL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Greenland](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=GL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Greenland](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=GL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Greenland](https://data.worldbank.org/indicator/SP.POP.GROW?locations=GL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Greenland](https://data.worldbank.org/indicator/EN.POP.DNST?locations=GL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Greenland](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GL) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Greenland](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GL) (checked 2026-12-28 by feed:worldbank)

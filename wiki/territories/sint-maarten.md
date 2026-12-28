@@ -68,6 +68,8 @@ factbook: central-america-n-caribbean/nn.json
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 43923 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.31 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 1275 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 14.48 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 14.81 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.44 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
@@ -81,11 +83,24 @@ factbook: central-america-n-caribbean/nn.json
 |---|---|---|---|---|---|
 | GDP | 1894919827 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 43142 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 2122364260 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 48320 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 35589 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | GDP growth | 3.5 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.19 | percent in a year | 2017 | [^worldbank-inflation] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2018 | [^worldbank-resource-income] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 0.08 | percent of GDP | 2013 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 6.03 | percent of GDP | 2021 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 1.17 | percent of GDP | 2021 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 89.34 | percent of GDP | 2021 | [^worldbank-services] | feed:worldbank |
 | Exports of goods and services | 1504000000 | US dollars | 2023 | [^factbook] | feed:factbook |
 | Imports of goods and services | 1489000000 | US dollars | 2023 | [^factbook] | feed:factbook |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 
 [^governed]: [Wikipedia: Sint Maarten](https://en.wikipedia.org/wiki/Sint_Maarten) "is a constituent country of the Kingdom of the Netherlands ... Sint Maarten is largely autonomous in internal affairs ... The entire island came under effective French control from 1795 when Netherlands became a puppet state under the French Empire until 1815" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, Sint Maarten](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SX) (checked 2026-12-23 by feed:worldbank)
@@ -101,3 +116,13 @@ factbook: central-america-n-caribbean/nn.json
 [^worldbank-resource-income]: [World Bank: Income from natural resources, Sint Maarten](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SX) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-urban]: [World Bank: Living in towns and cities, Sint Maarten](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SX) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Sint Maarten](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SX) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Sint Maarten](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=SX) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Sint Maarten](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=SX) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Sint Maarten](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=SX) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Sint Maarten](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=SX) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Sint Maarten](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=SX) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Sint Maarten](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=SX) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Sint Maarten](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=SX) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Sint Maarten](https://data.worldbank.org/indicator/SP.POP.GROW?locations=SX) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Sint Maarten](https://data.worldbank.org/indicator/EN.POP.DNST?locations=SX) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Sint Maarten](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SX) (checked 2026-12-28 by feed:worldbank)

@@ -91,10 +91,15 @@ A one-party state.[^one-party] The president is both head of state and head of g
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 3607003 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 29.27 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 4.26 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 37.59 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.68 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 68.89 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 24.7 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 64.66 | percent of people aged 15 and over | 2008 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 14.35 | percent of population | 2020 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 34.54 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -6698 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -104,11 +109,15 @@ A one-party state.[^one-party] The president is both head of state and head of g
 |---|---|---|---|---|---|
 | GDP | 2065001626 | US dollars | 2011 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 688.68 | US dollars | 2011 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP per person at constant prices | 751.37 | constant 2015 US dollars | 2011 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 374897685 | US dollars | 2011 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 603784852 | US dollars | 2011 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 8.68 | percent in a year | 2011 | [^worldbank-growth] | feed:worldbank |
 | Unemployment | 5.98 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 26.96 | percent of GDP | 2011 | [^worldbank-resource-income] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 14.12 | percent of GDP | 2009 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 21.82 | percent of GDP | 2009 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 5.49 | percent of GDP | 2009 | [^worldbank-manufacturing] | feed:worldbank |
 | Inflation | 7.4 | percent in a year | 2022 | [^factbook] | feed:factbook |
 
 ## Trade
@@ -170,6 +179,7 @@ A one-party state.[^one-party] The president is both head of state and head of g
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 88.9 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 55.3 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 294.48 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 23.43 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 34.79 | percent of energy use | 2004 | [^worldbank-energy-imported] | feed:worldbank |
@@ -202,3 +212,13 @@ A one-party state.[^one-party] The president is both head of state and head of g
 [^worldbank-migration]: [World Bank: Net migration, Eritrea](https://data.worldbank.org/indicator/SM.POP.NETM?locations=ER) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Eritrea](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=ER) (checked 2026-12-23 by feed:worldbank)
 [^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Eritrea 1993-05-24" (checked 2026-12-23 by agent)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Eritrea](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=ER) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Eritrea](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=ER) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Eritrea](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=ER) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Eritrea](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=ER) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Eritrea](https://data.worldbank.org/indicator/SP.POP.GROW?locations=ER) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Eritrea](https://data.worldbank.org/indicator/EN.POP.DNST?locations=ER) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Eritrea](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=ER) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Eritrea](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=ER) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Eritrea](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=ER) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Eritrea](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ER) (checked 2026-12-28 by feed:worldbank)

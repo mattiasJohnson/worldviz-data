@@ -274,10 +274,15 @@ A parliamentary republic led in practice by the prime minister.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 58943146 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.02 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 199.37 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 25.1 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 11.66 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.18 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.95 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 2.3 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 99.35 | percent of people aged 15 and over | 2019 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 90.32 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 69.68 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 75448 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -287,12 +292,22 @@ A parliamentary republic led in practice by the prime minister.[^power]
 |---|---|---|---|---|---|
 | GDP | 2559414630840 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 43422 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 3167919237762 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 53745 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 35190 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 809500596818 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 772931856533 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 0.62 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 1.53 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 6.39 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.11 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 34.3 | index from 0 to 100 | 2023 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.9 | percent of population | 2023 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 77.29 | percent of GDP | 1992 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 2.06 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 22.57 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 14.96 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 64.32 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -343,6 +358,7 @@ A parliamentary republic led in practice by the prime minister.[^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 2248 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 75.63 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 79.19 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -440,3 +456,19 @@ A parliamentary republic led in practice by the prime minister.[^power]
 [^in-european-union-start]: [Wikipedia: European Economic Community](https://en.wikipedia.org/wiki/European_Economic_Community) "Treaty signed 25 March 1957 • Established 1 January 1958 ... among its six founding members : Belgium , France , Italy , Luxembourg , the Netherlands and West Germany" (checked 2026-12-23 by agent)
 [^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "The informal gathering of senior financial officials from the United States, United Kingdom, West Germany , Japan, and France became known as the 'Group of Five' ... France hosted a three-day summit in November 1975 , inviting the Group of Five plus Italy ... 1st 15–17 November 1975 France" (checked 2026-12-23 by agent)
 [^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Italy](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Italy](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Italy](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Italy](https://data.worldbank.org/indicator/SI.POV.GINI?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Italy](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Italy](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Italy](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Italy](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Italy](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Italy](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Italy](https://data.worldbank.org/indicator/SP.POP.GROW?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Italy](https://data.worldbank.org/indicator/EN.POP.DNST?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Italy](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Italy](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Italy](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Italy](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IT) (checked 2026-12-28 by feed:worldbank)

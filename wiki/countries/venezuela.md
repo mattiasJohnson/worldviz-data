@@ -198,10 +198,15 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 28516896 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.39 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 32.2 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 10.02 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 24.92 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.08 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.67 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 21.2 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 97.18 | percent of people aged 15 and over | 2017 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 76.68 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 89.32 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -100467 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -211,12 +216,19 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 |---|---|---|---|---|---|
 | GDP | 99661244156 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 3495 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP per person at constant prices | 1519 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 14852682003 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 10074121350 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 1.57 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 252.04 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 5.31 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 11.85 | percent of GDP | 2014 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 44.7 | index from 0 to 100 | 2006 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 9.7 | percent of population | 2006 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 0 | percent of GDP | 2011 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 0 | percent of GDP | 2011 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 0 | percent of GDP | 2011 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 0 | percent of GDP | 2011 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -267,6 +279,7 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1457 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 83.69 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -100.59 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -348,3 +361,16 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 [^in-mercosur]: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) "Venezuela (suspended) Caracas 916,445 km (353,841 sq mi) 28,199,867 31.52/km (81.6/sq mi) 0.709 31 July 2012" (checked 2026-12-23 by agent)
 [^mercosur-suspended]: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) "Venezuela is a full member but has been suspended since 1 December 2016" (checked 2026-12-23 by agent)
 [^assembly-2025]: [Wikipedia: National Assembly (Venezuela)](https://en.wikipedia.org/wiki/National_Assembly_%28Venezuela%29) "Seats 285 Political groups Majority (256) GPPSB (253) Indigenous seats (3) Minority (28) UNT – UNICA (11) AD (7) FV (4) PV (2) CMC (1) El Cambio (1) Copei (1) LÁPIZ (1) Committees 15 standing committees Length of term 5 years Elections Voting system Parallel voting : Party-list proportional representation (149 seats) First-past-the-post (136 seats) First election 30 July 2000 Last election 25 May 2025" (checked 2026-12-23 by agent)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Venezuela](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Venezuela](https://data.worldbank.org/indicator/SI.POV.GINI?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Venezuela](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Venezuela](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Venezuela](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Venezuela](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Venezuela](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Venezuela](https://data.worldbank.org/indicator/SP.POP.GROW?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Venezuela](https://data.worldbank.org/indicator/EN.POP.DNST?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Venezuela](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Venezuela](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Venezuela](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Venezuela](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=VE) (checked 2026-12-28 by feed:worldbank)

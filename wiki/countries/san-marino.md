@@ -68,10 +68,15 @@ A republic with two heads of state, the Captains Regent, who change every six mo
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 34109 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.39 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 555.18 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 23.15 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 11.85 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.16 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 85.82 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 1.2 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 99.91 | percent of people aged 15 and over | 2022 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 97.35 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 97.19 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 122 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -81,11 +86,19 @@ A republic with two heads of state, the Captains Regent, who change every six mo
 |---|---|---|---|---|---|
 | GDP | 2027243194 | US dollars | 2023 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 59871 | US dollars | 2023 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 2402427676 | constant 2021 international dollars | 2023 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 70952 | constant 2021 international dollars | 2023 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 51324 | constant 2015 US dollars | 2023 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 3770526323 | US dollars | 2023 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 3142036447 | US dollars | 2023 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 0.4 | percent in a year | 2023 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.3 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2020 | [^worldbank-resource-income] | feed:worldbank |
+| Central government debt | 99.87 | percent of GDP | 2023 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 0.02 | percent of GDP | 2023 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 35.77 | percent of GDP | 2023 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 31.77 | percent of GDP | 2023 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 56.9 | percent of GDP | 2023 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -132,6 +145,12 @@ A republic with two heads of state, the Captains Regent, who change every six mo
 | Imports | product | Aircraft and spacecraft | 18963283 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Paper | 14983739 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
+
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
@@ -161,3 +180,17 @@ A republic with two heads of state, the Captains Regent, who change every six mo
 [^worldbank-resource-income]: [World Bank: Income from natural resources, San Marino](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=SM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-urban]: [World Bank: Living in towns and cities, San Marino](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, San Marino](https://data.worldbank.org/indicator/SM.POP.NETM?locations=SM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, San Marino](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, San Marino](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, San Marino](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, San Marino](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, San Marino](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, San Marino](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, San Marino](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, San Marino](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, San Marino](https://data.worldbank.org/indicator/SP.POP.GROW?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, San Marino](https://data.worldbank.org/indicator/EN.POP.DNST?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, San Marino](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, San Marino](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, San Marino](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, San Marino](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SM) (checked 2026-12-28 by feed:worldbank)

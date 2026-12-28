@@ -158,10 +158,15 @@ A republic led by its president.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 285721236 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.78 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 149.8 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 7.54 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 24.25 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.12 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.29 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 15.2 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 96 | percent of people aged 15 and over | 2020 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 77.63 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 59.39 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -39509 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -171,12 +176,22 @@ A republic led by its president.[^power]
 |---|---|---|---|---|---|
 | GDP | 1445642584145 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 5060 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 4311821704099 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 15091 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 4555 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 330279431214 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 297002335691 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 5.11 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 1.91 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 3.24 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 5.16 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 34.4 | index from 0 to 100 | 2025 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 3.7 | percent of population | 2025 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 30 | percent of GDP | 2009 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 13.1 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 38.71 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 19.07 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 43.94 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -227,6 +242,7 @@ A republic led by its president.[^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 99.9 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1020 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 77.94 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -92.85 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -320,3 +336,19 @@ A republic led by its president.[^power]
 [^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "ASEAN was founded on 8 August 1967 with five member states: Indonesia , Malaysia , the Philippines , Singapore , and Thailand ... Indonesian Prabowo Subianto 8 August 1967" (checked 2026-12-23 by agent)
 [^leader-sukarno]: [Wikipedia: Sukarno](https://en.wikipedia.org/wiki/Sukarno) "introduced an authoritarian system known as Guided Democracy in 1959 ... reading his decree on 5 July 1959 ... On 11 March 1966, Sukarno delegated authority to General Suharto to guarantee security and stability. This effectively ended Sukarno's presidential powers" (checked 2026-12-23 by agent)
 [^leader-suharto]: [Wikipedia: Suharto](https://en.wikipedia.org/wiki/Suharto) "longest-serving president of Indonesia from 1967 to 1998 ... the nation's undisputed dictator ... On 11 March 1966, Sukarno transferred key presidential powers to Suharto ... Suharto resigned in May 1998 after more than three decades in power" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Indonesia](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Indonesia](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Indonesia](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Indonesia](https://data.worldbank.org/indicator/SI.POV.GINI?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Indonesia](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Indonesia](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Indonesia](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Indonesia](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Indonesia](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Indonesia](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Indonesia](https://data.worldbank.org/indicator/SP.POP.GROW?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Indonesia](https://data.worldbank.org/indicator/EN.POP.DNST?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Indonesia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Indonesia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Indonesia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Indonesia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ID) (checked 2026-12-28 by feed:worldbank)

@@ -133,10 +133,15 @@ A country where parliament elects the prime minister, who is head of government.
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 10762817 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.75 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 23.35 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 3.59 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 33.15 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.07 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 66.26 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 31.3 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 70.06 | percent of people aged 15 and over | 2017 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 18.81 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 15.78 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -284 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -146,12 +151,22 @@ A country where parliament elects the prime minister, who is head of government.
 |---|---|---|---|---|---|
 | GDP | 33105616141 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 3076 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 48223382195 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 4481 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 2679 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 2833996151 | US dollars | 2004 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 2313836701 | US dollars | 2004 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 6.21 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 4.42 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 2.57 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 27.39 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 41.9 | index from 0 to 100 | 2009 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 52.2 | percent of population | 2009 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 50.16 | percent of GDP | 2025 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 17.52 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 38.98 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 1.59 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 39.11 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -212,6 +227,7 @@ A country where parliament elects the prime minister, who is head of government.
 | Electricity from gas | 19.2 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 57.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 43.3 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Carbon dioxide per person | 0.52 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
@@ -260,3 +276,19 @@ A country where parliament elects the prime minister, who is head of government.
 [^worldbank-urban]: [World Bank: Living in towns and cities, Papua New Guinea](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Papua New Guinea](https://data.worldbank.org/indicator/SM.POP.NETM?locations=PG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Papua New Guinea](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=PG) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Papua New Guinea](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Papua New Guinea](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Papua New Guinea](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Papua New Guinea](https://data.worldbank.org/indicator/SI.POV.GINI?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Papua New Guinea](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Papua New Guinea](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Papua New Guinea](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Papua New Guinea](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Papua New Guinea](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Papua New Guinea](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Papua New Guinea](https://data.worldbank.org/indicator/SP.POP.GROW?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Papua New Guinea](https://data.worldbank.org/indicator/EN.POP.DNST?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Papua New Guinea](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Papua New Guinea](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Papua New Guinea](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Papua New Guinea](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)

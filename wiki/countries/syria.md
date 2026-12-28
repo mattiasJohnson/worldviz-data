@@ -142,10 +142,15 @@ A republic where the president is both head of state and head of government.[^po
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 25731836 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 4.35 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 134.17 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 4.84 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 28.44 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.7 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.56 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 17.7 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 94.42 | percent of people aged 15 and over | 2021 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 33.77 | percent of population | 2018 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 72.08 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 421693 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -155,12 +160,20 @@ A republic where the president is both head of state and head of government.[^po
 |---|---|---|---|---|---|
 | GDP | 23737634644 | US dollars | 2022 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 1057 | US dollars | 2022 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 102864167336 | constant 2021 international dollars | 2022 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 4579 | constant 2021 international dollars | 2022 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 709.3 | constant 2015 US dollars | 2022 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 1608744496 | US dollars | 2022 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 6803218572 | US dollars | 2022 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | -0.2 | percent in a year | 2022 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 13.42 | percent in a year | 2019 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 13.57 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 6.37 | percent of GDP | 2020 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 26.4 | index from 0 to 100 | 2022 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 18 | percent of population | 2022 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 41.7 | percent of GDP | 2022 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 16.7 | percent of GDP | 2022 | [^worldbank-industry] | feed:worldbank |
+| Value added by services | 45.59 | percent of GDP | 2022 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -221,6 +234,7 @@ A republic where the president is both head of state and head of government.[^po
 | Electricity from gas | 52.3 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 44.2 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 89.3 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 333.26 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 95.12 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 42.33 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -290,3 +304,17 @@ A republic where the president is both head of state and head of government.[^po
 [^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Syria ( 1945-03-22 ) 22 March 1945 ... The founding members were Egypt , Iraq , Lebanon , Syria , Saudi Arabia , Jordan (entering under the name of Transjordan ), and Yemen (which from 1967 was generally known under the name North Yemen )" (checked 2026-12-23 by agent)
 [^leader-hafez]: [Wikipedia: Bashar al-Assad](https://en.wikipedia.org/wiki/Bashar_al-Assad) "Hafez al-Assad , who ruled Syria from 1970 to 2000 ... H. al-Assad ( 1971–2000 )" (checked 2026-12-23 by agent)
 [^leader-bashar]: [Wikipedia: Bashar al-Assad](https://en.wikipedia.org/wiki/Bashar_al-Assad) "dictator who served as the president of Syria from 2000 until his overthrow in 2024" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Syria](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Syria](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Syria](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Syria](https://data.worldbank.org/indicator/SI.POV.GINI?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Syria](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Syria](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Syria](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Syria](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Syria](https://data.worldbank.org/indicator/SP.POP.GROW?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Syria](https://data.worldbank.org/indicator/EN.POP.DNST?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Syria](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Syria](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Syria](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Syria](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SY) (checked 2026-12-28 by feed:worldbank)

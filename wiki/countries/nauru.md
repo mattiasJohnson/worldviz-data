@@ -134,10 +134,15 @@ A republic where parliament elects the president, who is both head of state and 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 12025 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.65 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 568.9 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 3.01 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 37.15 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.29 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 62.28 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 7.7 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 96.59 | percent of people aged 15 and over | 2023 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 83.01 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 100 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -122 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -147,11 +152,16 @@ A republic where parliament elects the president, who is both head of state and 
 |---|---|---|---|---|---|
 | GDP | 176040044 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 14640 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 145922077 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 12135 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 8340 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 108730615 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 182512104 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 2.14 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | -0.12 | percent in a year | 2012 | [^worldbank-inflation] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 32.4 | index from 0 to 100 | 2012 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 9.7 | percent of population | 2012 | [^worldbank-poverty] | feed:worldbank |
 
 ## Trade
 
@@ -212,6 +222,7 @@ A republic where parliament elects the president, who is both head of state and 
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 80 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Carbon dioxide per person | 0 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
@@ -269,3 +280,14 @@ A republic where parliament elects the president, who is both head of state and 
 [^worldbank-urban]: [World Bank: Living in towns and cities, Nauru](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NR) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Nauru](https://data.worldbank.org/indicator/SM.POP.NETM?locations=NR) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Nauru](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=NR) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Nauru](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=NR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Nauru](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=NR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Nauru](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=NR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Nauru](https://data.worldbank.org/indicator/SI.POV.GINI?locations=NR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Nauru](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=NR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Nauru](https://data.worldbank.org/indicator/SP.POP.GROW?locations=NR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Nauru](https://data.worldbank.org/indicator/EN.POP.DNST?locations=NR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Nauru](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=NR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Nauru](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=NR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Nauru](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Nauru](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NR) (checked 2026-12-28 by feed:worldbank)

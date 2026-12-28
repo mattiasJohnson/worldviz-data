@@ -265,10 +265,15 @@ A federal republic led by a president who is both head of state and head of gove
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 45851378 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.34 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 16.7 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 12.63 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 21.02 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.5 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 77.54 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 99.14 | percent of people aged 15 and over | 2025 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 89.67 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 92.35 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 2859 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -278,12 +283,21 @@ A federal republic led by a president who is both head of state and head of gove
 |---|---|---|---|---|---|
 | GDP | 685206867644 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 14944 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 1277965808421 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 27872 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 13299 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 106423990123 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 101521155783 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 4.48 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 219.88 | percent in a year | 2024 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 7.14 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 2.65 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 42.4 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 1 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 5.48 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 22.5 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 13.43 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 56.84 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -334,6 +348,7 @@ A federal republic led by a president who is both head of state and head of gove
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 98.4 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1737 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 84.24 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -13.92 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -426,3 +441,18 @@ A federal republic led by a president who is both head of state and head of gove
 [^in-mercosur]: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) "Paraguay and Uruguay joined the process and the four countries signed the Treaty of Asunción (1991) ... Argentina Buenos Aires 2,766,890 km (1,068,300 sq mi) 45,276,780 16.03/km (41.5/sq mi) 0.865 26 March 1991" (checked 2026-12-23 by agent)
 [^chamber-2025]: [Wikipedia: Argentine Chamber of Deputies](https://en.wikipedia.org/wiki/Argentine_Chamber_of_Deputies) "2025–2027 term ... Seats 257 ... Bloc Leader La Libertad Avanza (95) Gabriel Bornoroni Homeland Force (93) Germán Martínez United Provinces (18) Gisela Scaglia PRO (12) Cristian Ritondo Federal Innovation (7) Alberto Arrúa Radical Civic Union (6) Pamela Verasay Workers' Left Front – Unity (4) Myriam Bregman Elijo Catamarca (3) Sebastián Nóblega Independencia (3) Gladys Medina País Federal (3) Claudio Álvarez Civic Coalition (2) Maximiliano Ferraro Encuentro Federal (2) Miguel Ángel Pichetto Integration and Development Movement (2) Oscar Zago Production and Labour (2) Nancy Picón Adelante Buenos Aires (1) Karina Banfi Defendamos Córdoba (1) Natalia de la Sota La Neuquinidad (1) Karina Maureira For Santa Cruz (1) José Luis Garrido Primero San Luis (1) Jorge Fernández Source: hcdn.gob.ar (last update: 14 December 2025)" (checked 2026-12-23 by agent)
 [^leader-junta]: [Wikipedia: National Reorganization Process](https://en.wikipedia.org/wiki/National_Reorganization_Process) "was the military dictatorship that ruled Argentina from the coup d'état of 24 March 1976 until the transfer of power on 10 December 1983" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Argentina](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Argentina](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Argentina](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Argentina](https://data.worldbank.org/indicator/SI.POV.GINI?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Argentina](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Argentina](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Argentina](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Argentina](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Argentina](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Argentina](https://data.worldbank.org/indicator/SP.POP.GROW?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Argentina](https://data.worldbank.org/indicator/EN.POP.DNST?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Argentina](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Argentina](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Argentina](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Argentina](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AR) (checked 2026-12-28 by feed:worldbank)

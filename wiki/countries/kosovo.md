@@ -133,10 +133,13 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 1583956 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.65 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
 | Aged 65 and over | 10.51 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 19.99 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.54 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.22 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 89.44 | percent of population | 2018 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 50.93 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -18380 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -146,11 +149,20 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 |---|---|---|---|---|---|
 | GDP | 12481308384 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 7880 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 26004627407 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 16418 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 5883 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 5941521270 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 9565869254 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 3.78 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 3.86 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Income from natural resources | 0.93 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 38.3 | index from 0 to 100 | 2022 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 10 | percent of population | 2022 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 7.35 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 24.92 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 12.51 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 46.13 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Energy
 
@@ -217,3 +229,15 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 [^assembly-next]: [Wikipedia: Assembly of the Republic of Kosovo](https://en.wikipedia.org/wiki/Assembly_of_the_Republic_of_Kosovo) "Next election On or before 7 July 2030" (checked 2026-12-23 by agent)
 [^election-2011-04-07]: [Wikipedia: Atifete Jahjaga](https://en.wikipedia.org/wiki/Atifete_Jahjaga) "On 7 April 2011, Jahjaga was elected President in the first round of voting by the Assembly of the Republic of Kosovo"
 [^election-2026-10-06]: [Wikipedia: 2026 Kosovan presidential election](https://en.wikipedia.org/wiki/2026_Kosovan_presidential_election) "Elected President Justina Shiroka Pula Independent The Assembly of Kosovo held an indirect election for president on 6 October 2026"
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Kosovo](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=XK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Kosovo](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=XK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Kosovo](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=XK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Kosovo](https://data.worldbank.org/indicator/SI.POV.GINI?locations=XK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Kosovo](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=XK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Kosovo](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=XK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Kosovo](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=XK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Kosovo](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=XK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Kosovo](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=XK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Kosovo](https://data.worldbank.org/indicator/SP.POP.GROW?locations=XK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Kosovo](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=XK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Kosovo](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=XK) (checked 2026-12-28 by feed:worldbank)

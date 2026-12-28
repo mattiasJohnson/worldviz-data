@@ -143,10 +143,15 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 3086600 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.73 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 107.58 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 14.44 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 18.99 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.7 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 78.32 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 8.5 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 99.87 | percent of people aged 15 and over | 2024 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 83.43 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 65.93 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -29013 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -156,12 +161,22 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 |---|---|---|---|---|---|
 | GDP | 29308526136 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 9495 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 65233532563 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 21134 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 5661 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 14486354875 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 16548690215 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 7.1 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 3.31 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 12.87 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 7.05 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 27.4 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.8 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 43.75 | percent of GDP | 2025 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 7.7 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 22.58 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 10.39 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 62.08 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -222,6 +237,7 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 | Electricity from gas | 34.1 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1312 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 74.87 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 76.23 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -296,3 +312,19 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 [^in-csto]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "On 15 May 1992, six post-Soviet states belonging to the Commonwealth of Independent States — Russia, Armenia, Kazakhstan, Kyrgyzstan, Tajikistan, and Uzbekistan—signed the Collective Security Treaty" (checked 2026-12-23 by agent)
 [^csto-frozen]: [Wikipedia: Collective Security Treaty Organization](https://en.wikipedia.org/wiki/Collective_Security_Treaty_Organization) "On 23 February 2024, Armenian Prime Minister Nikol Pashinyan confirmed that Armenia had frozen its participation in the CSTO ... On 11 November 2026, during a CSTO summit in Moscow the other CSTO members agreed to suspend Armenia's voting rights" (checked 2026-12-23 by agent)
 [^in-eurasian-economic-union]: [Wikipedia: Eurasian Economic Union](https://en.wikipedia.org/wiki/Eurasian_Economic_Union) "Armenia 2 January 2015" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Armenia](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Armenia](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Armenia](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Armenia](https://data.worldbank.org/indicator/SI.POV.GINI?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Armenia](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Armenia](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Armenia](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Armenia](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Armenia](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Armenia](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Armenia](https://data.worldbank.org/indicator/SP.POP.GROW?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Armenia](https://data.worldbank.org/indicator/EN.POP.DNST?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Armenia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Armenia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Armenia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Armenia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AM) (checked 2026-12-28 by feed:worldbank)
