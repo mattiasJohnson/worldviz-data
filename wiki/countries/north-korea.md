@@ -106,10 +106,15 @@ A state ruled by a single party and led by three generations of the Kim family.[
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 26571036 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.27 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 220.07 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 12.71 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 18.93 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.78 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 73.74 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 13.3 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 100 | percent of people aged 15 and over | 2008 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 0 | percent of population | 2004 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 64.19 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -2787 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -169,6 +174,7 @@ A state ruled by a single party and led by three generations of the Kim family.[
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 61.4 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 713.53 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 87.03 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 5.04 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -224,3 +230,9 @@ A state ruled by a single party and led by three generations of the Kim family.[
 [^worldbank-migration]: [World Bank: Net migration, North Korea](https://data.worldbank.org/indicator/SM.POP.NETM?locations=KP) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, North Korea](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KP) (checked 2026-12-23 by feed:worldbank)
 [^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... North Korea 60" (checked 2026-12-23 by agent)
+[^worldbank-population-growth]: [World Bank: Population growth, North Korea](https://data.worldbank.org/indicator/SP.POP.GROW?locations=KP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, North Korea](https://data.worldbank.org/indicator/EN.POP.DNST?locations=KP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, North Korea](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=KP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, North Korea](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=KP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, North Korea](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, North Korea](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KP) (checked 2026-12-28 by feed:worldbank)

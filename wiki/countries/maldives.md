@@ -121,10 +121,15 @@ A republic where the president is both head of state and head of government.[^po
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 529676 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.35 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 1771 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 4.96 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 19.04 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.56 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 81.28 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 4.7 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 98.21 | percent of people aged 15 and over | 2019 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 85.24 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 42.51 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -2283 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -134,12 +139,22 @@ A republic where the president is both head of state and head of government.[^po
 |---|---|---|---|---|---|
 | GDP | 7742275185 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 14617 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 12961922624 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 24471 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 12535 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 6243791312 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 5293777165 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 6.32 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 4.01 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 4.51 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 29.3 | index from 0 to 100 | 2019 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0 | percent of population | 2019 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 57.3 | percent of GDP | 2011 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 4.43 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 8.97 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 1.87 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 70.39 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -190,6 +205,7 @@ A republic where the president is both head of state and head of government.[^po
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 921.48 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 3.57 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -256,3 +272,19 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-urban]: [World Bank: Living in towns and cities, Maldives](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MV) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Maldives](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MV) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Maldives](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=MV) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Maldives](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Maldives](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Maldives](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Maldives](https://data.worldbank.org/indicator/SI.POV.GINI?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Maldives](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Maldives](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Maldives](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Maldives](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Maldives](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Maldives](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Maldives](https://data.worldbank.org/indicator/SP.POP.GROW?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Maldives](https://data.worldbank.org/indicator/EN.POP.DNST?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Maldives](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Maldives](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Maldives](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Maldives](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MV) (checked 2026-12-28 by feed:worldbank)

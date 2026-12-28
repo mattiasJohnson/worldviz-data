@@ -88,10 +88,15 @@ A monarchy where the emir holds all executive authority.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 2873401 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -8.98 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 273.58 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 1.7 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 15 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.72 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.52 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 4.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 99.32 | percent of people aged 15 and over | 2024 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 98.09 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 99.36 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 36288 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -101,12 +106,21 @@ A monarchy where the emir holds all executive authority.[^power]
 |---|---|---|---|---|---|
 | GDP | 215559590920 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 75019 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 327513339455 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 113981 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 63895 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 161692857143 | US dollars | 2022 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 74520054945 | US dollars | 2022 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 1.87 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 1.27 | percent in a year | 2024 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 0.13 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 27.29 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 35.1 | index from 0 to 100 | 2017 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0 | percent of population | 2017 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 0.31 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 57.04 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 7.88 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 47.01 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -167,6 +181,7 @@ A monarchy where the emir holds all executive authority.[^power]
 | Electricity from gas | 95.9 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 13778 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 99.55 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -395.45 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -224,3 +239,18 @@ A monarchy where the emir holds all executive authority.[^power]
 [^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "Qatar Middle East 1961–2019" (checked 2026-12-23 by agent)
 [^in-arab-league]: [Wikipedia: Member states of the Arab League](https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League) "Qatar ( 1971-09-11 ) 11 September 1971" (checked 2026-12-23 by agent)
 [^in-gulf-cooperation-council]: [Wikipedia: Gulf Cooperation Council](https://en.wikipedia.org/wiki/Gulf_Cooperation_Council) "comprising Bahrain , Kuwait , Oman , Qatar , Saudi Arabia , and the United Arab Emirates ... The Charter of the GCC was signed on 25 May 1981, formally establishing the institution ... The signatory states on the founding document are the only current members of the GCC" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Qatar](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Qatar](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Qatar](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Qatar](https://data.worldbank.org/indicator/SI.POV.GINI?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Qatar](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Qatar](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Qatar](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Qatar](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Qatar](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Qatar](https://data.worldbank.org/indicator/SP.POP.GROW?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Qatar](https://data.worldbank.org/indicator/EN.POP.DNST?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Qatar](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Qatar](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Qatar](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Qatar](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=QA) (checked 2026-12-28 by feed:worldbank)

@@ -173,10 +173,15 @@ A federal republic where the prime minister heads the government, which holds ex
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 135472051 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2.55 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 117.69 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 3.3 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 38.78 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.91 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 67.6 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 34.5 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 58.24 | percent of people aged 15 and over | 2024 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 21.94 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 24.11 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 24054 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -186,12 +191,22 @@ A federal republic where the prime minister heads the government, which holds ex
 |---|---|---|---|---|---|
 | GDP | 126358758692 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 932.73 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 419268131625 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 3095 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 945.36 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 16785187400 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 25494178625 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 9.77 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 13.23 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 3.32 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 5.87 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 31.1 | index from 0 to 100 | 2021 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 38.6 | percent of population | 2021 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 31.45 | percent of GDP | 2019 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 32.82 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 27.76 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 4.2 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 36.57 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -252,6 +267,7 @@ A federal republic where the prime minister heads the government, which holds ex
 | Electricity from gas | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 56.6 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 393.24 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 9.06 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 10.26 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -325,3 +341,19 @@ A federal republic where the prime minister heads the government, which holds ex
 [^in-brics]: [Wikipedia: BRICS](https://en.wikipedia.org/wiki/BRICS) "Full membership was scheduled to take effect on 1 January 2024 ... By January 2024, Egypt, Ethiopia, Iran, and the United Arab Emirates joined the bloc" (checked 2026-12-23 by agent)
 [^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Ethiopia 1963-05-25" (checked 2026-12-23 by agent)
 [^leader-mengistu]: [Wikipedia: Mengistu Haile Mariam](https://en.wikipedia.org/wiki/Mengistu_Haile_Mariam) "dictator who was the leader of Ethiopia from 1977 to 1991 ... from 1977 to 1987, and president of the People's Democratic Republic of Ethiopia (PDRE) from 1987 to 1991" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Ethiopia](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Ethiopia](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Ethiopia](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Ethiopia](https://data.worldbank.org/indicator/SI.POV.GINI?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Ethiopia](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Ethiopia](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Ethiopia](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Ethiopia](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Ethiopia](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Ethiopia](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Ethiopia](https://data.worldbank.org/indicator/SP.POP.GROW?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Ethiopia](https://data.worldbank.org/indicator/EN.POP.DNST?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Ethiopia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Ethiopia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Ethiopia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=ET) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Ethiopia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ET) (checked 2026-12-28 by feed:worldbank)

@@ -52,6 +52,8 @@ factbook: central-america-n-caribbean/rn.json
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 24941 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -4.65 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 493 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 19.65 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 21.06 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.67 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
@@ -68,6 +70,12 @@ factbook: central-america-n-caribbean/rn.json
 | GDP growth | 4.9 | percent in a year | 2021 | [^worldbank-growth] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2014 | [^worldbank-resource-income] | feed:worldbank |
 
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
+
 [^governed]: [Wikipedia: Collectivity of Saint Martin](https://en.wikipedia.org/wiki/Collectivity_of_Saint_Martin) "Partition of island 23 March 1648 ... is an overseas collectivity of France" (checked 2026-12-23 by agent)
 [^worldbank-gdp]: [World Bank: GDP, Saint Martin (French part)](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=MF) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Saint Martin (French part)](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=MF) (checked 2026-12-23 by feed:worldbank)
@@ -81,3 +89,6 @@ factbook: central-america-n-caribbean/rn.json
 [^worldbank-resource-income]: [World Bank: Income from natural resources, Saint Martin (French part)](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=MF) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-urban]: [World Bank: Living in towns and cities, Saint Martin (French part)](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MF) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Saint Martin (French part)](https://data.worldbank.org/indicator/SM.POP.NETM?locations=MF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Saint Martin (French part)](https://data.worldbank.org/indicator/SP.POP.GROW?locations=MF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Saint Martin (French part)](https://data.worldbank.org/indicator/EN.POP.DNST?locations=MF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Saint Martin (French part)](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MF) (checked 2026-12-28 by feed:worldbank)

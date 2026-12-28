@@ -208,10 +208,14 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 6009169 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.54 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 149.42 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 21.12 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 15.56 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.47 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.25 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 3.5 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 99.77 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 88.85 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 22103 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -221,12 +225,22 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 |---|---|---|---|---|---|
 | GDP | 470948359667 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 78372 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 443154992440 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 73746 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 63093 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 325919715462 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 274898397812 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 3.45 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 1.89 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 5.53 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.34 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 29.9 | index from 0 to 100 | 2023 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.4 | percent of population | 2023 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 75.33 | percent of GDP | 1994 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.15 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 24.4 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 18.4 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 61.54 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -277,6 +291,7 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 2493 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 47.27 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 44.53 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -342,3 +357,18 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Denmark](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=DK) (checked 2026-12-23 by feed:worldbank)
 [^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Denmark Copenhagen 24 August 1949" (checked 2026-12-23 by agent)
 [^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Denmark DK 1 January 1973" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Denmark](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Denmark](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Denmark](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Denmark](https://data.worldbank.org/indicator/SI.POV.GINI?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Denmark](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Denmark](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Denmark](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Denmark](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Denmark](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Denmark](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Denmark](https://data.worldbank.org/indicator/SP.POP.GROW?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Denmark](https://data.worldbank.org/indicator/EN.POP.DNST?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Denmark](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Denmark](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Denmark](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=DK) (checked 2026-12-28 by feed:worldbank)

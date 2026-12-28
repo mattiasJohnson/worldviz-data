@@ -318,10 +318,15 @@ A federal republic led by its president.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 212812405 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.38 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 25.36 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 11.48 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 19.39 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.61 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.02 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 12.3 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 95.09 | percent of people aged 15 and over | 2025 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 84.92 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 88.18 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -217283 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -331,12 +336,22 @@ A federal republic led by its president.[^power]
 |---|---|---|---|---|---|
 | GDP | 2279920092492 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 10713 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 4261503890871 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 20025 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 9748 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 406298241937 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 398319353081 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 2.29 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 5.02 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 5.97 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 7.94 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 50.3 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 3 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 90.7 | percent of GDP | 2025 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 6.09 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 20.15 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 11.77 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 59.74 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -387,6 +402,7 @@ A federal republic led by its president.[^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 99.8 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1528 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 49.16 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -10.84 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -518,3 +534,19 @@ A federal republic led by its president.[^power]
 [^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
 [^in-mercosur]: [Wikipedia: Mercosur](https://en.wikipedia.org/wiki/Mercosur) "Paraguay and Uruguay joined the process and the four countries signed the Treaty of Asunción (1991) ... Brazil Brasília 8,514,877 km (3,287,612 sq mi) 214,326,223 24.6/km (64/sq mi) 0.786 26 March 1991" (checked 2026-12-23 by agent)
 [^leader-vargas]: [Wikipedia: Getúlio Vargas](https://en.wikipedia.org/wiki/Get%C3%BAlio_Vargas) "Ousted in 1945 after fifteen years in power ... The junta withdrew from power and installed Vargas as 'interim president' on 3 November 1930" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Brazil](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Brazil](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Brazil](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Brazil](https://data.worldbank.org/indicator/SI.POV.GINI?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Brazil](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Brazil](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Brazil](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Brazil](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Brazil](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Brazil](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Brazil](https://data.worldbank.org/indicator/SP.POP.GROW?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Brazil](https://data.worldbank.org/indicator/EN.POP.DNST?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Brazil](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Brazil](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Brazil](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Brazil](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BR) (checked 2026-12-28 by feed:worldbank)

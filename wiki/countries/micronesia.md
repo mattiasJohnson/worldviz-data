@@ -108,10 +108,14 @@ A federation where the president and cabinet hold executive power.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 113683 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.46 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 161.43 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 6.18 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 31.49 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.74 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 67.36 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 20.3 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 39.52 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 22.48 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -1125 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -121,11 +125,21 @@ A federation where the president and cabinet hold executive power.[^power]
 |---|---|---|---|---|---|
 | GDP | 514520300 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 4526 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 454407517 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 3997 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 3068 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 111000000 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 356000000 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 2.08 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 5.41 | percent in a year | 2022 | [^worldbank-inflation] | feed:worldbank |
 | Income from natural resources | 0.02 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 40.1 | index from 0 to 100 | 2013 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 26.1 | percent of population | 2013 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 27.8 | percent of GDP | 2020 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 29.02 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 5.82 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 0.45 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 59.12 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -176,6 +190,7 @@ A federation where the president and cabinet hold executive power.[^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 88.9 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Carbon dioxide per person | 0 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Presidential elections
@@ -209,3 +224,18 @@ A federation where the president and cabinet hold executive power.[^power]
 [^worldbank-urban]: [World Bank: Living in towns and cities, Micronesia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=FM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Micronesia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=FM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Micronesia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=FM) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Micronesia](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Micronesia](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Micronesia](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Micronesia](https://data.worldbank.org/indicator/SI.POV.GINI?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Micronesia](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Micronesia](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Micronesia](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Micronesia](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Micronesia](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Micronesia](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Micronesia](https://data.worldbank.org/indicator/SP.POP.GROW?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Micronesia](https://data.worldbank.org/indicator/EN.POP.DNST?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Micronesia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Micronesia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Micronesia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=FM) (checked 2026-12-28 by feed:worldbank)

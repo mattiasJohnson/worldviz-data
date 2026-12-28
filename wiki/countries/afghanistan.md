@@ -140,10 +140,15 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 43844111 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2.77 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 65.39 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 2.43 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 42.56 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 4.76 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 66.29 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 48.3 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 37.27 | percent of people aged 15 and over | 2021 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 16.09 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 25.94 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -74404 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -153,12 +158,19 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 |---|---|---|---|---|---|
 | GDP | 17778508876 | US dollars | 2024 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 416.87 | US dollars | 2024 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 83778963278 | constant 2021 international dollars | 2024 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 1964 | constant 2021 international dollars | 2024 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 374.38 | constant 2015 US dollars | 2024 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 2791715131 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 12100101719 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 1.87 | percent in a year | 2024 | [^worldbank-growth] | feed:worldbank |
 | Inflation | -6.6 | percent in a year | 2024 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 13.35 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.43 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 34.29 | percent of GDP | 2024 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 14.52 | percent of GDP | 2024 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 8.42 | percent of GDP | 2024 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 45.16 | percent of GDP | 2024 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -219,6 +231,7 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 3 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 10.1 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 87.8 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Carbon dioxide per person | 0.28 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 ## Resources
@@ -274,3 +287,16 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 [^worldbank-urban]: [World Bank: Living in towns and cities, Afghanistan](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AF) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Afghanistan](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AF) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Afghanistan](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AF) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Afghanistan](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=AF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Afghanistan](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=AF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Afghanistan](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=AF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Afghanistan](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=AF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Afghanistan](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=AF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Afghanistan](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=AF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Afghanistan](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=AF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Afghanistan](https://data.worldbank.org/indicator/SP.POP.GROW?locations=AF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Afghanistan](https://data.worldbank.org/indicator/EN.POP.DNST?locations=AF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Afghanistan](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=AF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Afghanistan](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=AF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Afghanistan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AF) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Afghanistan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AF) (checked 2026-12-28 by feed:worldbank)

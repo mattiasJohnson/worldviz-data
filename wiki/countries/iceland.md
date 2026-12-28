@@ -174,10 +174,14 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 391884 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.38 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 3.83 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 15.98 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 17.52 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.56 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.81 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 2.1 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 98.21 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 94.22 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 2709 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -187,12 +191,22 @@ A republic where the prime minister and cabinet govern, while the president's ro
 |---|---|---|---|---|---|
 | GDP | 38470520938 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 98168 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 26805408284 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 68401 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 59202 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 15550952817 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 16371359467 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 1.09 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 4.09 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 3.62 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 26.8 | index from 0 to 100 | 2019 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.1 | percent of population | 2019 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 80.2 | percent of GDP | 2023 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 3.66 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 20.12 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 8.55 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 66.42 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -253,6 +267,7 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 16248 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 10.64 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 20.49 | percent of energy use | 2009 | [^worldbank-energy-imported] | feed:worldbank |
@@ -325,3 +340,18 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^worldbank-migration]: [World Bank: Net migration, Iceland](https://data.worldbank.org/indicator/SM.POP.NETM?locations=IS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Iceland](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=IS) (checked 2026-12-23 by feed:worldbank)
 [^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Iceland Reykjavík 24 August 1949" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Iceland](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Iceland](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Iceland](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Iceland](https://data.worldbank.org/indicator/SI.POV.GINI?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Iceland](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Iceland](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Iceland](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Iceland](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Iceland](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Iceland](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Iceland](https://data.worldbank.org/indicator/SP.POP.GROW?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Iceland](https://data.worldbank.org/indicator/EN.POP.DNST?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Iceland](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Iceland](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Iceland](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IS) (checked 2026-12-28 by feed:worldbank)

@@ -151,10 +151,15 @@ A republic led by a president who is both head of state and head of government.[
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 1370754 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.91 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 147 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 14.93 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 16.08 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.38 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 81.82 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 4.1 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 98.68 | percent of people aged 15 and over | 2011 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 89.6 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 66.7 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 7749 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -164,12 +169,22 @@ A republic led by a president who is both head of state and head of government.[
 |---|---|---|---|---|---|
 | GDP | 43294241720 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 43880 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 56637218167 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 57403 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 35572 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 43010909748 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 39941785149 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 4.79 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 0.13 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 4.92 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.01 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 31.8 | index from 0 to 100 | 2023 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0 | percent of population | 2023 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 53.65 | percent of GDP | 1994 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.19 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 11.19 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 4.48 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 77.24 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -230,6 +245,7 @@ A republic led by a president who is both head of state and head of government.[
 | Electricity from gas | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2025 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 72.2 | percent | 2025 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1720 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 85.56 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 109.88 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -294,3 +310,19 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-migration]: [World Bank: Net migration, Cyprus](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CY) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Cyprus](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CY) (checked 2026-12-23 by feed:worldbank)
 [^in-european-union]: [Wikipedia: Member states of the European Union](https://en.wikipedia.org/wiki/Member_states_of_the_European_Union) "Cyprus CY 1 May 2004" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Cyprus](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Cyprus](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Cyprus](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Cyprus](https://data.worldbank.org/indicator/SI.POV.GINI?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Cyprus](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Cyprus](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Cyprus](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Cyprus](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Cyprus](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Cyprus](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Cyprus](https://data.worldbank.org/indicator/SP.POP.GROW?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Cyprus](https://data.worldbank.org/indicator/EN.POP.DNST?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Cyprus](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Cyprus](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Cyprus](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Cyprus](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CY) (checked 2026-12-28 by feed:worldbank)

@@ -52,10 +52,14 @@ factbook: central-america-n-caribbean/aa.json
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 109545 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.41 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 600.09 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 17.76 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 16.52 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.61 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.5 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Adult literacy | 96.82 | percent of people aged 15 and over | 2010 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 97.17 | percent of population | 2017 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 61.75 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 111 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -65,11 +69,18 @@ factbook: central-america-n-caribbean/aa.json
 |---|---|---|---|---|---|
 | GDP | 4358268325 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 39785 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 5082695832 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 46398 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 34664 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 3500616410 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 3245047994 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 3.37 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 4.26 | percent in a year | 2019 | [^worldbank-inflation] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 0.04 | percent of GDP | 2023 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 10.84 | percent of GDP | 2023 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 2.36 | percent of GDP | 2023 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 76.28 | percent of GDP | 2023 | [^worldbank-services] | feed:worldbank |
 
 ## Energy
 
@@ -85,6 +96,7 @@ factbook: central-america-n-caribbean/aa.json
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 83 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Carbon dioxide per person | 5.15 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
 
 [^governed]: [Wikipedia: Aruba](https://en.wikipedia.org/wiki/Aruba) "Aruba is a constituent country of the Kingdom of the Netherlands , with internal autonomy ... from 1806 to 1816, after which it was returned to Dutch authority" (checked 2026-12-23 by agent)
@@ -105,3 +117,15 @@ factbook: central-america-n-caribbean/aa.json
 [^worldbank-urban]: [World Bank: Living in towns and cities, Aruba](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AW) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Aruba](https://data.worldbank.org/indicator/SM.POP.NETM?locations=AW) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Aruba](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=AW) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Aruba](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=AW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Aruba](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=AW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Aruba](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=AW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Aruba](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=AW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Aruba](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=AW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Aruba](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=AW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Aruba](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=AW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Aruba](https://data.worldbank.org/indicator/SP.POP.GROW?locations=AW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Aruba](https://data.worldbank.org/indicator/EN.POP.DNST?locations=AW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Aruba](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=AW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Aruba](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AW) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Aruba](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AW) (checked 2026-12-28 by feed:worldbank)

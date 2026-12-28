@@ -147,10 +147,13 @@ A principality where the prince and an elected parliament share power, and the p
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 41057 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.49 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 252.82 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 21.38 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 14.23 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.37 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 84.2 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Using the internet | 98.26 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 14.63 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 194 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -160,9 +163,20 @@ A principality where the prince and an elected parliament share power, and the p
 |---|---|---|---|---|---|
 | GDP | 8905764270 | US dollars | 2024 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 220162 | US dollars | 2024 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP per person at constant prices | 167187 | constant 2015 US dollars | 2015 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | GDP growth | -1.16 | percent in a year | 2009 | [^worldbank-growth] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2020 | [^worldbank-resource-income] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 0.16 | percent of GDP | 2023 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 39.11 | percent of GDP | 2023 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 34.17 | percent of GDP | 2023 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 57.43 | percent of GDP | 2023 | [^worldbank-services] | feed:worldbank |
 | Inflation | 2.8 | percent in a year | 2022 | [^factbook] | feed:factbook |
+
+## Energy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 
 ## Upcoming elections
 
@@ -194,3 +208,12 @@ A principality where the prince and an elected parliament share power, and the p
 [^worldbank-resource-income]: [World Bank: Income from natural resources, Liechtenstein](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=LI) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-urban]: [World Bank: Living in towns and cities, Liechtenstein](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=LI) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Liechtenstein](https://data.worldbank.org/indicator/SM.POP.NETM?locations=LI) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Liechtenstein](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=LI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Liechtenstein](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=LI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Liechtenstein](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=LI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Liechtenstein](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=LI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Liechtenstein](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=LI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Liechtenstein](https://data.worldbank.org/indicator/SP.POP.GROW?locations=LI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Liechtenstein](https://data.worldbank.org/indicator/EN.POP.DNST?locations=LI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Liechtenstein](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LI) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Liechtenstein](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LI) (checked 2026-12-28 by feed:worldbank)

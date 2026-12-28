@@ -377,10 +377,14 @@ A republic where the president holds the leading role and appoints the prime min
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 68997455 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.32 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 127.61 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 22.54 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 16.22 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.61 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.98 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 3.4 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 89.59 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 78.84 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 91737 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -390,12 +394,21 @@ A republic where the president holds the leading role and appoints the prime min
 |---|---|---|---|---|---|
 | GDP | 3379842729587 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 48985 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 3805814324905 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 55159 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 39944 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 1140573678212 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 1156865436090 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 0.8 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 0.94 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 7.54 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.03 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 31.8 | index from 0 to 100 | 2023 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.1 | percent of population | 2023 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.4 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 16.71 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 9.45 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 70.57 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -446,6 +459,7 @@ A republic where the president holds the leading role and appoints the prime min
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 3172 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 42.96 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 41.75 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -574,3 +588,17 @@ A republic where the president holds the leading role and appoints the prime min
 [^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "The informal gathering of senior financial officials from the United States, United Kingdom, West Germany , Japan, and France became known as the 'Group of Five' ... France hosted a three-day summit in November 1975 , inviting the Group of Five plus Italy ... 1st 15–17 November 1975 France" (checked 2026-12-23 by agent)
 [^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
 [^nuclear-warheads]: [Wikipedia: List of states with nuclear weapons](https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons) "as of 2026 there are approximately 3,912 active nuclear warheads ... France 290" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, France](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, France](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, France](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), France](https://data.worldbank.org/indicator/SI.POV.GINI?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), France](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, France](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, France](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, France](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, France](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, France](https://data.worldbank.org/indicator/SP.POP.GROW?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, France](https://data.worldbank.org/indicator/EN.POP.DNST?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, France](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, France](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, France](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=FR) (checked 2026-12-28 by feed:worldbank)

@@ -183,10 +183,15 @@ A republic where the president is both head of state and head of government.[^po
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 64747319 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.15 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 52.76 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 6.89 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 25.72 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.21 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 66.31 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 24.2 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 91.15 | percent of people aged 15 and over | 2024 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 78.36 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 63.82 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 146370 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -196,12 +201,22 @@ A republic where the president is both head of state and head of government.[^po
 |---|---|---|---|---|---|
 | GDP | 449658292724 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 6945 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 915120973963 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 14134 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 5629 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 134239869870 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 124765670478 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 0.95 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 3.21 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 32.39 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 7.33 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 54.1 | index from 0 to 100 | 2022 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 17.4 | percent of population | 2022 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 78.98 | percent of GDP | 2024 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 2.82 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 23.71 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 11.44 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 63.83 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -252,6 +267,7 @@ A republic where the president is both head of state and head of government.[^po
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 90.2 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1907 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 93.27 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -13.64 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -346,3 +362,19 @@ A republic where the president is both head of state and head of government.[^po
 [^power-pm]: [Wikipedia: Prime Minister of South Africa](https://en.wikipedia.org/wiki/Prime_Minister_of_South_Africa) "Formation 31 May 1910 ... Abolished 14 September 1984 ... was the head of government in South Africa between 1910 and 1984 ... the prime minister was the country's leading political figure and de facto chief executive" (checked 2026-12-23 by agent)
 [^power-state-president]: [Wikipedia: State President of South Africa](https://en.wikipedia.org/wiki/State_President_of_South_Africa) "Formation 31 May 1961 (ceremonial) 3 September 1984 (executive) ... Abolished 10 May 1994 ... was the head of state of South Africa from 1961 to 1994, and also head of government from 1984 to 1994 ... 6 14 September 1984 19 January 1989" (checked 2026-12-23 by agent)
 [^power-1994]: [Wikipedia: State President of South Africa](https://en.wikipedia.org/wiki/State_President_of_South_Africa) "the position of South African head of state and head of government from 1994 onwards ... Abolished 10 May 1994 ... Nelson Mandela , was sworn in as President of South Africa on 10 May 1994" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, South Africa](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, South Africa](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, South Africa](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), South Africa](https://data.worldbank.org/indicator/SI.POV.GINI?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), South Africa](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, South Africa](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, South Africa](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, South Africa](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, South Africa](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, South Africa](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, South Africa](https://data.worldbank.org/indicator/SP.POP.GROW?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, South Africa](https://data.worldbank.org/indicator/EN.POP.DNST?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, South Africa](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, South Africa](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, South Africa](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, South Africa](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ZA) (checked 2026-12-28 by feed:worldbank)

@@ -154,10 +154,15 @@ A republic where the president leads the government. The office of prime ministe
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 2593130 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 2.11 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 9.85 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 4.13 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 36.24 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.59 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 68.51 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 25.9 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 88.86 | percent of people aged 15 and over | 2021 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 68.72 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 92.09 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 1116 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -167,12 +172,21 @@ A republic where the president leads the government. The office of prime ministe
 |---|---|---|---|---|---|
 | GDP | 23752244220 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 9160 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 49599289003 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 19127 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 6690 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 10348849756 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 7239813494 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 3.23 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 1.77 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 20.15 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 18.49 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 38 | index from 0 to 100 | 2017 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 3.8 | percent of population | 2017 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 6.95 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 47.5 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 16.32 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 41.42 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -233,6 +247,7 @@ A republic where the president leads the government. The office of prime ministe
 | Electricity from gas | 44.2 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 20.4 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 95.1 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1932 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 20.08 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -220.05 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -304,3 +319,18 @@ A republic where the president leads the government. The office of prime ministe
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Gabon](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=GA) (checked 2026-12-23 by feed:worldbank)
 [^in-opec]: [Wikipedia: OPEC](https://en.wikipedia.org/wiki/OPEC) "Gabon Central Africa 1975–1995, Since 2016" (checked 2026-12-23 by agent)
 [^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Gabon 1963-05-25" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Gabon](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Gabon](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Gabon](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Gabon](https://data.worldbank.org/indicator/SI.POV.GINI?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Gabon](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Gabon](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Gabon](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Gabon](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Gabon](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Gabon](https://data.worldbank.org/indicator/SP.POP.GROW?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Gabon](https://data.worldbank.org/indicator/EN.POP.DNST?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Gabon](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Gabon](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Gabon](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Gabon](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GA) (checked 2026-12-28 by feed:worldbank)

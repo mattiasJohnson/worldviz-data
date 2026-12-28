@@ -150,10 +150,15 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 51684564 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.13 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 530.24 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 20.33 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 10.2 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 0.75 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 83.63 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 2.3 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 97.97 | percent of people aged 15 and over | 2008 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 96.09 | percent of population | 2025 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 81.17 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 65731 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -163,12 +168,22 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 |---|---|---|---|---|---|
 | GDP | 1881747723984 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 36408 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 2892376000074 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 55962 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 37647 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 865374763887 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 762503279460 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 1.14 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.12 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 2.68 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.05 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 32.9 | index from 0 to 100 | 2021 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.1 | percent of population | 2021 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 47.68 | percent of GDP | 2024 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.4 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 34.72 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 27.8 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 56.97 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -219,6 +234,7 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 5564 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 77.91 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 83.24 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -324,3 +340,19 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, South Korea](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KR) (checked 2026-12-23 by feed:worldbank)
 [^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
 [^leader-park]: [Wikipedia: Park Chung Hee](https://en.wikipedia.org/wiki/Park_Chung_Hee) "Leader of South Korea De facto 16 May 1961 – 17 December 1963 ... 14 November 1917 – 26 October 1979 ... seized power in the May 16 coup of 1961, and served as the third president of South Korea from 1962 until his assassination in 1979" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, South Korea](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, South Korea](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, South Korea](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), South Korea](https://data.worldbank.org/indicator/SI.POV.GINI?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), South Korea](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, South Korea](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, South Korea](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, South Korea](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, South Korea](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, South Korea](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, South Korea](https://data.worldbank.org/indicator/SP.POP.GROW?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, South Korea](https://data.worldbank.org/indicator/EN.POP.DNST?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, South Korea](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, South Korea](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, South Korea](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, South Korea](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KR) (checked 2026-12-28 by feed:worldbank)

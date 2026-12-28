@@ -122,10 +122,15 @@ A republic where the prime minister heads the government and proposes its minist
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 527326 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.47 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 130.24 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 7.15 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 24.69 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.51 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 76.22 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 10.6 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 88.47 | percent of people aged 15 and over | 2024 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 74.74 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 77.63 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -1284 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -135,12 +140,21 @@ A republic where the prime minister heads the government and proposes its minist
 |---|---|---|---|---|---|
 | GDP | 3056630435 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 5796 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 5481944785 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 10396 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 4696 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 1283053105 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 1630785621 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 6.3 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.34 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 11.94 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 17.66 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 42.4 | index from 0 to 100 | 2015 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 14.6 | percent of population | 2015 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 5.04 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 10.72 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 5.19 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 67.92 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -201,6 +215,7 @@ A republic where the prime minister heads the government and proposes its minist
 | Electricity from gas | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from coal | 0 | percent | 2024 | [^ember-electricity] | feed:electricity |
 | Electricity from oil and other fossil fuels | 69.2 | percent | 2024 | [^ember-electricity] | feed:electricity |
+| Access to electricity | 98.4 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 207.58 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 1.29 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -256,3 +271,18 @@ A republic where the prime minister heads the government and proposes its minist
 [^worldbank-migration]: [World Bank: Net migration, Cape Verde](https://data.worldbank.org/indicator/SM.POP.NETM?locations=CV) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Cape Verde](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=CV) (checked 2026-12-23 by feed:worldbank)
 [^in-african-union]: [Wikipedia: Member states of the African Union](https://en.wikipedia.org/wiki/Member_states_of_the_African_Union) "The AU was the successor to the Organisation of African Unity (OAU) ... Cabo Verde 1975-07-18" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Cape Verde](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Cape Verde](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Cape Verde](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Cape Verde](https://data.worldbank.org/indicator/SI.POV.GINI?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Cape Verde](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Cape Verde](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Cape Verde](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Cape Verde](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Cape Verde](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Cape Verde](https://data.worldbank.org/indicator/SP.POP.GROW?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Cape Verde](https://data.worldbank.org/indicator/EN.POP.DNST?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Cape Verde](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Cape Verde](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Cape Verde](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CV) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Cape Verde](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CV) (checked 2026-12-28 by feed:worldbank)

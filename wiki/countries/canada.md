@@ -176,10 +176,14 @@ A federal monarchy where the prime minister governs.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 41651653 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.94 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 4.69 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 20.26 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 14.98 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.25 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 82.11 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 4.7 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 94.35 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 82.88 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 326204 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -189,12 +193,22 @@ A federal monarchy where the prime minister governs.[^power]
 |---|---|---|---|---|---|
 | GDP | 2321181506742 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 55728 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 2417990160343 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 58053 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 45468 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 726884977185 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 747481417673 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 1.85 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.07 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 6.91 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 4.95 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 31.5 | index from 0 to 100 | 2022 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.3 | percent of population | 2022 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 66.16 | percent of GDP | 2025 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.93 | percent of GDP | 2022 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 27.35 | percent of GDP | 2022 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 9.32 | percent of GDP | 2022 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 64.11 | percent of GDP | 2022 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -245,6 +259,7 @@ A federal monarchy where the prime minister governs.[^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 7119 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 76.63 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | -95.02 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -336,3 +351,18 @@ A federal monarchy where the prime minister governs.[^power]
 [^in-nato]: [Wikipedia: Member states of NATO](https://en.wikipedia.org/wiki/Member_states_of_NATO) "The 12 founding members of the Alliance were: Belgium , Canada , Denmark , France, Iceland , Italy , Luxembourg , the Netherlands , Norway , Portugal , the United Kingdom, and the United States ... Canada Ottawa Toronto 24 August 1949" (checked 2026-12-23 by agent)
 [^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "As the G7 2nd 27–28 June 1976 ... Canada joined the group, forming the G7" (checked 2026-12-23 by agent)
 [^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Canada](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Canada](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Canada](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Canada](https://data.worldbank.org/indicator/SI.POV.GINI?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Canada](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Canada](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Canada](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Canada](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Canada](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Canada](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Canada](https://data.worldbank.org/indicator/SP.POP.GROW?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Canada](https://data.worldbank.org/indicator/EN.POP.DNST?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Canada](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Canada](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Canada](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CA) (checked 2026-12-28 by feed:worldbank)

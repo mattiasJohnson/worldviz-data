@@ -190,10 +190,15 @@ A republic led by a president who is both head of state and head of government.[
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 4571189 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.22 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 60.87 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 9.66 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 24.53 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.11 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 79.78 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 12 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 96.55 | percent of people aged 15 and over | 2025 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 72.77 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 66.15 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 6151 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -203,12 +208,21 @@ A republic led by a president who is both head of state and head of government.[
 |---|---|---|---|---|---|
 | GDP | 90698788153 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 19841 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 171535304292 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 37525 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 17655 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 40193358150 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 35569841398 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 4.37 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | -0.19 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 8.36 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 3.66 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 49.7 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 3.1 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 2.72 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 24.84 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 4.74 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 69.82 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -259,6 +273,7 @@ A republic led by a president who is both head of state and head of government.[
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 96 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1002 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 76.01 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 203.66 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -330,3 +345,18 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Panama](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=PA) (checked 2026-12-23 by feed:worldbank)
 [^leader-torrijos]: [Wikipedia: Omar Torrijos](https://en.wikipedia.org/wiki/Omar_Torrijos) "February 13, 1929 – July 31, 1981 ... de facto president of Panama , as well as the Commander of the Panamanian National Guard from 1968 to his death in 1981" (checked 2026-12-23 by agent)
 [^leader-noriega]: [Wikipedia: Manuel Noriega](https://en.wikipedia.org/wiki/Manuel_Noriega) "de facto ruler of Panama from 1983 to 1989. He never officially served as president of Panama, instead ruling as an unelected military dictator through puppet presidents ... Noriega, now head of the PDF, thus became the de facto ruler of Panama" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Panama](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Panama](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Panama](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Panama](https://data.worldbank.org/indicator/SI.POV.GINI?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Panama](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Panama](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Panama](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Panama](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Panama](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Panama](https://data.worldbank.org/indicator/SP.POP.GROW?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Panama](https://data.worldbank.org/indicator/EN.POP.DNST?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Panama](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Panama](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Panama](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PA) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Panama](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PA) (checked 2026-12-28 by feed:worldbank)

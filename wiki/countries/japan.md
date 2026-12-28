@@ -286,10 +286,14 @@ A monarchy where the prime minister holds executive power under the constitution
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 123366734 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.49 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 340.12 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 29.99 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 11.24 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.15 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 84.04 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 1.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 85.54 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 92.3 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 140579 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -299,12 +303,21 @@ A monarchy where the prime minister holds executive power under the constitution
 |---|---|---|---|---|---|
 | GDP | 4435162999977 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 35951 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 5956561958994 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 48283 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 38619 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 920960002390 | US dollars | 2024 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 958381808469 | US dollars | 2024 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 1.19 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 3.17 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 2.45 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.05 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 32.3 | index from 0 to 100 | 2020 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 1.2 | percent of population | 2020 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 0.96 | percent of GDP | 2024 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 26.78 | percent of GDP | 2024 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 18.82 | percent of GDP | 2024 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 71.43 | percent of GDP | 2024 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -355,6 +368,7 @@ A monarchy where the prime minister holds executive power under the constitution
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 3004 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 83.44 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 87.28 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -437,3 +451,17 @@ A monarchy where the prime minister holds executive power under the constitution
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Japan](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=JP) (checked 2026-12-23 by feed:worldbank)
 [^in-g7]: [Wikipedia: G7](https://en.wikipedia.org/wiki/G7) "The informal gathering of senior financial officials from the United States, United Kingdom, West Germany , Japan, and France became known as the 'Group of Five' ... France hosted a three-day summit in November 1975 , inviting the Group of Five plus Italy ... 1st 15–17 November 1975 France" (checked 2026-12-23 by agent)
 [^in-g20]: [Wikipedia: G20](https://en.wikipedia.org/wiki/G20) "Formation 26 September 1999 ... Members 21 members Argentina Australia Brazil Canada China France Germany India Indonesia Italy Japan Mexico Russia Saudi Arabia South Africa South Korea Turkey United Kingdom United States ... G20 expanded by the inclusion of African Union , it is also the first inclusion since 1999" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Japan](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Japan](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Japan](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Japan](https://data.worldbank.org/indicator/SI.POV.GINI?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Japan](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Japan](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Japan](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Japan](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Japan](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Japan](https://data.worldbank.org/indicator/SP.POP.GROW?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Japan](https://data.worldbank.org/indicator/EN.POP.DNST?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Japan](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Japan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Japan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=JP) (checked 2026-12-28 by feed:worldbank)

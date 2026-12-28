@@ -199,10 +199,15 @@ A republic without a president since February 2026, when the transitional counci
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 11906095 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.13 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 427.16 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 4.79 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 30.79 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.62 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 65.12 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 39 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 68.01 | percent of people aged 15 and over | 2017 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 47.86 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 55.61 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -32052 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -212,12 +217,21 @@ A republic without a president since February 2026, when the transitional counci
 |---|---|---|---|---|---|
 | GDP | 32077278491 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 2694 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 31883258617 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 2678 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 1111 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 500396996 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 4595232453 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | -2.71 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 28.64 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 14.94 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.33 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 41.1 | index from 0 to 100 | 2012 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 40.4 | percent of population | 2012 | [^worldbank-poverty] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 15.81 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 27.5 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 20.2 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 54.19 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -268,6 +282,7 @@ A republic without a president since February 2026, when the transitional counci
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 53.9 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 324.94 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 19.09 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 0.3 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -332,3 +347,18 @@ A republic without a president since February 2026, when the transitional counci
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Haiti](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=HT) (checked 2026-12-23 by feed:worldbank)
 [^leader-duvalier]: [Wikipedia: François Duvalier](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Duvalier) "14 April 1907 – 21 April 1971 ... dictator and physician who served as president of Haiti from 1957 until his death in 1971 ... Duvalier remained in power until his death in 1971" (checked 2026-12-23 by agent)
 [^leader-baby-doc]: [Wikipedia: Jean-Claude Duvalier](https://en.wikipedia.org/wiki/Jean-Claude_Duvalier) "In office 22 April 1971 – 7 February 1986 ... Haitian dictator who held the presidency of Haiti from 1971 until he was overthrown by a popular uprising in February 1986" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Haiti](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Haiti](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Haiti](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Haiti](https://data.worldbank.org/indicator/SI.POV.GINI?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Haiti](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Haiti](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Haiti](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Haiti](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Haiti](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Haiti](https://data.worldbank.org/indicator/SP.POP.GROW?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Haiti](https://data.worldbank.org/indicator/EN.POP.DNST?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Haiti](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Haiti](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Haiti](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Haiti](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=HT) (checked 2026-12-28 by feed:worldbank)

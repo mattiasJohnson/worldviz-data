@@ -170,10 +170,15 @@ A constitutional monarchy, where Hun Sen has been seen as the real leader since 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 17847982 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.18 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 99.93 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 6.38 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 29.5 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.55 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 70.82 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 16.4 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 87.66 | percent of people aged 15 and over | 2019 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 68.48 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 41.11 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -31469 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -183,12 +188,20 @@ A constitutional monarchy, where Hun Sen has been seen as the real leader since 
 |---|---|---|---|---|---|
 | GDP | 51267065843 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 2872 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 130291710405 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 7300 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 2273 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 35193057307 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 34576163751 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 5.35 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 2.35 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 0.26 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.84 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Central government debt | 50.34 | percent of GDP | 2023 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 16.11 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 43.14 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 29.02 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 34.98 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -239,6 +252,7 @@ A constitutional monarchy, where Hun Sen has been seen as the real leader since 
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 99.2 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 593.19 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 65.7 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 66.63 | percent of energy use | 2023 | [^worldbank-energy-imported] | feed:worldbank |
@@ -302,3 +316,17 @@ A constitutional monarchy, where Hun Sen has been seen as the real leader since 
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Cambodia](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KH) (checked 2026-12-23 by feed:worldbank)
 [^in-asean]: [Wikipedia: Member states of ASEAN](https://en.wikipedia.org/wiki/Member_states_of_ASEAN) "Cambodian riel (KHR; ៛) United States dollar (USD; $) Khmer Norodom Sihamoni Hun Manet 30 April 1999" (checked 2026-12-23 by agent)
 [^leader-pol-pot]: [Wikipedia: Pol Pot](https://en.wikipedia.org/wiki/Pol_Pot) "dictator who ruled Democratic Kampuchea from 1975 until his overthrow in 1979" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Cambodia](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Cambodia](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Cambodia](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Cambodia](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Cambodia](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Cambodia](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Cambodia](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Cambodia](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Cambodia](https://data.worldbank.org/indicator/SP.POP.GROW?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Cambodia](https://data.worldbank.org/indicator/EN.POP.DNST?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Cambodia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Cambodia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Cambodia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KH) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Cambodia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KH) (checked 2026-12-28 by feed:worldbank)

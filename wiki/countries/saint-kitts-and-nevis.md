@@ -102,10 +102,14 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 46922 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 0.17 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 179.48 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 11.72 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 18.34 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 1.53 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 72.28 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 13.9 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Using the internet | 76.88 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 31.9 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | 18 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -115,9 +119,17 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 |---|---|---|---|---|---|
 | GDP | 1173518519 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 25010 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 1466512376 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 31254 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 22115 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | GDP growth | 2.12 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 3.56 | percent in a year | 2023 | [^worldbank-inflation] | feed:worldbank |
 | Income from natural resources | 0 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Central government debt | 57.67 | percent of GDP | 2014 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 1.91 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 20.84 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 3.83 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 66.32 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 | Exports of goods and services | 504391000 | US dollars | 2024 | [^factbook] | feed:factbook |
 | Imports of goods and services | 642934000 | US dollars | 2024 | [^factbook] | feed:factbook |
 
@@ -170,6 +182,7 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 1777 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 2.88 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -220,3 +233,16 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 [^worldbank-urban]: [World Bank: Living in towns and cities, Saint Kitts and Nevis](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KN) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Saint Kitts and Nevis](https://data.worldbank.org/indicator/SM.POP.NETM?locations=KN) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Saint Kitts and Nevis](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=KN) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Saint Kitts and Nevis](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Saint Kitts and Nevis](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Saint Kitts and Nevis](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Saint Kitts and Nevis](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Saint Kitts and Nevis](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Saint Kitts and Nevis](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Saint Kitts and Nevis](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Saint Kitts and Nevis](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Saint Kitts and Nevis](https://data.worldbank.org/indicator/SP.POP.GROW?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Saint Kitts and Nevis](https://data.worldbank.org/indicator/EN.POP.DNST?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Saint Kitts and Nevis](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Saint Kitts and Nevis](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Saint Kitts and Nevis](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KN) (checked 2026-12-28 by feed:worldbank)

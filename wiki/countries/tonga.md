@@ -88,10 +88,15 @@ A monarchy where the cabinet holds executive power.[^power] The king is said to 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 103742 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | -0.42 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 144.69 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 6.85 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 34.92 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.1 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 73.07 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 7.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 99.48 | percent of people aged 15 and over | 2023 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 67.44 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 21.16 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -2150 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -101,12 +106,22 @@ A monarchy where the cabinet holds executive power.[^power] The king is said to 
 |---|---|---|---|---|---|
 | GDP | 683971012 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 6593 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 782963626 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 7547 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 5024 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 118054756 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 434999727 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 4.41 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 5.59 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 2.01 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 0.04 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 27.1 | index from 0 to 100 | 2021 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 0.4 | percent of population | 2021 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 43.08 | percent of GDP | 2020 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 19.34 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 15.42 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 4.47 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 49.95 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -157,6 +172,7 @@ A monarchy where the cabinet holds executive power.[^power] The king is said to 
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 543.45 | kg of oil equivalent | 2007 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 0 | percent of energy use | 2007 | [^worldbank-energy-fossil] | feed:worldbank |
 | Carbon dioxide per person | 1.63 | tonnes in a year | 2024 | [^worldbank-energy-co2] | feed:worldbank |
@@ -206,3 +222,19 @@ A monarchy where the cabinet holds executive power.[^power] The king is said to 
 [^worldbank-urban]: [World Bank: Living in towns and cities, Tonga](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Tonga](https://data.worldbank.org/indicator/SM.POP.NETM?locations=TO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-co2]: [World Bank: Carbon dioxide per person, Tonga](https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5?locations=TO) (checked 2026-12-23 by feed:worldbank)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Tonga](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Tonga](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Tonga](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Tonga](https://data.worldbank.org/indicator/SI.POV.GINI?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Tonga](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Tonga](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Tonga](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Tonga](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Tonga](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Tonga](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Tonga](https://data.worldbank.org/indicator/SP.POP.GROW?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Tonga](https://data.worldbank.org/indicator/EN.POP.DNST?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Tonga](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Tonga](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Tonga](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TO) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Tonga](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TO) (checked 2026-12-28 by feed:worldbank)

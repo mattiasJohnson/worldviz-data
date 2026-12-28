@@ -227,10 +227,15 @@ A federal republic with a parliamentary government,[^republic] where the head of
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 255219554 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.56 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 325.95 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 4.36 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 36.24 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 3.55 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 67.8 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 48.2 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 60.87 | percent of people aged 15 and over | 2025 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 57.25 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 39.53 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -1235336 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -240,12 +245,22 @@ A federal republic with a parliamentary government,[^republic] where the head of
 |---|---|---|---|---|---|
 | GDP | 408629049469 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 1601 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 1434507182794 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 5621 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 1670 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 40778165381 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 70430628255 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 3.74 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 3.55 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 5.42 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 1.44 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 33.5 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 23 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 55.03 | percent of GDP | 2000 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 22.91 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 20.07 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 12.98 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 51.05 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -296,6 +311,7 @@ A federal republic with a parliamentary government,[^republic] where the head of
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 95.7 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 388.74 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 57.43 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 30.4 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -390,3 +406,19 @@ A federal republic with a parliamentary government,[^republic] where the head of
 [^leader-bhutto]: [Wikipedia: Zulfikar Ali Bhutto](https://en.wikipedia.org/wiki/Zulfikar_Ali_Bhutto) "In office 20 December 1971 – 14 August 1973 ... fourth president of Pakistan from 1971 to 1973, and as the ninth prime minister of Pakistan from 1973 until his overthrow in 1977 ... resigned on 20 December and transferred power to Bhutto, who became president, commander-in-chief, and the first civilian chief martial law administrator" (checked 2026-12-23 by agent)
 [^leader-zia]: [Wikipedia: Muhammad Zia-ul-Haq](https://en.wikipedia.org/wiki/Muhammad_Zia-ul-Haq) "12 August 1924 – 17 August 1988 ... military dictator who ruled Pakistan from 1977 to 1988 ... Zia deposed Bhutto in a military coup and declared martial law on 5 July 1977" (checked 2026-12-23 by agent)
 [^leader-musharraf]: [Wikipedia: Pervez Musharraf](https://en.wikipedia.org/wiki/Pervez_Musharraf) "Chief Executive of Pakistan In office 12 October 1999 ... On 18 August 2008, Musharraf announced his resignation. On the following day, he defended his nine-year rule" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Pakistan](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Pakistan](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Pakistan](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Pakistan](https://data.worldbank.org/indicator/SI.POV.GINI?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Pakistan](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Pakistan](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Pakistan](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Pakistan](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Pakistan](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Pakistan](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Pakistan](https://data.worldbank.org/indicator/SP.POP.GROW?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Pakistan](https://data.worldbank.org/indicator/EN.POP.DNST?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Pakistan](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Pakistan](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Pakistan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Pakistan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)

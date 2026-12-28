@@ -217,10 +217,15 @@ A republic led by its president.[^power]
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
 | Population | 118365995 | people | 2025 | [^worldbank-population] | feed:worldbank |
+| Population growth | 1.56 | percent in a year | 2025 | [^worldbank-population-growth] | feed:worldbank |
+| Population density | 117.07 | people per square kilometre of land | 2024 | [^worldbank-population-density] | feed:worldbank |
 | Aged 65 and over | 5.27 | percent | 2025 | [^worldbank-over-65] | feed:worldbank |
 | Aged under 15 | 31.56 | percent | 2025 | [^worldbank-under-15] | feed:worldbank |
 | Births per woman | 2.73 | children | 2024 | [^worldbank-fertility] | feed:worldbank |
 | Life expectancy at birth | 71.81 | years | 2024 | [^worldbank-life-expectancy] | feed:worldbank |
+| Infant mortality | 20.8 | deaths per 1000 live births | 2024 | [^worldbank-infant-mortality] | feed:worldbank |
+| Adult literacy | 80.36 | percent of people aged 15 and over | 2024 | [^worldbank-literacy] | feed:worldbank |
+| Using the internet | 74.65 | percent of population | 2024 | [^worldbank-internet-use] | feed:worldbank |
 | Living in towns and cities | 42.9 | percent | 2025 | [^worldbank-urban] | feed:worldbank |
 | Net migration | -57305 | people in a year | 2025 | [^worldbank-migration] | feed:worldbank |
 
@@ -230,12 +235,22 @@ A republic led by its president.[^power]
 |---|---|---|---|---|---|
 | GDP | 365254631391 | US dollars | 2025 | [^worldbank-gdp] | feed:worldbank |
 | GDP per person | 3086 | US dollars | 2025 | [^worldbank-gdp-per-person] | feed:worldbank |
+| GDP at purchasing power parity | 2043606523695 | constant 2021 international dollars | 2025 | [^worldbank-gdp-ppp] | feed:worldbank |
+| GDP per person at purchasing power parity | 17265 | constant 2021 international dollars | 2025 | [^worldbank-gdp-per-person-ppp] | feed:worldbank |
+| GDP per person at constant prices | 4253 | constant 2015 US dollars | 2025 | [^worldbank-gdp-per-person-real] | feed:worldbank |
 | Exports of goods and services | 72399613722 | US dollars | 2025 | [^worldbank-exports] | feed:worldbank |
 | Imports of goods and services | 108272153142 | US dollars | 2025 | [^worldbank-imports] | feed:worldbank |
 | GDP growth | 4.39 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Inflation | 14.07 | percent in a year | 2025 | [^worldbank-inflation] | feed:worldbank |
 | Unemployment | 6.78 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 5.14 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
+| Income or consumption inequality (Gini index) | 28.5 | index from 0 to 100 | 2021 | [^worldbank-gini] | feed:worldbank |
+| Living on less than 3 international dollars a day (2021 PPP) | 1.4 | percent of population | 2021 | [^worldbank-poverty] | feed:worldbank |
+| Central government debt | 85.79 | percent of GDP | 2007 | [^worldbank-government-debt] | feed:worldbank |
+| Value added by agriculture, forestry and fishing | 16.55 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
+| Value added by industry including construction | 32.06 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
+| Value added by manufacturing | 14.5 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |
+| Value added by services | 47.31 | percent of GDP | 2025 | [^worldbank-services] | feed:worldbank |
 
 ## Trade
 
@@ -286,6 +301,7 @@ A republic led by its president.[^power]
 
 | Fact | Value | Unit | Year | Ref | By |
 |---|---|---|---|---|---|
+| Access to electricity | 100 | percent of population | 2024 | [^worldbank-energy-electricity-access] | feed:worldbank |
 | Energy use per person | 883.23 | kg of oil equivalent | 2024 | [^worldbank-energy-use] | feed:worldbank |
 | Energy from fossil fuels | 94.27 | percent of energy use | 2024 | [^worldbank-energy-fossil] | feed:worldbank |
 | Energy imported, net | 26.37 | percent of energy use | 2024 | [^worldbank-energy-imported] | feed:worldbank |
@@ -369,3 +385,19 @@ A republic led by its president.[^power]
 [^house-2025]: [Wikipedia: House of Representatives (Egypt)](https://en.wikipedia.org/wiki/House_of_Representatives_%28Egypt%29) "Seats 596 Political groups Government ( Second Madbouly Cabinet ) (447) Nation's Future (231) Homeland Defenders (91) National Front (70) Republican People’s (28) New Wafd (12) Al-Nour (6) Congress (4) Will of a Generation (2) Freedom (2) Consciousness (1) Opposition (40) Social Democratic (12) Reform and Development (11) Justice (11) Tagammu (5) Conservative (1) Independents (109) Elections Last election 10–11 and 24–25 November 2025" (checked 2026-12-23 by agent)
 [^leader-nasser]: [Wikipedia: Gamal Abdel Nasser](https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser) "15 January 1918 – 28 September 1970 ... second president of Egypt from 1954 until his death in 1970 ... He was formally elected president in June 1956 ... Nasser became the undisputed leader of Egypt" (checked 2026-12-23 by agent)
 [^leader-mubarak]: [Wikipedia: Hosni Mubarak](https://en.wikipedia.org/wiki/Hosni_Mubarak) "fourth President of Egypt from 1981 until his resignation in 2011 ... making him Egypt's longest-serving ruler ... led to Mubarak's resignation in February 2011" (checked 2026-12-23 by agent)
+[^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Egypt](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Egypt](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Egypt](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Egypt](https://data.worldbank.org/indicator/SI.POV.GINI?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Egypt](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-government-debt]: [World Bank: Central government debt, Egypt](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Egypt](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-industry]: [World Bank: Value added by industry including construction, Egypt](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Egypt](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-services]: [World Bank: Value added by services, Egypt](https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-growth]: [World Bank: Population growth, Egypt](https://data.worldbank.org/indicator/SP.POP.GROW?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-population-density]: [World Bank: Population density, Egypt](https://data.worldbank.org/indicator/EN.POP.DNST?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-infant-mortality]: [World Bank: Infant mortality, Egypt](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-literacy]: [World Bank: Adult literacy, Egypt](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-internet-use]: [World Bank: Using the internet, Egypt](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Egypt](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=EG) (checked 2026-12-28 by feed:worldbank)
