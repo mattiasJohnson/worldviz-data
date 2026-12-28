@@ -170,8 +170,10 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 | Date | Winner | Ref | By |
 |---|---|---|---|
 | 2011-02-22 | Behgjet Pacolli | [^wikidata-elections] | feed:presidents |
+| 2011-04-07 | Atifete Jahjaga | [^election-2011-04-07] | agent |
 | 2016-02-26 | Hashim Thaçi | [^wikidata-elections] | feed:presidents |
 | 2021-04-04 | Vjosa Osmani | [^wikidata-elections] | feed:presidents |
+| 2026-10-06 | Justina Shiroka Pula | [^election-2026-10-06] | agent |
 
 ## Upcoming elections
 
@@ -213,3 +215,5 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 [^worldbank-migration]: [World Bank: Net migration, Kosovo](https://data.worldbank.org/indicator/SM.POP.NETM?locations=XK) (checked 2026-12-23 by feed:worldbank)
 [^assembly-2026]: [Wikipedia: Assembly of the Republic of Kosovo](https://en.wikipedia.org/wiki/Assembly_of_the_Republic_of_Kosovo) "Seats 120 Political groups Government ( Kurti IV cabinet ) (62) LVV (53) Multiethnic group (9) Opposition (58) PDK (22) LDK (18) SL (9) AAK (7) JGP ( 1 ) SDU ( 1 ) Committees Various by legislature, currently 16 Length of term Four years Salary €1,547 monthly Elections Voting system Open party-list proportional representation First election 24 May 1992 (de jure) 17 November 2001 (de facto) Last election 7 June 2026" (checked 2026-12-23 by agent)
 [^assembly-next]: [Wikipedia: Assembly of the Republic of Kosovo](https://en.wikipedia.org/wiki/Assembly_of_the_Republic_of_Kosovo) "Next election On or before 7 July 2030" (checked 2026-12-23 by agent)
+[^election-2011-04-07]: [Wikipedia: Atifete Jahjaga](https://en.wikipedia.org/wiki/Atifete_Jahjaga) "On 7 April 2011, Jahjaga was elected President in the first round of voting by the Assembly of the Republic of Kosovo"
+[^election-2026-10-06]: [Wikipedia: 2026 Kosovan presidential election](https://en.wikipedia.org/wiki/2026_Kosovan_presidential_election) "Elected President Justina Shiroka Pula Independent The Assembly of Kosovo held an indirect election for president on 6 October 2026"

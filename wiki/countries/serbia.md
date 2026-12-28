@@ -15,7 +15,7 @@ government_office: Q835586
 
 # Serbia
 
-A republic whose constitution gives most power to the government. Aleksandar Vučić, president from 2017 until he resigned in September 2026, was widely seen as its real ruler until his list lost the election of October 2026.[^power][^power-real][^resigned][^list-lost] An early presidential election is due on 27 December 2026.[^election-called]
+A republic whose constitution gives most power to the government. Aleksandar Vučić, president from 2017 until he resigned in September 2026, was widely seen as its real ruler until his list lost the election of October 2026.[^power][^power-real][^resigned][^list-lost] Radomir Saičić, the candidate of the Student List, won the early presidential election of 27 December 2026.[^election-2026-12-27]
 
 ## Basics
 
@@ -264,12 +264,12 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 | 2012-05-06 | Tomislav Nikolić | [^wikidata-elections] | feed:presidents |
 | 2017-04-02 | Aleksandar Vučić | [^wikidata-elections] | feed:presidents |
 | 2022-04-03 | Aleksandar Vučić | [^wikidata-elections] | feed:presidents |
+| 2026-12-27 | Radomir Saičić | [^election-2026-12-27] | agent |
 
 ## Upcoming elections
 
 | Election | Level | Date | Certainty | Ref | By |
 |---|---|---|---|---|---|
-| President | national | 2026-12-27 | confirmed | [^election-president] | agent |
 | Parliament | national | 2030-10 | expected | [^ipu-next] | feed:ipu |
 
 [^factbook]: [CIA World Factbook, final edition: Serbia](https://github.com/factbook/factbook.json/blob/master/europe/ri.json) (checked 2026-12-23 by feed:factbook)
@@ -300,9 +300,7 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ835586%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Aleksandar Vučić](https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87) "His rule ended when his list lost to the Student List in the 2026 parliamentary election ... Vučić was sworn in as president before the National Assembly on 31 May 2017" (checked 2026-12-23 by agent)
 [^power-real]: [Wikipedia: Politics of Serbia](https://en.wikipedia.org/wiki/Politics_of_Serbia) "Vučić was widely seen as exercising de facto executive power" (checked 2026-12-23 by agent)
-[^election-president]: [Wikipedia: 2026 Serbian presidential election](https://en.wikipedia.org/wiki/2026_Serbian_presidential_election) "He called it on 26 November for 27 December" (checked 2026-12-23 by agent)
 [^resigned]: [Wikipedia: Aleksandar Vučić](https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87) "He resigned on 27 September 2026, during the campaign for the parliamentary election" (checked 2026-12-23 by agent)
-[^election-called]: [Wikipedia: 2026 Serbian presidential election](https://en.wikipedia.org/wiki/2026_Serbian_presidential_election) "A presidential election will be held in Serbia on 27 December 2026" (checked 2026-12-23 by agent)
 [^list-lost]: [Wikipedia: 2026 Serbian parliamentary election](https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election) "Early parliamentary elections were held in Serbia on 25 October 2026" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Serbia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ403%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Serbia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ1192059%20wd%3AQ57431%20wd%3AQ222031%20wd%3AQ26258815%20wd%3AQ33031%20wd%3AQ204723%20wd%3AQ57843%20wd%3AQ6860678%20wd%3AQ42478807%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
@@ -318,3 +316,4 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 [^worldbank-resource-income]: [World Bank: Income from natural resources, Serbia](https://data.worldbank.org/indicator/NY.GDP.TOTL.RT.ZS?locations=RS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-urban]: [World Bank: Living in towns and cities, Serbia](https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=RS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-migration]: [World Bank: Net migration, Serbia](https://data.worldbank.org/indicator/SM.POP.NETM?locations=RS) (checked 2026-12-23 by feed:worldbank)
+[^election-2026-12-27]: [Wikipedia: Radomir Saičić](https://en.wikipedia.org/wiki/Radomir_Sai%C4%8Di%C4%87) "winning as the Student List 's candidate in the 2026 Serbian presidential election ... He won the presidential election on 27 December 2026"

@@ -54,7 +54,8 @@ A monarchy ruled in the king's name. The crown prince is considered its real rul
 | Khalid | Prime Minister | 1975-03-25 | 1982-06-13 | [^wikidata-p6] | feed:wikidata |
 | Fahd | Prime Minister | 1982-06-13 | 2005-08-01 | [^wikidata-p6] | feed:wikidata |
 | Abdullah | Prime Minister | 2005-08-01 | 2015-01-23 | [^wikidata-p6] | feed:wikidata |
-| Salman | Prime Minister | 2015-01-23 |  | [^wikidata-p6] | feed:wikidata |
+| Salman | Prime Minister | 2015-01-23 | 2022-09-27 | [^salman-pm] | agent |
+| Mohammed bin Salman | Prime Minister | 2022-09-27 |  | [^mohammed-pm] | agent |
 
 ## Memberships
 
@@ -227,3 +228,5 @@ A monarchy ruled in the king's name. The crown prince is considered its real rul
 [^leader-ibn-saud]: [Wikipedia: Ibn Saud](https://en.wikipedia.org/wiki/Ibn_Saud) "he ruled and expanded the state under various titles as its territory grew , until the proclamation of the Kingdom of Saudi Arabia on 23 September 1932 , reigning as its king until his death on 9 November 1953" (checked 2026-12-23 by agent)
 [^leader-fahd]: [Wikipedia: Fahd of Saudi Arabia](https://en.wikipedia.org/wiki/Fahd_of_Saudi_Arabia) "Crown Prince of Saudi Arabia from 1975 to 1982 ... the de facto leader of the country during King Khalid's reign" (checked 2026-12-23 by agent)
 [^leader-abdullah]: [Wikipedia: Abdullah of Saudi Arabia](https://en.wikipedia.org/wiki/Abdullah_of_Saudi_Arabia) "was King and Prime Minister of Saudi Arabia from 1 August 2005 ... After King Fahd suffered a serious stroke in 1995, Abdullah became the de facto ruler of Saudi Arabia until ascending the throne a decade later ... Crown Prince Abdullah acted as de facto regent of Saudi Arabia" (checked 2026-12-23 by agent)
+[^salman-pm]: [Wikipedia: Salman of Saudi Arabia](https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia) "Prime Minister of Saudi Arabia In office 23 January 2015 – 27 September 2022"
+[^mohammed-pm]: [Wikipedia: Mohammed bin Salman](https://en.wikipedia.org/wiki/Mohammed_bin_Salman) "On 27 September 2022, Mohammed was appointed as Prime Minister of Saudi Arabia by King Salman"
