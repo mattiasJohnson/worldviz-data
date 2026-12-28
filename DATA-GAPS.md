@@ -24,7 +24,7 @@ a value remain absent, including years before the country's recorded start.
 | `gdp-per-person-real` | [NY.GDP.PCAP.KD](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.PCAP.KD) | National statistical offices, central banks, OECD and World Bank | Output per person at constant 2015 US-dollar prices; distinct from PPP and current US dollars |
 | `gini` | [SI.POV.GINI](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.GINI) | World Bank Poverty and Inequality Platform (PIP), national surveys and Luxembourg Income Study | 0 = equality, 100 = maximum inequality; surveys may measure income or consumption, limiting comparability |
 | `poverty` | [SI.POV.DDAY](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.DDAY) | World Bank PIP, national surveys and Luxembourg Income Study | Population below the international 3 dollars/day threshold in 2021 PPP, not a national poverty line |
-| `government-debt` | [GC.DOD.TOTL.GD.ZS](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/GC.DOD.TOTL.GD.ZS) | IMF Government Finance Statistics | Central government debt as % of GDP, not general government debt; sparse and definitions can vary |
+| `government-debt` | [GC.DOD.TOTL.GD.ZS](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/GC.DOD.TOTL.GD.ZS) | IMF Government Finance Statistics | Central government debt as % of GDP, not general government debt; sparse and definitions can vary. Values below 0 or above 500 are mistakes at the source (Somalia, Sudan, Spain before 1990, Namibia 2012, Dominican Republic 2024) and are left out |
 | `agriculture` | [NV.AGR.TOTL.ZS](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NV.AGR.TOTL.ZS) | National accounts, OECD and World Bank | Agriculture, forestry and fishing value added as % of GDP |
 | `industry` | [NV.IND.TOTL.ZS](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NV.IND.TOTL.ZS) | National accounts and World Bank | Industry including construction as % of GDP |
 | `manufacturing` | [NV.IND.MANF.ZS](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NV.IND.MANF.ZS) | National accounts and World Bank | Manufacturing value added as % of GDP; included in industry, not additive to it |
@@ -53,7 +53,7 @@ the source covers every year between the earliest and latest observation.
 | [gdp-per-person-real](series/gdp-per-person-real.csv) | 212 | 11083 | 1960 | 2025 |
 | [gdp-ppp](series/gdp-ppp.csv) | 199 | 6925 | 1990 | 2025 |
 | [gini](series/gini.csv) | 171 | 2420 | 1963 | 2025 |
-| [government-debt](series/government-debt.csv) | 109 | 1665 | 1970 | 2025 |
+| [government-debt](series/government-debt.csv) | 107 | 1656 | 1989 | 2025 |
 | [industry](series/industry.csv) | 207 | 8866 | 1960 | 2025 |
 | [infant-mortality](series/infant-mortality.csv) | 196 | 10750 | 1960 | 2024 |
 | [internet-use](series/internet-use.csv) | 213 | 6230 | 1990 | 2025 |

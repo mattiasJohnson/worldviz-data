@@ -171,7 +171,6 @@ A federal republic where the president is head of state, commands the armed forc
 | GDP growth | 3.08 | percent in a year | 2025 | [^worldbank-growth] | feed:worldbank |
 | Unemployment | 18.95 | percent of the labour force | 2025 | [^worldbank-unemployment] | feed:worldbank |
 | Income from natural resources | 11.24 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
-| Central government debt | 345063 | percent of GDP | 2024 | [^worldbank-government-debt] | feed:worldbank |
 | Value added by agriculture, forestry and fishing | 55.79 | percent of GDP | 1990 | [^worldbank-agriculture] | feed:worldbank |
 | Value added by industry including construction | 9.66 | percent of GDP | 1986 | [^worldbank-industry] | feed:worldbank |
 | Value added by manufacturing | 3.94 | percent of GDP | 1990 | [^worldbank-manufacturing] | feed:worldbank |
@@ -285,7 +284,6 @@ A federal republic where the president is head of state, commands the armed forc
 [^worldbank-gdp-ppp]: [World Bank: GDP at purchasing power parity, Somalia](https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD?locations=SO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-gdp-per-person-ppp]: [World Bank: GDP per person at purchasing power parity, Somalia](https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD?locations=SO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Somalia](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=SO) (checked 2026-12-28 by feed:worldbank)
-[^worldbank-government-debt]: [World Bank: Central government debt, Somalia](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Somalia](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=SO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-industry]: [World Bank: Value added by industry including construction, Somalia](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=SO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Somalia](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=SO) (checked 2026-12-28 by feed:worldbank)

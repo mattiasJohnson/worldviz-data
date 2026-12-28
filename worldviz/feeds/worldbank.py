@@ -44,6 +44,9 @@ WANTED = [
     ("energy-co2", "EN.GHG.CO2.PC.CE.AR5", "Energy", "Carbon dioxide per person", "tonnes in a year"),
 ]
 
+# Values outside these limits are mistakes at the source, such as Somalia's debt of 1220628% of GDP, and are left out.
+LIMITS = {"government-debt": (0, 500)}
+
 
 def number(v: float) -> str:
     return str(round(v)) if abs(v) >= 1000 else f"{v:.2f}".rstrip("0").rstrip(".")
@@ -62,8 +65,9 @@ def run(pages, today: str) -> list[str]:
         reply = get_json(url)
         if len(reply) < 2 or reply[0]["pages"] > 1:
             raise ValueError(f"unexpected reply for {code}: {str(reply)[:200]}")
+        low, high = LIMITS.get(file, (float("-inf"), float("inf")))
         for r in reply[1] or []:
-            if r["value"] is not None and int(r["date"]) >= int(by_iso[r["countryiso3code"]].meta["from"][:4]):
+            if r["value"] is not None and low <= r["value"] <= high and int(r["date"]) >= int(by_iso[r["countryiso3code"]].meta["from"][:4]):
                 found.setdefault(file, {}).setdefault(r["countryiso3code"], []).append((r["date"], r["value"]))
     facts: dict = {}
     for file, code, section, fact, unit in WANTED:

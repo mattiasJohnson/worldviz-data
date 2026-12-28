@@ -383,7 +383,6 @@ denmark,1994,75.33,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locati
 dominican-republic,1996,20.96,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=DO,2026-12-28
 dominican-republic,1997,17.57,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=DO,2026-12-28
 dominican-republic,1999,16.42,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=DO,2026-12-28
-dominican-republic,2024,-0.24,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=DO,2026-12-28
 dr-congo,1990,289.84,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=CD,2026-12-28
 dr-congo,1991,113.58,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=CD,2026-12-28
 dr-congo,1992,128.44,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=CD,2026-12-28
@@ -968,7 +967,6 @@ namibia,2008,1.1,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?location
 namibia,2009,0.28,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=NA,2026-12-28
 namibia,2010,1.61,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=NA,2026-12-28
 namibia,2011,7.45,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=NA,2026-12-28
-namibia,2012,-1.17,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=NA,2026-12-28
 namibia,2013,2.57,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=NA,2026-12-28
 namibia,2015,4.67,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=NA,2026-12-28
 nepal,1990,52.62,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=NP,2026-12-28
@@ -1267,9 +1265,6 @@ solomon-islands,2020,11.46,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.Z
 solomon-islands,2022,16.44,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SB,2026-12-28
 solomon-islands,2023,22.37,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SB,2026-12-28
 solomon-islands,2024,26.04,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SB,2026-12-28
-somalia,2021,1220628,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SO,2026-12-28
-somalia,2022,1152868,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SO,2026-12-28
-somalia,2024,345063,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SO,2026-12-28
 south-africa,1990,32.4,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=ZA,2026-12-28
 south-africa,1991,33.91,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=ZA,2026-12-28
 south-africa,1992,36.9,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=ZA,2026-12-28
@@ -1312,8 +1307,6 @@ south-korea,2021,45.8,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?loc
 south-korea,2022,47.52,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=KR,2026-12-28
 south-korea,2023,48.58,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=KR,2026-12-28
 south-korea,2024,47.68,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=KR,2026-12-28
-spain,1970,2004,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=ES,2026-12-28
-spain,1971,1769,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=ES,2026-12-28
 spain,1990,35.16,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=ES,2026-12-28
 spain,1991,35.19,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=ES,2026-12-28
 spain,1992,37.01,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=ES,2026-12-28
@@ -1374,8 +1367,6 @@ sri-lanka,2012,66.75,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?loca
 sri-lanka,2013,68.35,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=LK,2026-12-28
 sri-lanka,2014,68.59,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=LK,2026-12-28
 sri-lanka,2015,73.51,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=LK,2026-12-28
-sudan,1998,786.95,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SD,2026-12-28
-sudan,1999,865.87,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SD,2026-12-28
 switzerland,1990,12.14,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=CH,2026-12-28
 switzerland,1991,12.85,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=CH,2026-12-28
 switzerland,1992,15.01,https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=CH,2026-12-28

@@ -204,7 +204,7 @@ A republic led by a president who is both head of state and head of government.[
 | Income from natural resources | 2.08 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 | Income or consumption inequality (Gini index) | 39 | index from 0 to 100 | 2024 | [^worldbank-gini] | feed:worldbank |
 | Living on less than 3 international dollars a day (2021 PPP) | 0.8 | percent of population | 2024 | [^worldbank-poverty] | feed:worldbank |
-| Central government debt | -0.24 | percent of GDP | 2024 | [^worldbank-government-debt] | feed:worldbank |
+| Central government debt | 16.42 | percent of GDP | 1999 | [^worldbank-government-debt] | feed:worldbank |
 | Value added by agriculture, forestry and fishing | 4.6 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
 | Value added by industry including construction | 28.42 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
 | Value added by manufacturing | 12.26 | percent of GDP | 2025 | [^worldbank-manufacturing] | feed:worldbank |

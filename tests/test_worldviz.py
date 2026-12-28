@@ -282,6 +282,19 @@ class WorldBankIndicators(unittest.TestCase):
                 self.assertEqual(series["retrieved"], ref.checked)
                 self.assertEqual(check.check_series(root / "series"), [])
 
+    def test_impossible_debt_is_left_out(self):
+        p = page()
+        p.meta.update({"iso3": "TST", "from": "2000"})
+        wanted = [r for r in worldbank.WANTED if r[0] == "government-debt"]
+        values = {"2020": 60, "2021": 1220628, "2022": -0.24}
+        reply = [{"pages": 1}, [{"countryiso3code": "TST", "date": y, "value": v} for y, v in values.items()]]
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "series").mkdir()
+            with mock.patch.object(model, "DATA", Path(tmp)), mock.patch.object(worldbank, "WANTED", wanted), \
+                    mock.patch.object(worldbank, "get_json", return_value=reply):
+                worldbank.run([p], "2026-12-28")
+        self.assertEqual([(r["Year"], r["Value"]) for r in p.tables["Economy"] if r["By"] == "feed:worldbank"], [("2020", "60")])
+
 
 class Presidents(unittest.TestCase):
     """Who won: only people who then held the office count."""

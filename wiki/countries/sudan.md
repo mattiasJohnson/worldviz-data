@@ -161,7 +161,6 @@ A country at war since April 2023 between two factions of its military governmen
 | Income from natural resources | 12.75 | percent of GDP | 2021 | [^worldbank-resource-income] | feed:worldbank |
 | Income or consumption inequality (Gini index) | 34.2 | index from 0 to 100 | 2014 | [^worldbank-gini] | feed:worldbank |
 | Living on less than 3 international dollars a day (2021 PPP) | 10.1 | percent of population | 2014 | [^worldbank-poverty] | feed:worldbank |
-| Central government debt | 865.87 | percent of GDP | 1999 | [^worldbank-government-debt] | feed:worldbank |
 | Value added by agriculture, forestry and fishing | 29.36 | percent of GDP | 2025 | [^worldbank-agriculture] | feed:worldbank |
 | Value added by industry including construction | 33.65 | percent of GDP | 2025 | [^worldbank-industry] | feed:worldbank |
 | Value added by manufacturing | 5.13 | percent of GDP | 2009 | [^worldbank-manufacturing] | feed:worldbank |
@@ -300,7 +299,6 @@ A country at war since April 2023 between two factions of its military governmen
 [^worldbank-gdp-per-person-real]: [World Bank: GDP per person at constant prices, Sudan](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=SD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-gini]: [World Bank: Income or consumption inequality (Gini index), Sudan](https://data.worldbank.org/indicator/SI.POV.GINI?locations=SD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-poverty]: [World Bank: Living on less than 3 international dollars a day (2021 PPP), Sudan](https://data.worldbank.org/indicator/SI.POV.DDAY?locations=SD) (checked 2026-12-28 by feed:worldbank)
-[^worldbank-government-debt]: [World Bank: Central government debt, Sudan](https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-agriculture]: [World Bank: Value added by agriculture, forestry and fishing, Sudan](https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-industry]: [World Bank: Value added by industry including construction, Sudan](https://data.worldbank.org/indicator/NV.IND.TOTL.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-manufacturing]: [World Bank: Value added by manufacturing, Sudan](https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)
