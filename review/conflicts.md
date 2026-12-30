@@ -59,8 +59,8 @@ Written by `python3 -m worldviz update`. The wiki's row was kept each time.
 - Iraq, Head of government: kept [Mohammed Shia' al-Sudani, Prime Minister, 2022-10-27, 2026-05-14] by agent; wikidata says [Mohammed Shia' al-Sudani, 2022-10-27, Prime Minister]
 - Jamaica, Head of government: Wikidata's entry for Andrew Holness has no start date, so it was left out
 - Jordan, Head of state: Wikidata's entry for Abdullah II has no start date, so it was left out
-- Kosovo, Head of state: kept [Albulena Haxhiu, Acting President, 2026-04-04, 2026-10-07] by agent; wikidata says [Albulena Haxhiu, 2026-04-04, President]
 - Kuwait, Head of government: Wikidata's entry for Sabah Al-Khalid Al-Sabah has no start date, so it was left out
+- Kuwait, Head of government: kept [Abdullah Al-Salim Al-Sabah, Prime Minister, 1962-01-17, 1963-01-26] by agent; wikidata says [Jaber Al-Ahmad Al-Sabah, 1962-01-17, 1963-02-02, Prime Minister]
 - Laos, Head of state: Wikidata's entry for Thongloun Sisoulith has no start date, so it was left out
 - Laos, Head of government: kept [Sonexay Siphandone, Prime Minister, 2022-12-30, 2026-10-05] by agent; wikidata says [Sonexay Siphandone, 2022-12-30, Prime Minister]
 - Libya, Head of state: kept [Nouri Abusahmain, President of the General National Congress (disputed from August 2014), 2013-06-25, 2016-04-05] by agent; wikidata says [Fayez al-Sarraj, 2016-03-30, 2021-03-15, President]
@@ -165,6 +165,7 @@ Written by `python3 -m worldviz update`. The wiki's row was kept each time.
 - Samoa, Head of state: Wikidata has no end date for Tuilaʻepa Saʻilele Malielegaoi, who was followed by Tui Ātua Tupua Tamasese Efi, so that entry was left out
 - Samoa, Head of government: Wikidata has no end date for Tuilaʻepa Saʻilele Malielegaoi, who was followed by Fiamē Naomi Mataʻafa, so that entry was left out
 - Samoa, Head of government: kept [Fiamē Naomi Mataʻafa, Prime Minister, 2021-05-24, 2025-09-16] by agent; wikidata says [Fiamē Naomi Mataʻafa, 2021-05-24, Prime Minister]
+- Saudi Arabia, Head of government: kept [Salman, Prime Minister, 2015-01-23, 2022-09-27] by agent; wikidata says [Salman, 2015-01-23, Prime Minister]
 - Senegal, Head of government: kept [Amadou Ba, Prime Minister, 2022-09-17, 2024-03-06] by agent; wikidata says [Macky Sall, 2019-05-14, 2024-04-02, Prime Minister]
 - Senegal, Head of government: kept [Ousmane Sonko, Prime Minister, 2024-04-03, 2026-05-22] by agent; wikidata says [Bassirou Diomaye Faye, 2024-04-02, Prime Minister]
 - Solomon Islands, Head of government: Wikidata's entry for Manasseh Sogavare has no start date, so it was left out
