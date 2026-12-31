@@ -61,11 +61,9 @@ A republic where the president is both head of state and head of government.[^po
 
 | Name | Party | From | To | Ref | By |
 |---|---|---|---|---|---|
-| Kenneth Kaunda | United National Independence Party |  |  | [^wikidata-parties] | feed:parties |
 | Frederick Chiluba | Movement for Multi-Party Democracy |  |  | [^wikidata-parties] | feed:parties |
 | Levy Mwanawasa | Movement for Multi-Party Democracy |  |  | [^wikidata-parties] | feed:parties |
 | Rupiah Banda | Movement for Multi-Party Democracy |  |  | [^wikidata-parties] | feed:parties |
-| Edgar Lungu | Patriotic Front |  |  | [^wikidata-parties] | feed:parties |
 | Hakainde Hichilema | United Party for National Development |  |  | [^wikidata-parties] | feed:parties |
 
 ## Party positions
@@ -304,7 +302,7 @@ A republic where the president is both head of state and head of government.[^po
 [^power]: [Wikipedia: Politics of Zambia](https://en.wikipedia.org/wiki/Politics_of_Zambia) "the president is head of state, head of government" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... Zambia 5 13 Aug 2026 Aug 2031 5 13 Aug 2026 Aug 2031" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Zambia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ953%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Zambia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ105480%20wd%3AQ297057%20wd%3AQ212058%20wd%3AQ217500%20wd%3AQ18352991%20wd%3AQ717185%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Zambia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ297057%20wd%3AQ212058%20wd%3AQ217500%20wd%3AQ717185%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-31 by feed:parties)
 [^worldbank-growth]: [World Bank: GDP growth, Zambia](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ZM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-inflation]: [World Bank: Inflation, Zambia](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ZM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-unemployment]: [World Bank: Unemployment, Zambia](https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ZM) (checked 2026-12-23 by feed:worldbank)

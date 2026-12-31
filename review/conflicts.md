@@ -225,6 +225,7 @@ Written by `python3 -m worldviz update`. The wiki's row was kept each time.
 - Yemen, Head of state: kept [Ali Abdullah Saleh, President, 1990-05-22, 2012-02-25] by agent; wikidata says [Ali Abdullah Saleh, 1990, 2011, President]
 - Yemen, Head of state: kept [Abdrabbuh Mansur Hadi, President, 2012-02-25, 2022-04-07] by agent; wikidata says [Abdrabbuh Mansour Hadi, 2012, 2022-04-07, President]
 - Yemen, Head of government: kept [Salem Saleh bin Braik, Prime Minister, 2025-05-03, 2026-01-15] by agent; wikidata says [Salem Saleh bin Braik, 2025-05-03, Prime Minister]
+- Botswana, Leaders' parties: Wikidata names two parties at once for Duma Boko, so that was left out
 - Turkmenistan, Leaders' parties: Wikidata names two parties at once for Gurbanguly Berdimuhamedow, so that was left out
 - Armenia, Parliament: Parline lists 105 seats for 2017-04-02 but only 101 were elected, so that election was left out
 - Australia, Parliament: Parline lists 151 seats for 2019-05-18 but only 150 were elected, so that election was left out

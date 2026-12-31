@@ -66,13 +66,11 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 
 | Name | Party | From | To | Ref | By |
 |---|---|---|---|---|---|
-| Levon Ter-Petrosyan | Armenian National Congress |  |  | [^wikidata-parties] | feed:parties |
+| Robert Kocharyan | Pan-Armenian National Movement |  | 2013-04-13 | [^wikidata-parties] | feed:parties |
 | Armen Sarkissian | Independent |  |  | [^wikidata-parties] | feed:parties |
 | Alen Simonyan | Civil Contract |  |  | [^wikidata-parties] | feed:parties |
 | Khosrov Harutyunyan | Republican Party of Armenia |  |  | [^wikidata-parties] | feed:parties |
 | Hrant Bagratyan | Pan-Armenian National Movement |  | 2013-04-13 | [^wikidata-parties] | feed:parties |
-| Vazgen Sargsyan | Republican Party of Armenia |  |  | [^wikidata-parties] | feed:parties |
-| Aram Sargsyan | Hanrapetutyun Party |  |  | [^wikidata-parties] | feed:parties |
 | Andranik Margaryan | Republican Party of Armenia |  |  | [^wikidata-parties] | feed:parties |
 | Tigran Sargsyan | Republican Party of Armenia |  |  | [^wikidata-parties] | feed:parties |
 | Hovik Abrahamyan | Republican Party of Armenia |  |  | [^wikidata-parties] | feed:parties |
@@ -295,7 +293,7 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 [^power]: [Wikipedia: Prime Minister of Armenia](https://en.wikipedia.org/wiki/Prime_Minister_of_Armenia) "the prime minister is the most powerful and influential person in Armenian politics" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, Armenia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ399%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^president-elected]: [Wikipedia: President of Armenia](https://en.wikipedia.org/wiki/President_of_Armenia) "elected to a single seven-year term by the National Assembly of Armenia" (checked 2026-12-23 by agent)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Armenia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ612949%20wd%3AQ612803%20wd%3AQ93153%20wd%3AQ20513503%20wd%3AQ1975237%20wd%3AQ1975243%20wd%3AQ279396%20wd%3AQ501736%20wd%3AQ215782%20wd%3AQ110233%20wd%3AQ2633067%20wd%3AQ1979923%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Armenia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ613051%20wd%3AQ612803%20wd%3AQ93153%20wd%3AQ20513503%20wd%3AQ1975237%20wd%3AQ1975243%20wd%3AQ215782%20wd%3AQ110233%20wd%3AQ2633067%20wd%3AQ1979923%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-31 by feed:parties)
 [^party-nikol-pashinyan]: [Wikipedia: Nikol Pashinyan](https://en.wikipedia.org/wiki/Nikol_Pashinyan) "Party Civil Contract (since 2013)" (checked 2026-12-23 by agent)
 [^party-vahagn-khachaturyan]: [Wikipedia: Vahagn Khachaturyan](https://en.wikipedia.org/wiki/Vahagn_Khachaturyan) "Party Independent Other political affiliations Armenian National Congress (2013–2022)" (checked 2026-12-23 by agent)
 [^semi-presidential]: [Wikipedia: Constitution of Armenia](https://en.wikipedia.org/wiki/Constitution_of_Armenia) "December 6, 2015 that changed the political structure from a semi-presidential system to a parliamentary republic" (checked 2026-12-23 by agent)

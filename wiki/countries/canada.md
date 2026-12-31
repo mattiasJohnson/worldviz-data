@@ -76,11 +76,9 @@ A federal monarchy where the prime minister governs.[^power]
 
 | Name | Party | From | To | Ref | By |
 |---|---|---|---|---|---|
-| John Sparrow David Thompson | Liberal-Conservative Party |  | 1938 | [^wikidata-parties] | feed:parties |
 | Wilfrid Laurier | Liberal Party of Canada |  |  | [^wikidata-parties] | feed:parties |
 | William Lyon Mackenzie King | Liberal Party of Canada |  |  | [^wikidata-parties] | feed:parties |
 | Louis St. Laurent | Liberal Party of Canada |  |  | [^wikidata-parties] | feed:parties |
-| John Diefenbaker | Progressive Conservative Party of Canada |  | 2003-12-07 | [^wikidata-parties] | feed:parties |
 | Lester B. Pearson | Liberal Party of Canada |  |  | [^wikidata-parties] | feed:parties |
 | Pierre Trudeau | Liberal Party of Canada |  |  | [^wikidata-parties] | feed:parties |
 | Joe Clark | Progressive Conservative Party of Canada |  | 2003-12-07 | [^wikidata-parties] | feed:parties |
@@ -339,7 +337,7 @@ A federal monarchy where the prime minister governs.[^power]
 [^wikidata-p35]: [Wikidata: Canada, head of state](https://www.wikidata.org/wiki/Q16#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Canada, head of government](https://www.wikidata.org/wiki/Q16#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Canada](https://en.wikipedia.org/wiki/Prime_Minister_of_Canada) "meaning the prime minister effectively carries out those duties ascribed to the sovereign or governor general, leaving the latter to act in predominantly ceremonial fashions" (checked 2026-12-23 by agent)
-[^wikidata-parties]: [Wikidata: party membership of leaders, Canada](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ128702%20wd%3AQ128686%20wd%3AQ128664%20wd%3AQ128655%20wd%3AQ128633%20wd%3AQ128626%20wd%3AQ128614%20wd%3AQ128604%20wd%3AQ8619%20wd%3AQ128574%20wd%3AQ128568%20wd%3AQ128553%20wd%3AQ128543%20wd%3AQ128529%20wd%3AQ206%20wd%3AQ3099714%20wd%3AQ192533%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
+[^wikidata-parties]: [Wikidata: party membership of leaders, Canada](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ128702%20wd%3AQ128664%20wd%3AQ128655%20wd%3AQ128633%20wd%3AQ128626%20wd%3AQ128604%20wd%3AQ8619%20wd%3AQ128574%20wd%3AQ128568%20wd%3AQ128553%20wd%3AQ128543%20wd%3AQ128529%20wd%3AQ206%20wd%3AQ3099714%20wd%3AQ192533%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-31 by feed:parties)
 [^stands-liberal-party-of-canada]: [Wikipedia: Liberal Party of Canada](https://en.wikipedia.org/wiki/Liberal_Party_of_Canada) "generally sits at the centre to centre-left of the Canadian political spectrum" (checked 2026-12-23 by agent)
 [^worldbank-growth]: [World Bank: GDP growth, Canada](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CA) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-inflation]: [World Bank: Inflation, Canada](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CA) (checked 2026-12-23 by feed:worldbank)
