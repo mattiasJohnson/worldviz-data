@@ -162,6 +162,26 @@ A federal republic led by its president.[^power]
 | Parliament | Democratic Revolutionary Party (PRD) | 1 | 2024-06-02 |  | [^ipu-2024-06-02] | feed:ipu |
 | Parliament | Independents | 1 | 2024-06-02 |  | [^ipu-2024-06-02] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| National Action Party (PAN) | Partido Acción Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Institutional Revolutionary Party (PRI) | Partido Revolucionario Institucional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Social Encounter Party (PES) | Partido Encuentro Social | Spanish | [^wikidata-party-names] | feed:party-names |
+| Workers’ Party (PT) | Partido del Trabajo | Spanish | [^wikidata-party-names] | feed:party-names |
+| Citizens' Movement (MC) | Movimiento Ciudadano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Revolutionary Party (PRD) | Partido de la Revolución Democrática | Spanish | [^wikidata-party-names] | feed:party-names |
+| Ecologist Green Party of Mexico (PVEM) | Partido Verde Ecologista de México | Spanish | [^wikidata-party-names] | feed:party-names |
+| Labour Party (PT) | Partido del Trabajo | Spanish | [^wikidata-party-names] | feed:party-names |
+| Party of the Democratic Revolution (PRD) | Partido de la Revolución Democrática | Spanish | [^wikidata-party-names] | feed:party-names |
+| Liberal Party | Partido Liberal | Spanish | [^wikidata-party-names] | feed:party-names |
+| Mexican Liberal Party | Partido Liberal Mexicano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Liberal Constitutionalist Party | Partido Liberal Constitucionalista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Laborist Party | Partido Laborista Mexicano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Institutional Revolutionary Party | Partido Revolucionario Institucional | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Action Party | Partido Acción Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -401,3 +421,4 @@ A federal republic led by its president.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Mexico](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=MX) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Mexico](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MX) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Mexico](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MX) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Mexico](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ851087%20wd%3AQ682969%20wd%3AQ6064040%20wd%3AQ540320%20wd%3AQ10920094%20wd%3AQ767010%20wd%3AQ383718%20wd%3AQ3366487%20wd%3AQ613206%20wd%3AQ2604894%20wd%3AQ2788519%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

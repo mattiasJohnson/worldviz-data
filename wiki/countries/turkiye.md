@@ -196,6 +196,35 @@ A republic led by its president since the office of prime minister was abolished
 | Parliament | Peoples' Democratic Party (HDP) | 2 | 2023-05-14 |  | [^ipu-2023-05-14] | feed:ipu |
 | Parliament | Democratic Left Party (DSP) | 1 | 2023-05-14 |  | [^ipu-2023-05-14] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Justice and Development Party (Ak Party) | Adalet ve Kalkınma Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Republican People's Party (CHP) | Cumhuriyet Halk Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Peoples' Democratic Party (HDP) | Halkların Demokratik Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Nationalist Action Party (MHP) | Milliyetçi Hareket Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Green and the Left Party of the Future (YSGP) | Yeşiller ve Sol Gelecek Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Good Party (İyi Party) | İYİ Parti | Turkish | [^wikidata-party-names] | feed:party-names |
+| Democracy and Progress Party (DEVA) | Demokrasi ve Atılım Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Felicity Party (SAADET) | Saadet Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Future Party (GELECEK) | Gelecek Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| New Welfare Party (YRP) | Yeniden Refah Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Workers’ Party of Türkiye (TİP) | Türkiye İşçi Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Democrat Party (DP) | Demokrat Parti | Turkish | [^wikidata-party-names] | feed:party-names |
+| Labour Party (EMEP) | Emek Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Democratic Left Party (DSP) | Demokratik Sol Parti | Turkish | [^wikidata-party-names] | feed:party-names |
+| Republican People's Party | Cumhuriyet Halk Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Justice Party | Adalet Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Justice and Development Party | Adalet ve Kalkınma Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Nationalist Democracy Party | Milliyetçi Demokrasi Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Motherland Party | Anavatan Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Democrat Party | Demokrat Parti | Turkish | [^wikidata-party-names] | feed:party-names |
+| Republican Reliance Party | Cumhuriyetçi Güven Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| True Path Party | Doğru Yol Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+| Democratic Left Party | Demokratik Sol Parti | Turkish | [^wikidata-party-names] | feed:party-names |
+| Welfare Party | Refah Partisi | Turkish | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -450,3 +479,4 @@ A republic led by its president since the office of prime minister was abolished
 [^worldbank-literacy]: [World Bank: Adult literacy, Türkiye](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=TR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Türkiye](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Türkiye](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TR) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Türkiye](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ19077%20wd%3AQ19079%20wd%3AQ15123187%20wd%3AQ251077%20wd%3AQ124785366%20wd%3AQ42313794%20wd%3AQ87410205%20wd%3AQ1637009%20wd%3AQ78209282%20wd%3AQ61076978%20wd%3AQ59519227%20wd%3AQ2067217%20wd%3AQ1335307%20wd%3AQ942515%20wd%3AQ348125%20wd%3AQ428886%20wd%3AQ488511%20wd%3AQ1186034%20wd%3AQ250556%20wd%3AQ6061183%20wd%3AQ920212%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22tr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22tr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

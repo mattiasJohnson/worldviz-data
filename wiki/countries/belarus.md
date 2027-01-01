@@ -86,6 +86,17 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 | Parliament | Communist Party of Belarus | 7 | 2024-02-25 |  | [^ipu-2024-02-25] | feed:ipu |
 | Parliament | Liberal Democratic Party of Belarus | 4 | 2024-02-25 |  | [^ipu-2024-02-25] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Communist Party of Belarus | Камуністычная партыя Беларусі | Belarusian | [^wikidata-party-names] | feed:party-names |
+| Belarusian Patriotic Party | Беларуская патрыятычная партыя | Belarusian | [^wikidata-party-names] | feed:party-names |
+| Republican Party of Labour and Justice | Рэспубліканская партыя працы і справядлівасці | Belarusian | [^wikidata-party-names] | feed:party-names |
+| Liberal Democratic Party of Belarus | Ліберальна-дэмакратычная партыя | Belarusian | [^wikidata-party-names] | feed:party-names |
+| Agrarian Party | Беларуская аграрная партыя | Belarusian | [^wikidata-party-names] | feed:party-names |
+| United Civic Party | Аб’яднаная грамадзянская партыя | Belarusian | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -310,3 +321,4 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 [^worldbank-literacy]: [World Bank: Adult literacy, Belarus](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BY) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Belarus](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BY) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Belarus](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BY) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Belarus](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ325413%20wd%3AQ1977920%20wd%3AQ2436636%20wd%3AQ2994036%20wd%3AQ396177%20wd%3AQ174439%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22be%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22be%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

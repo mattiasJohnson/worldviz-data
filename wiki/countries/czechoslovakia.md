@@ -97,6 +97,18 @@ A former state that split into Czechia and Slovakia at the end of 1992.[^about]
 | Václav Havel | Civic Forum | 1989 | 1991 | [^wikidata-parties] | feed:parties |
 | Jan Stráský | Civic Democratic Party | 1991 | 1998 | [^wikidata-parties] | feed:parties |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Czech National Social Party | Česká strana národně sociální | Czech | [^wikidata-party-names] | feed:party-names |
+| National Partnership | Národní souručenství | Czech | [^wikidata-party-names] | feed:party-names |
+| Communist Party of Czechoslovakia | Komunistická strana Československa | Czech | [^wikidata-party-names] | feed:party-names |
+| Social Democracy | Sociální demokracie | Czech | [^wikidata-party-names] | feed:party-names |
+| Republican Party of Farmers and Peasants | Republikánská strana zemědělského a malorolnického lidu | Czech | [^wikidata-party-names] | feed:party-names |
+| Civic Forum | Občanské fórum | Czech | [^wikidata-party-names] | feed:party-names |
+| Civic Democratic Party | Občanská demokratická strana | Czech | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -137,3 +149,4 @@ A former state that split into Czechia and Slovakia at the end of 1992.[^about]
 [^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "Treaty disestablished 1 July 1991 ... the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of ... Czechoslovak Republic" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Czechoslovakia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ152274%20wd%3AQ156502%20wd%3AQ296054%20wd%3AQ371854%20wd%3AQ156494%20wd%3AQ310000%20wd%3AQ157651%20wd%3AQ36233%20wd%3AQ2666912%20wd%3AQ164312%20wd%3AQ2756999%20wd%3AQ1682037%20wd%3AQ974542%20wd%3AQ694849%20wd%3AQ1399968%20wd%3AQ465455%20wd%3AQ555701%20wd%3AQ683269%20wd%3AQ725653%20wd%3AQ983583%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)
 [^wikidata-elections]: [Wikidata: presidential elections, Czechoslovakia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ33946%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-25 by feed:presidents)
+[^wikidata-party-names]: [Wikidata: names of parties, Czechoslovakia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ341111%20wd%3AQ3790505%20wd%3AQ727724%20wd%3AQ341148%20wd%3AQ2568847%20wd%3AQ1755236%20wd%3AQ828099%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22cs%22%2C%20%22sk%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22cs%22%2C%20%22sk%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

@@ -226,6 +226,27 @@ A federal republic led by a president who is both head of state and head of gove
 | Chamber of Deputies | For Santa Cruz | 1 | 2025-12 |  | [^chamber-2025] | agent |
 | Chamber of Deputies | Primero San Luis | 1 | 2025-12 |  | [^chamber-2025] | agent |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| United Provinces | Provincias Unidas | Spanish | [^wikidata-party-names] | feed:party-names |
+| Republican Proposal (PRO) | Propuesta Republicana | Spanish | [^wikidata-party-names] | feed:party-names |
+| Radical Civic Union (UCR) | Unión Cívica Radical | Spanish | [^wikidata-party-names] | feed:party-names |
+| Workers' Left Front – Unity (FIT-U) | Frente de Izquierda y de Trabajadores - Unidad | Spanish | [^wikidata-party-names] | feed:party-names |
+| Civic Coalition ARI | Coalición Cívica ARI | Spanish | [^wikidata-party-names] | feed:party-names |
+| Integration and Development Movement (MID) | Movimiento de Integración y Desarrollo | Spanish | [^wikidata-party-names] | feed:party-names |
+| Production and Labour | Producción y Trabajo | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Autonomist Party | Partido Autonomista Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Civic Union | Unión Cívica Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Radical Civic Union | Unión Cívica Radical | Spanish | [^wikidata-party-names] | feed:party-names |
+| Nationalist Liberation Alliance | Alianza Libertadora Nacionalista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Party | Partido Demócrata | Spanish | [^wikidata-party-names] | feed:party-names |
+| Justicialist Party | Partido Justicialista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Union of the Argentine People | Unión del Pueblo Argentino | Spanish | [^wikidata-party-names] | feed:party-names |
+| Front for Victory | Frente para la Victoria | Spanish | [^wikidata-party-names] | feed:party-names |
+| Republican Proposal | Propuesta Republicana | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -456,3 +477,4 @@ A federal republic led by a president who is both head of state and head of gove
 [^worldbank-literacy]: [World Bank: Adult literacy, Argentina](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=AR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Argentina](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Argentina](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AR) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Argentina](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ136756659%20wd%3AQ1507720%20wd%3AQ123585%20wd%3AQ598744%20wd%3AQ1104292%20wd%3AQ6043223%20wd%3AQ4732307%20wd%3AQ832930%20wd%3AQ833644%20wd%3AQ6979776%20wd%3AQ832976%20wd%3AQ1053668%20wd%3AQ833863%20wd%3AQ1072438%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

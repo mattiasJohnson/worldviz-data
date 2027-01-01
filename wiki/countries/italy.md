@@ -236,6 +236,33 @@ A parliamentary republic led in practice by the prime minister.[^power]
 | Parliament | Aosta Valley (VdA) | 1 | 2022-09-25 |  | [^ipu-2022-09-25] | feed:ipu |
 | Parliament | Associative Movement of Italians Abroad (MAIE) | 1 | 2022-09-25 |  | [^ipu-2022-09-25] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Five Star Movement (M5s) | Movimento 5 Stelle | Italian | [^wikidata-party-names] | feed:party-names |
+| Free and Equal (LeU) | Liberi e Uguali | Italian | [^wikidata-party-names] | feed:party-names |
+| Associative Movement of Italians Abroad (MAIE) | Movimento Associativo Italiani all'Estero | Italian | [^wikidata-party-names] | feed:party-names |
+| Action - Italia Viva | Azione - Italia Viva | Italian | [^wikidata-party-names] | feed:party-names |
+| South Tyrolean People's Party - PATT (SVP - PATT) | Südtiroler Volkspartei | German | [^wikidata-party-names] | feed:party-names |
+| Aosta Valley (VdA) | Vallée d'Aoste | French | [^wikidata-party-names] | feed:party-names |
+| Christian Democracy | Democrazia Cristiana | Italian | [^wikidata-party-names] | feed:party-names |
+| Italian Liberal Party | Partito Liberale Italiano | Italian | [^wikidata-party-names] | feed:party-names |
+| Italian Socialist Party | Partito Socialista Italiano | Italian | [^wikidata-party-names] | feed:party-names |
+| Historical Left | Sinistra storica | Italian | [^wikidata-party-names] | feed:party-names |
+| Historical Right | Destra storica | Italian | [^wikidata-party-names] | feed:party-names |
+| Italian Radical Party | Partito Radicale Italiano | Italian | [^wikidata-party-names] | feed:party-names |
+| Action Party | Partito d'Azione | Italian | [^wikidata-party-names] | feed:party-names |
+| Italian Republican Party | Partito Repubblicano Italiano | Italian | [^wikidata-party-names] | feed:party-names |
+| Democratic Party | Partito Democratico | Italian | [^wikidata-party-names] | feed:party-names |
+| Italian Reformist Socialist Party | Partito Socialista Riformista Italiano | Italian | [^wikidata-party-names] | feed:party-names |
+| National Fascist Party | Partito Nazionale Fascista | Italian | [^wikidata-party-names] | feed:party-names |
+| Labour Democratic Party | Partito Democratico del Lavoro | Italian | [^wikidata-party-names] | feed:party-names |
+| Democrats of the Left | Democratici di Sinistra | Italian | [^wikidata-party-names] | feed:party-names |
+| The People of Freedom | Il Popolo della Libertà | Italian | [^wikidata-party-names] | feed:party-names |
+| Brothers of Italy | Fratelli d'Italia | Italian | [^wikidata-party-names] | feed:party-names |
+| Civic Choice | Scelta Civica | Italian | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -470,3 +497,4 @@ A parliamentary republic led in practice by the prime minister.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Italy](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=IT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Italy](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Italy](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IT) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Italy](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ47817%20wd%3AQ44929224%20wd%3AQ1811588%20wd%3AQ114246565%20wd%3AQ606620%20wd%3AQ1069822%20wd%3AQ815348%20wd%3AQ508733%20wd%3AQ590750%20wd%3AQ2949890%20wd%3AQ2949884%20wd%3AQ30534712%20wd%3AQ764125%20wd%3AQ767560%20wd%3AQ47729%20wd%3AQ2055010%20wd%3AQ139596%20wd%3AQ3896759%20wd%3AQ541679%20wd%3AQ47720%20wd%3AQ1757843%20wd%3AQ2792033%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22it%22%2C%20%22de%22%2C%20%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22it%22%2C%20%22de%22%2C%20%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

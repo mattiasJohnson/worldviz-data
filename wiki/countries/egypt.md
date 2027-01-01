@@ -186,6 +186,32 @@ A republic led by its president.[^power]
 | House of Representatives | Consciousness Party | 1 | 2025-11-10 |  | [^house-2025] | agent |
 | House of Representatives | Conservative Party | 1 | 2025-11-10 |  | [^house-2025] | agent |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Nation's Future Party | حزب مستقبل وطن | Arabic | [^wikidata-party-names] | feed:party-names |
+| Homeland Defenders Party | حزب حماة الوطن | Arabic | [^wikidata-party-names] | feed:party-names |
+| National Front Party | حزب الجبهة الوطنية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Republican People's Party | حزب الشعب الجمهوري | Arabic | [^wikidata-party-names] | feed:party-names |
+| New Wafd Party | حزب الوفد الجديد | Arabic | [^wikidata-party-names] | feed:party-names |
+| Egyptian Social Democratic Party | الحزب المصري الديمقراطي الاجتماعي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Reform and Development Party | حزب الإصلاح والتنمية مصرنا | Arabic | [^wikidata-party-names] | feed:party-names |
+| Justice Party | حزب العدل | Arabic | [^wikidata-party-names] | feed:party-names |
+| Al-Nour Party | حزب النور | Arabic | [^wikidata-party-names] | feed:party-names |
+| Tagammu | حزب التجمع الوطني التقدمي الوحدوي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Congress Party | حزب المؤتمر المصري | Arabic | [^wikidata-party-names] | feed:party-names |
+| Will of a Generation Party | حزب إرادة جيل | Arabic | [^wikidata-party-names] | feed:party-names |
+| Freedom Party | حزب الحرية المصري | Arabic | [^wikidata-party-names] | feed:party-names |
+| Consciousness Party | حزب الوعي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Conservative Party | حزب المحافظين | Arabic | [^wikidata-party-names] | feed:party-names |
+| Arab Socialist Union | الاتحاد الاشتراكي العربي | Arabic | [^wikidata-party-names] | feed:party-names |
+| National Democratic Party | الحزب الوطني الديمقراطي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Freedom and Justice Party | حزب الحرية والعدالة | Arabic | [^wikidata-party-names] | feed:party-names |
+| Ittihad Party | حزب الاتحاد | Arabic | [^wikidata-party-names] | feed:party-names |
+| Wafd Party | حزب الوفد | Arabic | [^wikidata-party-names] | feed:party-names |
+| Egyptian National Movement | حزب الحركة الوطنية المصرية | Arabic | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -401,3 +427,4 @@ A republic led by its president.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Egypt](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Egypt](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Egypt](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=EG) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Egypt](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ20982186%20wd%3AQ24715937%20wd%3AQ131646346%20wd%3AQ15980860%20wd%3AQ767012%20wd%3AQ253911%20wd%3AQ250155%20wd%3AQ1346851%20wd%3AQ210461%20wd%3AQ1966909%20wd%3AQ1568357%20wd%3AQ104666616%20wd%3AQ5500590%20wd%3AQ17460678%20wd%3AQ5163059%20wd%3AQ624111%20wd%3AQ841133%20wd%3AQ685715%20wd%3AQ19895457%20wd%3AQ748617%20wd%3AQ253876%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

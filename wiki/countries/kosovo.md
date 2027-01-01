@@ -96,6 +96,22 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 | Assembly | Unique Gorani Party (JGP) | 1 | 2026-06-07 |  | [^assembly-2026] | agent |
 | Assembly | Social Democratic Union (SDU) | 1 | 2026-06-07 |  | [^assembly-2026] | agent |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Vetëvendosje (LVV) | Lëvizja Vetëvendosje | Albanian | [^wikidata-party-names] | feed:party-names |
+| Democratic Party of Kosovo (PDK) | Partia Demokratike e Kosovës | Albanian | [^wikidata-party-names] | feed:party-names |
+| Democratic League of Kosovo (LDK) | Lidhja Demokratike e Kosovës | Albanian | [^wikidata-party-names] | feed:party-names |
+| Serb List (SL) | Српска листа | Serbian | [^wikidata-party-names] | feed:party-names |
+| Alliance for the Future of Kosovo (AAK) | Aleanca për Ardhmërinë e Kosovës | Albanian | [^wikidata-party-names] | feed:party-names |
+| Unique Gorani Party (JGP) | Partia Unike Gorane | Albanian | [^wikidata-party-names] | feed:party-names |
+| Democratic League of Kosovo | Lidhja Demokratike e Kosovës | Albanian | [^wikidata-party-names] | feed:party-names |
+| Democratic Party of Kosovo | Partia Demokratike e Kosovës | Albanian | [^wikidata-party-names] | feed:party-names |
+| New Kosovo Alliance | Aleanca Kosova e Re | Albanian | [^wikidata-party-names] | feed:party-names |
+| Vetëvendosje | Lëvizja Vetëvendosje | Albanian | [^wikidata-party-names] | feed:party-names |
+| Alliance for the Future of Kosovo | Aleanca për Ardhmërinë e Kosovës | Albanian | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -241,3 +257,4 @@ A republic where the prime minister and cabinet govern.[^power] It declared inde
 [^worldbank-population-growth]: [World Bank: Population growth, Kosovo](https://data.worldbank.org/indicator/SP.POP.GROW?locations=XK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Kosovo](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=XK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Kosovo](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=XK) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Kosovo](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ29534%20wd%3AQ1186316%20wd%3AQ1164022%20wd%3AQ22205328%20wd%3AQ1265971%20wd%3AQ84830989%20wd%3AQ1511179%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22sq%22%2C%20%22sr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22sq%22%2C%20%22sr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

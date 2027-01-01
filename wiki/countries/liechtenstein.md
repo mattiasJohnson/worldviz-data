@@ -115,6 +115,18 @@ A principality where the prince and an elected parliament share power, and the p
 | Parliament | Democrats for Liechtenstein (DpL) | 6 | 2025-02-09 |  | [^ipu-2025-02-09] | feed:ipu |
 | Parliament | Free List (FL) | 2 | 2025-02-09 |  | [^ipu-2025-02-09] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Progressive Citizens' Party (FBP) | Fortschrittliche Bürgerpartei in Liechtenstein | German | [^wikidata-party-names] | feed:party-names |
+| Patriotic Union (VU) | Vaterländische Union | German | [^wikidata-party-names] | feed:party-names |
+| The Independents (DU) | Die Unabhängigen | German | [^wikidata-party-names] | feed:party-names |
+| Free List (FL) | Freie Liste | German | [^wikidata-party-names] | feed:party-names |
+| Democrats for Liechtenstein (DpL) | Demokraten pro Liechtenstein | German | [^wikidata-party-names] | feed:party-names |
+| Progressive Citizens' Party | Fortschrittliche Bürgerpartei in Liechtenstein | German | [^wikidata-party-names] | feed:party-names |
+| Patriotic Union | Vaterländische Union | German | [^wikidata-party-names] | feed:party-names |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -216,3 +228,4 @@ A principality where the prince and an elected parliament share power, and the p
 [^worldbank-population-density]: [World Bank: Population density, Liechtenstein](https://data.worldbank.org/indicator/EN.POP.DNST?locations=LI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Liechtenstein](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Liechtenstein](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LI) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Liechtenstein](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ49670%20wd%3AQ49673%20wd%3AQ4502447%20wd%3AQ49668%20wd%3AQ64441611%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22de%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22de%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

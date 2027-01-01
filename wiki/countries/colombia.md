@@ -202,6 +202,30 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Party of Palenque de la Vereda, Las Trescientas and the Galapa municipality | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
 | Parliament | Fernando Ríos Hidalgo Council | 1 | 2022-03-13 | 2026-03-08 | [^ipu-2022-03-13] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Liberal Party (PL) | Partido Liberal Colombiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Centre (CD) | Centro Democrático | Spanish | [^wikidata-party-names] | feed:party-names |
+| Radical Change (CR) | Partido Cambio Radical | Spanish | [^wikidata-party-names] | feed:party-names |
+| Conservative Party (CP) | Partido Conservador Colombiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Green Alliance | Alianza Verde | Spanish | [^wikidata-party-names] | feed:party-names |
+| Alternative Democratic Pole (POLO) | Polo Democrático Alternativo | Spanish | [^wikidata-party-names] | feed:party-names |
+| Indigenous and Social Alternative Movement (MAIS) | Movimiento Alternativo Indígena y Social | Spanish | [^wikidata-party-names] | feed:party-names |
+| Historic Pact | Pacto Histórico | Spanish | [^wikidata-party-names] | feed:party-names |
+| League of Anti-Corruption Governors | Liga de Gobernantes Anticorrupción | Spanish | [^wikidata-party-names] | feed:party-names |
+| New Liberalism Party | Nuevo Liberalismo | Spanish | [^wikidata-party-names] | feed:party-names |
+| Alternative Indigenous and Social Movement (MAIS) | Movimiento Alternativo Indígena y Social | Spanish | [^wikidata-party-names] | feed:party-names |
+| Colombian Conservative Party | Partido Conservador Colombiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Colombian Liberal Party | Partido Liberal Colombiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Party | Partido Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Popular Alliance | Alianza Nacional Popular | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Centre | Centro Democrático | Spanish | [^wikidata-party-names] | feed:party-names |
+| Colombia First | Primero Colombia | Spanish | [^wikidata-party-names] | feed:party-names |
+| Union Party for the People | Partido de la Unión por la Gente | Spanish | [^wikidata-party-names] | feed:party-names |
+| Humane Colombia | Colombia Humana | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -432,3 +456,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-literacy]: [World Bank: Adult literacy, Colombia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Colombia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Colombia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CO) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Colombia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ939021%20wd%3AQ15909095%20wd%3AQ429642%20wd%3AQ747333%20wd%3AQ1452567%20wd%3AQ2251452%20wd%3AQ19973599%20wd%3AQ107790469%20wd%3AQ111680400%20wd%3AQ7009804%20wd%3AQ3366523%20wd%3AQ2836424%20wd%3AQ1993239%20wd%3AQ973542%20wd%3AQ6025219%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

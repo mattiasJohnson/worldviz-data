@@ -152,6 +152,22 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Christian Democratic Party (PDC) | 1 | 2024-02-04 |  | [^ipu-2024-02-04] | feed:ipu |
 | Parliament | Vamos | 1 | 2024-02-04 |  | [^ipu-2024-02-04] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| National Republican Alliance (ARENA) | Alianza Republicana Nacionalista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Farabundo Marti National Liberation Front (FMLN) | Frente Farabundo Martí para la Liberación Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Grand Alliance for National Unity (GANA) | Gran Alianza por la Unidad Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Coalition Party (PCN) | Partido de Concertación Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic Party (PDC) | Partido Demócrata Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Change (CD) | Cambio Democrático | Spanish | [^wikidata-party-names] | feed:party-names |
+| New Ideas (N) | Nuevas Ideas | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Coalition Party | Partido de Concertación Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic Party | Partido Demócrata Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Nationalist Republican Alliance | Alianza Republicana Nacionalista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Farabundo Martí National Liberation Front | Frente Farabundo Martí para la Liberación Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -355,3 +371,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-literacy]: [World Bank: Adult literacy, El Salvador](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SV) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, El Salvador](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SV) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, El Salvador](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SV) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, El Salvador](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1146480%20wd%3AQ648924%20wd%3AQ5594236%20wd%3AQ1123900%20wd%3AQ1953774%20wd%3AQ2728438%20wd%3AQ57986086%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

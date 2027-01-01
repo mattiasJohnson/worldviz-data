@@ -141,6 +141,27 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Parliament | Center Party | 8 | 2024-11-30 |  | [^ipu-2024-11-30] | feed:ipu |
 | Parliament | Progressive Party (PP) | 5 | 2024-11-30 |  | [^ipu-2024-11-30] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Independence Party (IP) | Sjálfstæðisflokkurinn | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Left - Green Movement (LGM) | Vinstrihreyfingin – grænt framboð | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Progressive Party (PP) | Framsóknarflokkurinn | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Alliance (SDA) | Samfylkingin | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Centre Party (CP) | Miðflokkurinn | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Pirate Party | Píratar | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Reform Party | Viðreisn | Icelandic | [^wikidata-party-names] | feed:party-names |
+| People's Party | Flokkur fólksins | Icelandic | [^wikidata-party-names] | feed:party-names |
+| People’s Party | Flokkur fólksins | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Center Party | Miðflokkurinn | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Liberal Reform Party | Viðreisn | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Independence Party | Sjálfstæðisflokkurinn | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Progressive Party | Framsóknarflokkurinn | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party | Alþýðuflokkurinn | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Left-Green Movement | Vinstrihreyfingin – grænt framboð | Icelandic | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Alliance | Samfylkingin | Icelandic | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -355,3 +376,4 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Iceland](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=IS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Iceland](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Iceland](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IS) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Iceland](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ218303%20wd%3AQ1130754%20wd%3AQ1046777%20wd%3AQ1141127%20wd%3AQ41280154%20wd%3AQ198403%20wd%3AQ23789296%20wd%3AQ27273216%20wd%3AQ1753703%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22is%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22is%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

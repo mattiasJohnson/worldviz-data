@@ -100,6 +100,21 @@ The People's Republic of China. Real power lies with the leader of the Communist
 | National People's Congress | China Zhi Gong Party | 39 | 2026 |  | [^npc-2023] | agent |
 | National People's Congress | Taiwan Democratic Self-Government League | 13 | 2026 |  | [^npc-2023] | agent |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Chinese Communist Party and members without a party | 中国共产党 | Chinese | [^wikidata-party-names] | feed:party-names |
+| Jiusan Society | 九三学社 | Chinese | [^wikidata-party-names] | feed:party-names |
+| Chinese Peasants' and Workers' Democratic Party | 中国农工民主党 | Chinese | [^wikidata-party-names] | feed:party-names |
+| China Democratic League | 中国民主同盟 | Chinese | [^wikidata-party-names] | feed:party-names |
+| China Association for Promoting Democracy | 中国民主促进会 | Chinese | [^wikidata-party-names] | feed:party-names |
+| China National Democratic Construction Association | 中国民主建国会 | Chinese | [^wikidata-party-names] | feed:party-names |
+| Revolutionary Committee of the Chinese Kuomintang | 中国国民党革命委员会 | Chinese | [^wikidata-party-names] | feed:party-names |
+| China Zhi Gong Party | 中国致公党 | Chinese | [^wikidata-party-names] | feed:party-names |
+| Taiwan Democratic Self-Government League | 台湾民主自治同盟 | Chinese | [^wikidata-party-names] | feed:party-names |
+| Chinese Communist Party | 中国共产党 | Chinese | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -382,3 +397,4 @@ The People's Republic of China. Real power lies with the leader of the Communist
 [^worldbank-literacy]: [World Bank: Adult literacy, China](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, China](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, China](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CN) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, China](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ17427%20wd%3AQ1185348%20wd%3AQ1133626%20wd%3AQ1348513%20wd%3AQ1133583%20wd%3AQ1133577%20wd%3AQ1202612%20wd%3AQ197765%20wd%3AQ1185330%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22zh-hans%22%2C%20%22zh-cn%22%2C%20%22zh%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22zh-hans%22%2C%20%22zh-cn%22%2C%20%22zh%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

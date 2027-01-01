@@ -294,6 +294,38 @@ A parliamentary republic where the prime minister and cabinet play the central r
 | Parliament | Democratic Patriotic Movement “ΝΙΚΕ” | 10 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
 | Parliament | PLEFSI-ELEFTHERIAS | 8 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Coalition of the Radical Left (SYRIZA) | Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία | Greek | [^wikidata-party-names] | feed:party-names |
+| New Democracy (ND) | Νέα Δημοκρατία | Greek | [^wikidata-party-names] | feed:party-names |
+| Golden Dawn (Chryssi Ayghi) | Χρυσή Αυγή | Greek | [^wikidata-party-names] | feed:party-names |
+| Communist Party (KKE) | Κομμουνιστικό Κόμμα Ελλάδας | Greek | [^wikidata-party-names] | feed:party-names |
+| The River (To Potami) | Το Ποτάμι | Greek | [^wikidata-party-names] | feed:party-names |
+| Union of Centrists (EK) | Ένωση Κεντρώων | Greek | [^wikidata-party-names] | feed:party-names |
+| Greek Solution (EL) | Ελληνική Λύση | Greek | [^wikidata-party-names] | feed:party-names |
+| MeRA25 | Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής | Greek | [^wikidata-party-names] | feed:party-names |
+| PASOK - Movement for Change (KINAL) | ΠΑΣΟΚ – Κίνημα Αλλαγής | Greek | [^wikidata-party-names] | feed:party-names |
+| Panhellenic Socialist Movement - Movement for Change (PASOK-KINAL) | ΠΑΣΟΚ – Κίνημα Αλλαγής | Greek | [^wikidata-party-names] | feed:party-names |
+| SPARTIATES | Σπαρτιάτες | Greek | [^wikidata-party-names] | feed:party-names |
+| Democratic Patriotic Movement “ΝΙΚΕ” | Νίκη | Greek | [^wikidata-party-names] | feed:party-names |
+| PLEFSI-ELEFTHERIAS | Πλεύση Ελευθερίας | Greek | [^wikidata-party-names] | feed:party-names |
+| Liberal Party | Κόμμα Φιλελευθέρων | Greek | [^wikidata-party-names] | feed:party-names |
+| National Party | Εθνικόν Κόμμα | Greek | [^wikidata-party-names] | feed:party-names |
+| New Democracy | Νέα Δημοκρατία | Greek | [^wikidata-party-names] | feed:party-names |
+| PASOK | Πανελλήνιο Σοσιαλιστικό Κίνημα | Greek | [^wikidata-party-names] | feed:party-names |
+| New Party | Νεωτεριστικό κόμμα | Greek | [^wikidata-party-names] | feed:party-names |
+| People's Party | Λαϊκόν Κόμμα | Greek | [^wikidata-party-names] | feed:party-names |
+| National Democratic Party | Εθνικόν Ριζοσπαστικόν Κόμμα | Greek | [^wikidata-party-names] | feed:party-names |
+| Freethinkers' Party | Κόμμα Ελευθεροφρόνων | Greek | [^wikidata-party-names] | feed:party-names |
+| Centre Union | Ένωσις Κέντρου | Greek | [^wikidata-party-names] | feed:party-names |
+| National Progressive Center Union | Εθνική Προοδευτική Ένωσις Κέντρου | Greek | [^wikidata-party-names] | feed:party-names |
+| Greek Rally | Ελληνικός Συναγερμός | Greek | [^wikidata-party-names] | feed:party-names |
+| National Radical Union | Εθνική Ριζοσπαστική Ένωσις | Greek | [^wikidata-party-names] | feed:party-names |
+| National Unionist Party | Εθνικόν Ενωτικόν Κόμμα | Greek | [^wikidata-party-names] | feed:party-names |
+| Syriza | Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία | Greek | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -535,3 +567,4 @@ A parliamentary republic where the prime minister and cabinet play the central r
 [^worldbank-literacy]: [World Bank: Adult literacy, Greece](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=GR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Greece](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Greece](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GR) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Greece](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ222897%20wd%3AQ223153%20wd%3AQ82256%20wd%3AQ192406%20wd%3AQ15920068%20wd%3AQ3567209%20wd%3AQ50736163%20wd%3AQ61046702%20wd%3AQ46505372%20wd%3AQ119458066%20wd%3AQ118559247%20wd%3AQ24204945%20wd%3AQ937927%20wd%3AQ3366549%20wd%3AQ203934%20wd%3AQ19838806%20wd%3AQ782419%20wd%3AQ16919460%20wd%3AQ3544903%20wd%3AQ1343608%20wd%3AQ3558610%20wd%3AQ3563354%20wd%3AQ1371314%20wd%3AQ868748%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22el%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22el%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

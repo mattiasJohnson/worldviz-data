@@ -188,6 +188,29 @@ A republic where the prime minister leads the government and the president also 
 | Parliament | The New Left (Nowa Lewica) | 26 | 2023-10-15 |  | [^ipu-2023-10-15] | feed:ipu |
 | Parliament | Confederation Liberty and Independence (KWiN) | 18 | 2023-10-15 |  | [^ipu-2023-10-15] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Law and Justice (PiS) | Prawo i Sprawiedliwość | Polish | [^wikidata-party-names] | feed:party-names |
+| Civic Platform (PO) | Platforma Obywatelska | Polish | [^wikidata-party-names] | feed:party-names |
+| Polish Peasant Party (PSL) | Polskie Stronnictwo Ludowe | Polish | [^wikidata-party-names] | feed:party-names |
+| Polish Coalition (PSL) | Koalicja Polska | Polish | [^wikidata-party-names] | feed:party-names |
+| Confederation Liberty and Independence (KWiN) | Konfederacja Wolność i Niepodległość | Polish | [^wikidata-party-names] | feed:party-names |
+| The Third Way | Trzecia Droga | Polish | [^wikidata-party-names] | feed:party-names |
+| Polish People's Party "Wyzwolenie" | Polskie Stronnictwo Ludowe „Wyzwolenie” | Polish | [^wikidata-party-names] | feed:party-names |
+| Polish United Workers' Party | Polska Zjednoczona Partia Robotnicza | Polish | [^wikidata-party-names] | feed:party-names |
+| Solidarity Electoral Action | Akcja Wyborcza Solidarność | Polish | [^wikidata-party-names] | feed:party-names |
+| Democratic Left Alliance | Sojusz Lewicy Demokratycznej | Polish | [^wikidata-party-names] | feed:party-names |
+| Civic Platform | Platforma Obywatelska | Polish | [^wikidata-party-names] | feed:party-names |
+| Polish Socialist Party | Polska Partia Socjalistyczna | Polish | [^wikidata-party-names] | feed:party-names |
+| National Democracy | Narodowa Demokracja | Polish | [^wikidata-party-names] | feed:party-names |
+| Nonpartisan Bloc for Cooperation with the Government | Bezpartyjny Blok Współpracy z Rządem | Polish | [^wikidata-party-names] | feed:party-names |
+| Law and Justice | Prawo i Sprawiedliwość | Polish | [^wikidata-party-names] | feed:party-names |
+| Polish Workers' Party | Polska Partia Robotnicza | Polish | [^wikidata-party-names] | feed:party-names |
+| Social Democracy of the Republic of Poland | Socjaldemokracja Rzeczypospolitej Polskiej | Polish | [^wikidata-party-names] | feed:party-names |
+| Civic Coalition | Koalicja Obywatelska | Polish | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -463,3 +486,4 @@ A republic where the prime minister leads the government and the president also 
 [^worldbank-literacy]: [World Bank: Adult literacy, Poland](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Poland](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Poland](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PL) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Poland](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ156874%20wd%3AQ156868%20wd%3AQ218477%20wd%3AQ65062993%20wd%3AQ61568052%20wd%3AQ118905408%20wd%3AQ1154554%20wd%3AQ537303%20wd%3AQ416916%20wd%3AQ953174%20wd%3AQ210431%20wd%3AQ210355%20wd%3AQ505989%20wd%3AQ687409%20wd%3AQ1628291%20wd%3AQ1021144%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22pl%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22pl%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

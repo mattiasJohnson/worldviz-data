@@ -328,6 +328,41 @@ A republic where the president holds the leading role and appoints the prime min
 | Parliament | Far Right (EXD) | 1 | 2024-06-30 |  | [^ipu-2024-06-30] | feed:ipu |
 | Parliament | Others (DIV) | 1 | 2024-06-30 |  | [^ipu-2024-06-30] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| The Republicans (LR) | Les Républicains | French | [^wikidata-party-names] | feed:party-names |
+| Modem (MDM) | Mouvement démocrate | French | [^wikidata-party-names] | feed:party-names |
+| Socialist Party (PS) | Parti socialiste | French | [^wikidata-party-names] | feed:party-names |
+| Union of Democrats and Independents (UDI) | Union des démocrates et indépendants | French | [^wikidata-party-names] | feed:party-names |
+| French Communist Party (COM) | Parti communiste français | French | [^wikidata-party-names] | feed:party-names |
+| Left Radical | Parti radical de gauche | French | [^wikidata-party-names] | feed:party-names |
+| Ecologist (ECO) | Les Écologistes | French | [^wikidata-party-names] | feed:party-names |
+| New Environmental and Social People's Union (NUPES) | Nouvelle Union populaire écologique et sociale | French | [^wikidata-party-names] | feed:party-names |
+| National Rally (RN) | Rassemblement national | French | [^wikidata-party-names] | feed:party-names |
+| New Popular Front (NFP)/UG | Nouveau Front populaire | French | [^wikidata-party-names] | feed:party-names |
+| French Republican Left | Gauche républicaine | French | [^wikidata-party-names] | feed:party-names |
+| Moderate Republicans | Républicains modérés | French | [^wikidata-party-names] | feed:party-names |
+| Progressive Republicans | Républicains progressistes | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Republican Alliance | Alliance démocratique | French | [^wikidata-party-names] | feed:party-names |
+| Republican Federation | Fédération républicaine | French | [^wikidata-party-names] | feed:party-names |
+| Radical Party | Parti radical | French | [^wikidata-party-names] | feed:party-names |
+| French Section of the Workers' International | Section française de l'Internationale ouvrière | French | [^wikidata-party-names] | feed:party-names |
+| Union of Democrats for the Republic | Union des démocrates pour la République | French | [^wikidata-party-names] | feed:party-names |
+| Republican, Radical and Radical-Socialist Party | Parti républicain, radical et radical-socialiste | French | [^wikidata-party-names] | feed:party-names |
+| Republican-Socialist Party | Parti républicain-socialiste | French | [^wikidata-party-names] | feed:party-names |
+| Democratic and Socialist Union of the Resistance | Union démocratique et socialiste de la Résistance | French | [^wikidata-party-names] | feed:party-names |
+| National Centre of Independents and Peasants | Centre national des indépendants et paysans | French | [^wikidata-party-names] | feed:party-names |
+| Union for French Democracy | Union pour la démocratie française | French | [^wikidata-party-names] | feed:party-names |
+| Socialist Party | Parti socialiste | French | [^wikidata-party-names] | feed:party-names |
+| The Republicans | Les Républicains | French | [^wikidata-party-names] | feed:party-names |
+| Union for the New Republic | Union pour la nouvelle République | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Centre | Centre démocrate | French | [^wikidata-party-names] | feed:party-names |
+| Rally for the Republic | Rassemblement pour la République | French | [^wikidata-party-names] | feed:party-names |
+| Union for a Popular Movement | Union pour un mouvement populaire | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Movement | Mouvement démocrate | French | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -596,3 +631,4 @@ A republic where the president holds the leading role and appoints the prime min
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, France](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=FR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, France](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=FR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, France](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=FR) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, France](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ20012759%20wd%3AQ587370%20wd%3AQ170972%20wd%3AQ82892%20wd%3AQ192821%20wd%3AQ427965%20wd%3AQ613786%20wd%3AQ111799189%20wd%3AQ205150%20wd%3AQ126487286%20wd%3AQ2320765%20wd%3AQ3318180%20wd%3AQ3456354%20wd%3AQ2344776%20wd%3AQ179456%20wd%3AQ1542710%20wd%3AQ1332068%20wd%3AQ1904825%20wd%3AQ3141290%20wd%3AQ2095948%20wd%3AQ2164587%20wd%3AQ761433%20wd%3AQ827415%20wd%3AQ7223378%20wd%3AQ2037506%20wd%3AQ1052584%20wd%3AQ173152%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

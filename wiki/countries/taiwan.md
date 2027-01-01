@@ -136,6 +136,16 @@ A democracy led by its president, who appoints the premier. China claims it: see
 | Legislative Yuan | Taiwan People's Party (TPP) | 8 | 2024-01-13 |  | [^yuan-2024] | agent |
 | Legislative Yuan | Independents | 2 | 2024-01-13 |  | [^yuan-2024] | agent |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Kuomintang (KMT) | 中國國民黨 | Chinese | [^wikidata-party-names] | feed:party-names |
+| Democratic Progressive Party (DPP) | 民主進步黨 | Chinese | [^wikidata-party-names] | feed:party-names |
+| Taiwan People's Party (TPP) | 台灣民眾黨 | Chinese | [^wikidata-party-names] | feed:party-names |
+| Kuomintang | 中國國民黨 | Chinese | [^wikidata-party-names] | feed:party-names |
+| Democratic Progressive Party | 民主進步黨 | Chinese | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -290,3 +300,4 @@ A democracy led by its president, who appoints the premier. China claims it: see
 [^gdp-2026]: [Wikipedia: Economy of Taiwan](https://en.wikipedia.org/wiki/Economy_of_Taiwan) "GDP $1.02 trillion ( nominal ; 2026) ... GDP per capita $43,951 (nominal; 2026)" (checked 2026-12-23 by agent)
 [^leader-chiang]: [Wikipedia: Chiang Kai-shek](https://en.wikipedia.org/wiki/Chiang_Kai-shek) "In office 1 March 1950 – 5 April 1975 ... This allowed Chiang to govern a one-party state" (checked 2026-12-28 by agent)
 [^leader-ching-kuo]: [Wikipedia: Chiang Ching-kuo](https://en.wikipedia.org/wiki/Chiang_Ching-kuo) "president of the Republic of China from 1978 until his death in 1988, and acted as a de facto leader of the country by serving as Premier from 1972 to 1978" (checked 2026-12-23 by agent)
+[^wikidata-party-names]: [Wikidata: names of parties, Taiwan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ31113%20wd%3AQ903822%20wd%3AQ66029902%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22zh-hant%22%2C%20%22zh-tw%22%2C%20%22zh%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22zh-hant%22%2C%20%22zh-tw%22%2C%20%22zh%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

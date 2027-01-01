@@ -124,6 +124,22 @@ A country ruled by a military junta since September 2022, led by Captain Ibrahim
 | Parliament | Pan-African Alliance for Reform (APR) | 1 | 2020-11-22 | 2022-03-21 | [^ipu-2020-11-22] | feed:ipu |
 | Parliament | United Progressives for Renewal (PUR) | 1 | 2020-11-22 | 2022-03-21 | [^ipu-2020-11-22] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| People's Movement for Progress (MPP) | Mouvement du peuple pour le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Union for Progress and Change (UPC) | Union pour le progrès et le changement | French | [^wikidata-party-names] | feed:party-names |
+| Congress for Democracy and Progress (CDP) | Congrès pour la démocratie et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Union for Rebirth / Sankarist Party (UNIR/PS) | Union pour la renaissance/Parti sankariste | French | [^wikidata-party-names] | feed:party-names |
+| Alliance for Democracy and Federation - African Democratic Rally (ADF-RDA) | Alliance pour la démocratie et la fédération – Rassemblement démocratique africain | French | [^wikidata-party-names] | feed:party-names |
+| New Era for Democracy (NTD) | Nouveau temps pour la démocratie | French | [^wikidata-party-names] | feed:party-names |
+| Alliance for Democracy and Federation – African Democratic Rally | Alliance pour la démocratie et la fédération – Rassemblement démocratique africain | French | [^wikidata-party-names] | feed:party-names |
+| Congress for Democracy and Progress | Congrès pour la démocratie et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| People's Movement for Progress | Mouvement du peuple pour le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Union of Burkinabé Communists | Union des communistes burkinabè | French | [^wikidata-party-names] | feed:party-names |
+| Organization for Popular Democracy – Labour Movement | Organisation pour la démocratie populaire/Mouvement du travail | French | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -349,3 +365,4 @@ A country ruled by a military junta since September 2022, led by Captain Ibrahim
 [^worldbank-literacy]: [World Bank: Adult literacy, Burkina Faso](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BF) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Burkina Faso](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BF) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Burkina Faso](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BF) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Burkina Faso](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ21604403%20wd%3AQ1431782%20wd%3AQ592045%20wd%3AQ2494809%20wd%3AQ2646749%20wd%3AQ22079709%20wd%3AQ7886519%20wd%3AQ7101945%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

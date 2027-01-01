@@ -107,6 +107,25 @@ A republic where most executive power lies with the president of the Council of 
 | Parliament | Dynamic for the Majority of the People (DMP) | 1 | 2024-04-29 |  | [^ipu-2024-04-29] | feed:ipu |
 | Parliament | Democratic Forces for the Republic (FDR) | 1 | 2024-04-29 |  | [^ipu-2024-04-29] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Union for the Republic (UNIR) | Union pour la République | French | [^wikidata-party-names] | feed:party-names |
+| Union of Forces for Change (UFC) | Union des forces de changement | French | [^wikidata-party-names] | feed:party-names |
+| New Togolese Commitment (NET) | Nouvel engagement togolais | French | [^wikidata-party-names] | feed:party-names |
+| Patriotic Movement for Democracy and Development (MPDD) | Mouvement patriotique pour la démocratie et le développement | French | [^wikidata-party-names] | feed:party-names |
+| Movement of Centrist Republicans (MRC) | Mouvement des républicains centristes | French | [^wikidata-party-names] | feed:party-names |
+| Pan-African Democratic Party (PDP) | Parti des démocrates panafricains | French | [^wikidata-party-names] | feed:party-names |
+| Alliance of Democrats for Integral Development (ADDI) | Alliance des démocrates pour le développement intégral | French | [^wikidata-party-names] | feed:party-names |
+| National Alliance for Change (ANC) | Alliance nationale pour le changement | French | [^wikidata-party-names] | feed:party-names |
+| Party of Togolese Unity | Comité de l'unité togolaise | French | [^wikidata-party-names] | feed:party-names |
+| Togolese Party of Progress | Parti togolais du progrès | French | [^wikidata-party-names] | feed:party-names |
+| Rally of the Togolese People | Rassemblement du peuple togolais | French | [^wikidata-party-names] | feed:party-names |
+| Pan-African Patriotic Convergence | Convergence patriotique panafricaine | French | [^wikidata-party-names] | feed:party-names |
+| Union for the Republic | Union pour la République | French | [^wikidata-party-names] | feed:party-names |
+| Action Committee for Renewal | Comité d'action pour le renouveau | French | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -322,3 +341,4 @@ A republic where most executive power lies with the president of the Council of 
 [^worldbank-literacy]: [World Bank: Adult literacy, Togo](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=TG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Togo](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Togo](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TG) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Togo](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ22080618%20wd%3AQ2151805%20wd%3AQ22080481%20wd%3AQ104844434%20wd%3AQ6926745%20wd%3AQ5255671%20wd%3AQ4732444%20wd%3AQ2838206%20wd%3AQ2985355%20wd%3AQ2800838%20wd%3AQ1514253%20wd%3AQ2996378%20wd%3AQ4677086%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

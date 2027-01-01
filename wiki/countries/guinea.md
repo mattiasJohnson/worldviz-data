@@ -137,6 +137,26 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Representation of Guineans abroad | 4 | 2026-05-31 |  | [^ipu-2026-05-31] | feed:ipu |
 | Parliament | Front for National Alliance (FAN) | 2 | 2026-05-31 |  | [^ipu-2026-05-31] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Rally of the Guinean People (RPG) Rainbow | Rassemblement du peuple de Guinée | French | [^wikidata-party-names] | feed:party-names |
+| Union of Democratic Forces of Guinea (UFDG) | Union des forces démocratiques de Guinée | French | [^wikidata-party-names] | feed:party-names |
+| Union of Republican Forces (UFR) | Union des forces républicaines | French | [^wikidata-party-names] | feed:party-names |
+| Union for the Progress of Guinea (UPG) | Union pour le progrès de la Guinée | French | [^wikidata-party-names] | feed:party-names |
+| Union for Progress and Renewal (UPR) | Union pour le progrès et le renouveau | French | [^wikidata-party-names] | feed:party-names |
+| New Democratic Forces (NFD) | Nouvelles forces démocratiques | French | [^wikidata-party-names] | feed:party-names |
+| Union for Progress and Renewal (URP) | Union pour le progrès et le renouveau | French | [^wikidata-party-names] | feed:party-names |
+| Union of the Forces of Change (UFC) | Union des forces du changement | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Party of Guinea - African Democratic Rally (PDG-RDA) | Parti démocratique de Guinée | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Party of Guinea – African Democratic Rally | Parti démocratique de Guinée | French | [^wikidata-party-names] | feed:party-names |
+| Unity and Progress Party | Parti de l'unité et du progrès | French | [^wikidata-party-names] | feed:party-names |
+| National Council for Democracy and Development | Conseil national pour la démocratie et le développement | French | [^wikidata-party-names] | feed:party-names |
+| Rally of the Guinean People | Rassemblement du peuple de Guinée | French | [^wikidata-party-names] | feed:party-names |
+| Union of Republican Forces | Union des forces républicaines | French | [^wikidata-party-names] | feed:party-names |
+| Union for the Progress of Guinea | Union pour le progrès de la Guinée | French | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -346,3 +366,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-literacy]: [World Bank: Adult literacy, Guinea](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=GN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Guinea](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Guinea](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GN) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Guinea](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ2663294%20wd%3AQ577455%20wd%3AQ3550145%20wd%3AQ7886481%20wd%3AQ7886460%20wd%3AQ97151861%20wd%3AQ93420982%20wd%3AQ1186265%20wd%3AQ1583061%20wd%3AQ2657814%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

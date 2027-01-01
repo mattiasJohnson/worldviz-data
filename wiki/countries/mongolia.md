@@ -146,6 +146,18 @@ A republic where the prime minister heads the government.[^power] The president 
 | Parliament | National Alliance | 4 | 2024-06-28 |  | [^ipu-2024-06-28] | feed:ipu |
 | Parliament | Civil Will – Green Party | 4 | 2024-06-28 |  | [^ipu-2024-06-28] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Mongolian People's Party (MPP) | Монгол Ардын Нам | Mongolian | [^wikidata-party-names] | feed:party-names |
+| Democratic Party | Монголын Ардчилсан Нам | Mongolian | [^wikidata-party-names] | feed:party-names |
+| Mongolian People's Revolutionary Party (MPRP) | Монгол Ардын Хувьсгалт Нам | Mongolian | [^wikidata-party-names] | feed:party-names |
+| Democratic Party (DP) | Монголын Ардчилсан Нам | Mongolian | [^wikidata-party-names] | feed:party-names |
+| Right person electorate coalition | Зөв Хүн Электорат Эвсэл | Mongolian | [^wikidata-party-names] | feed:party-names |
+| HUN Party | ХҮН нам | Mongolian | [^wikidata-party-names] | feed:party-names |
+| Mongolian People's Party | Монгол Ардын Нам | Mongolian | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -373,3 +385,4 @@ A republic where the prime minister heads the government.[^power] The president 
 [^worldbank-literacy]: [World Bank: Adult literacy, Mongolia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=MN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Mongolia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Mongolia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MN) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Mongolia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1127178%20wd%3AQ1186234%20wd%3AQ6899651%20wd%3AQ97262303%20wd%3AQ17028413%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22mn%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22mn%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

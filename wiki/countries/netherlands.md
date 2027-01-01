@@ -183,6 +183,36 @@ A monarchy led in practice by the prime minister.[^power]
 | Parliament | Party for the over 50 (50Plus) | 2 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
 | Parliament | Volt | 1 | 2025-10-29 |  | [^ipu-2025-10-29] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| People's Party for Freedom and Democracy (VVD) | Volkspartij voor Vrijheid en Democratie | Dutch | [^wikidata-party-names] | feed:party-names |
+| Party for Freedom (PVV) | Partij voor de Vrijheid | Dutch | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic Appeal (CDA) | Christen-Democratisch Appèl | Dutch | [^wikidata-party-names] | feed:party-names |
+| Democrats 66 (D66) | Democraten 66 | Dutch | [^wikidata-party-names] | feed:party-names |
+| Socialist Party (SP) | Socialistische Partij | Dutch | [^wikidata-party-names] | feed:party-names |
+| Labour Party (PvdA) | Partij van de Arbeid | Dutch | [^wikidata-party-names] | feed:party-names |
+| Christian Union (CU) | ChristenUnie | Dutch | [^wikidata-party-names] | feed:party-names |
+| Party for the Animals (PvdD) | Partij voor de Dieren | Dutch | [^wikidata-party-names] | feed:party-names |
+| Reformed Political Party (SGP) | Staatkundig Gereformeerde Partij | Dutch | [^wikidata-party-names] | feed:party-names |
+| Forum for Democracy (FvD) | Forum voor Democratie | Dutch | [^wikidata-party-names] | feed:party-names |
+| Christian Union | ChristenUnie | Dutch | [^wikidata-party-names] | feed:party-names |
+| Volt | Volt Nederland | Dutch | [^wikidata-party-names] | feed:party-names |
+| New Social Contract (NSC) | Nieuw Sociaal Contract | Dutch | [^wikidata-party-names] | feed:party-names |
+| Green Left - Labour Party (PvdA) | GroenLinks-PvdA | Dutch | [^wikidata-party-names] | feed:party-names |
+| Anti-Revolutionary Party | Anti-Revolutionaire Partij | Dutch | [^wikidata-party-names] | feed:party-names |
+| League of Free Liberals | Bond van Vrije Liberalen | Dutch | [^wikidata-party-names] | feed:party-names |
+| Liberal Union | Liberale Unie | Dutch | [^wikidata-party-names] | feed:party-names |
+| Roman Catholic State Party | Roomsch-Katholieke Staatspartij | Dutch | [^wikidata-party-names] | feed:party-names |
+| Christian Historical Union | Christelijk-Historische Unie | Dutch | [^wikidata-party-names] | feed:party-names |
+| Catholic People's Party | Katholieke Volkspartij | Dutch | [^wikidata-party-names] | feed:party-names |
+| Labour Party | Partij van de Arbeid | Dutch | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic Appeal | Christen-Democratisch Appèl | Dutch | [^wikidata-party-names] | feed:party-names |
+| People's Party for Freedom and Democracy | Volkspartij voor Vrijheid en Democratie | Dutch | [^wikidata-party-names] | feed:party-names |
+| Democrats 66 | Democraten 66 | Dutch | [^wikidata-party-names] | feed:party-names |
+| Nazi Party | Nationalsozialistische Deutsche Arbeiterpartei | German | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -394,3 +424,4 @@ A monarchy led in practice by the prime minister.[^power]
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Netherlands](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=NL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Netherlands](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Netherlands](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NL) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Netherlands](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ239333%20wd%3AQ332739%20wd%3AQ273749%20wd%3AQ747910%20wd%3AQ849580%20wd%3AQ275441%20wd%3AQ239539%20wd%3AQ663535%20wd%3AQ60172%20wd%3AQ28163962%20wd%3AQ105412880%20wd%3AQ121705847%20wd%3AQ110853869%20wd%3AQ574747%20wd%3AQ2230139%20wd%3AQ2569059%20wd%3AQ2673126%20wd%3AQ143058%20wd%3AQ1548365%20wd%3AQ7320%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22nl%22%2C%20%22de%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22nl%22%2C%20%22de%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

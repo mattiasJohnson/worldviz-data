@@ -126,6 +126,22 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 | Parliament | Rasim Ljajić – Humane | 1 | 2026-10-25 |  | [^ipu-2026-10-25] | feed:ipu |
 | Parliament | Usame Zukorlić (SPP) – Movement for Unification | 1 | 2026-10-25 |  | [^ipu-2026-10-25] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Serb Radical Party (SRS) | Српска радикална странка | Serbian | [^wikidata-party-names] | feed:party-names |
+| Alliance of Vojvodina Hungarians (SVM) | Vajdasági Magyar Szövetség | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Party of Democratic Action of Sandzak | Странка демократске акције Санџака | Serbian | [^wikidata-party-names] | feed:party-names |
+| Green Party | Зелена странка | Serbian | [^wikidata-party-names] | feed:party-names |
+| Party for Democratic Action | Партија за демократско деловање | Serbian | [^wikidata-party-names] | feed:party-names |
+| Together for Vojvodina | Заједно за Војводину | Serbian | [^wikidata-party-names] | feed:party-names |
+| Serbia Against Violence | Србија против насиља | Serbian | [^wikidata-party-names] | feed:party-names |
+| Aleksandar Vučić – United Serbia | Александар Вучић – Уједињена Србија | Serbian | [^wikidata-party-names] | feed:party-names |
+| Socialist Party of Serbia | Социјалистичка партија Србије | Serbian | [^wikidata-party-names] | feed:party-names |
+| New Democratic Party of Serbia | Нова демократска странка Србије | Serbian | [^wikidata-party-names] | feed:party-names |
+| Serbian Progressive Party | Српска напредна странка | Serbian | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -347,3 +363,4 @@ A republic whose constitution gives most power to the government. Aleksandar Vu�
 [^worldbank-literacy]: [World Bank: Adult literacy, Serbia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=RS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Serbia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=RS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Serbia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=RS) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Serbia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ334410%20wd%3AQ1076922%20wd%3AQ1264885%20wd%3AQ24027940%20wd%3AQ3366611%20wd%3AQ115916204%20wd%3AQ123212013%20wd%3AQ141399307%20wd%3AQ752521%20wd%3AQ640380%20wd%3AQ253586%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22sr%22%2C%20%22hu%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22sr%22%2C%20%22hu%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

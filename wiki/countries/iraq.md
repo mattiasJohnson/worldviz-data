@@ -236,6 +236,40 @@ A republic where the prime minister holds executive power and heads the cabinet.
 | Parliament | Patriotic Union of Kurdistan (PUK) | 15 | 2025-11-11 |  | [^ipu-2025-11-11] | feed:ipu |
 | Parliament | Seats reserved for minority groups | 9 | 2025-11-11 |  | [^ipu-2025-11-11] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Al-Nasr (Victory) Alliance | ائتلاف النصر | Arabic | [^wikidata-party-names] | feed:party-names |
+| State of Law coalition | ائتلاف دولة القانون | Arabic | [^wikidata-party-names] | feed:party-names |
+| Kurdistan Democratic Party (KDP) | پارتی دیموکراتی کوردستان | Central Kurdish | [^wikidata-party-names] | feed:party-names |
+| Al-Wataniya | ائتلاف الوطنية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Al-Hikma (Wisdom) Coalition | تيار الحكمة الوطني | Arabic | [^wikidata-party-names] | feed:party-names |
+| National Progress Alliance / Taqadum | حزب تقدم | Arabic | [^wikidata-party-names] | feed:party-names |
+| State of Law Coalition | ائتلاف دولة القانون | Arabic | [^wikidata-party-names] | feed:party-names |
+| Kurdistan Democratic Party | پارتی دیموکراتی کوردستان | Central Kurdish | [^wikidata-party-names] | feed:party-names |
+| Fatah Alliance | ائتلاف الفتح | Arabic | [^wikidata-party-names] | feed:party-names |
+| Babylon Movement | كتائب بابليون | Arabic | [^wikidata-party-names] | feed:party-names |
+| Arab Alliance of Kirkuk | التحالف العربي في كركوك | Arabic | [^wikidata-party-names] | feed:party-names |
+| Kurdistan Justice Group / Iraq | جماعة العدل في كردستان – العراق | Arabic | [^wikidata-party-names] | feed:party-names |
+| Sadiqoun Movement | كتلة الصادقون | Arabic | [^wikidata-party-names] | feed:party-names |
+| Progress Party (Taqadum) | حزب تقدم | Arabic | [^wikidata-party-names] | feed:party-names |
+| Badr Organization | منظمة بدر | Arabic | [^wikidata-party-names] | feed:party-names |
+| Arab Socialist Ba'ath Party – Iraq Region | حزب البعث العربي الاشتراكي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Ba'ath Party | حزب البعث العربي الاشتراكي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Arab Socialist Union | حزب الاتحاد الاشتراكي العربي العراقي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Constitutional Union Party | حزب الاتحاد الدستوري | Arabic | [^wikidata-party-names] | feed:party-names |
+| Party of National Brotherhood | حزب الإخاء الوطني | Arabic | [^wikidata-party-names] | feed:party-names |
+| United Popular Front | الجبهة الشعبية المتحدة | Arabic | [^wikidata-party-names] | feed:party-names |
+| Liberal Party | حزب الأحرار | Arabic | [^wikidata-party-names] | feed:party-names |
+| Socialist Nation Party | حزب الأمة الاشتراكي | Arabic | [^wikidata-party-names] | feed:party-names |
+| National Iraqi Alliance | الائتلاف الوطني العراقي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Iraqi National Congress | المؤتمر الوطني العراقي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Iraqi National Movement | الحركة الوطنية العراقية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Assembly of Independent Democrats | تجمع الديمقراطيين المستقلين | Arabic | [^wikidata-party-names] | feed:party-names |
+| Iraqi Islamic Party | الحزب الإسلامي العراقي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Islamic Dawa Party | حزب الدعوة الإسلامية | Arabic | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -451,3 +485,4 @@ A republic where the prime minister holds executive power and heads the cabinet.
 [^worldbank-literacy]: [World Bank: Adult literacy, Iraq](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Iraq](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Iraq](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Iraq](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ47487622%20wd%3AQ1971776%20wd%3AQ781221%20wd%3AQ17003538%20wd%3AQ43033568%20wd%3AQ101210235%20wd%3AQ47487535%20wd%3AQ28715319%20wd%3AQ114978717%20wd%3AQ1644886%20wd%3AQ18161820%20wd%3AQ2994636%20wd%3AQ1878844%20wd%3AQ179933%20wd%3AQ16825331%20wd%3AQ60763877%20wd%3AQ7141097%20wd%3AQ15980859%20wd%3AQ60763897%20wd%3AQ60763879%20wd%3AQ1377438%20wd%3AQ940293%20wd%3AQ1572765%20wd%3AQ4808699%20wd%3AQ2618800%20wd%3AQ1048242%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%2C%20%22ckb%22%2C%20%22ku%22%2C%20%22ku-latn%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%2C%20%22ckb%22%2C%20%22ku%22%2C%20%22ku-latn%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

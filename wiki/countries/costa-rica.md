@@ -173,6 +173,34 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Christian Social Unity Party (USC) | 1 | 2026-02-01 |  | [^ipu-2026-02-01] | feed:ipu |
 | Parliament | Citizen Agenda Coalition (PAC) | 1 | 2026-02-01 |  | [^ipu-2026-02-01] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| National Liberation Party (PLN) | Partido Liberación Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Restoration Party (PRN) | Restauración Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Citizens' Action Party (PAC) | Partido Acción Ciudadana | Spanish | [^wikidata-party-names] | feed:party-names |
+| Social Christian Unity Party (PUSC) | Partido Unidad Social Cristiana | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Integration Party (PIN) | Partido Integración Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Social-Christian Republican Party (PRSC) | Partido Republicano Social Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Broad Front (FA) | Frente Amplio | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Social Progress Party (PPSD) | Partido Progreso Social Democrático | Spanish | [^wikidata-party-names] | feed:party-names |
+| Christian Social Unity Party (USC) | Partido Unidad Social Cristiana | Spanish | [^wikidata-party-names] | feed:party-names |
+| New Republic Party (NR) | Partido Nueva República | Spanish | [^wikidata-party-names] | feed:party-names |
+| Progressive Liberal Party (LP) | Partido Liberal Progresista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Sovereign People’s Party (PPSO) | Partido Pueblo Soberano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Constitutional Party | Partido Constitucional Democrático | Spanish | [^wikidata-party-names] | feed:party-names |
+| Civic virtue | Civismo | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Union Party | Partido Unión Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Republican Party | Partido Republicano Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Peliquista Party | Partido Peliquista | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Liberation Party | Partido Liberación Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Unification Party | Partido Unificación Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Social Christian Unity Party | Partido Unidad Social Cristiana | Spanish | [^wikidata-party-names] | feed:party-names |
+| Citizens' Action Party | Partido Acción Ciudadana | Spanish | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Progress Party | Partido Progreso Social Democrático | Spanish | [^wikidata-party-names] | feed:party-names |
+| Sovereign People's Party | Partido Pueblo Soberano | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -373,3 +401,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-literacy]: [World Bank: Adult literacy, Costa Rica](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Costa Rica](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Costa Rica](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CR) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Costa Rica](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ82591%20wd%3AQ6106529%20wd%3AQ2033977%20wd%3AQ1056879%20wd%3AQ3366300%20wd%3AQ15984889%20wd%3AQ403054%20wd%3AQ109717771%20wd%3AQ61862296%20wd%3AQ60823489%20wd%3AQ135553930%20wd%3AQ6063988%20wd%3AQ2974906%20wd%3AQ3366267%20wd%3AQ6064303%20wd%3AQ6064213%20wd%3AQ3896654%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

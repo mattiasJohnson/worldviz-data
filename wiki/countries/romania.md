@@ -235,6 +235,36 @@ A republic where the prime minister runs the government and the president has a 
 | Parliament | Democratic Union of Hungarians in Romania (UDMR) | 22 | 2024-12-01 |  | [^ipu-2024-12-01] | feed:ipu |
 | Parliament | Not listed by the source | 19 | 2024-12-01 |  | [^ipu-2024-12-01] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Social Democratic Party (PSD) | Partidul Social Democrat | Romanian | [^wikidata-party-names] | feed:party-names |
+| National Liberal Party (PNL) | Partidul Național Liberal | Romanian | [^wikidata-party-names] | feed:party-names |
+| Save Romania Union (USR) | Uniunea Salvați România | Romanian | [^wikidata-party-names] | feed:party-names |
+| Democratic Alliance of Hungarians in Romania (UDMR) | Romániai Magyar Demokrata Szövetség | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Liberal-Democrat Alliance (ALDE) | Partidul Alianța Liberalilor și Democraților | Romanian | [^wikidata-party-names] | feed:party-names |
+| Popular Movement Party (PMP) | Partidul Mișcarea Populară | Romanian | [^wikidata-party-names] | feed:party-names |
+| Alliance for the Union of Romanians (AUR) | Alianța pentru Unirea Românilor | Romanian | [^wikidata-party-names] | feed:party-names |
+| Democratic Union of Hungarians in Romania (UDMR) | Romániai Magyar Demokrata Szövetség | Hungarian | [^wikidata-party-names] | feed:party-names |
+| S.O.S. Romania | Partidul S.O.S. România | Romanian | [^wikidata-party-names] | feed:party-names |
+| Party of Young People (POT) | Partidul Oamenilor Tineri | Romanian | [^wikidata-party-names] | feed:party-names |
+| Romanian Communist Party | Partidul Comunist Român | Romanian | [^wikidata-party-names] | feed:party-names |
+| Ploughmen's Front | Frontul Plugarilor | Romanian | [^wikidata-party-names] | feed:party-names |
+| National Liberal Party | Partidul Național Liberal | Romanian | [^wikidata-party-names] | feed:party-names |
+| Conservative Party | Partidul Conservator | Romanian | [^wikidata-party-names] | feed:party-names |
+| People's Party | Partidul Poporului | Romanian | [^wikidata-party-names] | feed:party-names |
+| National Peasants' Party | Partidul Național-Țărănesc | Romanian | [^wikidata-party-names] | feed:party-names |
+| Democratic Nationalist Party | Partidul Naționalist-Democrat | Romanian | [^wikidata-party-names] | feed:party-names |
+| National Renaissance Front | Frontul Renașterii Naționale | Romanian | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic National Peasants' Party | Partidul Național Țărănesc Creștin Democrat | Romanian | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party | Partidul Social Democrat | Romanian | [^wikidata-party-names] | feed:party-names |
+| Alliance of Liberals and Democrats | Partidul Alianța Liberalilor și Democraților | Romanian | [^wikidata-party-names] | feed:party-names |
+| National Salvation Front | Frontul Salvării Naționale | Romanian | [^wikidata-party-names] | feed:party-names |
+| Democratic Front of National Salvation | Frontul Democrat al Salvării Naționale | Romanian | [^wikidata-party-names] | feed:party-names |
+| Party of Social Democracy in Romania | Partidul Democrației Sociale din România | Romanian | [^wikidata-party-names] | feed:party-names |
+| Democratic Liberal Party | Partidul Democrat Liberal | Romanian | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -467,3 +497,4 @@ A republic where the prime minister runs the government and the president has a 
 [^worldbank-literacy]: [World Bank: Adult literacy, Romania](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=RO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Romania](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=RO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Romania](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=RO) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Romania](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ752435%20wd%3AQ686228%20wd%3AQ27108508%20wd%3AQ266582%20wd%3AQ26934816%20wd%3AQ15732550%20wd%3AQ97193048%20wd%3AQ113470144%20wd%3AQ130612277%20wd%3AQ256121%20wd%3AQ1470070%20wd%3AQ2307833%20wd%3AQ7165679%20wd%3AQ1855102%20wd%3AQ2064811%20wd%3AQ303668%20wd%3AQ259887%20wd%3AQ2455738%20wd%3AQ2891183%20wd%3AQ14923612%20wd%3AQ852402%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ro%22%2C%20%22hu%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ro%22%2C%20%22hu%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

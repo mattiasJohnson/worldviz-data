@@ -133,6 +133,30 @@ A republic where the president is head of state, head of government and commande
 | Parliament | Jaffna - Independent Group 17 | 1 | 2024-11-14 |  | [^ipu-2024-11-14] | feed:ipu |
 | Parliament | Sri Lanka Labour Party | 1 | 2024-11-14 |  | [^ipu-2024-11-14] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| United National Party (UNP) | එක්සත් ජාතික පක්ෂය | Sinhala | [^wikidata-party-names] | feed:party-names |
+| United People's Freedom Alliance (UPFA) | එක්සත් ජනතා නිදහස් සන්ධානය | Sinhala | [^wikidata-party-names] | feed:party-names |
+| Lanka Tamil State Party (Ilankai Tamil Arasu Kadchi, ITAK) | இலங்கைத் தமிழரசுக் கட்சி | Tamil | [^wikidata-party-names] | feed:party-names |
+| People's Liberation Front (JVP) | ජනතා විමුක්ති පෙරමුණ | Sinhala | [^wikidata-party-names] | feed:party-names |
+| Sri Lanka Muslim Congress (SLMC) | ශ්රී ලංකා මුස්ලිම් කොංග්රසය | Sinhala | [^wikidata-party-names] | feed:party-names |
+| Sri Lanka Podujana Peramuna (SLPP) | ශ්රී ලංකා පොදුජන පෙරමුණ | Sinhala | [^wikidata-party-names] | feed:party-names |
+| Samagi Jana Balawegaya (SJB) | සමගි ජන බලවේගය | Sinhala | [^wikidata-party-names] | feed:party-names |
+| Jathika Jana Balawegaya (JJB) | ජාතික ජන බලවේගය | Sinhala | [^wikidata-party-names] | feed:party-names |
+| Sri Lanka Freedom Party (SLFP) | ශ්රී ලංකා නිදහස් පක්ෂය | Sinhala | [^wikidata-party-names] | feed:party-names |
+| All Ceylon Makkal Congress (ACMC) | සමස්ත ලංකා මහජන කොංග්රසය | Sinhala | [^wikidata-party-names] | feed:party-names |
+| National People's Power (Jathika Jana Balawegaya, NPP) | ජාතික ජන බලවේගය | Sinhala | [^wikidata-party-names] | feed:party-names |
+| Ilankai Tamil Arasu Kadch | இலங்கைத் தமிழரசுக் கட்சி | Tamil | [^wikidata-party-names] | feed:party-names |
+| New Democratic Front | නව ප්රජාතන්ත්රවාදී පෙරමුණ | Sinhala | [^wikidata-party-names] | feed:party-names |
+| All Ceylon Tamil Congress (ACTC) | அகில இலங்கைத் தமிழ்க் காங்கிரஸ் | Tamil | [^wikidata-party-names] | feed:party-names |
+| Sri Lanka Labour Party | ශ්රී ලංකා කම්කරු පක්ෂය | Sinhala | [^wikidata-party-names] | feed:party-names |
+| United National Party | එක්සත් ජාතික පක්ෂය | Sinhala | [^wikidata-party-names] | feed:party-names |
+| Sri Lanka Freedom Party | ශ්රී ලංකා නිදහස් පක්ෂය | Sinhala | [^wikidata-party-names] | feed:party-names |
+| Sri Lanka Podujana Peramuna | ශ්රී ලංකා පොදුජන පෙරමුණ | Sinhala | [^wikidata-party-names] | feed:party-names |
+| National People's Power | ජාතික ජන බලවේගය | Sinhala | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -336,3 +360,4 @@ A republic where the president is head of state, head of government and commande
 [^worldbank-literacy]: [World Bank: Adult literacy, Sri Lanka](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=LK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Sri Lanka](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Sri Lanka](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LK) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Sri Lanka](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1321770%20wd%3AQ2724491%20wd%3AQ3522458%20wd%3AQ1682545%20wd%3AQ2496425%20wd%3AQ28456145%20wd%3AQ85847146%20wd%3AQ104901719%20wd%3AQ1591064%20wd%3AQ4728658%20wd%3AQ7006885%20wd%3AQ3269564%20wd%3AQ19736641%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22si%22%2C%20%22ta%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22si%22%2C%20%22ta%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

@@ -216,6 +216,28 @@ A republic where the prime minister is in practice the most powerful office-hold
 | Parliament | Movement Now (Liike Nyt) | 1 | 2023-04-02 |  | [^ipu-2023-04-02] | feed:ipu |
 | Parliament | Others | 1 | 2023-04-02 |  | [^ipu-2023-04-02] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Center Party (KESK) | Suomen Keskusta | Finnish | [^wikidata-party-names] | feed:party-names |
+| The Finns Party (PS) | Perussuomalaiset | Finnish | [^wikidata-party-names] | feed:party-names |
+| National Coalition Party (KOK) | Kansallinen Kokoomus | Finnish | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party (SDP) | Suomen Sosialidemokraattinen Puolue | Finnish | [^wikidata-party-names] | feed:party-names |
+| Green League (Vihr) | Vihreä liitto | Finnish | [^wikidata-party-names] | feed:party-names |
+| Left Alliance (Vas) | Vasemmistoliitto | Finnish | [^wikidata-party-names] | feed:party-names |
+| Swedish People's Party (RKP) | Svenska folkpartiet | Swedish | [^wikidata-party-names] | feed:party-names |
+| Christian Democrats (KD) | Suomen Kristillisdemokraatit | Finnish | [^wikidata-party-names] | feed:party-names |
+| The Greens | Vihreä liitto | Finnish | [^wikidata-party-names] | feed:party-names |
+| Swedish People’s Party of Finland | Svenska folkpartiet | Swedish | [^wikidata-party-names] | feed:party-names |
+| National Progressive Party | Kansallinen Edistyspuolue | Finnish | [^wikidata-party-names] | feed:party-names |
+| Centre Party | Suomen Keskusta | Finnish | [^wikidata-party-names] | feed:party-names |
+| National Coalition Party | Kansallinen Kokoomus | Finnish | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party of Finland | Suomen Sosialidemokraattinen Puolue | Finnish | [^wikidata-party-names] | feed:party-names |
+| Swedish People's Party of Finland | Svenska folkpartiet | Swedish | [^wikidata-party-names] | feed:party-names |
+| Liberals | Liberaalinen Kansanpuolue | Finnish | [^wikidata-party-names] | feed:party-names |
+| Liberal League | Vapaamielisten Liitto | Finnish | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -448,3 +470,4 @@ A republic where the prime minister is in practice the most powerful office-hold
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Finland](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=FI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Finland](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=FI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Finland](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=FI) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Finland](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ506591%20wd%3AQ634277%20wd%3AQ304191%20wd%3AQ499029%20wd%3AQ196695%20wd%3AQ385927%20wd%3AQ845537%20wd%3AQ1138982%20wd%3AQ1191102%20wd%3AQ613849%20wd%3AQ914375%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fi%22%2C%20%22sv%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fi%22%2C%20%22sv%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

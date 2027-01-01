@@ -66,6 +66,37 @@ A federal republic governed by seven people together. The yearly president is on
 | Parliament | Geneva Citizens' Movement (MCR/MCG) | 2 | 2023-10-22 |  | [^ipu-2023-10-22] | feed:ipu |
 | Parliament | Ticino League (Lega) | 1 | 2023-10-22 |  | [^ipu-2023-10-22] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Swiss People's Party (SVP/UDC) | Schweizerische Volkspartei | German | [^wikidata-party-names] | feed:party-names |
+| Swiss People's Party (SVP/UDC) | Union démocratique du centre | French | [^wikidata-party-names] | feed:party-names |
+| Socialist Party (SP/PS) | Sozialdemokratische Partei der Schweiz | German | [^wikidata-party-names] | feed:party-names |
+| Socialist Party (SP/PS) | Parti socialiste suisse | French | [^wikidata-party-names] | feed:party-names |
+| FDP/The Liberals  (FDP/PLR) | FDP.Die Liberalen | German | [^wikidata-party-names] | feed:party-names |
+| FDP/The Liberals  (FDP/PLR) | Parti libéral-radical | French | [^wikidata-party-names] | feed:party-names |
+| Christian-Democratic People's Party (CVP/PDC) | Christlichdemokratische Volkspartei | German | [^wikidata-party-names] | feed:party-names |
+| Christian-Democratic People's Party (CVP/PDC) | Parti démocrate-chrétien | French | [^wikidata-party-names] | feed:party-names |
+| Green Party (GPS/PES) | Grüne Schweiz | German | [^wikidata-party-names] | feed:party-names |
+| Green Party (GPS/PES) | Les Verts | French | [^wikidata-party-names] | feed:party-names |
+| Liberal Green Party (GLP/PVL) | Grünliberale Partei | German | [^wikidata-party-names] | feed:party-names |
+| Liberal Green Party (GLP/PVL) | Vert'libéraux | French | [^wikidata-party-names] | feed:party-names |
+| Conservative Democratic Party (BDP/PBD) | Bürgerlich-Demokratische Partei | German | [^wikidata-party-names] | feed:party-names |
+| Conservative Democratic Party (BDP/PBD) | Parti bourgeois-démocratique | French | [^wikidata-party-names] | feed:party-names |
+| Ticino League (Lega) | Lega dei Ticinesi | Italian | [^wikidata-party-names] | feed:party-names |
+| Evangelical People's Party (EVP/PEV) | Evangelische Volkspartei | German | [^wikidata-party-names] | feed:party-names |
+| Evangelical People's Party (EVP/PEV) | Parti évangélique suisse | French | [^wikidata-party-names] | feed:party-names |
+| Swiss Labour Party (PdA/PST) | Partei der Arbeit der Schweiz | German | [^wikidata-party-names] | feed:party-names |
+| Swiss Labour Party (PdA/PST) | Parti suisse du travail | French | [^wikidata-party-names] | feed:party-names |
+| Geneva Citizens' Movement (MCR/MCG) | Mouvement citoyen genevois | French | [^wikidata-party-names] | feed:party-names |
+| Liberal Party (LP/PL) | Liberale Partei der Schweiz | German | [^wikidata-party-names] | feed:party-names |
+| Liberal Party (LP/PL) | Parti libéral suisse | French | [^wikidata-party-names] | feed:party-names |
+| Centre Party | Die Mitte | German | [^wikidata-party-names] | feed:party-names |
+| Centre Party | Le Centre | French | [^wikidata-party-names] | feed:party-names |
+| Federal Democratic Union (EDU) | Eidgenössisch-Demokratische Union | German | [^wikidata-party-names] | feed:party-names |
+| Federal Democratic Union (EDU) | Union démocratique fédérale | French | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -261,3 +292,4 @@ A federal republic governed by seven people together. The yearly president is on
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Switzerland](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=CH) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Switzerland](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CH) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Switzerland](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CH) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Switzerland](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ385258%20wd%3AQ303745%20wd%3AQ202638%20wd%3AQ659461%20wd%3AQ659739%20wd%3AQ545900%20wd%3AQ151768%20wd%3AQ668101%20wd%3AQ667718%20wd%3AQ661771%20wd%3AQ663580%20wd%3AQ667785%20wd%3AQ100934025%20wd%3AQ667836%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22de%22%2C%20%22fr%22%2C%20%22it%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22de%22%2C%20%22fr%22%2C%20%22it%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

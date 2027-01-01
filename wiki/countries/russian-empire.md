@@ -54,6 +54,14 @@ The state the tsars ruled until 1917.[^about]
 | Georgy Lvov | Constitutional Democratic Party |  | 1917-12-11 | [^wikidata-parties] | feed:parties |
 | Alexander Kerensky | Socialist Revolutionary Party |  | 1940 | [^wikidata-parties] | feed:parties |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Russian Assembly | Русское собрание | Russian | [^wikidata-party-names] | feed:party-names |
+| Constitutional Democratic Party | Конституционно-демократическая партия | Russian | [^wikidata-party-names] | feed:party-names |
+| Socialist Revolutionary Party | Партия социалистов-революционеров | Russian | [^wikidata-party-names] | feed:party-names |
+
 [^tsar]: [Wikipedia: Nicholas II of Russia](https://en.wikipedia.org/wiki/Nicholas_II_of_Russia) "retained autocratic control over the nation's governance even after the establishment of the Duma" (checked 2026-12-23 by agent)
 [^abdication]: [Wikipedia: Nicholas II of Russia](https://en.wikipedia.org/wiki/Nicholas_II_of_Russia) "In March 1917, the February Revolution forced his abdication" (checked 2026-12-23 by agent)
 [^about]: [Wikipedia: Russian Empire](https://en.wikipedia.org/wiki/Russian_Empire) "from its establishment in 1721 until the proclamation of the Russian Republic in 1917" (checked 2026-12-23 by agent)
@@ -63,3 +71,4 @@ The state the tsars ruled until 1917.[^about]
 [^wikidata-p6]: [Wikidata: Russian Empire, head of government](https://www.wikidata.org/wiki/Q34266#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ842386%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-24 by feed:wikidata)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Russian Empire](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ155329%20wd%3AQ834984%20wd%3AQ2027257%20wd%3AQ297032%20wd%3AQ48211%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-27 by feed:parties)
+[^wikidata-party-names]: [Wikidata: names of parties, Russian Empire](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ4401047%20wd%3AQ155820%20wd%3AQ217009%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

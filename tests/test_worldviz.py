@@ -14,7 +14,7 @@ from pathlib import Path
 from unittest import mock
 
 from worldviz import build, check, due, htmltext, inbox, merge, model, nightly, people, review, verify
-from worldviz.feeds import factbook, german_states, minerals, parties, presidents, trade, wikidata, worldbank
+from worldviz.feeds import factbook, german_states, minerals, parties, party_names, presidents, trade, wikidata, worldbank
 from worldviz.model import Page, Ref, holder, load, load_all, parse, render
 
 PAGE = """---
@@ -691,6 +691,55 @@ class People(unittest.TestCase):
         for x in ("1940", "Town", "https://www.wikidata.org/wiki/Q2", "https://example.org/a", "https://example.org/w"):
             self.assertIn(x, shown)
         self.assertNotIn("<img", shown)
+
+
+class PartyNames(unittest.TestCase):
+    ENTRY = {"title": {"sv": "Moderaterna (Sverige)", "fi": "Maltillinen kokoomus"}, "native": {"sv": "Moderata samlingspartiet"}, "label": {"en": "Moderate Party", "sv": "Moderaterna"}}
+
+    def test_a_party_is_found_only_when_one_entry_fits(self):
+        found = {"Q1": {"Liberal Party of Canada"}, "Q2": {"Green Party"}, "Q3": {"Green Party"}}
+        self.assertEqual(party_names.choose("Liberal Party (LPC)", "Canada", found), "Q1")
+        self.assertEqual(party_names.choose("Green Party", "Canada", found), "")
+        self.assertEqual(party_names.choose("Liberal Democrats", "Canada", found), "")
+
+    def test_the_language_is_the_countrys_unless_the_entry_says_otherwise(self):
+        self.assertEqual(party_names.called(self.ENTRY, "sv"), [("sv", "Moderaterna")])
+        self.assertEqual(party_names.called(self.ENTRY, "fi sv?"), [("sv", "Moderaterna")])
+        self.assertEqual(party_names.called({"title": {"fr": "Les Verts", "de": "Grüne"}}, "de+fr"), [("de", "Grüne"), ("fr", "Les Verts")])
+        self.assertEqual(party_names.called({"title": {"fr": "Les Verts"}}, "nl? fr?"), [])
+
+    def test_a_name_in_the_wrong_letters_is_refused(self):
+        self.assertEqual(party_names.called({"title": {"el": "New Democracy"}, "label": {"el": "Νέα Δημοκρατία"}}, "el"), [("el", "Νέα Δημοκρατία")])
+
+    def test_marks_and_additions(self):
+        self.assertEqual(party_names.tidy('"Кыргызстан" партиясы'), '"Кыргызстан" партиясы')
+        self.assertEqual(party_names.tidy("«Голос»"), "Голос")
+        entry = {"title": {"hi": "भारतीय पार्टी (मार्क्सवादी)"}, "label": {"en": "Party of India (Marxist)"}}
+        self.assertEqual(party_names.called(entry, "hi"), [("hi", "भारतीय पार्टी (मार्क्सवादी)")])
+
+    def run_feed(self, p, title):
+        """One run for a page whose party is known, with this title on Wikipedia."""
+        with tempfile.TemporaryDirectory() as d, mock.patch.multiple(party_names, IDS=Path(d) / "ids.csv", KEPT=Path(d) / "names.json", LANGUAGES={"testland": "sv"}), \
+                mock.patch.object(party_names, "leaders_ids", return_value={("testland", "Moderate Party"): "Q1"}), \
+                mock.patch.object(party_names, "ask", return_value=[{"p": ("x/Q1", ""), "k": ("title", ""), "v": (title, "sv")}]):
+            return party_names.run([p], "2026-12-30")
+
+    def test_a_new_title_does_not_rename_a_party_by_itself(self):
+        p = page(PAGE.replace("[^a]: [A book]", """## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Bo New | Moderate Party |  |  | [^a] | agent |
+
+[^a]: [A book]"""))
+        self.run_feed(p, "Moderaterna")
+        self.assertEqual([r["Original name"] for r in p.tables["Party names"]], ["Moderaterna"])
+        notes = self.run_feed(p, "Nya Moderaterna")
+        self.assertEqual([r["Original name"] for r in p.tables["Party names"]], ["Moderaterna"])
+        self.assertTrue(any("Nya Moderaterna" in n for n in notes))
+        shown = build.table(p, "Leaders' parties", model.TABLES["Leaders' parties"], [list(r.values()) for r in p.tables["Leaders' parties"]])
+        self.assertIn('Moderate Party <small lang="sv" dir="auto">Moderaterna</small>', shown)
+        self.assertIn("a wikidata-party-names", shown)
 
 
 class Dates(unittest.TestCase):

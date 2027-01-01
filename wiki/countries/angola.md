@@ -79,6 +79,18 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Angolan National Liberation Front (FNLA) | 2 | 2022-08-24 |  | [^ipu-2022-08-24] | feed:ipu |
 | Parliament | Humanist Party of Angola (PHA) | 2 | 2022-08-24 |  | [^ipu-2022-08-24] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Popular Movement for the Liberation of Angola (MPLA) | Movimento Popular de Libertação de Angola | Portuguese | [^wikidata-party-names] | feed:party-names |
+| National Union for the Total Independence of Angola (UNITA) | União Nacional para a Independência Total de Angola | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Convergence Angola Salvation Wide-Electoral Coalition (Casa-CE) | Convergência Ampla de Salvação de Angola - Coligação Eleitoral | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Social Renewal Party (PRS) | Partido de Renovação Social | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Angolan National Liberation Front (FNLA) | Frente Nacional de Libertação de Angola | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Humanist Party of Angola (PHA) | Partido Humanista de Angola | Portuguese | [^wikidata-party-names] | feed:party-names |
+| MPLA | Movimento Popular de Libertação de Angola | Portuguese | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -298,3 +310,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-literacy]: [World Bank: Adult literacy, Angola](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=AO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Angola](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Angola](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AO) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Angola](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ28551%20wd%3AQ28699%20wd%3AQ1129430%20wd%3AQ1674856%20wd%3AQ907051%20wd%3AQ113624556%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22pt%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22pt%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

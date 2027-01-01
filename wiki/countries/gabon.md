@@ -107,6 +107,20 @@ A republic where the president leads the government. The office of prime ministe
 | Parliament | Union for Democracy and Social Integration (UDIS) - Gabonese Democratic Party (PDG) | 1 | 2018-10-06 | 2023-08-26 | [^ipu-2018-10-06] | feed:ipu |
 | Parliament | Union for the New Republic (UPNR) | 1 | 2018-10-06 | 2023-08-26 | [^ipu-2018-10-06] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Gabonese Democratic Party (PDG) | Parti démocratique gabonais | French | [^wikidata-party-names] | feed:party-names |
+| Rally for Gabon (RPG) | Rassemblement pour le Gabon | French | [^wikidata-party-names] | feed:party-names |
+| Circle of Liberal Reformers (CLR) | Cercle des libéraux réformateurs | French | [^wikidata-party-names] | feed:party-names |
+| Union for the new Republic (UPNR) | Union pour la nouvelle république | French | [^wikidata-party-names] | feed:party-names |
+| The Democrats (LD) | Les Démocrates | French | [^wikidata-party-names] | feed:party-names |
+| National Union (UN) | Union nationale | French | [^wikidata-party-names] | feed:party-names |
+| Union for the New Republic (UPNR) | Union pour la nouvelle république | French | [^wikidata-party-names] | feed:party-names |
+| Gabonese Democratic Party | Parti démocratique gabonais | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Union of Builders | Union démocratique des bâtisseurs | French | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -334,3 +348,4 @@ A republic where the president leads the government. The office of prime ministe
 [^worldbank-literacy]: [World Bank: Adult literacy, Gabon](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=GA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Gabon](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Gabon](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GA) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Gabon](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1762536%20wd%3AQ3419915%20wd%3AQ2945546%20wd%3AQ22074584%20wd%3AQ60750915%20wd%3AQ22080862%20wd%3AQ134311805%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

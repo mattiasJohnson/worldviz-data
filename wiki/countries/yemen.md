@@ -85,6 +85,16 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 | Parliament | Nasserite Unionist Popular Organization | 3 | 2003-04-27 |  | [^ipu-2003-04-27] | feed:ipu |
 | Parliament | Arab Baath Socialist Party | 2 | 2003-04-27 |  | [^ipu-2003-04-27] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| General People's Congress (GPC) | حزب المؤتمر الشعبي العام | Arabic | [^wikidata-party-names] | feed:party-names |
+| Yemeni Congregation for Reform (Islah) | التجمع اليمني للإصلاح | Arabic | [^wikidata-party-names] | feed:party-names |
+| Yemeni Socialist Party | الحزب الاشتراكي اليمني | Arabic | [^wikidata-party-names] | feed:party-names |
+| Arab Baath Socialist Party | حزب البعث | Arabic | [^wikidata-party-names] | feed:party-names |
+| General People's Congress | حزب المؤتمر الشعبي العام | Arabic | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -265,3 +275,4 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 [^worldbank-literacy]: [World Bank: Adult literacy, Yemen](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=YE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Yemen](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=YE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Yemen](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=YE) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Yemen](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1460677%20wd%3AQ285388%20wd%3AQ1149512%20wd%3AQ797513%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

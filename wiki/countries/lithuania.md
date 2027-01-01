@@ -175,6 +175,40 @@ A republic where the president and the government share executive power. The pri
 | Parliament | National Alliance (NS) | 1 | 2024-10-13 |  | [^ipu-2024-10-13] | feed:ipu |
 | Parliament | Freedom and Justice Party (PLT) | 1 | 2024-10-13 |  | [^ipu-2024-10-13] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Lithuanian Peasant and Green Union (LVZS) | Lietuvos valstiečių ir žaliųjų sąjunga | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Homeland Union - Lithuanian Christian Democrats (TS-LKD) | Tėvynės sąjunga-Lietuvos krikščionys demokratai | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Lithuanian Social Democratic Party (LSDP) | Lietuvos socialdemokratų partija | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Liberals Movement of the Republic of Lithuania (LRLS) | Liberalų sąjūdis | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Lithuanian Poles' Electoral Action (LLRA-KSS) | Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Order and Justice Party (PTT) | Tvarka ir teisingumas | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Labour Party (DP) | Darbo partija | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Lithuanian Green Party (LZS) | Lietuvos žaliųjų partija | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Freedom party (LP) | Laisvės partija | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Lithuanian Poles Electoral Action (LLRA) | Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Lithuanian Green Party (LŽS) | Lietuvos žaliųjų partija | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Political Party "The Dawn of Nemunas" (PPNA) | Nemuno aušra | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Union of Democrats “For Lithuania” (DSVL) | Demokratų sąjunga Vardan Lietuvos | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Liberals Movement of the Republic of Lithuania (LS) | Liberalų sąjūdis | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Lithuanian Farmers and Greens Union (LVŽS) | Lietuvos valstiečių ir žaliųjų sąjunga | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| National Alliance (NS) | Nacionalinis susivienijimas | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Lithuanian Nationalist and Republican Union | Lietuvos tautininkų ir respublikonų sąjunga | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Lithuanian Christian Democrats | Lietuvos krikščionys demokratai | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Lithuanian Popular Peasants' Union | Lietuvos valstiečių liaudininkų sąjunga | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Lithuanian Farmers and Greens Union | Lietuvos valstiečių ir žaliųjų sąjunga | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Communist Party of the Soviet Union | Коммунистическая партия Советского Союза | Russian | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party of Lithuania | Lietuvos socialdemokratų partija | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Party of National Progress | Tautos pažangos partija | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Lithuanian Democratic Party | Lietuvių demokratų partija | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Peasant Union | Lietuvos valstiečių sąjunga | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Lithuanian Christian Democratic Party | Lietuvos krikščionių demokratų partija | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Homeland Union | Tėvynės sąjunga-Lietuvos krikščionys demokratai | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Sąjūdis | Lietuvos Persitvarkymo Sąjūdis | Lithuanian | [^wikidata-party-names] | feed:party-names |
+| Democratic Labour Party of Lithuania | Lietuvos demokratinė darbo partija | Lithuanian | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -400,3 +434,4 @@ A republic where the president and the government share executive power. The pri
 [^worldbank-literacy]: [World Bank: Adult literacy, Lithuania](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=LT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Lithuania](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Lithuania](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LT) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Lithuania](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ285817%20wd%3AQ81556%20wd%3AQ4362%20wd%3AQ1466907%20wd%3AQ1357218%20wd%3AQ81517%20wd%3AQ1142007%20wd%3AQ15977776%20wd%3AQ64252730%20wd%3AQ124472979%20wd%3AQ110966457%20wd%3AQ97216079%20wd%3AQ1819977%20wd%3AQ977089%20wd%3AQ6648410%20wd%3AQ79854%20wd%3AQ29266%20wd%3AQ29472%20wd%3AQ12663491%20wd%3AQ3896751%20wd%3AQ163734%20wd%3AQ63755%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22lt%22%2C%20%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22lt%22%2C%20%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

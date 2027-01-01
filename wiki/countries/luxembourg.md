@@ -117,6 +117,19 @@ A grand duchy where the prime minister leads the government.[^power] The grand d
 | Parliament | Pirate Party (PIRATEN) | 3 | 2023-10-08 |  | [^ipu-2023-10-08] | feed:ipu |
 | Parliament | The Left (DÉI LÉNK) | 2 | 2023-10-08 |  | [^ipu-2023-10-08] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Christian Social People's Party (CSV) | Chrëschtlech-Sozial Vollekspartei | Luxembourgish | [^wikidata-party-names] | feed:party-names |
+| Socialist Workers' Party (POSL/LSAP) | Lëtzebuerger Sozialistesch Aarbechterpartei | Luxembourgish | [^wikidata-party-names] | feed:party-names |
+| Democratic Party (PD/DP) | Demokratesch Partei | Luxembourgish | [^wikidata-party-names] | feed:party-names |
+| Alternative Democratic Reform Party (ADR) | Alternativ Demokratesch Reformpartei | Luxembourgish | [^wikidata-party-names] | feed:party-names |
+| Pirate Party (PIRATEN) | Piratepartei Lëtzebuerg | Luxembourgish | [^wikidata-party-names] | feed:party-names |
+| Christian Social People's Party | Chrëschtlech-Sozial Vollekspartei | Luxembourgish | [^wikidata-party-names] | feed:party-names |
+| Liberal League | Liberal Liga | Luxembourgish | [^wikidata-party-names] | feed:party-names |
+| Democratic Party | Demokratesch Partei | Luxembourgish | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -330,3 +343,4 @@ A grand duchy where the prime minister leads the government.[^power] The grand d
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Luxembourg](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=LU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Luxembourg](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Luxembourg](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LU) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Luxembourg](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1344670%20wd%3AQ1070311%20wd%3AQ1029792%20wd%3AQ339280%20wd%3AQ3079953%20wd%3AQ1863697%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22lb%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22lb%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

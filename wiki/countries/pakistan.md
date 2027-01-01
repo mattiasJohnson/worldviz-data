@@ -180,6 +180,41 @@ A federal republic with a parliamentary government,[^republic] where the head of
 | Parliament | National Party | 1 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
 | Parliament | Pashtoonkhwa Milli Awami Party (PMAP) | 1 | 2024-02-08 |  | [^ipu-2024-02-08] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Pakistan Muslim League (PML-N) | پاکستان مسلم لیگ (ن) | Urdu | [^wikidata-party-names] | feed:party-names |
+| Pakistan People's Party Parliamentarians (PPPP) | پاکستان پیپلز پارٹی پارلیمنٹیرینز | Urdu | [^wikidata-party-names] | feed:party-names |
+| Pakistan Tehreek-e-Insaf (PTI) | پاکستان تحریک انصاف | Urdu | [^wikidata-party-names] | feed:party-names |
+| Jamiat Ulama-e-Islam (F) (JUI-F) | جمیعت علمائے اسلام | Urdu | [^wikidata-party-names] | feed:party-names |
+| Pakistan Muslim League (Functional) | پاکستان مسلم لیگ (ف) | Urdu | [^wikidata-party-names] | feed:party-names |
+| Pashtoonkhwa Milli Awami Party (PMAP) | پشتونخوا ملی عوامی پارٹی | Urdu | [^wikidata-party-names] | feed:party-names |
+| Jamaat-e-Islami Pakistan (JIP) | جماعت اسلامی پاکستان | Urdu | [^wikidata-party-names] | feed:party-names |
+| Pakistan Muslim League | پاکستان مسلم لیگ | Urdu | [^wikidata-party-names] | feed:party-names |
+| Qaumi Watan Party (Sherpao) | قومی وطن پارٹی | Urdu | [^wikidata-party-names] | feed:party-names |
+| National Party | نیشنل پارٹی | Urdu | [^wikidata-party-names] | feed:party-names |
+| Awami Muslim League Pakistan (AMLP) | عوامی مسلم لیگ پاکستان | Urdu | [^wikidata-party-names] | feed:party-names |
+| Awami Jamhuri Ittehad Pakistan (AJIP) | عوامی جمہوری اتحاد پاکستان | Urdu | [^wikidata-party-names] | feed:party-names |
+| Awami National Party (ANP) | عوامی نیشنل پارٹی | Urdu | [^wikidata-party-names] | feed:party-names |
+| Balochistan National Party (Awami) | بلوچستان نیشنل پارٹی | Urdu | [^wikidata-party-names] | feed:party-names |
+| All Pakistan Muslim League (APML) | آل پاکستان مسلم لیگ | Urdu | [^wikidata-party-names] | feed:party-names |
+| Pakistan Muslim League-Nawaz (PML-N) | پاکستان مسلم لیگ (ن) | Urdu | [^wikidata-party-names] | feed:party-names |
+| Muttahida Majlis-e-Amal Pakistan (MMAP) | متحدہ مجلس عمل | Urdu | [^wikidata-party-names] | feed:party-names |
+| Muttahida Quami Movement Pakistan (MQMP) | متحدہ قومی موومنٹ پاکستان | Urdu | [^wikidata-party-names] | feed:party-names |
+| Pakistan Muslim League (PML) | پاکستان مسلم لیگ | Urdu | [^wikidata-party-names] | feed:party-names |
+| Balochistan Awami Party (BAP) | بلوچستان عوامی پارٹی | Urdu | [^wikidata-party-names] | feed:party-names |
+| Balochistan National Party (BNP) | بلوچستان نیشنل پارٹی | Urdu | [^wikidata-party-names] | feed:party-names |
+| Grand Democratic Alliance (GDA) | گرینڈ ڈیموکریٹک الائنس | Urdu | [^wikidata-party-names] | feed:party-names |
+| Jamhoori Wattan Party (JWP) | جمہوری وطن پارٹی | Urdu | [^wikidata-party-names] | feed:party-names |
+| Republican Party | ریپبلکن پارٹی | Urdu | [^wikidata-party-names] | feed:party-names |
+| Pakistan People's Party | پاکستان پیپلز پارٹی | Urdu | [^wikidata-party-names] | feed:party-names |
+| Pakistan Muslim League – Quaid | پاکستان مسلم لیگ | Urdu | [^wikidata-party-names] | feed:party-names |
+| Pakistan Muslim League – Nawaz | پاکستان مسلم لیگ (ن) | Urdu | [^wikidata-party-names] | feed:party-names |
+| Muslim League | مسلم لیگ | Urdu | [^wikidata-party-names] | feed:party-names |
+| Pakistan Muslim League – Junejo | پاکستان مسلم لیگ (ج) | Urdu | [^wikidata-party-names] | feed:party-names |
+| Pakistan Tehreek-e-Insaf | پاکستان تحریک انصاف | Urdu | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -422,3 +457,4 @@ A federal republic with a parliamentary government,[^republic] where the head of
 [^worldbank-literacy]: [World Bank: Adult literacy, Pakistan](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Pakistan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Pakistan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Pakistan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ799577%20wd%3AQ7125678%20wd%3AQ284454%20wd%3AQ13211655%20wd%3AQ3065070%20wd%3AQ13212022%20wd%3AQ1475103%20wd%3AQ864345%20wd%3AQ3366388%20wd%3AQ13219795%20wd%3AQ3307120%20wd%3AQ13357969%20wd%3AQ659854%20wd%3AQ3130105%20wd%3AQ3130113%20wd%3AQ1410662%20wd%3AQ28129076%20wd%3AQ55604783%20wd%3AQ55757446%20wd%3AQ6146322%20wd%3AQ7314629%20wd%3AQ186591%20wd%3AQ6942926%20wd%3AQ7125640%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ur%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ur%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

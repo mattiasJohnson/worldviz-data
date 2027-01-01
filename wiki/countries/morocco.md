@@ -128,6 +128,32 @@ A monarchy where the king holds wide executive and legislative powers, above all
 | Parliament | Progress and Socialism Party (PPS) | 19 | 2026-09-23 |  | [^ipu-2026-09-23] | feed:ipu |
 | Parliament | Constitutional Union (UC) | 17 | 2026-09-23 |  | [^ipu-2026-09-23] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Justice and Development Party (PJD) | حزب العدالة والتنمية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Authenticity and Modernity Party (PAM) | حزب الأصالة والمعاصرة | Arabic | [^wikidata-party-names] | feed:party-names |
+| Istiqlal Party (PI) | حزب الاستقلال | Arabic | [^wikidata-party-names] | feed:party-names |
+| National Rally of Independents (RNI) | حزب التجمع الوطني للأحرار | Arabic | [^wikidata-party-names] | feed:party-names |
+| Popular Movement (MP) | حزب الحركة الشعبية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Socialist Union of Popular Forces (USFP) | حزب الاتحاد الاشتراكي للقوات الشعبية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Constitutional Union (UC) | حزب الاتحاد الدستوري | Arabic | [^wikidata-party-names] | feed:party-names |
+| Progress and Socialism Party (PPS) | حزب التقدم والاشتراكية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Democratic and Social Movement (MDS) | الحركة الديمقراطية والاجتماعية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Federation of the Democratic Left (FGD) | فدرالية اليسار الديمقراطي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Moroccan Green Left Party (PGVM) | حزب اليسار الأخضر | Arabic | [^wikidata-party-names] | feed:party-names |
+| Front of Democratic Forces (FFD) | جبهة القوى الديمقراطية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Unified Socialist Party (PSU) | الحزب الاشتراكي الموحد | Arabic | [^wikidata-party-names] | feed:party-names |
+| Istiqlal Party | حزب الاستقلال | Arabic | [^wikidata-party-names] | feed:party-names |
+| Front for the Defence of Constitutional Institutions | جبهة الدفاع عن المؤسسات الدستورية | Arabic | [^wikidata-party-names] | feed:party-names |
+| National Rally of Independents | حزب التجمع الوطني للأحرار | Arabic | [^wikidata-party-names] | feed:party-names |
+| Constitutional Union | حزب الاتحاد الدستوري | Arabic | [^wikidata-party-names] | feed:party-names |
+| Justice and Development Party | حزب العدالة والتنمية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Authenticity and Modernity Party | حزب الأصالة والمعاصرة | Arabic | [^wikidata-party-names] | feed:party-names |
+| National Union of Popular Forces | الاتحاد الوطني للقوات الشعبية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Socialist Union of Popular Forces | حزب الاتحاد الاشتراكي للقوات الشعبية | Arabic | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -332,3 +358,4 @@ A monarchy where the king holds wide executive and legislative powers, above all
 [^worldbank-literacy]: [World Bank: Adult literacy, Morocco](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=MA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Morocco](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Morocco](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MA) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Morocco](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1255232%20wd%3AQ784586%20wd%3AQ477273%20wd%3AQ1630297%20wd%3AQ1471276%20wd%3AQ2297130%20wd%3AQ3550065%20wd%3AQ1888857%20wd%3AQ3326668%20wd%3AQ2838048%20wd%3AQ3366317%20wd%3AQ3088478%20wd%3AQ3366781%20wd%3AQ3088555%20wd%3AQ692325%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

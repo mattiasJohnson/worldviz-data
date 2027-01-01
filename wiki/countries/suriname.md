@@ -105,6 +105,23 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Alternative 2020 (A20) | 1 | 2025-05-25 |  | [^ipu-2025-05-25] | feed:ipu |
 | Parliament | Brotherhood and Unity in Politics (BEP) | 1 | 2025-05-25 |  | [^ipu-2025-05-25] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| National Democratic Party (NDP) | Nationale Democratische Partij | Dutch | [^wikidata-party-names] | feed:party-names |
+| A Combination | A-Combinatie | Dutch | [^wikidata-party-names] | feed:party-names |
+| Progressive Workers' and Farmers' Union (PALU) | Progressieve Arbeiders en Landbouwers Unie | Dutch | [^wikidata-party-names] | feed:party-names |
+| Party for Democracy and Development through Unity (DOE) | Democratie en Ontwikkeling in Eenheid | Dutch | [^wikidata-party-names] | feed:party-names |
+| Progressive Reform Party (VHP) | Vooruitstrevende Hervormings Partij | Dutch | [^wikidata-party-names] | feed:party-names |
+| General Liberation and Development Party (ABOP) | Algemene Bevrijdings- en Ontwikkelingspartij | Dutch | [^wikidata-party-names] | feed:party-names |
+| National Party of Suriname (NPS) | Nationale Partij Suriname | Dutch | [^wikidata-party-names] | feed:party-names |
+| Brotherhood and Unity in Politics (BEP) | Broederschap en Eenheid in de Politiek | Dutch | [^wikidata-party-names] | feed:party-names |
+| Alternative 2020 (A20) | Alternatief 2020 | Dutch | [^wikidata-party-names] | feed:party-names |
+| National Party of Suriname | Nationale Partij Suriname | Dutch | [^wikidata-party-names] | feed:party-names |
+| Progressive Reform Party | Vooruitstrevende Hervormings Partij | Dutch | [^wikidata-party-names] | feed:party-names |
+| National Democratic Party | Nationale Democratische Partij | Dutch | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -310,3 +327,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-literacy]: [World Bank: Adult literacy, Suriname](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Suriname](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Suriname](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SR) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Suriname](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ2420320%20wd%3AQ2130965%20wd%3AQ2411463%20wd%3AQ1916205%20wd%3AQ2188402%20wd%3AQ3634106%20wd%3AQ2564279%20wd%3AQ2011736%20wd%3AQ94812020%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22nl%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22nl%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

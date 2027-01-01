@@ -138,6 +138,38 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 | Parliament | Democratic and Social Union | 1 | 2019-10-06 | 2022-12-17 | [^ipu-2019-10-06] | feed:ipu |
 | Parliament | Popular Front | 1 | 2019-10-06 | 2022-12-17 | [^ipu-2019-10-06] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Nidaa Tounes | نداء تونس | Arabic | [^wikidata-party-names] | feed:party-names |
+| Ennahdha | حركة النهضة | Arabic | [^wikidata-party-names] | feed:party-names |
+| Free Patriotic Union (UPL) | الاتحاد الوطني الحر | Arabic | [^wikidata-party-names] | feed:party-names |
+| Afek Tounes | آفاق تونس | Arabic | [^wikidata-party-names] | feed:party-names |
+| Congress for the Republic (CPR) | المؤتمر من أجل الجمهورية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Democratic Current | حزب التيار الديمقراطي | Arabic | [^wikidata-party-names] | feed:party-names |
+| National Destourian Initiative party (Al Moubadara) | حزب المبادرة الوطنية الدستورية التونسية | Arabic | [^wikidata-party-names] | feed:party-names |
+| People's Movement | حركة الشعب | Arabic | [^wikidata-party-names] | feed:party-names |
+| Current of Love (Mahabba) | تيار المحبة | Arabic | [^wikidata-party-names] | feed:party-names |
+| Republican Party (Al Joumhouri) | الحزب الجمهوري | Arabic | [^wikidata-party-names] | feed:party-names |
+| Democratic Alliance | التحالف الديمقراطي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Farmers’ Voice party | حزب صوت الفلاحين | Arabic | [^wikidata-party-names] | feed:party-names |
+| Heart of Tunisia | حزب قلب تونس | Arabic | [^wikidata-party-names] | feed:party-names |
+| Free Destourian Party | الحزب الدستوري الحر | Arabic | [^wikidata-party-names] | feed:party-names |
+| Tahya Tounes (Long live Tunisia") | تحيا تونس | Arabic | [^wikidata-party-names] | feed:party-names |
+| Errahma | حزب الرحمة | Arabic | [^wikidata-party-names] | feed:party-names |
+| Republican People's Union | الاتحاد الشعبي الجمهوري | Arabic | [^wikidata-party-names] | feed:party-names |
+| Al-Badil Ettounsi Party | حزب البديل التونسي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Democratic and Social Union | الاتحاد الديمقراطي الاجتماعي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Neo Destour | الحزب الحر الدستوري الجديد | Arabic | [^wikidata-party-names] | feed:party-names |
+| Congress for the Republic | المؤتمر من أجل الجمهورية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Destour | الحزب الحر الدستوري | Arabic | [^wikidata-party-names] | feed:party-names |
+| Socialist Destourian Party | الحزب الاشتراكي الدستوري | Arabic | [^wikidata-party-names] | feed:party-names |
+| Ennahda | حركة النهضة | Arabic | [^wikidata-party-names] | feed:party-names |
+| Democratic Forum for Labour and Liberties | التكتل الديمقراطي من أجل العمل والحريات | Arabic | [^wikidata-party-names] | feed:party-names |
+| Democratic Constitutional Rally | التجمع الدستوري الديمقراطي | Arabic | [^wikidata-party-names] | feed:party-names |
+| Tahya Tounes | تحيا تونس | Arabic | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -337,3 +369,4 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 [^worldbank-literacy]: [World Bank: Adult literacy, Tunisia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=TN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Tunisia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Tunisia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TN) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Tunisia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ929717%20wd%3AQ692022%20wd%3AQ1328991%20wd%3AQ382146%20wd%3AQ1460650%20wd%3AQ17197994%20wd%3AQ1630286%20wd%3AQ3326655%20wd%3AQ1969819%20wd%3AQ3366675%20wd%3AQ12184848%20wd%3AQ18618885%20wd%3AQ67263863%20wd%3AQ18205783%20wd%3AQ64245468%20wd%3AQ70395486%20wd%3AQ12183912%20wd%3AQ29059550%20wd%3AQ65227859%20wd%3AQ1507590%20wd%3AQ587187%20wd%3AQ1232615%20wd%3AQ1371752%20wd%3AQ1137248%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

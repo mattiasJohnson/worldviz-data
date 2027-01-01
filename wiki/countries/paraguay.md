@@ -211,6 +211,23 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | National Democratic Conscience (CDN) | 2 | 2023-04-30 |  | [^ipu-2023-04-30] | feed:ipu |
 | Parliament | Beloved Fatherland Movement (Patria Querida", PPQ) | 1 | 2023-04-30 |  | [^ipu-2023-04-30] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| National Republican Association/Colorado Party (ANR) | Partido Colorado | Spanish | [^wikidata-party-names] | feed:party-names |
+| Authentic Radical Liberal Party (PLRA) | Partido Liberal Radical Auténtico | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Encounter Party (PEN) | Partido Encuentro Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Let's do (Hagamos) | Partido Político Hagamos | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Crusade Movement (CN) | Partido Cruzada Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Authentic Radical Liberal Party (PLRA) - Alliances | Partido Liberal Radical Auténtico | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Crusade Party (CN) | Partido Cruzada Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Colorado Party | Partido Colorado | Spanish | [^wikidata-party-names] | feed:party-names |
+| Authentic Radical Liberal Party | Partido Liberal Radical Auténtico | Spanish | [^wikidata-party-names] | feed:party-names |
+| Liberal Party | Partido Liberal | Spanish | [^wikidata-party-names] | feed:party-names |
+| Revolutionary Febrerista Party | Partido Revolucionario Febrerista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Patriotic Alliance for Change | Alianza Patriótica para el Cambio | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -424,3 +441,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-literacy]: [World Bank: Adult literacy, Paraguay](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PY) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Paraguay](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PY) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Paraguay](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PY) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Paraguay](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ928949%20wd%3AQ2735114%20wd%3AQ5661540%20wd%3AQ112904255%20wd%3AQ60902519%20wd%3AQ6540713%20wd%3AQ1477511%20wd%3AQ1814544%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

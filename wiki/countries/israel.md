@@ -186,6 +186,40 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 | Parliament | Shas | 6 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
 | Parliament | Religious Zionism | 6 | 2026-10-27 |  | [^ipu-2026-10-27] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Likud | הליכוד | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Yesh Atid (There Is a Future) | יש עתיד | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Habayit Hayehudi (Jewish Home) | הבית היהודי | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Shas | מפלגת ש"ס | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Likud Yisrael Beitenu | הליכוד - ישראל ביתנו | Hebrew | [^wikidata-party-names] | feed:party-names |
+| United Torah Judaism (Yahadut Hatorah) | יהדות התורה | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Meretz | מרצ | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Blue and White | כחול לבן חוסן לישראל | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Israeli Labor | מפלגת העבודה הישראלית | Hebrew | [^wikidata-party-names] | feed:party-names |
+| United Right | איחוד מפלגות הימין | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Yisrael Beiteinu | ישראל ביתנו | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Yemina | ימינה | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Yesh Atid | יש עתיד | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Religious Zionism | הציונות הדתית | Hebrew | [^wikidata-party-names] | feed:party-names |
+| New hope | תקווה חדשה | Hebrew | [^wikidata-party-names] | feed:party-names |
+| United Arab List | הרשימה הערבית המאוחדת | Hebrew | [^wikidata-party-names] | feed:party-names |
+| National Unity | המחנה הממלכתי | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Yashar! | ישר! | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Beyachad (Together) | ביחד | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Democratim (Democrats) | הדמוקרטים | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Ra’am | הרשימה הערבית המאוחדת | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Otzma Yehudit | עוצמה יהודית | Hebrew | [^wikidata-party-names] | feed:party-names |
+| General Zionists | הציונים הכלליים | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Mapai | מפא"י | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Alignment | המערך | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Israeli Labor Party | מפלגת העבודה הישראלית | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Kadima | קדימה | Hebrew | [^wikidata-party-names] | feed:party-names |
+| New Right | הימין החדש | Hebrew | [^wikidata-party-names] | feed:party-names |
+| Yashar | ישר! | Hebrew | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -398,3 +432,4 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 [^worldbank-literacy]: [World Bank: Adult literacy, Israel](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=IL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Israel](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Israel](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IL) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Israel](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ187009%20wd%3AQ622716%20wd%3AQ1530720%20wd%3AQ904635%20wd%3AQ2813338%20wd%3AQ1466053%20wd%3AQ239951%20wd%3AQ60198488%20wd%3AQ210703%20wd%3AQ61794646%20wd%3AQ514442%20wd%3AQ65967237%20wd%3AQ105427043%20wd%3AQ104073895%20wd%3AQ249078%20wd%3AQ113516842%20wd%3AQ136306684%20wd%3AQ139567027%20wd%3AQ126948059%20wd%3AQ46559%20wd%3AQ1887828%20wd%3AQ1453052%20wd%3AQ2579409%20wd%3AQ39655%20wd%3AQ60226041%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22he%22%2C%20%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22he%22%2C%20%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

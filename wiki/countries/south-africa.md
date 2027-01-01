@@ -134,6 +134,13 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Pan Africanist Congress (PAC) | 1 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
 | Parliament | Al Jama'ah | 1 | 2019-05-08 | 2024-05-29 | [^ipu-2019-05-08] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Democratic Alliance (DA) | Demokratiese Alliansie | Afrikaans | [^wikidata-party-names] | feed:party-names |
+| National Party | Nasionale Party | Afrikaans | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -378,3 +385,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-literacy]: [World Bank: Adult literacy, South Africa](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=ZA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, South Africa](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=ZA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, South Africa](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ZA) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, South Africa](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ761877%20wd%3AQ740718%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22af%22%2C%20%22zu%22%2C%20%22xh%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22af%22%2C%20%22zu%22%2C%20%22xh%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

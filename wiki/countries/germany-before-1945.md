@@ -79,6 +79,17 @@ Germany as an empire until 1918, then a republic, and from 1933 a dictatorship u
 | Gustav Stresemann | German People's Party | 1918 | 1929 | [^wikidata-parties] | feed:parties |
 | Lutz Graf Schwerin von Krosigk | Nazi Party | 1937-01-30 | 1945-10-10 | [^wikidata-parties] | feed:parties |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Centre Party | Deutsche Zentrumspartei | German | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party of Germany | Sozialdemokratische Partei Deutschlands | German | [^wikidata-party-names] | feed:party-names |
+| German People's Party | Deutsche Volkspartei | German | [^wikidata-party-names] | feed:party-names |
+| German Democratic Party | Deutsche Demokratische Partei | German | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic Union of Germany | Christlich Demokratische Union Deutschlands | German | [^wikidata-party-names] | feed:party-names |
+| Nazi Party | Nationalsozialistische Deutsche Arbeiterpartei | German | [^wikidata-party-names] | feed:party-names |
+
 [^wilhelm]: [Wikipedia: Wilhelm II](https://en.wikipedia.org/wiki/Wilhelm_II) "In March 1890, the young Kaiser dismissed longtime Chancellor Otto von Bismarck and assumed direct control over his nation's policies" (checked 2026-12-23 by agent)
 [^wilhelm-end]: [Wikipedia: Wilhelm II](https://en.wikipedia.org/wiki/Wilhelm_II) "By August 1916, his broad delegation of power gave rise to a de facto military dictatorship that dominated the country's policies in his place for the rest of the conflict." (checked 2026-12-23 by agent)
 [^army-rule]: [Wikipedia: Paul von Hindenburg](https://en.wikipedia.org/wiki/Paul_von_Hindenburg) "he and his deputy, General Erich Ludendorff , took advantage of Kaiser Wilhelm II 's immense delegation of authority to the Supreme Army Command to establish a de facto military dictatorship" (checked 2026-12-23 by agent)
@@ -95,3 +106,4 @@ Germany as an empire until 1918, then a republic, and from 1933 a dictatorship u
 [^ebert-start]: [Wikipedia: Friedrich Ebert](https://en.wikipedia.org/wiki/Friedrich_Ebert) "Head of the Council of the People's Deputies De facto 9 November 1918 – 13 February 1919" (checked 2026-12-23 by agent)
 [^effective]: [Wikipedia: Weimar Constitution](https://en.wikipedia.org/wiki/Weimar_Constitution) "signed the Weimar Constitution on 11 August 1919, and it became effective on the 14th" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Germany before 1945](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ161084%20wd%3AQ2646%20wd%3AQ70581%20wd%3AQ57159%20wd%3AQ57158%20wd%3AQ77156%20wd%3AQ77179%20wd%3AQ103955%20wd%3AQ77183%20wd%3AQ60909%20wd%3AQ155398%20wd%3AQ150552%20wd%3AQ57133%20wd%3AQ57136%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-31 by feed:parties)
+[^wikidata-party-names]: [Wikidata: names of parties, Germany before 1945](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ157537%20wd%3AQ49768%20wd%3AQ316533%20wd%3AQ328195%20wd%3AQ49762%20wd%3AQ7320%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22de%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22de%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

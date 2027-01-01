@@ -195,6 +195,23 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Innovation and Unity Party (PINU) | 2 | 2025-11-30 |  | [^ipu-2025-11-30] | feed:ipu |
 | Parliament | Christian Democratic Party of Honduras (DC) | 1 | 2025-11-30 |  | [^ipu-2025-11-30] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| National Party (PN) | Partido Nacional de Honduras | Spanish | [^wikidata-party-names] | feed:party-names |
+| Liberty and Refoundation Party (LIBRE) | Libertad y Refundación | Spanish | [^wikidata-party-names] | feed:party-names |
+| Liberal Party (PL) | Partido Liberal de Honduras | Spanish | [^wikidata-party-names] | feed:party-names |
+| Honduran Patriotic Alliance | Partido Alianza Patriótica Hondureña | Spanish | [^wikidata-party-names] | feed:party-names |
+| Party of Democratic Unification (UD) | Unificación Democrática | Spanish | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic Party of Honduras (DC) | Partido Demócrata Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Anti-Corruption Party (PAC) | Partido Anticorrupción | Spanish | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic Party of Honduras (PDCH) | Partido Demócrata Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Innovation and Unity Party (PINU) | Partido Innovación y Unidad | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Party of Honduras | Partido Nacional de Honduras | Spanish | [^wikidata-party-names] | feed:party-names |
+| Liberal Party of Honduras | Partido Liberal de Honduras | Spanish | [^wikidata-party-names] | feed:party-names |
+| Liberty and Refoundation | Libertad y Refundación | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -392,3 +409,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-literacy]: [World Bank: Adult literacy, Honduras](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=HN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Honduras](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=HN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Honduras](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=HN) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Honduras](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1579466%20wd%3AQ970952%20wd%3AQ538272%20wd%3AQ18335842%20wd%3AQ5255838%20wd%3AQ2689839%20wd%3AQ7140524%20wd%3AQ6036212%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

@@ -110,6 +110,27 @@ A republic where the prime minister and cabinet govern.[^power]
 | Parliament | Resni.ca | 5 | 2026-03-22 |  | [^ipu-2026-03-22] | feed:ipu |
 | Parliament | Representatives of ethnic minorities | 2 | 2026-03-22 |  | [^ipu-2026-03-22] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Slovenian Democratic Party (SDS) | Slovenska demokratska stranka | Slovenian | [^wikidata-party-names] | feed:party-names |
+| List of Marjan Sarec (LMS) | Lista Marjana Šarca | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Social Democrats (SD) | Socialni demokrati | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Modern Centre Party (SMC ) | Stranka modernega centra | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Party of Alenka Bratusek (STRANKA AB) | Stranka Alenke Bratušek | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Democratic Party of Pensioners of Slovenia (DeSUS) | Demokratična stranka upokojencev Slovenije | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Slovenian National Party (SNS) | Slovenska nacionalna stranka | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Freedom Movement (SVOBODA) | Gibanje Svoboda | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Democrats | Demokrati. Anžeta Logarja | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Social Democrats | Socialni demokrati | Slovenian | [^wikidata-party-names] | feed:party-names |
+| New Slovenia | Nova Slovenija | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Liberal Democracy of Slovenia | Liberalna demokracija Slovenije | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Slovenian Democratic Party | Slovenska demokratska stranka | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Modern Centre Party | Stranka modernega centra | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Movement for Justice and Development | Gibanje za pravičnost in razvoj | Slovenian | [^wikidata-party-names] | feed:party-names |
+| Freedom Movement | Gibanje Svoboda | Slovenian | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -332,3 +353,4 @@ A republic where the prime minister and cabinet govern.[^power]
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Slovenia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=SI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Slovenia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Slovenia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SI) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Slovenia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ526294%20wd%3AQ53678274%20wd%3AQ917211%20wd%3AQ17118212%20wd%3AQ17061458%20wd%3AQ1113577%20wd%3AQ1049922%20wd%3AQ106704283%20wd%3AQ131279103%20wd%3AQ1258564%20wd%3AQ1258672%20wd%3AQ6926672%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22sl%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22sl%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

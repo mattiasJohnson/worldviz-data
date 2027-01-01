@@ -101,6 +101,14 @@ A principality where the prince holds most of the power to govern.[^power] The m
 | Parliament | Monégasque Union (UM) | 1 | 2018-02-11 | 2023-02-05 | [^ipu-2018-02-11] | feed:ipu |
 | Parliament | Monegasque National Union - l’Union | 24 | 2023-02-05 |  | [^ipu-2023-02-05] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Monaco Horizon (HM) | Horizon Monaco | French | [^wikidata-party-names] | feed:party-names |
+| Monégasque Union (UM) | Union monégasque | French | [^wikidata-party-names] | feed:party-names |
+| Monegasque National Union - l’Union | Union nationale monégasque | French | [^wikidata-party-names] | feed:party-names |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -197,3 +205,4 @@ A principality where the prince holds most of the power to govern.[^power] The m
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Monaco](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=MC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Monaco](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Monaco](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MC) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Monaco](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ19604424%20wd%3AQ2053150%20wd%3AQ116693824%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
