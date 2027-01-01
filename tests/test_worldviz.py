@@ -504,8 +504,9 @@ class Reading(unittest.TestCase):
 
     def test_what_the_search_finds_is_on_the_page_it_leads_to(self):
         pages = load_all()
-        found = build.index(pages, {"wiki_url": "/wiki/", "files": "/wiki/"})
-        ids = [set(re.findall(r'id="([^"]+)"', build.body(p))) for p in pages]
+        cfg = {"wiki_url": "/wiki/", "map_url": "/", "files": "/wiki/", "source_url": ""}
+        found = build.index(pages, cfg)
+        ids = [set(re.findall(r'id="([^"]+)"', build.article(p, cfg, [], []))) for p in pages]
         self.assertGreater(len(found["facts"]), 1000)
         self.assertEqual([f for f in found["facts"] if f[3] not in ids[f[0]]], [])
 

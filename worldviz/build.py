@@ -435,7 +435,7 @@ def index(pages: list[Page], cfg: dict) -> dict:
     names = {p.slug: p.name for p in pages}
     facts = []
     for n, p in enumerate(pages):
-        facts += [[n, name, f"{p.name}, in {' and '.join(langs)}", "names"] for name, _, langs, _ in place_names(p, rows(p, "Names"))]
+        facts += [[n, name, f"its name in {' and '.join(langs)}", "names"] for name, _, langs, _ in place_names(p, rows(p, "Names"))]
         seen: dict[tuple, dict] = {}
         for section in ("Head of government", "Head of state", "Real power"):
             for r in reversed(p.tables.get(section, [])):
