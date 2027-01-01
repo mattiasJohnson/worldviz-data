@@ -99,7 +99,7 @@ def own_line(page: Page) -> str:
     if not found:
         return ""
     wait = "" if all(trusted(page, r) for r in found) else " wait"
-    return f'<p class="own{wait}">' + ", ".join(f'<span><bdi lang="{esc(code)}">{esc(n)}</bdi> <small>({esc(" and ".join(langs))})</small></span>' for n, code, langs, _ in place_names(page, found)) + " " \
+    return f'<p id="names" class="own{wait}">' + ", ".join(f'<span><bdi lang="{esc(code)}">{esc(n)}</bdi> <small>({esc(" and ".join(langs))})</small></span>' for n, code, langs, _ in place_names(page, found)) + " " \
         + mark(list(dict.fromkeys(i for r in found for i in refs_in(r["Ref"]))), found[0]["By"]) + "</p>"
 
 
@@ -435,7 +435,7 @@ def index(pages: list[Page], cfg: dict) -> dict:
     names = {p.slug: p.name for p in pages}
     facts = []
     for n, p in enumerate(pages):
-        facts += [[n, name, f"{p.name}, in {' and '.join(langs)}", ""] for name, _, langs, _ in place_names(p, rows(p, "Names"))]
+        facts += [[n, name, f"{p.name}, in {' and '.join(langs)}", "names"] for name, _, langs, _ in place_names(p, rows(p, "Names"))]
         seen: dict[tuple, dict] = {}
         for section in ("Head of government", "Head of state", "Real power"):
             for r in reversed(p.tables.get(section, [])):
