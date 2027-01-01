@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import shutil
 import time
 import urllib.error
@@ -9,7 +10,8 @@ import urllib.request
 from pathlib import Path
 
 LONGEST_WAIT = 90
-AGENT = "WorldViz-updater/1.0 (open geopolitics wiki; Python urllib)"
+# Wikimedia lets a program fetch many photos only when it says where it comes from: WORLDVIZ_AGENT can hold that.
+AGENT = os.environ.get("WORLDVIZ_AGENT") or "WorldVizBot/1.0 (open geopolitics wiki)"
 
 
 def get(url: str, accept: str = "*/*", tries: int = 3, form: dict | None = None) -> bytes:

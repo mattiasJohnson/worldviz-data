@@ -55,6 +55,15 @@ The `Real power` table says who really rules, which can differ from the formal o
 - `Party positions` says where a party of a leader in office stands today: `far left`, `left`, `centre-left`, `centre`, `centre-right`, `right`, `far right`, or a span such as `centre to centre-left`. It is a judgement, so use the source's own words and quote them. Leave it out when sources disagree, when a party rejects the scale, and where only one party is allowed.
 - `Party` must be spelled the same in both tables.
 
+## Leaders' own pages
+
+`build` makes a page for every leader from the country pages and the files in `people/`. There is no text to write: never add a biography.
+
+- `python3 -m worldviz people` fetches when they were born and died, and a photo, from Wikidata and Wikimedia Commons. It is not part of the nightly update, because anyone can change a photo there. Look at every new photo and at each line it prints, and let the owner approve them.
+- To correct a line in `people/facts.csv` or `people/photos.csv`, change it and put `agent` under `by`. Leave `file` and `picture` empty for somebody who should have no photo.
+- `people/ids.csv` says which person on Wikidata is meant where the name alone does not settle it, such as `Charles I`.
+- Only free licences, and always with the photographer's name. `check` refuses the rest.
+
 ## Disputed places
 
 Say who controls a place and who claims it, and source both. Do not say who is right.

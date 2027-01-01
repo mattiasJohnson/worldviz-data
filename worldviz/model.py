@@ -103,6 +103,7 @@ class Page:
     tables: dict[str, list[dict]] = field(default_factory=dict)
     refs: dict[str, Ref] = field(default_factory=dict)
     problems: list[str] = field(default_factory=list)
+    people: dict[str, str] = field(default_factory=dict)  # a leader's name on this page: where that leader's own page is. Filled in by `build`.
 
     @property
     def slug(self) -> str:

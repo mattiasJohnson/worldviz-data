@@ -12,9 +12,10 @@ from datetime import date
 
 from ..check import before
 from ..merge import STILL_FRESH, merge
-from ..model import DELEGATES, ROOT, Page, Ref
+from ..model import ROOT, Page, Ref
 from ..net import get_json
-from .wikidata import KNOWN, ODD, day, name, names
+from ..people import identify
+from .wikidata import ODD, day, names
 
 LIST = ROOT / "cache" / "wikidata-parties.json"
 OFFICES = ("Head of state", "Head of government", "Real power")
@@ -81,17 +82,8 @@ def during(terms: list[dict], member: list[dict]) -> tuple[list[dict], bool]:
 
 def run(pages, today: str) -> list[str]:
     notes: list[str] = []
-    known = json.loads(KNOWN.read_text(encoding="utf-8")) if KNOWN.exists() else {}
-    who: dict[tuple[str, str], str] = {}  # (page, name on that page) -> Wikidata's number
     pages = [p for p in pages if p.kind == "country" and p.meta.get("wikidata")]
-    for page in pages:
-        called: dict[str, set] = {}
-        for q, (title, label) in known.items():
-            if n := name({"title": title, "label": label}, page.name):
-                called.setdefault(n, set()).add(q)
-        for r in (r for s in OFFICES for r in page.tables.get(s, []) if r["Name"] not in DELEGATES):
-            if len(called.get(r["Name"], ())) == 1:  # two people with one name: better none than the wrong one
-                who[page.slug, r["Name"]] = next(iter(called[r["Name"]]))
+    who = identify(pages)
     if not who:
         return notes
     found, on = asked(sorted(set(who.values())), today)

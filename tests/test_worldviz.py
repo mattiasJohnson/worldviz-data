@@ -13,7 +13,7 @@ from http.server import ThreadingHTTPServer
 from pathlib import Path
 from unittest import mock
 
-from worldviz import build, check, due, htmltext, inbox, merge, model, nightly, review, verify
+from worldviz import build, check, due, htmltext, inbox, merge, model, nightly, people, review, verify
 from worldviz.feeds import factbook, german_states, minerals, parties, presidents, trade, wikidata, worldbank
 from worldviz.model import Page, Ref, holder, load, load_all, parse, render
 
@@ -364,7 +364,7 @@ class Parties(unittest.TestCase):
         p.meta["wikidata"] = "Q1"
         p.tables["Leaders' parties"] = [{"Name": "Bo New", "Party": "Independent", "From": "2016", "To": "", "Ref": "[^a]", "By": "agent"}]
         with mock.patch.object(parties, "asked", return_value=({"Q2": [self.m("Q3")]}, "2026-02-02")), mock.patch.object(parties, "names", return_value={"Q3": {"title": "Greens"}}), \
-                mock.patch.object(parties, "KNOWN", mock.Mock(exists=lambda: True, read_text=lambda **k: '{"Q2": ["Bo New", "Bo New"]}')):
+                mock.patch.object(people, "KNOWN", mock.Mock(exists=lambda: True, read_text=lambda **k: '{"Q2": ["Bo New", "Bo New"]}')):
             parties.run([p], "2026-02-02")
         self.assertEqual([r["Party"] for r in p.tables["Leaders' parties"]], ["Independent"])
 
@@ -662,6 +662,35 @@ class Due(unittest.TestCase):
         self.assertEqual(due.offices([p], ["1"], "2026-01-01"), [])
         p.meta["to"] = "1991"
         self.assertEqual(due.offices([p], ["999"], "2026-01-01"), [])
+
+
+class People(unittest.TestCase):
+    FACTS = [{"id": "Q2", "born": "1940", "born in": "Town", "died": "", "retrieved": "2026-01-01", "by": "feed:wikidata"}]
+
+    def files(self, **given):
+        return mock.patch.multiple(people, read=lambda f, home=None: given.get(f[:-4], []), everyone=lambda pages: {("testland", "Bo New"): "Q2"})
+
+    def test_only_free_photos_with_somebody_to_credit(self):
+        for licence, author, fine in (("CC BY-SA 4.0", "Ann", True), ("CC BY 3.0 de", "Ann", True), ("CC BY-SA 4.0", "", False), ("Public domain", "", True), ("CC BY-NC 4.0", "Ann", False), ("Fair use", "Ann", False), ("", "Ann", False)):
+            self.assertEqual(people.usable({"licence": licence, "author": author}), fine, licence)
+
+    def test_answers_that_differ_are_not_used(self):
+        self.assertEqual((people.one({"1940"}), people.one({"1940", "1941"}), people.one(set())), ("1940", "", ""))
+
+    def test_an_office_held_after_death_looks_wrong(self):
+        with self.files(facts=[{**self.FACTS[0], "died": "1980"}]):
+            wrong, odd = people.check([page()], Path("/nowhere"))
+        self.assertEqual(wrong, [])
+        self.assertIn("Bo New", odd[0])
+
+    def test_a_leader_page_holds_each_office_once_and_its_sources(self):
+        with self.files(facts=self.FACTS):
+            (l,) = build.leaders([page()])
+        self.assertEqual([(o["from"], o["as"]) for o in l["offices"]], [("1990-05-01", ["Real power", "Head of government"])])
+        shown = build.leader_page(l, {"wiki_url": "/wiki/", "files": "/wiki/"})
+        for x in ("1940", "Town", "https://www.wikidata.org/wiki/Q2", "https://example.org/a", "https://example.org/w"):
+            self.assertIn(x, shown)
+        self.assertNotIn("<img", shown)
 
 
 class Dates(unittest.TestCase):

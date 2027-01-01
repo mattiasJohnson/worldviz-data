@@ -52,6 +52,13 @@ def cmd_update(a) -> int:
     return 1 if failed else 0
 
 
+def cmd_people(a) -> int:
+    from . import people
+    for n in people.update(load_all(), date.today().isoformat(), a.photos):
+        print("look at:", n)
+    return 0
+
+
 def cmd_verify(a) -> int:
     results = verify.verify(load_all(), a.country)
     bad = [r for r in results if r[2] != "ok"]
@@ -133,6 +140,8 @@ def main() -> int:
     u = s.add_parser("update", help="fetch the public databases")
     u.add_argument("feeds", nargs="*", metavar="feed", help=", ".join(FEEDS))
     u.add_argument("--country", action="append", help="only this page, such as sweden")
+    h = s.add_parser("people", help="fetch when leaders were born and died, and their photos, from Wikidata and Commons")
+    h.add_argument("--photos", type=int, default=10**6, help="at most this many new photos")
     v = s.add_parser("verify", help="open every quoted source and look for the quote")
     v.add_argument("country", nargs="?")
     r = s.add_parser("review", help="say whether a change may publish without a person")

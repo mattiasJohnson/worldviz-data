@@ -9,11 +9,14 @@ import os
 import re
 import shutil
 import unicodedata
+import urllib.parse
 from datetime import date
 from pathlib import Path
 
+from . import people
 from .feeds import worldbank
-from .model import DATA, DELEGATES, LEADER, ROOT, TABLES, Page, cells, key_countries, load_all, refs_in
+from .feeds.wikidata import KNOWN, name as plain_name
+from .model import DATA, DELEGATES, LEADER, ROOT, TABLES, Page, Ref, cells, key_countries, load_all, refs_in
 
 # The website's own files live in a repository of their own, which normally sits beside this one.
 VIEW = Path(os.environ.get("WORLDVIZ_VIEW") or next((p for n in ("WorldViz", "worldviz") if (p := ROOT.parent / n / "view").is_dir()), ROOT.parent / "WorldViz" / "view"))
@@ -181,6 +184,8 @@ def table(page: Page, section: str, head: list[str], found: list[list[str]]) -> 
             v = f"Whoever is {DELEGATES[v].lower()}" + (f", now {now}" if now else "")
         if h == "To" and ongoing and not v:
             v = "now"
+        if h in ("Name", "Winner") and v in page.people:
+            return f'<td><a href="{esc(page.people[v])}">{esc(v)}</a></td>'
         return f"<td{' class=d' if DAY.fullmatch(v) else ''}{f' title={chr(34)}{exact}{chr(34)}' if exact and exact not in v else ''}>{inline(v)}</td>"
 
     trs, used = [], set()
@@ -268,6 +273,100 @@ def article(page: Page, cfg: dict, states: list[Page], regions: list[Page]) -> s
     return f'<p class="crumbs">{crumbs}</p><header>{picture(page, cfg)}{title}</h1>{on_map}</header>{jump}{rest}{footnotes(page)}{history(page, cfg)}'
 
 
+# ---- a page for every leader: nothing but facts from the tables
+
+def leaders(pages: list[Page]) -> list[dict]:
+    """Everybody in an office on these pages whom Wikidata knows, with what the pages say about them. Only facts that may be on the map."""
+    facts, photos = ({r["id"]: r for r in people.read(f)} for f in ("facts.csv", "photos.csv"))
+    known = json.loads(KNOWN.read_text(encoding="utf-8")) if KNOWN.exists() else {}
+    found: dict[str, dict] = {}
+    who = people.everyone(pages)
+    for p in pages:
+        terms, party, won = office_rows(p), rows(p, "Leaders' parties"), rows(p, "Presidential elections")
+        for n in dict.fromkeys(r["name"] for rs in terms.values() for r in rs):
+            if not (q := who.get((p.slug, n))):
+                continue
+            l = found.setdefault(q, {"id": q, "called": [], "offices": [], "party": [], "won": [], "refs": {}, "fact": facts.get(q, {}), "photo": ph if (ph := photos.get(q)) and ph["file"] else None})
+            l["called"].append((p.slug, n))
+            held: dict[tuple, dict] = {}
+            for section, short in SHOWN.items():
+                for r in terms[short]:
+                    if r["name"] == n:
+                        h = held.setdefault((r["office"], r["from"], r["to"]), {"page": p, "office": r["office"], "from": r["from"], "to": r["to"], "as": [], "src": []})
+                        h["as"].append(section)
+                        h["src"] += [*r["src"], *r.get("why", [])]
+            l["offices"] += held.values()
+            l["party"] += [{"page": p, **r} for r in party if r["name"] == n and r["party"] not in [x["party"] for x in l["party"] if x["from"] == r["from"]]]
+            l["won"] += [{"page": p, **r} for r in won if r["winner"] == n]
+    for q, l in found.items():
+        names = [n for _, n in l["called"]]
+        l["name"] = max(dict.fromkeys(names), key=names.count)
+        if " " not in l["name"] and q in known:  # "Philippe" is enough on Belgium's page, but not on a page of his own
+            l["name"] = plain_name(dict(zip(("title", "label"), known[q]))) or l["name"]
+    same: dict[str, list] = {}
+    for l in found.values():
+        same.setdefault(anchor(l["name"]), []).append(l)
+    for slug, ls in same.items():
+        for l in ls:
+            l["slug"] = slug if len(ls) == 1 and slug else f"{slug}-{l['id'].lower()}"
+    return list(found.values())
+
+
+def credit(photo: dict) -> str:
+    return ", ".join(filter(None, (photo["author"], photo["licence"])))
+
+
+def leader_page(l: dict, cfg: dict) -> str:
+    page = Page(Path(l["slug"] + ".md"), {}, [])
+
+    def src(p: Page, ids: list[str]) -> str:
+        """The sign for these sources, which are footnotes on the country's page and get a list of their own here."""
+        for i in ids:
+            r = p.refs[i]
+            page.refs.setdefault(f"{p.slug}-{i}", Ref(f"{p.slug}-{i}", r.title, r.url, r.quote, r.checked, r.by))
+        return f'<td class="i">{mark(list(dict.fromkeys(f"{p.slug}-{i}" for i in ids)))}</td>'
+
+    def grid(title: str, head: list[str], body: list[str]) -> str:
+        return f'<h2 id="{anchor(title)}">{title}</h2><div class="scroll"><table><thead><tr>' + "".join(f"<th>{h}</th>" for h in head) + "<th></th></tr></thead><tbody>" + "".join(f"<tr>{b}</tr>" for b in body) + "</tbody></table></div>" if body else ""
+
+    td = lambda v: f"<td{' class=d' if DAY.fullmatch(v) else ''}>{esc(v)}</td>"
+    several = len({o["page"].slug for o in l["offices"]}) > 1  # with one country, the line above the name already says which
+    at = lambda p: f'<td><a href="{esc(cfg["wiki_url"])}{p.slug}/">{esc(p.name)}</a></td>' if several else ""
+    where = ["Country"] if several else []
+    newest = lambda rs, k: sorted(rs, key=lambda r: r[k], reverse=True)
+    f, ph, known = l["fact"], l["photo"], ""
+    if any(f.get(k) for k in ("born", "born in", "died")):
+        page.refs["wikidata"] = Ref("wikidata", f"Wikidata: {l['name']}", f"https://www.wikidata.org/wiki/{l['id']}", "", f["retrieved"], f["by"])
+        known = "".join(f"<tr><th>{t}</th><td>{esc(v)}</td><td class=\"i\">{mark(['wikidata'], f['by'])}</td></tr>" for t, v in (("Born", f["born"]), ("Birthplace", f["born in"]), ("Died", f["died"])) if v)
+    role = lambda o: ", ".join(dict.fromkeys(s for s in o["as"])).replace(", Head", ", head")
+    offices = grid("Offices", [*where, "Office", "Counts as", "From", "To"], [at(o["page"]) + td(o["office"]) + td(role(o)) + td(o["from"]) + td(o["to"] or "now") + src(o["page"], o["src"]) for o in newest(l["offices"], "from")])
+    won = grid("Presidential elections won", ["Date", *where], [td(r["date"]) + at(r["page"]) + src(r["page"], r["src"]) for r in newest(l["won"], "date")])
+    party = grid("Party", ["Party", "From", "To"], [td(r["party"]) + td(r["from"]) + td(r["to"]) + src(r["page"], r["src"]) for r in newest(l["party"], "from")])
+    figure = ""
+    if ph:
+        file = "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(ph["file"].replace(" ", "_"))
+        licence = f'<a href="{esc(ph["licence url"])}">{esc(ph["licence"])}</a>' if ph["licence url"].startswith("http") else esc(ph["licence"])
+        figure = f'<figure><img src="{esc(cfg["files"])}photos/{esc(ph["picture"])}" alt="{esc(l["name"])}"><figcaption><a href="{esc(file)}">Photo</a>: {esc(ph["author"]) + ", " if ph["author"] else ""}{licence}</figcaption></figure>'
+    first = newest(l["offices"], "from")[0]["page"]
+    return (f'<p class="crumbs"><a href="{esc(cfg["wiki_url"])}">Wiki</a> › <a href="{esc(cfg["wiki_url"])}{first.slug}/">{esc(first.name)}</a></p><div class="leader">{figure}<div><h1>{esc(l["name"])}</h1>'
+            + (f"<table>{known}</table>" if known else "") + f"</div></div>{offices}{won}{party}{footnotes(page)}")
+
+
+def leaders_now(states: list[Page], by_page: dict, cfg: dict) -> str:
+    """Who leads each country today, with a photo where there is one."""
+    found: dict[str, tuple] = {}
+    for p in sorted((p for p in states if p.kind == "country" and not p.meta.get("to")), key=lambda p: anchor(p.name)):
+        now = {r["name"]: r for short in ("gov", "state", "real") for r in office_rows(p)[short] if not r["to"]}
+        for n, r in reversed(now.items()):
+            if l := by_page.get(p.slug, {}).get(n):
+                found.setdefault(l["slug"], (l, r["office"], []))[2].append(p.name)
+    out = []
+    for l, office, places in found.values():  # one monarch can reign in fifteen countries
+        img = f'<img src="{esc(cfg["files"])}photos/{esc(l["photo"]["picture"])}" alt="" loading="lazy">' if l["photo"] else "<i></i>"
+        out.append(f'<li><a href="{esc(cfg["wiki_url"])}leaders/{l["slug"]}/">{img}<span><b>{esc(l["name"])}</b><small>{esc(places[0]) if len(places) == 1 else f"{len(places)} countries"}{", " + esc(office) if office else ""}</small></span></a></li>')
+    return f'<h1>Leaders today</h1><p>Heads of state, heads of government and whoever holds real power. Search above for anybody who held one of these offices before.</p><ul class="list faces">{"".join(out)}</ul>'
+
+
 def listing(pages: list[Page], cfg: dict) -> str:
     flag = lambda p: f'<img src="{esc(cfg["files"])}flags/{esc(p.meta["flag"])}.svg" alt="" loading="lazy">' if p.meta.get("flag") else ""
     return '<ul class="list">' + "".join(f'<li><a href="{esc(cfg["wiki_url"])}{p.slug}/">{flag(p)}{esc(p.name)}</a></li>' for p in sorted(pages, key=lambda p: anchor(p.name))) + "</ul>"
@@ -283,7 +382,7 @@ def front(states: list[Page], regions: list[Page], pairs: list[Page], other: lis
 
 
 def index(pages: list[Page], cfg: dict) -> dict:
-    """What the search looks through. `facts` holds [page, words, what it is, where on the page]."""
+    """What the search looks through. `facts` holds [page, words, what it is, where on the page, or the address of a leader's page]."""
     kinds = {"country": "Country", "territory": "Territory", "region": "Region", "relation": "Relations"}
     names = {p.slug: p.name for p in pages}
     facts = []
@@ -295,7 +394,7 @@ def index(pages: list[Page], cfg: dict) -> dict:
                     s = seen.setdefault((r["Name"],), {"office": r["Office"] or section, "section": section, "terms": []})
                     if s["section"] == section:
                         s["terms"].insert(0, (r["From"][:4], (r["To"] or "now")[:4]))
-        facts += [[n, name, f"{s['office']}, " + ", ".join(a if a == z else f"{a}–{z}" for a, z in s["terms"]), f"{anchor(s['section'])}-{anchor(name)}"] for (name,), s in seen.items()]
+        facts += [[n, name, f"{s['office']}, " + ", ".join(a if a == z else f"{a}–{z}" for a, z in s["terms"]), p.people[name].removeprefix(cfg["wiki_url"]) if name in p.people else f"{anchor(s['section'])}-{anchor(name)}"] for (name,), s in seen.items()]
         seats = p.tables.get("Parliament", [])
         last = {r["Chamber"]: r["From"] for r in seats}
         facts += [[n, r["Party"], f"{r['Seats']} seat{'' if r['Seats'] == '1' else 's'}, {r['Chamber']}", f"parliament-{anchor(r['Chamber'])}"] for r in seats if r["From"] == last[r["Chamber"]]]
@@ -323,7 +422,7 @@ def shell(title: str, inner: str, cfg: dict, slug: str = "") -> str:
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>{esc(title)} · {esc(cfg['title'])}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="{files}favicon.svg"><link rel="stylesheet" href="{files}wiki.css">{script}</head>
-<body><nav><a href="{esc(cfg['map_url'])}"><b>{esc(cfg['title'])}</b> Map</a><a href="{esc(cfg['wiki_url'])}">All pages</a></nav><main>{inner}</main>
+<body><nav><a href="{esc(cfg['map_url'])}"><b>{esc(cfg['title'])}</b> Map</a><a href="{esc(cfg['wiki_url'])}">All pages</a><a href="{esc(cfg['wiki_url'])}leaders/">Leaders</a></nav><main>{inner}</main>
 <footer>Tap <span class="s">i</span> beside a fact to see its source. Borders come from CShapes 2.0 and party seats from the Inter-Parliamentary Union, both under
 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. This site is free and carries no ads.</footer></body></html>
 """
@@ -375,7 +474,15 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
         "disputed": (d := rows(disputed, "Disputed places")), "disputedSources": sources(disputed, d),
     }
     every = states + regions
-    write(dist / "data/leaders.json", {p.slug: {**(o := {**office_rows(p), "won": rows(p, "Presidential elections"), "votes": votes(p), "party": rows(p, "Leaders' parties"), "stands": rows(p, "Party positions"), **({"governed": rows(p, "Governed by")} if p.kind == "territory" else {})}), "src": sources(p, [r for rs in o.values() for r in rs])} for p in every})
+    who = leaders(every)
+    by_page: dict[str, dict[str, dict]] = {}  # {page: {name on that page: leader}}
+    for l in who:
+        for slug, called in l["called"]:
+            by_page.setdefault(slug, {})[called] = l
+    for p in every:
+        p.people = {n: f"{cfg['wiki_url']}leaders/{l['slug']}/" for n, l in by_page.get(p.slug, {}).items()}
+    write(dist / "data/leaders.json", {p.slug: {**(o := {**office_rows(p), "won": rows(p, "Presidential elections"), "votes": votes(p), "party": rows(p, "Leaders' parties"), "stands": rows(p, "Party positions"), **({"governed": rows(p, "Governed by")} if p.kind == "territory" else {})}), "src": sources(p, [r for rs in o.values() for r in rs]),
+                                        "people": {n: [l["slug"], *([l["photo"]["picture"], credit(l["photo"])] if l["photo"] else [])] for n, l in by_page.get(p.slug, {}).items()}} for p in every})
     for section, name in (("Parliament", "parties"), ("Resources", "resources"), ("Upcoming elections", "elections"), ("People", "groups"), ("Trade", "trade"), ("Memberships", "alliances"), ("Basics", "basics")):
         write(dist / f"data/{name}.json", {p.slug: {"rows": r, "src": sources(p, r)} for p in every if (r := rows(p, section))})
     own = by_hand(every)
@@ -391,12 +498,18 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
     write(dist / "data/index.json", {**index_data, "files": name_by_content(dist / "data")})
 
     wiki = dist / "wiki"
+    for l in who:
+        write(wiki / "leaders" / l["slug"] / "index.html", shell(l["name"], leader_page(l, cfg), cfg))
+    write(wiki / "leaders" / "index.html", shell("Leaders today", leaders_now(states, by_page, cfg), cfg))
     for p in pages:
         write(wiki / p.slug / "index.html", shell(p.name, article(p, cfg, states, regions), cfg, p.slug))
     write(wiki / "index.html", shell("Wiki", front(states, regions, pairs, [disputed], cfg), cfg))
     write(wiki / "pages.json", index([*states, *regions, *pairs, disputed], cfg))
     for f in ("wiki.css", "wiki.js", "flag.js", "favicon.svg"):
         shutil.copy(view / f, wiki / f)
+    if (people.HOME / "photos").is_dir():
+        for folder in (dist, wiki):
+            shutil.copytree(people.HOME / "photos", folder / "photos")
     for d in ("flags", "fonts"):
         if (view / d).is_dir():
             shutil.copytree(view / d, wiki / d)
