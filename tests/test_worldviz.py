@@ -679,6 +679,10 @@ class People(unittest.TestCase):
         with mock.patch.object(people, "get_json", return_value=answer):
             self.assertFalse(people.usable(people.licences(["A.jpg"])["A.jpg"]))
 
+    def test_the_credit_is_a_name(self):
+        for text, name in (("Unknown author Unknown author", "Unknown author"), ("A_b_1.jpg : Steiner, Egon derivative work: Roy 12 ( talk )", "Steiner, Egon; changed by Roy 12"), ("Ann Lee, ann@example.org", "Ann Lee")):
+            self.assertEqual(people.person(text), name)
+
     def test_answers_that_differ_are_not_used(self):
         self.assertEqual((people.one({"1940"}), people.one({"1940", "1941"}), people.one(set())), ("1940", "", ""))
 

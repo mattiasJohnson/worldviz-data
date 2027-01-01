@@ -62,6 +62,7 @@ The `Real power` table says who really rules, which can differ from the formal o
 - `python3 -m worldviz people` fetches when they were born and died, and a photo, from Wikidata and Wikimedia Commons. It is not part of the nightly update, because anyone can change a photo there. Look at every new photo and at each line it prints, and let the owner approve them.
 - To correct a line in `people/facts.csv` or `people/photos.csv`, change it and put `agent` under `by`. Leave `file` and `picture` empty for somebody who should have no photo.
 - `people/ids.csv` says which person on Wikidata is meant where the name alone does not settle it, such as `Charles I`.
+- Leave out a picture where the leader is hard to pick out, and statues, coins, police photos and home-made drawings.
 - Only free licences, and always with the photographer's name. `check` refuses the rest.
 
 ## Disputed places

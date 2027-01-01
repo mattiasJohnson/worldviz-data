@@ -111,6 +111,15 @@ def words(text: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<(style|script)\b.*?</\1>|<[^>]+>", " ", text, flags=re.S))).strip(" .,")
 
 
+def person(text: str) -> str:
+    """Who to credit, without what Commons adds around the name, and without anybody's address."""
+    text = re.sub(r"\b(?:mailto:)?[\w.+-]+@[\w-]+\.[\w.]+", "", text)
+    text = re.sub(r"(?:File:)?[^:]{3,140}\.(?:jpe?g|png|tiff?|gif) ?: (?=\S)", "", text, flags=re.I)
+    text = re.sub(r"\( ?(?:talk)? ?\)", "", text)
+    text = re.sub(r"(\bunknown(?: author)?)(?: unknown(?: author)?)+\b(?: or not provided)?", r"\1", text, flags=re.I)
+    return re.sub(r"\s+", " ", text.replace(" derivative work:", "; changed by")).strip(" .,;")
+
+
 def licences(files: list[str]) -> dict[str, dict]:
     """{file: {author, licence, licence url, small}} for the files on Commons, whatever their licence."""
     out = {}
@@ -126,7 +135,7 @@ def licences(files: list[str]) -> dict[str, dict]:
             info = p["imageinfo"][0]
             m = {k: words(str(x["value"])) for k, x in (info.get("extmetadata") or {}).items()}  # Commons sends [] when there is nothing
             out[was.get(p["title"], p["title"]).removeprefix("File:")] = {
-                "author": m.get("Attribution") or m.get("Artist", ""), "licence": m.get("LicenseShortName", ""), "licence url": m.get("LicenseUrl", ""), "small": info.get("thumburl", "").split("?")[0].replace("//thumb.", "//upload.")}
+                "author": person(m.get("Attribution") or m.get("Artist", "")), "licence": m.get("LicenseShortName", ""), "licence url": m.get("LicenseUrl", ""), "small": info.get("thumburl", "").split("?")[0].replace("//thumb.", "//upload.")}
     return out
 
 
@@ -226,6 +235,8 @@ def check(pages: list[Page], home: Path | None = None) -> tuple[list[str], list[
         listed.add(r["picture"])
         if r["picture"] not in kept:
             bad.append(f"people/photos.csv: {r['picture']} is not in people/photos")
+        if len(r["author"]) > 200 or re.search(r"\w@[\w-]+\.\w", r["author"]):
+            bad.append(f"people/photos.csv: {r['id']} should have only a name under 'author'")
         if not usable(r):
             bad.append(f"people/photos.csv: {r['id']} has no licence that allows it here, or nobody to credit")
     return bad + [f"people/photos/{f} is not in people/photos.csv" for f in sorted(kept - listed)], odd

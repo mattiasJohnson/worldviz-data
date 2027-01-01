@@ -362,7 +362,7 @@ def leaders_now(states: list[Page], by_page: dict, cfg: dict) -> str:
                 found.setdefault(l["slug"], (l, r["office"], []))[2].append(p.name)
     out = []
     for l, office, places in found.values():  # one monarch can reign in fifteen countries
-        img = f'<img src="{esc(cfg["files"])}photos/{esc(l["photo"]["picture"])}" alt="" loading="lazy">' if l["photo"] else "<i></i>"
+        img = f'<img src="{esc(cfg["files"])}photos/{esc(l["photo"]["picture"])}" alt="" loading="lazy">' if l["photo"] else f'<i>{esc("".join(w[0] for w in (l["name"].split()[0], l["name"].split()[-1])))}</i>'
         out.append(f'<li><a href="{esc(cfg["wiki_url"])}leaders/{l["slug"]}/">{img}<span><b>{esc(l["name"])}</b><small>{esc(places[0]) if len(places) == 1 else f"{len(places)} countries"}{", " + esc(office) if office else ""}</small></span></a></li>')
     return f'<h1>Leaders today</h1><p>Heads of state, heads of government and whoever holds real power. Search above for anybody who held one of these offices before.</p><ul class="list faces">{"".join(out)}</ul>'
 
