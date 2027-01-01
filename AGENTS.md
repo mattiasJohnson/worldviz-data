@@ -61,6 +61,16 @@ The `Real power` table says who really rules, which can differ from the formal o
 
 `Names` gives the name of a country, territory or region in its own languages, from Wikidata. `LANGUAGES` in `worldviz/feeds/place_names.py` says which languages count, and `FIRST` which kind of name to use where the usual one does not fit. To correct one name, replace the row with your own and your own source. A new territory or region needs a line in `ENTRIES` there.
 
+## The site in Swedish
+
+Every page is also built in Swedish, from the same tables. Never translate a wiki page: the tables, introductions and quotes stay in English, and `swedish/` holds the words the build puts in their place.
+
+- `swedish/words.csv` holds places, offices, notes, topics, languages and the wiki's own texts. `swedish/names.csv` holds parties and people. Fill in `page` only when a word means something else on that page, such as `Premier` in one country.
+- `python3 -m worldviz swedish` lists what has no Swedish word. Much of it is right as it is, such as `Uganda` and most names. A word that is missing shows in English and stops nothing.
+- After adding a country, an office, a party or a note, add its Swedish word. Languages, peoples and religions are written without a capital: the build adds it.
+- Use the name that Swedish Wikipedia or Swedish news uses, and leave it out when there is none. Never make up a party's name.
+- The map's own buttons and labels are in `view/sv.json` in the website's repository.
+
 ## Leaders' own pages
 
 `build` makes a page for every leader from the country pages and the files in `people/`. There is no text to write: never add a biography.

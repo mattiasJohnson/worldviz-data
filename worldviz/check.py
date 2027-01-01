@@ -170,6 +170,6 @@ def check_all(pages: list[Page]) -> tuple[list[str], list[str]]:
             if a.meta.get("map") == b.meta.get("map"):
                 if a.meta.get("from", "") < (b.meta.get("to") or "9999") and b.meta.get("from", "") < (a.meta.get("to") or "9999"):
                     errors.append(f"{a.path.name} and {b.path.name} claim the same shape at the same time")
-    from . import people  # it reads dates with this module, so it is loaded here
+    from . import language, people  # it reads dates with this module, so it is loaded here
     wrong, odd = people.check(pages)
-    return errors + wrong, warnings + odd
+    return errors + wrong + language.check(), warnings + odd

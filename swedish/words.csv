@@ -1,0 +1,1749 @@
+kind,page,english,swedish,by
+certainty,,confirmed,bekräftat,agent
+certainty,,deadline,senaste möjliga dag,agent
+certainty,,expected,väntat,agent
+chamber,,Assembly,Församlingen,agent
+chamber,,Bundestag,Förbundsdagen,agent
+chamber,,Chamber of Deputies,Deputeradekammaren,agent
+chamber,,House of Representatives,Representanthuset,agent
+chamber,,Landtag,Lantdagen,agent
+chamber,,Legislative Assembly,Lagstiftande församlingen,agent
+chamber,,Legislative Yuan,Lagstiftande yuan,agent
+chamber,,National Assembly,Nationalförsamlingen,agent
+chamber,,National People's Congress,Nationella folkkongressen,agent
+chamber,,Parliament,Parlamentet,agent
+chamber,,Riksdag,Riksdagen,agent
+common,,Don't know/no answer,vet ej/inget svar,agent
+common,,Don't know/refused,vet ej/ville inte svara,agent
+common,,No answer,inget svar,agent
+common,,No response,inget svar,agent
+common,,None,ingen,agent
+common,,None or refused,ingen eller ville inte svara,agent
+common,,None or unspecified,ingen eller ej angivet,agent
+common,,None/unspecified,ingen/ej angivet,agent
+common,,Not applicable,ej tillämpligt,agent
+common,,Not declared,ej uppgivet,agent
+common,,Not declared/no answer,ej uppgivet/inget svar,agent
+common,,Not specified,ej angivet,agent
+common,,Not stated,ej uppgivet,agent
+common,,Objected to answering,ville inte svara,agent
+common,,Other,övriga,agent
+common,,Other and unaffiliated,övriga och utan tillhörighet,agent
+common,,Other and unspecified,övriga och ej angivet,agent
+common,,Other or none,övriga eller ingen,agent
+common,,Other or not stated,övriga eller ej uppgivet,agent
+common,,Other or unaffiliated,övriga eller utan tillhörighet,agent
+common,,Other or unspecified,övriga eller ej angivet,agent
+common,,Other/none/unspecified,övriga/ingen/ej angivet,agent
+common,,Other/not stated,övriga/ej uppgivet,agent
+common,,Other/unspecified,övriga/ej angivet,agent
+common,,Others,övriga,agent
+common,,Refused to answer,ville inte svara,agent
+common,,Undeclared or unknown,ej uppgivet eller okänt,agent
+common,,Undeclared/no answer,ej uppgivet/inget svar,agent
+common,,Unknown,okänt,agent
+common,,Unspecified,ej angivet,agent
+common,,Unspecified/no answer,ej angivet/inget svar,agent
+common,,Unspecified/none,ej angivet/ingen,agent
+common,,commerce,handel,agent
+common,,de facto official,officiellt i praktiken,agent
+common,,de jure official,officiellt enligt lag,agent
+common,,dominant,dominerande,agent
+common,,majority Sunni,majoritet sunni,agent
+common,,mostly Roman Catholic,mestadels romerska katoliker,agent
+common,,mostly Sunni,mestadels sunni,agent
+common,,official,officiellt,agent
+common,,official and national,officiellt och nationellt,agent
+common,,official language,officiellt språk,agent
+common,,official nationwide,officiellt i hela landet,agent
+common,,predominantly Evangelical Lutheran,främst evangelisk-lutherska,agent
+common,,predominantly Roman Catholic,främst romerska katoliker,agent
+common,,predominantly Shia,främst shia,agent
+common,,predominantly Sunni,främst sunni,agent
+common,,regional language,regionalt språk,agent
+common,,state language,statsspråk,agent
+common,,virtually all Sunni,nästan alla sunni,agent
+election,,Abgeordnetenhaus election,Val till Abgeordnetenhaus,agent
+election,,Bürgerschaft election,Val till Bürgerschaft,agent
+election,,Landtag election,Val till lantdagen,agent
+election,,Parliament,Parlamentsval,agent
+election,,President,Presidentval,agent
+election,,President and Parliament,Presidentval och parlamentsval,agent
+ethnic,,Afar,afarer,agent
+ethnic,,African,afrikaner,agent
+ethnic,,African descent,afrikansk härkomst,agent
+ethnic,,African/Black,afrikaner/svarta,agent
+ethnic,,Afro-Colombian,afrocolombianer,agent
+ethnic,,Afroecuadorian,afroecuadorianer,agent
+ethnic,,Akan,akan,agent
+ethnic,,Albanian,albaner,agent
+ethnic,,Albanians,albaner,agent
+ethnic,,American,amerikaner,agent
+ethnic,,Amhara,amharer,agent
+ethnic,,Andorran,andorraner,agent
+ethnic,,Arab,araber,agent
+ethnic,,Arab-Amazigh,araber och amazigher,agent
+ethnic,,Armenian,armenier,agent
+ethnic,,Asian,asiater,agent
+ethnic,,Asian Indian,indier,agent
+ethnic,,Assyrian,assyrier,agent
+ethnic,,Australian,australier,agent
+ethnic,,Australian Aboriginal,aboriginer,agent
+ethnic,,Austrian,österrikare,agent
+ethnic,,Avar,avarer,agent
+ethnic,,Aymara,aymara,agent
+ethnic,,Azerbaijani,azerbajdzjaner,agent
+ethnic,,Azeri,azerbajdzjaner,agent
+ethnic,,Bahraini,bahrainare,agent
+ethnic,,Bakongo,bakongo,agent
+ethnic,,Baloch,balucher,agent
+ethnic,,Baluch,balucher,agent
+ethnic,,Basque,basker,agent
+ethnic,,Belarusian,belarusier,agent
+ethnic,,Belgian,belgare,agent
+ethnic,,Bengali,bengaler,agent
+ethnic,,Bengali at least,"bengaler, minst",agent
+ethnic,,Berber,berber,agent
+ethnic,,Black,svarta,agent
+ethnic,,Black or African descent,svarta eller afrikansk härkomst,agent
+ethnic,,Bosniak,bosniaker,agent
+ethnic,,Bosniaks,bosniaker,agent
+ethnic,,Bosnian,bosnier,agent
+ethnic,,Bosnian and Herzegovinian,bosnier och hercegoviner,agent
+ethnic,,British,britter,agent
+ethnic,,Bulgarian,bulgarer,agent
+ethnic,,Burman,burmaner,agent
+ethnic,,Canadian,kanadensare,agent
+ethnic,,Chinese,kineser,agent
+ethnic,,Citizen,medborgare,agent
+ethnic,,Colombian,colombianer,agent
+ethnic,,Comoran,komorier,agent
+ethnic,,Creole,kreoler,agent
+ethnic,,Crimean Tatar,krimtatarer,agent
+ethnic,,Croat,kroater,agent
+ethnic,,Croatian,kroater,agent
+ethnic,,Czech,tjecker,agent
+ethnic,,Danish,danskar,agent
+ethnic,,Dominican,dominikaner,agent
+ethnic,,Dravidian,dravider,agent
+ethnic,,Dutch,nederländare,agent
+ethnic,,East Indian,östindier,agent
+ethnic,,East Indian/Indian,östindier/indier,agent
+ethnic,,Egyptian,egyptier,agent
+ethnic,,Emirati,emiratier,agent
+ethnic,,English,engelsmän,agent
+ethnic,,Estonian,ester,agent
+ethnic,,Ethnic Fijian,fijianer,agent
+ethnic,,Ethnic minorities,etniska minoriteter,agent
+ethnic,,European,européer,agent
+ethnic,,European and Mestizo,européer och mestiser,agent
+ethnic,,Fijian,fijianer,agent
+ethnic,,Filipino,filippinare,agent
+ethnic,,Finnish,finländare,agent
+ethnic,,First Nations,Kanadas ursprungsbefolkningar,agent
+ethnic,,Foreign,utländska medborgare,agent
+ethnic,,Foreign/other ethnic group,utländsk/annan etnisk grupp,agent
+ethnic,,Foreigner,utlänningar,agent
+ethnic,,French,fransmän,agent
+ethnic,,Fulani,fulani,agent
+ethnic,,Fulani (Peuhl),fulani (peuhl),agent
+ethnic,,Garifuna,garifuna,agent
+ethnic,,Georgian,georgier,agent
+ethnic,,German,tyskar,agent
+ethnic,,Greek,greker,agent
+ethnic,,Greenlandic,grönländare,agent
+ethnic,,Haitian,haitier,agent
+ethnic,,Han Chinese,hankineser,agent
+ethnic,,Hausa,hausa,agent
+ethnic,,Hazara,hazarer,agent
+ethnic,,Hispanic,spanskamerikaner,agent
+ethnic,,Hungarian,ungrare,agent
+ethnic,,Hutu,hutuer,agent
+ethnic,,I-Kiribati,kiribatier,agent
+ethnic,,I-Kiribati/mixed,kiribatier/blandad härkomst,agent
+ethnic,,ITaukei,fijianer,agent
+ethnic,,Icelandic,islänningar,agent
+ethnic,,Indian,indier,agent
+ethnic,,Indigenous,urfolk,agent
+ethnic,,Indigenous or migrant tribes,urfolk eller invandrade stammar,agent
+ethnic,,Indo-Aryan,indoarier,agent
+ethnic,,Indo-Fijian,indofijianer,agent
+ethnic,,Indonesian,indonesier,agent
+ethnic,,Inuit,inuiter,agent
+ethnic,,Iraqi,irakier,agent
+ethnic,,Irish,irländare,agent
+ethnic,,Italian,italienare,agent
+ethnic,,Japanese,japaner,agent
+ethnic,,Javanese,javaner,agent
+ethnic,,Jewish,judar,agent
+ethnic,,Jewish (of whom Israel-born),judar (varav födda i Israel),agent
+ethnic,,Jordanian,jordanier,agent
+ethnic,,Kazakh,kazaker,agent
+ethnic,,Khmer,khmerer,agent
+ethnic,,Kikuyu,kikuyu,agent
+ethnic,,Kinh (Viet),kinh (vietnameser),agent
+ethnic,,Korean,koreaner,agent
+ethnic,,Kurd,kurder,agent
+ethnic,,Kurdish,kurder,agent
+ethnic,,Kuwaiti,kuwaitier,agent
+ethnic,,Kyrgyz,kirgizer,agent
+ethnic,,Lao,laotier,agent
+ethnic,,Latvian,letter,agent
+ethnic,,Lebanese,libaneser,agent
+ethnic,,Libyan,libyer,agent
+ethnic,,Liechtensteiner,liechtensteinare,agent
+ethnic,,Lithuanian,litauer,agent
+ethnic,,Lur,lurer,agent
+ethnic,,Luxembourger,luxemburgare,agent
+ethnic,,Maasai,massajer,agent
+ethnic,,Macedonian,makedonier,agent
+ethnic,,Malagasy,malagasser,agent
+ethnic,,Malay,malajer,agent
+ethnic,,Maltese,malteser,agent
+ethnic,,Maori,maorier,agent
+ethnic,,Maya,mayafolk,agent
+ethnic,,Melanesian,melanesier,agent
+ethnic,,Mestico,mestiser,agent
+ethnic,,Mestizo,mestiser,agent
+ethnic,,Mestizo and White,mestiser och vita,agent
+ethnic,,Metis,métis,agent
+ethnic,,Micronesian,mikronesier,agent
+ethnic,,Mixed,blandad härkomst,agent
+ethnic,,Mixed and White,blandad härkomst och vita,agent
+ethnic,,Mixed race,blandad härkomst,agent
+ethnic,,Moldovan,moldaver,agent
+ethnic,,Mongol,mongoler,agent
+ethnic,,Montenegrin,montenegriner,agent
+ethnic,,Moravian,mährare,agent
+ethnic,,Moroccan,marockaner,agent
+ethnic,,Mulatto,mulatter,agent
+ethnic,,Mulatto or mixed,mulatter eller blandad härkomst,agent
+ethnic,,Māori,maorier,agent
+ethnic,,Native Hawaiian and other Pacific Islander,hawaiianer och andra från Stillahavsöarna,agent
+ethnic,,Nepali,nepaleser,agent
+ethnic,,Ni-Vanuatu,vanuatuer,agent
+ethnic,,Non-African,icke-afrikaner,agent
+ethnic,,Non-Jewish,icke-judar,agent
+ethnic,,Non-citizens,icke-medborgare,agent
+ethnic,,North African,nordafrikaner,agent
+ethnic,,North American,nordamerikaner,agent
+ethnic,,Norwegian,norrmän,agent
+ethnic,,Oromo,oromoer,agent
+ethnic,,Other African,andra afrikaner,agent
+ethnic,,Other Arab,andra araber,agent
+ethnic,,Other Asian,andra asiater,agent
+ethnic,,Other European,andra européer,agent
+ethnic,,Other Indigenous group,annat urfolk,agent
+ethnic,,Other Indigenous groups,andra urfolk,agent
+ethnic,,Other Pacific Islander,andra från Stillahavsöarna,agent
+ethnic,,Other White,andra vita,agent
+ethnic,,Other indigenous ethnic groups,andra urfolk,agent
+ethnic,,Other/foreign,andra/utländska,agent
+ethnic,,Other/stateless/unspecified,övriga/statslösa/ej angivet,agent
+ethnic,,Pacific Islander,folk från Stillahavsöarna,agent
+ethnic,,Pakistani,pakistanier,agent
+ethnic,,Palestinian,palestinier,agent
+ethnic,,Pashtun,pashtuner,agent
+ethnic,,Persian,perser,agent
+ethnic,,Polish,polacker,agent
+ethnic,,Polynesian,polynesier,agent
+ethnic,,Portuguese,portugiser,agent
+ethnic,,Predominantly Quechua or Aymara,främst quechua eller aymara,agent
+ethnic,,Predominantly Swazi,främst swazier,agent
+ethnic,,Punjabi,punjabier,agent
+ethnic,,Qirghiz,kirgizer,agent
+ethnic,,Quechua,quechua,agent
+ethnic,,Roma,romer,agent
+ethnic,,Romani,romer,agent
+ethnic,,Romanian,rumäner,agent
+ethnic,,Russian,ryssar,agent
+ethnic,,Sami,samer,agent
+ethnic,,Samoan,samoaner,agent
+ethnic,,Saudi,saudier,agent
+ethnic,,Scottish,skottar,agent
+ethnic,,Serb,serber,agent
+ethnic,,Serbian,serber,agent
+ethnic,,Serbs,serber,agent
+ethnic,,Sinhalese,singaleser,agent
+ethnic,,Slavic,slaver,agent
+ethnic,,Slovak,slovaker,agent
+ethnic,,Slovene,slovener,agent
+ethnic,,Slovenian,slovener,agent
+ethnic,,Somali,somalier,agent
+ethnic,,South Asian,sydasiater,agent
+ethnic,,South Korean,sydkoreaner,agent
+ethnic,,Spanish,spanjorer,agent
+ethnic,,Surinamese,surinameser,agent
+ethnic,,Swedish,svenskar,agent
+ethnic,,Swiss,schweizare,agent
+ethnic,,Syrian,syrier,agent
+ethnic,,Tajik,tadzjiker,agent
+ethnic,,Tamil,tamiler,agent
+ethnic,,Tartar,tatarer,agent
+ethnic,,Tatar,tatarer,agent
+ethnic,,Thai,thailändare,agent
+ethnic,,Tibetan,tibetaner,agent
+ethnic,,Tigray,tigreaner,agent
+ethnic,,Tigrinya,tigrinja,agent
+ethnic,,Tongan,tonganer,agent
+ethnic,,Tunisian,tunisier,agent
+ethnic,,Turk,turkar,agent
+ethnic,,Turkish,turkar,agent
+ethnic,,Turkman,turkmener,agent
+ethnic,,Turkmen,turkmener,agent
+ethnic,,Tutsi,tutsier,agent
+ethnic,,Tuvaluan,tuvaluaner,agent
+ethnic,,Twa,twa,agent
+ethnic,,Ukrainian,ukrainare,agent
+ethnic,,Uyghurs,uigurer,agent
+ethnic,,Uzbek,uzbeker,agent
+ethnic,,Venezuelan,venezolaner,agent
+ethnic,,Viet,viet (kinh),agent
+ethnic,,Vietnamese,vietnameser,agent
+ethnic,,Welsh,walesare,agent
+ethnic,,White,vita,agent
+ethnic,,White and Mestizo,vita och mestiser,agent
+ethnic,,White and non-Indigenous,vita och icke-urfolk,agent
+ethnic,,White or Mestizo,vita eller mestiser,agent
+ethnic,,Yazidi,yazidier,agent
+ethnic,,Yemeni,jemeniter,agent
+ethnic,,Yezidi,yazidier,agent
+ethnic,,Zulu,zuluer,agent
+fact,,Access to electricity,Tillgång till el,agent
+fact,,Active armed forces,Aktiva soldater,agent
+fact,,Adult literacy,Läskunnighet bland vuxna,agent
+fact,,Aged 65 and over,65 år och äldre,agent
+fact,,Aged under 15,Under 15 år,agent
+fact,,Area,Yta,agent
+fact,,Births per woman,Födda barn per kvinna,agent
+fact,,Capital,Huvudstad,agent
+fact,,Carbon dioxide per person,Koldioxid per person,agent
+fact,,Central government debt,Statsskuld,agent
+fact,,Electricity from bioenergy and other renewables,El från bioenergi och andra förnybara källor,agent
+fact,,Electricity from coal,El från kol,agent
+fact,,Electricity from gas,El från gas,agent
+fact,,Electricity from hydropower,El från vattenkraft,agent
+fact,,Electricity from nuclear,El från kärnkraft,agent
+fact,,Electricity from oil and other fossil fuels,El från olja och andra fossila bränslen,agent
+fact,,Electricity from solar,El från solkraft,agent
+fact,,Electricity from wind,El från vindkraft,agent
+fact,,Electricity made,Producerad el,agent
+fact,,Electricity used,Använd el,agent
+fact,,Energy from fossil fuels,Energi från fossila bränslen,agent
+fact,,"Energy imported, net","Importerad energi, netto",agent
+fact,,Energy use per person,Energianvändning per person,agent
+fact,,Exports of goods and services,Export av varor och tjänster,agent
+fact,,GDP,BNP,agent
+fact,,GDP at purchasing power parity,"BNP, köpkraftsjusterad",agent
+fact,,GDP growth,BNP-tillväxt,agent
+fact,,GDP per person,BNP per person,agent
+fact,,GDP per person at constant prices,BNP per person i fasta priser,agent
+fact,,GDP per person at purchasing power parity,"BNP per person, köpkraftsjusterad",agent
+fact,,Imports of goods and services,Import av varor och tjänster,agent
+fact,,Income from natural resources,Inkomster från naturresurser,agent
+fact,,Income or consumption inequality (Gini index),Ojämlikhet i inkomst eller konsumtion (Gini-index),agent
+fact,,Infant mortality,Spädbarnsdödlighet,agent
+fact,,Life expectancy at birth,Förväntad livslängd vid födseln,agent
+fact,,Living in towns and cities,Bor i städer och tätorter,agent
+fact,,Living on less than 3 international dollars a day (2021 PPP),Lever på mindre än 3 internationella dollar om dagen (2021 års köpkraft),agent
+fact,,Military spending,Militärutgifter,agent
+fact,,Net migration,Nettomigration,agent
+fact,,Nuclear warheads,Kärnstridsspetsar,agent
+fact,,Population,Befolkning,agent
+fact,,Population density,Befolkningstäthet,agent
+fact,,Population growth,Befolkningstillväxt,agent
+fact,,Unemployment,Arbetslöshet,agent
+fact,,Using the internet,Använder internet,agent
+fact,,"Value added by agriculture, forestry and fishing","Förädlingsvärde i jordbruk, skogsbruk och fiske",agent
+fact,,Value added by industry including construction,Förädlingsvärde i industrin inklusive byggande,agent
+fact,,Value added by manufacturing,Förädlingsvärde i tillverkningsindustrin,agent
+fact,,Value added by services,Förädlingsvärde i tjänstesektorn,agent
+group,,African Union,Afrikanska unionen,agent
+group,,Arab League,Arabförbundet,agent
+group,,Eurasian Economic Union,Eurasiska ekonomiska unionen,agent
+group,,European Union,Europeiska unionen,agent
+group,,Gulf Cooperation Council,Gulfstaternas samarbetsråd,agent
+group,,Shanghai Cooperation Organisation,Shanghaiorganisationen för samarbete,agent
+group,,Warsaw Pact,Warszawapakten,agent
+language,,Abkhaz,abchaziska,agent
+language,,Afar,afar,agent
+language,,Afghan Persian,afghansk persiska,agent
+language,,Afghan Persian or Dari,afghansk persiska eller dari,agent
+language,,Afrikaans,afrikaans,agent
+language,,Albanian,albanska,agent
+language,,Amharic,amhariska,agent
+language,,Arabic,arabiska,agent
+language,,Aramaic,arameiska,agent
+language,,Armenian,armeniska,agent
+language,,Asian languages,asiatiska språk,agent
+language,,Assamese,assamesiska,agent
+language,,Avar,avariska,agent
+language,,Aymara,aymara,agent
+language,,Azerbaijani,azerbajdzjanska,agent
+language,,Azeri,azerbajdzjanska,agent
+language,,Azeri and other Turkic dialects,azerbajdzjanska och andra turkspråkiga dialekter,agent
+language,,Bahasa Indonesia,indonesiska,agent
+language,,Bahasa Malaysia,malajiska,agent
+language,,Balochi,baluchiska,agent
+language,,Baluchi,baluchiska,agent
+language,,Bambara,bambara,agent
+language,,Bangla,bengali,agent
+language,,Basque,baskiska,agent
+language,,Belarusian,belarusiska,agent
+language,,Bemba,bemba,agent
+language,,Bengali,bengali,agent
+language,,Bhojpuri,bhojpuri,agent
+language,,Bislama,bislama,agent
+language,,Bokmal Norwegian,norskt bokmål,agent
+language,,Bosnian,bosniska,agent
+language,,Bulgarian,bulgariska,agent
+language,,Burmese,burmesiska,agent
+language,,Cantonese,kantonesiska,agent
+language,,Castilian,spanska (kastilianska),agent
+language,,Castilian Spanish,spanska (kastilianska),agent
+language,,Catalan,katalanska,agent
+language,,Cebuano,cebuano,agent
+language,,Central Kurdish,centralkurdiska,agent
+language,,Chamorro,chamorro,agent
+language,,Chechen,tjetjenska,agent
+language,,Chewa,chichewa,agent
+language,,Chinese,kinesiska,agent
+language,,Chinese dialects,kinesiska dialekter,agent
+language,,Chinese languages,kinesiska språk,agent
+language,,Chuukese,chuukesiska,agent
+language,,Circassian,tjerkessiska,agent
+language,,Comorian,komoriska,agent
+language,,Cook Islands Maori,cookmaori,agent
+language,,Creole,kreol,agent
+language,,Crimean Tatar,krimtatariska,agent
+language,,Croatian,kroatiska,agent
+language,,Czech,tjeckiska,agent
+language,,Danish,danska,agent
+language,,Dari,dari,agent
+language,,Dhivehi,divehi,agent
+language,,Dutch,nederländska,agent
+language,,Dzongkha,dzongkha,agent
+language,,English,engelska,agent
+language,,English only,endast engelska,agent
+language,,English widely spoken,engelska talas av många,agent
+language,,Estonian,estniska,agent
+language,,Ewe,ewe,agent
+language,,Faroese,färöiska,agent
+language,,Farsi,persiska,agent
+language,,Fiji Hindi,fijihindi,agent
+language,,Fijian,fijianska,agent
+language,,Fijian Hindi,fijihindi,agent
+language,,Filipino,filipino,agent
+language,,Finnish,finska,agent
+language,,Foreign,utländska språk,agent
+language,,French,franska,agent
+language,,French Creole,fransk kreol,agent
+language,,French or French Creole,franska eller fransk kreol,agent
+language,,French patois,fransk patois,agent
+language,,Frisian,frisiska,agent
+language,,Fula,fulani,agent
+language,,Fulani,fulani,agent
+language,,Fulfude,fulani,agent
+language,,Gagauz,gagauziska,agent
+language,,Galician,galiciska,agent
+language,,Ganda or Luganda,luganda,agent
+language,,Garifuna,garifuna,agent
+language,,Georgian,georgiska,agent
+language,,German,tyska,agent
+language,,Gilaki and Mazandarani,gilaki och mazandarani,agent
+language,,Gilbertese,kiribatiska,agent
+language,,Greek,grekiska,agent
+language,,Greenlandic,grönländska,agent
+language,,Guadeloupian Creole,guadeloupeansk kreol,agent
+language,,Guarani,guaraní,agent
+language,,Gujarati,gujarati,agent
+language,,Guyanese Creole,guyansk kreol,agent
+language,,Haitian Creole,haitisk kreol,agent
+language,,Hausa,hausa,agent
+language,,Hebrew,hebreiska,agent
+language,,Hindi,hindi,agent
+language,,Hiri Motu,hiri motu,agent
+language,,Hungarian,ungerska,agent
+language,,ITaukei,fijianska,agent
+language,,Icelandic,isländska,agent
+language,,Igbo,igbo,agent
+language,,Indian dialects,indiska dialekter,agent
+language,,Indian languages,indiska språk,agent
+language,,Indigenous,urfolksspråk,agent
+language,,Indigenous languages,urfolksspråk,agent
+language,,Indigenous only,endast urfolksspråk,agent
+language,,Indonesian,indonesiska,agent
+language,,Irish,iriska,agent
+language,,IsiNdebele or Ndebele,sydndebele,agent
+language,,IsiXhosa or Xhosa,xhosa,agent
+language,,IsiZulu or Zulu,zulu,agent
+language,,Italian,italienska,agent
+language,,Jamaican patois,jamaicansk patois,agent
+language,,Japanese,japanska,agent
+language,,Javanese,javanesiska,agent
+language,,Kannada,kannada,agent
+language,,Kazakh,kazakiska,agent
+language,,Khmer,khmer,agent
+language,,Kikongo,kikongo,agent
+language,,Kinyarwanda,kinyarwanda,agent
+language,,Kiribati,kiribatiska,agent
+language,,Kirundi,kirundi,agent
+language,,Kiswahili,swahili,agent
+language,,Kiswahili or Swahili,swahili,agent
+language,,Korean,koreanska,agent
+language,,Kosrean,kosraeanska,agent
+language,,Kurdish,kurdiska,agent
+language,,Kyrgyz,kirgiziska,agent
+language,,Lao,laotiska,agent
+language,,Latin,latin,agent
+language,,Latvian,lettiska,agent
+language,,Lingala,lingala,agent
+language,,Lithuanian,litauiska,agent
+language,,Local dialects,lokala dialekter,agent
+language,,Luxembourgish,luxemburgiska,agent
+language,,Macedonian,makedonska,agent
+language,,Maithili,maithili,agent
+language,,Malagasy,malagassiska,agent
+language,,Malay,malajiska,agent
+language,,Malayalam,malayalam,agent
+language,,Maltese,maltesiska,agent
+language,,Mandarin,mandarin,agent
+language,,Mandinka,mandinka,agent
+language,,Manx,manx,agent
+language,,Manx Gaelic,manx,agent
+language,,Many local languages,många lokala språk,agent
+language,,Maori,maori,agent
+language,,Marathi,marathi,agent
+language,,Marshallese,marshallesiska,agent
+language,,Martiniquan Creole,martinikansk kreol,agent
+language,,Maya,maya,agent
+language,,Maya languages,mayaspråk,agent
+language,,Min Nan,min nan,agent
+language,,Minority languages,minoritetsspråk,agent
+language,,Mirandese,mirandesiska,agent
+language,,Moldovan/Romanian,moldaviska/rumänska,agent
+language,,Mongolian,mongoliska,agent
+language,,Montenegrin,montenegrinska,agent
+language,,More than one language,mer än ett språk,agent
+language,,Multilingual,flerspråkiga,agent
+language,,Māori,maori,agent
+language,,Nauruan,nauruanska,agent
+language,,Ndebele,ndebele,agent
+language,,Nepali,nepali,agent
+language,,New Zealand Sign Language,nyzeeländskt teckenspråk,agent
+language,,Niuean,niueanska,agent
+language,,Nordic languages,nordiska språk,agent
+language,,Norfolk,norfuk,agent
+language,,Northern Chinese,nordkinesiska,agent
+language,,Northern Sotho,nordsotho,agent
+language,,Norwegian,norska,agent
+language,,Norwegian Nynorsk,nynorska,agent
+language,,Numerous indigenous languages,många urfolksspråk,agent
+language,,Nynorsk Norwegian,nynorska,agent
+language,,Odia,oriya,agent
+language,,Only Guarani,endast guaraní,agent
+language,,Only Spanish,endast spanska,agent
+language,,Oromo,oromo,agent
+language,,Other African languages,andra afrikanska språk,agent
+language,,Other Chinese dialects,andra kinesiska dialekter,agent
+language,,Other European languages,andra europeiska språk,agent
+language,,Other Pacific Island languages,andra språk från Stillahavsöarna,agent
+language,,Other indigenous languages,andra urfolksspråk,agent
+language,,Other languages,andra språk,agent
+language,,Other languages/dialects,andra språk eller dialekter,agent
+language,,Other minority languages,andra minoritetsspråk,agent
+language,,Other native languages,andra inhemska språk,agent
+language,,Ottoman Turkish,osmansk turkiska,agent
+language,,Palauan,palauiska,agent
+language,,Palauan (official on most islands),palauiska (officiellt på de flesta öarna),agent
+language,,Panjabi,punjabi,agent
+language,,Papiamento,papiamento,agent
+language,,Pashto,pashto,agent
+language,,Persian,persiska,agent
+language,,Persian Farsi,persiska (farsi),agent
+language,,Persons under 5 or mute,personer under 5 år eller stumma,agent
+language,,Philippine languages,filippinska språk,agent
+language,,Pohnpeian,pohnpeiska,agent
+language,,Polish,polska,agent
+language,,Portuguese,portugisiska,agent
+language,,Portuguese (official and most widely spoken language),portugisiska (officiellt och mest talade språket),agent
+language,,Portuguese-based Creole,portugisisk kreol,agent
+language,,Punjabi,punjabi,agent
+language,,Putonghua,putonghua (standardkinesiska),agent
+language,,Quechua,quechua,agent
+language,,Roma,romani,agent
+language,,Romani,romani,agent
+language,,Romanian,rumänska,agent
+language,,Romansh,rätoromanska,agent
+language,,Russian,ryska,agent
+language,,Saint Lucian Creole,luciansk kreol,agent
+language,,Samoan,samoanska,agent
+language,,Samoan/English,samoanska/engelska,agent
+language,,Sangho,sango,agent
+language,,Sango,sango,agent
+language,,Saraiki,saraiki,agent
+language,,Sepedi or Pedi,nordsotho (pedi),agent
+language,,Serbian,serbiska,agent
+language,,Serbo-Croat,serbokroatiska,agent
+language,,Serbo-Croatian,serbokroatiska,agent
+language,,Sesotho,sesotho,agent
+language,,Sesotho or Sotho,sesotho,agent
+language,,Setswana,setswana,agent
+language,,Setswana or Tswana,setswana,agent
+language,,Seychellois Creole,seychellisk kreol,agent
+language,,Shona,shona,agent
+language,,SiSwati,swazi,agent
+language,,SiSwati or Swati,swazi,agent
+language,,Silesian,schlesiska,agent
+language,,Sindhi,sindhi,agent
+language,,Sinhala,singalesiska,agent
+language,,Slovak,slovakiska,agent
+language,,Slovene,slovenska,agent
+language,,Slovenian,slovenska,agent
+language,,Somali,somaliska,agent
+language,,Sotho,sesotho,agent
+language,,Southern Ndebele,sydndebele,agent
+language,,Spanish,spanska,agent
+language,,Spanish and Guarani,spanska och guaraní,agent
+language,,Spanish and indigenous languages,spanska och urfolksspråk,agent
+language,,Spanish only,endast spanska,agent
+language,,Spanish or Spanish Creole,spanska eller spansk kreol,agent
+language,,Standard Chinese or Mandarin,standardkinesiska eller mandarin,agent
+language,,Swahili,swahili,agent
+language,,Swahili/Kiswahili,swahili,agent
+language,,Swazi,swazi,agent
+language,,Swedish,svenska,agent
+language,,Tagalog,tagalog,agent
+language,,Tahitian,tahitiska,agent
+language,,Tajik,tadzjikiska,agent
+language,,Tamazight,tamazight,agent
+language,,Tamil,tamil,agent
+language,,Tatar,tatariska,agent
+language,,Telugu,telugu,agent
+language,,Tetum,tetum,agent
+language,,Thai,thai,agent
+language,,Thai and other languages,thai och andra språk,agent
+language,,Tigre,tigré,agent
+language,,Tigrinya,tigrinja,agent
+language,,Tok Pisin,tok pisin,agent
+language,,Tokelauan,tokelauiska,agent
+language,,Tonga,tonga,agent
+language,,Tongan,tonganska,agent
+language,,Tongan and other language,tonganska och annat språk,agent
+language,,Tongan not used at home,tonganska används inte hemma,agent
+language,,Tongan only,endast tonganska,agent
+language,,Tosk dialect,toskisk dialekt,agent
+language,,Tribal languages,stamspråk,agent
+language,,Tshivenda or Venda,venda,agent
+language,,Tsonga,tsonga,agent
+language,,Tswana,setswana,agent
+language,,Turkic,turkiska språk,agent
+language,,Turkish,turkiska,agent
+language,,Turkmani,turkmeniska,agent
+language,,Turkmen,turkmeniska,agent
+language,,Tuvaluan,tuvaluanska,agent
+language,,Two languages,två språk,agent
+language,,Two mother tongues,två modersmål,agent
+language,,Ukrainian,ukrainska,agent
+language,,Urdu,urdu,agent
+language,,Uzbek,uzbekiska,agent
+language,,Uzbeki,uzbekiska,agent
+language,,Various ethnic languages,olika etniska språk,agent
+language,,Various other languages,diverse andra språk,agent
+language,,Venda,venda,agent
+language,,Vietnamese,vietnamesiska,agent
+language,,Vlach,vlakiska,agent
+language,,Wallisian,wallisiska,agent
+language,,Wolof,wolof,agent
+language,,Wu,wu (shanghainesiska),agent
+language,,Xhosa,xhosa,agent
+language,,Xitsonga or Tsonga,tsonga,agent
+language,,Yapese,yapesiska,agent
+language,,Yiddish,jiddisch,agent
+language,,Yoruba,yoruba,agent
+language,,Yue,yue (kantonesiska),agent
+language,,Zulu,zulu,agent
+level,,local,lokalt,agent
+level,,national,nationellt,agent
+level,,regional,regionalt,agent
+note,,first Abu Dhabi alone,först enbart Abu Dhabi,agent
+note,,first the Organisation of African Unity,först Afrikanska enhetsorganisationen,agent
+note,,"first the Organisation of African Unity, suspended since 2021-06-01","först Afrikanska enhetsorganisationen, avstängt sedan 2021-06-01",agent
+note,,"first the Organisation of African Unity, suspended since 2021-10-25","först Afrikanska enhetsorganisationen, avstängt sedan 2021-10-25",agent
+note,,"first the Organisation of African Unity, suspended since 2022-01","först Afrikanska enhetsorganisationen, avstängt sedan 2022-01",agent
+note,,"first the Organisation of African Unity, suspended since 2023-08-22","först Afrikanska enhetsorganisationen, avstängt sedan 2023-08-22",agent
+note,,"first the Organisation of African Unity, suspended since 2025","först Afrikanska enhetsorganisationen, avstängt sedan 2025",agent
+note,,"first the Organisation of African Unity, suspended since 2025-11-29","först Afrikanska enhetsorganisationen, avstängt sedan 2025-11-29",agent
+note,,founding member,grundande medlem,agent
+note,,"founding member, then North Yemen","grundande medlem, då Nordjemen",agent
+note,,"founding member, then the European Economic Community","grundande medlem, då Europeiska ekonomiska gemenskapen",agent
+note,,suspended since 2016-12-01,avstängt sedan 2016-12-01,agent
+note,,then the Collective Security Treaty,då fördraget om kollektiv säkerhet,agent
+note,,then the Collective Security Treaty; founding member,då fördraget om kollektiv säkerhet; grundande medlem,agent
+note,,"then the Collective Security Treaty; has frozen its part since 2024, and the others suspended its vote in 2026","då fördraget om kollektiv säkerhet; har fryst sitt deltagande sedan 2024, och de andra drog in dess rösträtt 2026",agent
+note,,then the European Communities,då Europeiska gemenskaperna,agent
+note,,then the G8,då G8,agent
+note,,then the Organisation of African Unity,då Afrikanska enhetsorganisationen,agent
+office,,Acting Chairman of the Revolutionary Council,Revolutionsrådets tillförordnade ordförande,agent
+office,,Acting Head of State,Tillförordnad statschef,agent
+office,,Acting President,Tillförordnad president,agent
+office,,Acting Prime Minister,Tillförordnad premiärminister,agent
+office,,Brotherly Leader and Guide of the Revolution,Broderlig ledare och revolutionens vägvisare,agent
+office,,Captains Regent,Regerande kaptener,agent
+office,,Caretaker Prime Minister,Premiärminister i en expeditionsministär,agent
+office,,Chair of the Council of Ministers,Ministerrådets ordförande,agent
+office,,Chair of the Presidency,Presidentrådets ordförande,agent
+office,,Chairman of Sovnarkom,Folkkommissariernas råds ordförande,agent
+office,,Chairman of the Central Military Commission from 1981,Centrala militärkommissionens ordförande från 1981,agent
+office,,Chairman of the Communist Party,Kommunistpartiets ordförande,agent
+office,,Chairman of the Communist Party from October 1976,Kommunistpartiets ordförande från oktober 1976,agent
+office,,Chairman of the Council of Ministers,Ministerrådets ordförande,agent
+office,,Chairman of the Council of State,Statsrådets ordförande,agent
+office,,"Chairman of the Democratic Party, behind the government","Demokratiska partiets ordförande, bakom regeringen",agent
+office,,"Chairman of the Derg, and President from 1987","Dergens ordförande, och president från 1987",agent
+office,,Chairman of the Interim Administration,Interimsstyrets ordförande,agent
+office,,Chairman of the Military Council,Militärrådets ordförande,agent
+office,,Chairman of the National Transitional Council,Nationella övergångsrådets ordförande,agent
+office,,Chairman of the People's Council,Folkrådets ordförande,agent
+office,,Chairman of the People's Redemption Council,Ordförande för People's Redemption Council,agent
+office,,Chairman of the People's Revolutionary Council,Folkets revolutionsråds ordförande,agent
+office,,Chairman of the Presidential Council,Presidentrådets ordförande,agent
+office,,Chairman of the Presidium,Presidiets ordförande,agent
+office,,Chairman of the Provisional Government,Den provisoriska regeringens ordförande,agent
+office,,Chairman of the Provisional Presidency,Det provisoriska presidiets ordförande,agent
+office,,Chairman of the Revolutionary Command Council,Revolutionära kommandorådets ordförande,agent
+office,,Chairman of the Revolutionary Council,Revolutionsrådets ordförande,agent
+office,,Chairman of the State Council,Statsrådets ordförande,agent
+office,,Chairman of the State Law and Order Restoration Council,Ordförande för statens råd för återställande av lag och ordning,agent
+office,,Chairman of the State Peace and Development Council,Ordförande för statens freds- och utvecklingsråd,agent
+office,,Chairman of the State Presidium,Statspresidiets ordförande,agent
+office,,Chairman of the Supreme Council,Högsta rådets ordförande,agent
+office,,Chairman of the Supreme Soviet,Högsta sovjets ordförande,agent
+office,,Chairwoman of the Council of Ministers,Ministerrådets ordförande,agent
+office,,Chancellor,Kansler,agent
+office,,"Chancellor, then Führer","Kansler, sedan Führer",agent
+office,,"Chief Executive, and President from 2001","Verkställande ledare, och president från 2001",agent
+office,,Chief of State,Statschef,agent
+office,,Chief of the Army Staff,Arméns stabschef,agent
+office,,"Chief of the Army Staff, and President from 1978","Arméns stabschef, och president från 1978",agent
+office,,Co-presidents,Medpresidenter,agent
+office,,Co-princes,Medfurstar,agent
+office,,Commander of the National Guard,Nationalgardets befälhavare,agent
+office,,Commander of the military,Militärens befälhavare,agent
+office,,Council acting as president,Råd i presidentens ställe,agent
+office,,Crown Prince under King Fahd,Kronprins under kung Fahd,agent
+office,,Crown Prince under King Khalid,Kronprins under kung Khalid,agent
+office,,"Crown Prince, and Prime Minister from 2022","Kronprins, och premiärminister från 2022",agent
+office,,De facto leader,Ledare i praktiken,agent
+office,,Emperor,Kejsare,agent
+office,,Emperor (uncrowned),Kejsare (okrönt),agent
+office,,Emperor and King,Kejsare och kung,agent
+office,,Emperor of Austria and King of Hungary,Kejsare av Österrike och kung av Ungern,agent
+office,,Empress,Kejsarinna,agent
+office,,Federal Chancellor,Förbundskansler,agent
+office,,Federal President,Förbundspresident,agent
+office,,First Deputy Prime Minister and leader of the largest party,Förste vice premiärminister och ledare för det största partiet,agent
+office,,First Mayor,Förste borgmästare,agent
+office,,First Mayor (SPD),Förste borgmästare (SPD),agent
+office,,First Secretary of the Communist Party,Kommunistpartiets förstesekreterare,agent
+office,,First Secretary of the Party of Labour,Förstesekreterare i Arbetarpartiet,agent
+office,,First Secretary of the Polish United Workers' Party,Förstesekreterare i Polska förenade arbetarpartiet,agent
+office,,First Secretary of the Socialist Unity Party,Socialistiska enhetspartiets förstesekreterare,agent
+office,,"Former president, called the supreme leader","Tidigare president, kallad högste ledare",agent
+office,,General Secretary of the Communist Party,Kommunistpartiets generalsekreterare,agent
+office,,General Secretary of the Communist Party of Vietnam,Generalsekreterare i Vietnams kommunistiska parti,agent
+office,,"General Secretary of the Communist Party, then President","Kommunistpartiets generalsekreterare, sedan president",agent
+office,,General Secretary of the Hungarian Socialist Workers' Party,Generalsekreterare i Ungerns socialistiska arbetarparti,agent
+office,,General Secretary of the Lao People's Revolutionary Party,Generalsekreterare i Laotiska revolutionära folkpartiet,agent
+office,,General Secretary of the Socialist Unity Party,Socialistiska enhetspartiets generalsekreterare,agent
+office,,"General, ruling as dictator","General, styrde som diktator",agent
+office,,German Deputy Reich Protector,Tysk ställföreträdande riksprotektor,agent
+office,,German Governor-General of central Poland (the General Government),Tysk generalguvernör i centrala Polen (Generalguvernementet),agent
+office,,German Minister of State,Tysk statsminister i protektoratet,agent
+office,,German Reich Protector,Tysk riksprotektor,agent
+office,,German Reichskommissar,Tysk rikskommissarie,agent
+office,,German chief of the civil administration,Tysk chef för civilförvaltningen,agent
+office,,German military governor,Tysk militärguvernör,agent
+office,,Governing Mayor,Regerande borgmästare,agent
+office,,Governing Mayor (CDU),Regerande borgmästare (CDU),agent
+office,,Grand Duchess,Storhertiginna,agent
+office,,Grand Duke,Storhertig,agent
+office,,Grand Vizier,Storvesir,agent
+office,,Head of Government,Regeringschef,agent
+office,,Head of government,Regeringschef,agent
+office,,Head of state,Statschef,agent
+office,,Head of the French State,Franska statens ledare,agent
+office,,Head of the Khmer Rouge,Röda khmerernas ledare,agent
+office,,Head of the Provisional Government,Den provisoriska regeringens ledare,agent
+office,,Head of the Supreme Government Council,Högsta regeringsrådets ledare,agent
+office,,Head of the army,Arméns ledare,agent
+office,,Head of the government at Vichy,Regeringschef i Vichy,agent
+office,,"Head of the junta, and President from 1963","Juntans ledare, och president från 1963",agent
+office,,"Head of the junta, and President from 1974","Juntans ledare, och president från 1974",agent
+office,,"Head of the junta, then of the only party","Juntans ledare, sedan det enda partiets",agent
+office,,Head of the military junta,Militärjuntans ledare,agent
+office,,Head of the military police,Militärpolisens chef,agent
+office,,Heads of the army command,Arméledningens chefer,agent
+office,,Hereditary Prince and regent,Arvprins och regent,agent
+office,,Interim Prime Minister,Interimspremiärminister,agent
+office,,King,Kung,agent
+office,,"King, ruling as dictator","Kung, styrde som diktator",agent
+office,,"King, who made and unmade the governments","Kung, som tillsatte och avsatte regeringarna",agent
+office,,"King, who named the governments","Kung, som utsåg regeringarna",agent
+office,,King; from 1916 a rival government held the north,Kung; från 1916 höll en rivaliserande regering norra landet,agent
+office,,Leader,Ledare,agent
+office,,"Leader of Germany, which had annexed Austria","Ledare för Tyskland, som hade annekterat Österrike",agent
+office,,Leader of the Communist Party,Kommunistpartiets ledare,agent
+office,,"Leader of the Communist Party, then President","Kommunistpartiets ledare, sedan president",agent
+office,,Leader of the Hungarian Soviet Republic,Ungerska rådsrepublikens ledare,agent
+office,,Leader of the Hungarian Working People's Party,Ungerska arbetarpartiets ledare,agent
+office,,"Leader of the Nation, installed by Germany","Nationens ledare, insatt av Tyskland",agent
+office,,Leader of the military revolution,Militärrevolutionens ledare,agent
+office,,"Leader of the ruling party, in turn Prime Minister and President","Regeringspartiets ledare, i tur och ordning premiärminister och president",agent
+office,,"Marshal, mostly as Minister of Military Affairs","Marskalk, oftast som krigsminister",agent
+office,,Minister of State,Statsminister,agent
+office,,Minister-President,Ministerpresident,agent
+office,,Minister-President (AfD),Ministerpresident (AfD),agent
+office,,Minister-President (CDU),Ministerpresident (CDU),agent
+office,,Minister-President (CSU),Ministerpresident (CSU),agent
+office,,Minister-President (Greens),Ministerpresident (De gröna),agent
+office,,Minister-President (SPD),Ministerpresident (SPD),agent
+office,,Monarch,Monark,agent
+office,,"One member from each republic and province, until 1988 also the party leader, with a chair that rotated each year","En ledamot från varje republik och provins, till 1988 även partiledaren, med en ordförande som byttes varje år",agent
+office,,Pope,Påve,agent
+office,,Premier,Premiärminister,agent
+office,,"Premier, and President from 1978","Premiärminister, och president från 1978",agent
+office,,Presidency of three members,Presidentråd med tre ledamöter,agent
+office,,President and National Chief,President och nationell ledare,agent
+office,,"President and marshal, who shared power","President och marskalk, som delade makten",agent
+office,,President and martial law administrator,President och undantagslagarnas administratör,agent
+office,,President from 1956,President från 1956,agent
+office,,President from 1967,President från 1967,agent
+office,,President from 1971,President från 1971,agent
+office,,President from 1993,President från 1993,agent
+office,,President from August 1954,President från augusti 1954,agent
+office,,"President of Serbia, then of Yugoslavia","Serbiens president, sedan Jugoslaviens",agent
+office,,President of the Cambodian People's Party and of the Senate,Ordförande för Kambodjanska folkpartiet och talman i senaten,agent
+office,,President of the Confederation,Förbundspresident,agent
+office,,President of the Council of Ministers,Ministerrådets ordförande,agent
+office,,President of the Council of State,Statsrådets ordförande,agent
+office,,President of the General National Congress,Allmänna nationalkongressens ordförande,agent
+office,,President of the General National Congress (disputed from August 2014),Allmänna nationalkongressens ordförande (omstritt från augusti 2014),agent
+office,,President of the Government Junta,Regeringsjuntans ordförande,agent
+office,,President of the Governorate,Guvernementets president,agent
+office,,President of the Presidential Leadership Council,Presidentrådets ordförande,agent
+office,,President of the Senate and Mayor,Senatspresident och borgmästare,agent
+office,,President of the Senate and Mayor (SPD),Senatspresident och borgmästare (SPD),agent
+office,,President of the Transitional Military Council,Militära övergångsrådets ordförande,agent
+office,,President until 27 September 2026,President till 27 september 2026,agent
+office,,"President, and First Secretary of the Communist Party from 2011","President, och kommunistpartiets förstesekreterare från 2011",agent
+office,,"President, and Prime Minister from 1973","President, och premiärminister från 1973",agent
+office,,"President, and Prime Minister from 2008 to 2012","President, och premiärminister från 2008 till 2012",agent
+office,,"President, governing by emergency decree","President, styrde med nödförordningar",agent
+office,,"President, or ruler through others","President, eller härskare genom andra",agent
+office,,"President, ruling as dictator","President, styrde som diktator",agent
+office,,"President, ruling by decree","President, styrde med dekret",agent
+office,,"President, ruling by decree after a coup","President, styrde med dekret efter en kupp",agent
+office,,"President, then king","President, sedan kung",agent
+office,,"President, then party leader","President, sedan partiledare",agent
+office,,Prime Minister,Premiärminister,agent
+office,denmark,Prime Minister,Statsminister,agent
+office,finland,Prime Minister,Statsminister,agent
+office,iceland,Prime Minister,Statsminister,agent
+office,norway,Prime Minister,Statsminister,agent
+office,sweden,Prime Minister,Statsminister,agent
+office,,Prime Minister and Duce,Premiärminister och Duce,agent
+office,,Prime Minister and General Secretary of the Communist Party,Premiärminister och kommunistpartiets generalsekreterare,agent
+office,,Prime Minister and dictator,Premiärminister och diktator,agent
+office,,"Prime Minister, after a coup by the Zveno group","Premiärminister, efter en kupp av Zvenogruppen",agent
+office,,"Prime Minister, and President from 1976","Premiärminister, och president från 1976",agent
+office,,"Prime Minister, and President from 1987","Premiärminister, och president från 1987",agent
+office,,"Prime Minister, facing a president from the other side","Premiärminister, med en president från andra sidan",agent
+office,,"Prime Minister, from 1936 also President","Premiärminister, från 1936 även president",agent
+office,,"Prime Minister, from 2014 President","Premiärminister, från 2014 president",agent
+office,,"Prime Minister, heir to the Salazar regime","Premiärminister, arvtagare till Salazars regim",agent
+office,,"Prime Minister, ruling as dictator","Premiärminister, styrde som diktator",agent
+office,,"Prime Minister, then President","Premiärminister, sedan president",agent
+office,,"Prime Minister, then founder and patron of the ruling Georgian Dream party","Premiärminister, sedan grundare av och beskyddare för regeringspartiet Georgisk dröm",agent
+office,,"Prime Minister, until 1954 also party leader, then sharing power with Todor Zhivkov","Premiärminister, till 1954 även partiledare, delade sedan makten med Todor Zjivkov",agent
+office,,Prince,Furste,agent
+office,,"Prince, from 1908 Tsar","Furste, från 1908 tsar",agent
+office,,"Prince, from 1910 King","Furste, från 1910 kung",agent
+office,,Regent,Riksföreståndare,agent
+office,,Regent for the young Peter II,Regent för den unge Peter II,agent
+office,,Revolutionary leader,Revolutionsledare,agent
+office,,Secretary General of the General People's Congress,Allmänna folkkongressens generalsekreterare,agent
+office,,Secretary for Foreign and Political Affairs,Utrikes- och politisk minister,agent
+office,,Seven members who govern together,Sju ledamöter som regerar tillsammans,agent
+office,,Speaker of the Grand National Assembly in Ankara,Talman i Stora nationalförsamlingen i Ankara,agent
+office,,"State Elder, then President","Riksäldste, sedan president",agent
+office,,Supreme Leader,Högste ledare,agent
+office,,The Three Pashas of the Committee of Union and Progress,De tre pascharna i Kommittén för enhet och framsteg,agent
+office,,"The armed forces, with a general as president","Militären, med en general som president",agent
+office,,Transitional President,Övergångspresident,agent
+office,,"Viceroy for Italy, which occupied Albania","Vicekung för Italien, som ockuperade Albanien",agent
+office,,Yang di-Pertuan Agong (King),Yang di-Pertuan Agong (kung),agent
+place,,Aalborg,Ålborg,agent
+place,,Aarhus,Århus,agent
+place,,Abkhazia,Abchazien,agent
+place,,"Abkhazia, recognised by Russia","Abchazien, erkänt av Ryssland",agent
+place,,Abkhazia; Georgia,Abchazien; Georgien,agent
+place,,Addis Ababa,Addis Abeba,agent
+place,,Albania,Albanien,agent
+place,,Algeria,Algeriet,agent
+place,,Algiers,Alger,agent
+place,,American Samoa,Amerikanska Samoa,agent
+place,,Antigua and Barbuda,Antigua och Barbuda,agent
+place,,Antwerp,Antwerpen,agent
+place,,Armenia,Armenien,agent
+place,,Ashgabat,Asjchabad,agent
+place,,Athens,Aten,agent
+place,,Atlantic Ocean,Atlanten,agent
+place,,Australia,Australien,agent
+place,,Austria,Österrike,agent
+place,,Austria-Hungary,Österrike-Ungern,agent
+place,,Azerbaijan,Azerbajdzjan,agent
+place,,Baghdad,Bagdad,agent
+place,,Bavaria,Bayern,agent
+place,,Beijing,Peking,agent
+place,,Belgium,Belgien,agent
+place,,Belgrade,Belgrad,agent
+place,,Bishkek,Bisjkek,agent
+place,,Bokhara,Buchara,agent
+place,,Bosnia,Bosnien,agent
+place,,Bosnia Herzegovina,Bosnien och Hercegovina,agent
+place,,Bosnia and Herzegovina,Bosnien och Hercegovina,agent
+place,,Brazil,Brasilien,agent
+place,,British Bechuanaland,Brittiska Bechuanaland,agent
+place,,British Cameroons,Brittiska Kamerun,agent
+place,,British Guiana,Brittiska Guyana,agent
+place,,British Somaliland,Brittiska Somaliland,agent
+place,,British Togoland,Brittiska Togoland,agent
+place,,British Virgin Islands,Brittiska Jungfruöarna,agent
+place,,Bruges,Brügge,agent
+place,,Brussels,Bryssel,agent
+place,,Bucharest,Bukarest,agent
+place,,Bulgaria,Bulgarien,agent
+place,,Cairo,Kairo,agent
+place,,Cambodia,Kambodja,agent
+place,,Cameroon,Kamerun,agent
+place,,Canada,Kanada,agent
+place,,Cape Colony,Kapkolonin,agent
+place,,Cape Town,Kapstaden,agent
+place,,Cape Verde,Kap Verde,agent
+place,,Caribbean Netherlands,Karibiska Nederländerna,agent
+place,,Carthage,Karthago,agent
+place,,Cayman Islands,Caymanöarna,agent
+place,,Central African Republic,Centralafrikanska republiken,agent
+place,,Chad,Tchad,agent
+place,,Chelyabinsk,Tjeljabinsk,agent
+place,,Chernihiv,Tjernihiv,agent
+place,,Chernivtsi,Tjernivtsi,agent
+place,,China,Kina,agent
+place,,"China, Hong Kong SAR",Hongkong,agent
+place,,"China, Macao SAR",Macao,agent
+place,,China; India,Kina; Indien,agent
+place,,China; Taiwan; Vietnam,Kina; Taiwan; Vietnam,agent
+place,,Christmas Island,Julön,agent
+place,,Cocos (Keeling) Islands,Kokosöarna,agent
+place,,Cologne,Köln,agent
+place,,Colombo (commercial capital); Sri Jayewardenepura Kotte (legislative capital),Colombo (kommersiell huvudstad); Sri Jayewardenepura Kotte (lagstiftande huvudstad),agent
+place,,Comoros,Komorerna,agent
+place,,Constantinople,Konstantinopel,agent
+place,,Cook Islands,Cooköarna,agent
+place,,Copenhagen,Köpenhamn,agent
+place,,Corfu,Korfu,agent
+place,,Crimea,Krim,agent
+place,,Croatia,Kroatien,agent
+place,,Cuba,Kuba,agent
+place,,CuraÃ§ao,Curaçao,agent
+place,,Cyprus,Cypern,agent
+place,,Czechia,Tjeckien,agent
+place,,Czechoslovakia,Tjeckoslovakien,agent
+place,,CÃ´te d'Ivoire,Elfenbenskusten,agent
+place,,Côte d'Ivoire,Elfenbenskusten,agent
+place,,DR Congo,Kongo-Kinshasa,agent
+place,,Damascus,Damaskus,agent
+place,,Denmark,Danmark,agent
+place,,Disputed places,Omstridda områden,agent
+place,,Dominican Republic,Dominikanska republiken,agent
+place,,Donetsk region,Donetsk oblast,agent
+place,,East Aden Protectorate,Östra Adenprotektoratet,agent
+place,,East Germany,Östtyskland,agent
+place,,Egypt,Egypten,agent
+place,,Equatorial Guinea,Ekvatorialguinea,agent
+place,,Estonia,Estland,agent
+place,,Ethiopia,Etiopien,agent
+place,,Falkland Islands,Falklandsöarna,agent
+place,,Faroe Islands,Färöarna,agent
+place,,Federated Malay States,Federerade malajstaterna,agent
+place,,Federation of Rhodesia and Nyasaland,Federationen Rhodesia och Nyasaland,agent
+place,,Federation of South Arabia,Sydarabiska federationen,agent
+place,,Florence,Florens,agent
+place,,France,Frankrike,agent
+place,,France; Comoros,Frankrike; Komorerna,agent
+place,,Frankfurt,Frankfurt am Main,agent
+place,,French Chad,Franska Tchad,agent
+place,,French Equatorial Africa,Franska Ekvatorialafrika,agent
+place,,French Guiana,Franska Guyana,agent
+place,,French Guyana,Franska Guyana,agent
+place,,French Mandate for Syria and the Lebanon,Franska mandatet för Syrien och Libanon,agent
+place,,French Polynesia,Franska Polynesien,agent
+place,,French Protectorate of Laos,Franska protektoratet Laos,agent
+place,,French Sudan,Franska Sudan,agent
+place,,French Upper Volta,Franska Övre Volta,agent
+place,,French West Africa,Franska Västafrika,agent
+place,,Gambia Colony and Protectorate,Brittiska Gambia,agent
+place,,Gaza Strip,Gazaremsan,agent
+place,,Geneva,Genève,agent
+place,,Georgia,Georgien,agent
+place,,German Reich,Tyska riket,agent
+place,,German Solomon Islands,Tyska Salomonöarna,agent
+place,,German Togoland,Tyska Togoland,agent
+place,,Germany,Tyskland,agent
+place,,Germany before 1945,Tyskland före 1945,agent
+place,,Ghent,Gent,agent
+place,,Gitega (political capital); Bujumbura (commercial capital),Gitega (politisk huvudstad); Bujumbura (kommersiell huvudstad),agent
+place,,Golan Heights,Golanhöjderna,agent
+place,,Gomel,Homel,agent
+place,,Gothenburg,Göteborg,agent
+place,,Greece,Grekland,agent
+place,,Greenland,Grönland,agent
+place,,Gyumri,Gjumri,agent
+place,,Havana,Havanna,agent
+place,,Helsinki,Helsingfors,agent
+place,,Herzegovina,Hercegovina,agent
+place,,Hesse,Hessen,agent
+place,,Ho Chi Minh City,Ho Chi Minh-staden,agent
+place,,Hong Kong,Hongkong,agent
+place,,Huittinen,Vittis,agent
+place,,Hungary,Ungern,agent
+place,,Iceland,Island,agent
+place,,Ilemi Triangle,Ilemitriangeln,agent
+place,,India,Indien,agent
+place,,"India; China, most of it","Indien; Kina, det mesta",agent
+place,,India; Pakistan,Indien; Pakistan,agent
+place,,Indonesia,Indonesien,agent
+place,,Iraq,Irak,agent
+place,,Ireland,Irland,agent
+place,,"Israel, more than half (60%, Israel says); Hamas, the rest","Israel, mer än hälften (60 %, enligt Israel); Hamas, resten",agent
+place,,"Israel, most of it; Syria, the rest","Israel, det mesta; Syrien, resten",agent
+place,,"Israel; Palestinian Authority, in parts","Israel; Palestinska myndigheten, i vissa delar",agent
+place,,Israel; Syria,Israel; Syrien,agent
+place,,Italian Somaliland,Italienska Somaliland,agent
+place,,Italy,Italien,agent
+place,,Itself,Sig självt,agent
+place,,Jammu and Kashmir,Jammu och Kashmir,agent
+place,,Japan; China; Taiwan,Japan; Kina; Taiwan,agent
+place,,Jordan,Jordanien,agent
+place,,Kathmandu,Katmandu,agent
+place,,Kazakhstan,Kazakstan,agent
+place,,Kenya; South Sudan,Kenya; Sydsudan,agent
+place,,Kharkiv,Charkiv,agent
+place,,Kherson,Cherson,agent
+place,,Khiva,Chiva,agent
+place,,Kingdom of Montenegro,Kungariket Montenegro,agent
+place,,Kingdom of Serbia,Kungariket Serbien,agent
+place,,Kosovo; Serbia,Kosovo; Serbien,agent
+place,,Kryvyi Rih,Kryvyj Rih,agent
+place,,Kuril Islands,Kurilerna,agent
+place,,Kuwait City,Kuwait,agent
+place,,Kyiv,Kiev,agent
+place,,Kyrgyzstan,Kirgizistan,agent
+place,,Köyliö,Kjulo,agent
+place,,La Paz (administrative capital); Sucre (constitutional capital),La Paz (administrativ huvudstad); Sucre (konstitutionell huvudstad),agent
+place,,Lapua,Lappo,agent
+place,,Latvia,Lettland,agent
+place,,Lebanon,Libanon,agent
+place,,Liancourt Rocks,Liancourtklipporna,agent
+place,,Libya,Libyen,agent
+place,,Lisbon,Lissabon,agent
+place,,Lithuania,Litauen,agent
+place,,Lome,Lomé,agent
+place,,Lovech,Lovetj,agent
+place,,Lower Saxony,Niedersachsen,agent
+place,,Luhansk region,Luhansk oblast,agent
+place,,Luxembourg,Luxemburg,agent
+place,,Macau,Macao,agent
+place,,Madagascar,Madagaskar,agent
+place,,Maldives,Maldiverna,agent
+place,,Marshall Islands,Marshallöarna,agent
+place,,Mauritania,Mauretanien,agent
+place,,Mbabane (administrative capital); Lobamba (royal and legislative capital),Mbabane (administrativ huvudstad); Lobamba (kunglig och lagstiftande huvudstad),agent
+place,,Mecca,Mekka,agent
+place,,Mexico,Mexiko,agent
+place,,Micronesia,Mikronesien,agent
+place,,Mikhailovka,Michajlovka,agent
+place,,Mikkeli,S:t Michel,agent
+place,,Milan,Milano,agent
+place,,Moldova,Moldavien,agent
+place,,Mongolia,Mongoliet,agent
+place,,Morocco,Marocko,agent
+place,,"Morocco, about 70%; Polisario Front, about 30%","Marocko, omkring 70 %; Polisariofronten, omkring 30 %",agent
+place,,Morocco; Sahrawi Republic,Marocko; Västsahariska republiken,agent
+place,,Moscow,Moskva,agent
+place,,Moscow Governorate,Guvernementet Moskva,agent
+place,,Mozambique,Moçambique,agent
+place,,Muscat,Muskat,agent
+place,,Nakhchivan,Nachitjevan,agent
+place,,Naples,Neapel,agent
+place,,Netherlands,Nederländerna,agent
+place,,New Caledonia,Nya Kaledonien,agent
+place,,New Guinea,Nya Guinea,agent
+place,,New Hebrides,Nya Hebriderna,agent
+place,,New South Wales,Nya Sydwales,agent
+place,,New York City,New York,agent
+place,,New Zealand,Nya Zeeland,agent
+place,,Nizhny Novgorod,Nizjnij Novgorod,agent
+place,,Norfolk Island,Norfolkön,agent
+place,,North Korea,Nordkorea,agent
+place,,North Macedonia,Nordmakedonien,agent
+place,,North Rhine-Westphalia,Nordrhein-Westfalen,agent
+place,,North Vietnam,Nordvietnam,agent
+place,,Northeastern Rhodesia,Nordöstra Rhodesia,agent
+place,,Northern Cyprus,Nordcypern,agent
+place,,"Northern Cyprus, with Turkish troops","Nordcypern, med turkiska trupper",agent
+place,,Northern Cyprus; Cyprus,Nordcypern; Cypern,agent
+place,,Northern Mariana Islands,Nordmarianerna,agent
+place,,Northern Nigeria,Norra Nigeria,agent
+place,,Northwestern Rhodesia,Nordvästra Rhodesia,agent
+place,,Norway,Norge,agent
+place,,Noumea,Nouméa,agent
+place,,Nuremberg,Nürnberg,agent
+place,,Oil Rivers Protectorate,Oil Rivers-protektoratet,agent
+place,,Orange Free State,Oranjefristaten,agent
+place,,"Other Asia, nes",Övriga Asien,agent
+place,,Ottoman Empire,Osmanska riket,agent
+place,,Oulu,Uleåborg,agent
+place,,Paimio,Pemar,agent
+place,,Pakistan; India,Pakistan; Indien,agent
+place,,Palestine,Palestina,agent
+place,,"Palestine; Israel, East Jerusalem","Palestina; Israel, östra Jerusalem",agent
+place,,Papua New Guinea,Papua Nya Guinea,agent
+place,,Paracel Islands,Paracelöarna,agent
+place,,People's Republic of China; Taiwan (Republic of China),Folkrepubliken Kina; Taiwan (Republiken Kina),agent
+place,,Persia,Persien,agent
+place,,Philippines,Filippinerna,agent
+place,,Piraeus,Pireus,agent
+place,,Pitcairn Islands,Pitcairnöarna,agent
+place,,Poland,Polen,agent
+place,,Port-Vila,Port Vila,agent
+place,,Porto-Novo (constitutional capital); Cotonou (seat of government),Porto-Novo (konstitutionell huvudstad); Cotonou (regeringssäte),agent
+place,,Portuguese Guinea,Portugisiska Guinea,agent
+place,,Prague,Prag,agent
+place,,Pretoria (administrative capital); Cape Town (legislative capital); Bloemfontein (judicial capital),Pretoria (administrativ huvudstad); Kapstaden (lagstiftande huvudstad); Bloemfontein (rättslig huvudstad),agent
+place,,Pushkin,Pusjkin,agent
+place,,Red Sea,Röda havet,agent
+place,,Rep. of Korea,Sydkorea,agent
+place,,Republic of the Congo,Kongo-Brazzaville,agent
+place,,Reunion,Réunion,agent
+place,,Rhineland-Palatinate,Rheinland-Pfalz,agent
+place,,Riyadh,Riyad,agent
+place,,Romania,Rumänien,agent
+place,,Rome,Rom,agent
+place,,Russia,Ryssland,agent
+place,,"Russia, about 80%; Ukraine, the rest","Ryssland, omkring 80 %; Ukraina, resten",agent
+place,,"Russia, almost all","Ryssland, nästan allt",agent
+place,,"Russia; Japan, the southern islands","Ryssland; Japan, de södra öarna",agent
+place,,Russian Empire,Kejsardömet Ryssland,agent
+place,,Russian Federation,Ryssland,agent
+place,,"Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension och Tristan da Cunha",agent
+place,,Saint Kitts and Nevis,Saint Kitts och Nevis,agent
+place,,Saint Martin (French part),Saint Martin (franska delen),agent
+place,,Saint Petersburg,Sankt Petersburg,agent
+place,,Saint Pierre and Miquelon,Saint-Pierre och Miquelon,agent
+place,,Saint Vincent and the Grenadines,Saint Vincent och Grenadinerna,agent
+place,,Sao Tome,São Tomé,agent
+place,,Saudi Arabia,Saudiarabien,agent
+place,,Saxony,Sachsen,agent
+place,,Saxony-Anhalt,Sachsen-Anhalt,agent
+place,,Senkaku Islands,Senkakuöarna,agent
+place,,Seoul,Söul,agent
+place,,Serbia,Serbien,agent
+place,,Seville,Sevilla,agent
+place,,Seychelles,Seychellerna,agent
+place,,Shumen,Sjumen,agent
+place,,Siuntio,Sjundeå,agent
+place,,Slovakia,Slovakien,agent
+place,,Slovenia,Slovenien,agent
+place,,Solomon Islands,Salomonöarna,agent
+place,,"Somaliland, recognised by Israel; North Eastern State of Somalia, part of the east","Somaliland, erkänt av Israel; Somalias nordöstra delstat, en del av östra området",agent
+place,,South Africa,Sydafrika,agent
+place,,South Australia,Sydaustralien,agent
+place,,South Korea,Sydkorea,agent
+place,,South Korea; Japan,Sydkorea; Japan,agent
+place,,South Ossetia,Sydossetien,agent
+place,,"South Ossetia, recognised by Russia","Sydossetien, erkänt av Ryssland",agent
+place,,South Ossetia; Georgia,Sydossetien; Georgien,agent
+place,,South Sudan,Sydsudan,agent
+place,,South Vietnam,Sydvietnam,agent
+place,,Southern Nigeria,Södra Nigeria,agent
+place,,Southern Sakhalin Island,Södra Sachalin,agent
+place,,Southern zone of Spanish Morocco,Spanska Marockos södra zon,agent
+place,,Soviet Russia,Sovjetryssland,agent
+place,,Soviet Union,Sovjetunionen,agent
+place,,Spain,Spanien,agent
+place,,Spanish Guinea,Spanska Guinea,agent
+place,,Spanish Morocco,Spanska Marocko,agent
+place,,Spanish Sahara,Spanska Sahara,agent
+place,,Spanish West Africa,Spanska Västafrika,agent
+place,,St. Pölten,Sankt Pölten,agent
+place,,"Sudan and South Sudan, shared on paper; UN peacekeepers present","Sudan och Sydsudan, delat på papperet; FN-trupper på plats",agent
+place,,Sudan; South Sudan,Sudan; Sydsudan,agent
+place,,Sukhumi,Suchumi,agent
+place,,Sultanate of Egypt,Sultanatet Egypten,agent
+place,,Suriname,Surinam,agent
+place,,Svishtov,Svisjtov,agent
+place,,Sweden,Sverige,agent
+place,,Switzerland,Schweiz,agent
+place,,Syria,Syrien,agent
+place,,São Tomé and Príncipe,São Tomé och Príncipe,agent
+place,,Taiwan (Republic of China),Taiwan (Republiken Kina),agent
+place,,Tajikistan,Tadzjikistan,agent
+place,,Tampere,Tammerfors,agent
+place,,Tangier,Tanger,agent
+place,,Tashkent,Tasjkent,agent
+place,,Tehran,Teheran,agent
+place,,Teuva,Östermark,agent
+place,,The Hague,Haag,agent
+place,,Thuringia,Thüringen,agent
+place,,Timor-Leste,Östtimor,agent
+place,,Transnistria,Transnistrien,agent
+place,,Transnistria; Moldova,Transnistrien; Moldavien,agent
+place,,Trinidad and Tobago,Trinidad och Tobago,agent
+place,,Tunisia,Tunisien,agent
+place,,Turks and Caicos Islands,Turks- och Caicosöarna,agent
+place,,Turku,Åbo,agent
+place,,TÃ¼rkiye,Turkiet,agent
+place,,Türkiye,Turkiet,agent
+place,,U.S. Virgin Islands,Amerikanska Jungfruöarna,agent
+place,,Ukraine,Ukraina,agent
+place,,Ukraine; Russia,Ukraina; Ryssland,agent
+place,,Ulaanbaatar,Ulan Bator,agent
+place,,Ulyanovsk,Uljanovsk,agent
+place,,Unfederated Malay States,Icke-federerade malajstaterna,agent
+place,,United Arab Emirates,Förenade Arabemiraten,agent
+place,,United Kingdom,Storbritannien,agent
+place,,United Kingdom; Argentina,Storbritannien; Argentina,agent
+place,,United Kingdom; Spain,Storbritannien; Spanien,agent
+place,,United Rep. of Tanzania,Tanzania,agent
+place,,United States,USA,agent
+place,,Uusikaupunki,Nystad,agent
+place,,Vatican City,Vatikanstaten,agent
+place,,Veliky Novgorod,Novgorod,agent
+place,,Venice,Venedig,agent
+place,,Veteli,Vetil,agent
+place,,Vienna,Wien,agent
+place,,Viet Nam,Vietnam,agent
+place,,Vyborg,Viborg,agent
+place,,Wallis and Futuna,Wallis och Futuna,agent
+place,,Warsaw,Warszawa,agent
+place,,West Bank,Västbanken,agent
+place,,West Germany,Västtyskland,agent
+place,,West Irian,Västra Nya Guinea,agent
+place,,Western Australia,Västaustralien,agent
+place,,Western Sahara,Västsahara,agent
+place,,Yamoussoukro (legislative capital); Abidjan (administrative and economic capital),Yamoussoukro (lagstiftande huvudstad); Abidjan (administrativ och ekonomisk huvudstad),agent
+place,,Yangon,Rangoon,agent
+place,,Yaounde,Yaoundé,agent
+place,,Yemen,Jemen,agent
+place,,"Yemen, People's Republic of",Sydjemen,agent
+place,,Yerevan,Jerevan,agent
+place,,Yugoslavia,Jugoslavien,agent
+place,,Zurich,Zürich,agent
+place,,İzmir,Izmir,agent
+position,,centre,mitten,agent
+position,,centre to centre-left,mitten till mittenvänster,agent
+position,,centre to centre-right,mitten till mittenhöger,agent
+position,,centre-left,mittenvänster,agent
+position,,centre-left to left,mittenvänster till vänster,agent
+position,,centre-right,mittenhöger,agent
+position,,centre-right to right,mittenhöger till höger,agent
+position,,far left,yttervänster,agent
+position,,far right,ytterhöger,agent
+position,,left,vänster,agent
+position,,left to far left,vänster till yttervänster,agent
+position,,right,höger,agent
+position,,right to far right,höger till ytterhöger,agent
+religion,,Adventist,adventister,agent
+religion,,African traditionalist,afrikanska traditionalister,agent
+religion,,Agnostic,agnostiker,agent
+religion,,Agnostic or atheist,agnostiker eller ateister,agent
+religion,,Agnostic/atheist,agnostiker/ateister,agent
+religion,,Agnostics and other,agnostiker och andra,agent
+religion,,Anglican,anglikaner,agent
+religion,,Animist,animister,agent
+religion,,Animiste,animister,agent
+religion,,Apostolic,apostoliska,agent
+religion,,Apostolic Church,Apostoliska kyrkan,agent
+religion,,Apostolic Sect,apostoliska samfund,agent
+religion,,Armenian Apostolic,armenisk-apostoliska,agent
+religion,,Armenian Apostolic Christian,armenisk-apostoliska kristna,agent
+religion,,Armenian Orthodox,armenisk-ortodoxa,agent
+religion,,Atheist,ateister,agent
+religion,,Baha'i,bahaier,agent
+religion,,Baha'is,bahaier,agent
+religion,,Baptist,baptister,agent
+religion,,Believer,troende,agent
+religion,,Believer (not belonging to the church),troende (tillhör inte kyrkan),agent
+religion,,Believer but not belonging to a church,troende men tillhör inte någon kyrka,agent
+religion,,Believers unaffiliated with a religious society,troende utan anknytning till ett trossamfund,agent
+religion,,Buddhism,buddhism,agent
+religion,,Buddhist,buddhister,agent
+religion,,Buddhist or Taoist,buddhister eller daoister,agent
+religion,,Buddhists,buddhister,agent
+religion,,Calvinist,kalvinister,agent
+religion,,Catholic,katoliker,agent
+religion,,Catholic Orthodox,katolsk-ortodoxa,agent
+religion,,Christian,kristna,agent
+religion,,Christian Orthodox,ortodoxa kristna,agent
+religion,,Christianity,kristendom,agent
+religion,,Christians,kristna,agent
+religion,,Church of England,Engelska kyrkan,agent
+religion,,Church of Jesus Christ,Jesu Kristi kyrka,agent
+religion,,Church of Jesus Christ of Latter-Day Saints,Jesu Kristi Kyrka av Sista Dagars Heliga,agent
+religion,,Church of Norway (Evangelical Lutheran - official),"Norska kyrkan (evangelisk-luthersk, officiell)",agent
+religion,,Church of Sweden (Lutheran),Svenska kyrkan (luthersk),agent
+religion,,Confucian,konfucianer,agent
+religion,,Congregational,kongregationalister,agent
+religion,,Congregational Christian Church,Kongregationalistiska kristna kyrkan,agent
+religion,,Daoist,daoister,agent
+religion,,Druze,druser,agent
+religion,,Eastern Orthodox,östortodoxa,agent
+religion,,Eastern Orthodox Christian,östortodoxa kristna,agent
+religion,,Eritrean Orthodox,eritreansk-ortodoxa,agent
+religion,,Ethiopian Orthodox,etiopisk-ortodoxa,agent
+religion,,Ethnic religionist,etniska religioner,agent
+religion,,Evangelical,evangelikala,agent
+religion,,Evangelical Christian,evangelikala kristna,agent
+religion,,Evangelical Lutheran,evangelisk-lutherska,agent
+religion,,Evangelical Lutheran Church of Iceland,Islands evangelisk-lutherska kyrka,agent
+religion,,Evangelical and Pentecostal,evangelikala och pingstvänner,agent
+religion,,Evangelical or Protestant,evangelikala eller protestanter,agent
+religion,,Folk,folkreligion,agent
+religion,,Folk religion,folkreligion,agent
+religion,,Folk religions,folkreligioner,agent
+religion,,Greek Catholic,grekiska katoliker,agent
+religion,,Greek Orthodox,grekisk-ortodoxa,agent
+religion,,Hindu,hinduer,agent
+religion,,Hindus,hinduer,agent
+religion,,Indigenous beliefs,urfolkstro,agent
+religion,,Indigenous religions,urfolksreligioner,agent
+religion,,Islam,islam,agent
+religion,,Jains,jainister,agent
+religion,,Jehovah Witness,Jehovas vittnen,agent
+religion,,Jehovah's Witness,Jehovas vittnen,agent
+religion,,Jehovah's Witness and Church of Jesus Christ,Jehovas vittnen och Jesu Kristi kyrka,agent
+religion,,Jehovah's Witnesses,Jehovas vittnen,agent
+religion,,Jewish,judar,agent
+religion,,Jewish/Muslim,judar/muslimer,agent
+religion,,Judaism,judendom,agent
+religion,,Kiribati Protestant Church,Kiribatis protestantiska kyrka,agent
+religion,,Kiribati Uniting Church,Kiribatis enade kyrka,agent
+religion,,Lamaistic Buddhist,lamaistiska buddhister,agent
+religion,,Latter Day Saints,sista dagars heliga,agent
+religion,,Lutheran,lutheraner,agent
+religion,,Maronite Catholic,maroniter,agent
+religion,,Methodist,metodister,agent
+religion,,Moravian,herrnhutare,agent
+religion,,Muslim,muslimer,agent
+religion,,Muslim/Jewish,muslimer/judar,agent
+religion,,New Apostolic,nyapostoliska,agent
+religion,,No religion,ingen religion,agent
+religion,,Non-Christian,icke-kristna,agent
+religion,,Non-believer,icke-troende,agent
+religion,,Non-believer/agnostic,icke-troende/agnostiker,agent
+religion,,Non-believers,icke-troende,agent
+religion,,Nonbeliever/agnostic,icke-troende/agnostiker,agent
+religion,,None,ingen religion,agent
+religion,,None or atheist,ingen religion eller ateister,agent
+religion,,None/atheist,ingen religion/ateister,agent
+religion,,Nothing in particular,inget särskilt,agent
+religion,,Old Believer,gammaltroende,agent
+religion,,Oriental Orthodox,orientaliskt ortodoxa,agent
+religion,,Orthodox,ortodoxa,agent
+religion,,Other Catholic,andra katoliker,agent
+religion,,Other Christian,andra kristna,agent
+religion,,Other Christians,andra kristna,agent
+religion,,Other Protestant,andra protestanter,agent
+religion,,Other believers belonging to a church or religious society,andra troende som tillhör en kyrka eller ett trossamfund,agent
+religion,,Other non-Christian,andra icke-kristna,agent
+religion,,Other religion,annan religion,agent
+religion,,Other religions,andra religioner,agent
+religion,,Other religions and traditional spirituality,andra religioner och traditionell andlighet,agent
+religion,,Other traditional religions,andra traditionella religioner,agent
+religion,,Pagan,hedningar,agent
+religion,,Pentecostal,pingstvänner,agent
+religion,,Presbyterian,presbyterianer,agent
+religion,,Protestant,protestanter,agent
+religion,,Protestant Evangelical,evangeliska protestanter,agent
+religion,,Protestant/Anglican,protestanter/anglikaner,agent
+religion,,Rastafarian,rastafarianer,agent
+religion,,Reformed,reformerta,agent
+religion,,Reformed Christian,reformerta kristna,agent
+religion,,Roman Catholic,romerska katoliker,agent
+religion,,Romanian Orthodox,rumänsk-ortodoxa,agent
+religion,,Russian Orthodox,rysk-ortodoxa,agent
+religion,,Salvation Army,Frälsningsarmén,agent
+religion,,Scheduled castes,lågkastiga (scheduled castes),agent
+religion,,Serbian Orthodox,serbisk-ortodoxa,agent
+religion,,Seventh Day Adventist,sjundedagsadventister,agent
+religion,,Shaman,schamanister,agent
+religion,,Shia,shia,agent
+religion,,Shia Muslim,shiamuslimer,agent
+religion,,Shintoism,shinto,agent
+religion,,Sikh,sikher,agent
+religion,,Small Christian minority,liten kristen minoritet,agent
+religion,,Sunni,sunni,agent
+religion,,Sunni Muslim,sunnimuslimer,agent
+religion,,Taoist,daoister,agent
+religion,,Traditional,traditionella religioner,agent
+religion,,Traditional/Animist,traditionella religioner/animister,agent
+religion,,Traditional/animist,traditionella religioner/animister,agent
+religion,,Traditionalist,traditionalister,agent
+religion,,Traditionally Buddhist and Confucian,traditionellt buddhister och konfucianer,agent
+religion,,Ukrainian Greek Catholic,ukrainska grekiska katoliker,agent
+religion,,Umbanda and Candomblé,umbanda och candomblé,agent
+religion,,Unaffiliated,utan religiös tillhörighet,agent
+religion,,Undeclared,ej uppgivet,agent
+religion,,Vodou,voodoo,agent
+religion,,Vodoun,voodoo,agent
+religion,,Zoroastrian,zoroastrier,agent
+religion,,agnostic,agnostiker,agent
+religion,,atheist,ateister,agent
+resource,,"Alumina, alumina, refinery production","Aluminiumoxid, raffinaderiproduktion",agent
+resource,,"Aluminum, smelter production","Aluminium, smältverksproduktion",agent
+resource,,"Antimony, mine production","Antimon, gruvproduktion",agent
+resource,,"Arsenic, production (arsenic trioxide, gross weight)","Arsenik, produktion (arseniktrioxid, bruttovikt)",agent
+resource,,"Asbestos, mine production","Asbest, gruvproduktion",agent
+resource,,"Barite, mine production","Baryt, gruvproduktion",agent
+resource,,"Bauxite, bauxite, mine production","Bauxit, gruvproduktion",agent
+resource,,"Beryllium, mine production","Beryllium, gruvproduktion",agent
+resource,,"Bismuth, refinery production","Vismut, raffinaderiproduktion",agent
+resource,,"Bromine, production","Brom, produktion",agent
+resource,,"Cadmium, refinery production","Kadmium, raffinaderiproduktion",agent
+resource,,"Cement, production","Cement, produktion",agent
+resource,,"Chromium, mine production","Krom, gruvproduktion",agent
+resource,,"Coal, production","Kol, produktion",agent
+resource,,"Cobalt, mine production","Kobolt, gruvproduktion",agent
+resource,,"Copper, mine production","Koppar, gruvproduktion",agent
+resource,,"Copper, refinery production","Koppar, raffinaderiproduktion",agent
+resource,,"Diamond (Industrial), mine production","Diamant (industri), gruvproduktion",agent
+resource,,"Diatomite, mine production","Kiselgur, gruvproduktion",agent
+resource,,"Feldspar And Nepheline Syenite, mine production","Fältspat och nefelinsyenit, gruvproduktion",agent
+resource,,"Fluorspar, mine production","Flusspat, gruvproduktion",agent
+resource,,"Gallium, primary production","Gallium, primärproduktion",agent
+resource,,"Garnet (Industrial), mine production","Granat (industri), gruvproduktion",agent
+resource,,"Gemstones, mine production","Ädelstenar, gruvproduktion",agent
+resource,,"Gold, mine production","Guld, gruvproduktion",agent
+resource,,"Graphite (Natural), mine production","Grafit (naturlig), gruvproduktion",agent
+resource,,"Gypsum, mine production","Gips, gruvproduktion",agent
+resource,,"Helium, Production","Helium, produktion",agent
+resource,,"Indium, refinery production","Indium, raffinaderiproduktion",agent
+resource,,"Iodine, mine production","Jod, gruvproduktion",agent
+resource,,"Iron And Steel, pig iron, production","Järn och stål, tackjärn, produktion",agent
+resource,,"Iron And Steel, raw steel, production","Järn och stål, råstål, produktion",agent
+resource,,"Iron Ore, mine production, usable ore","Järnmalm, gruvproduktion, användbar malm",agent
+resource,,"Krypton, rare gases production, (million liters)","Krypton, produktion av ädelgaser",agent
+resource,,"Lead, mine production","Bly, gruvproduktion",agent
+resource,,"Lime, production","Kalk, produktion",agent
+resource,,"Lithium, mine production","Litium, gruvproduktion",agent
+resource,,"Magnesium Compounds, mine production","Magnesiumföreningar, gruvproduktion",agent
+resource,,"Magnesium Metal, smelter production","Magnesiummetall, smältverksproduktion",agent
+resource,,"Manganese, mine production","Mangan, gruvproduktion",agent
+resource,,"Mercury, mine production","Kvicksilver, gruvproduktion",agent
+resource,,"Molybdenum, mine production","Molybden, gruvproduktion",agent
+resource,,"Natural gas, production","Naturgas, produktion",agent
+resource,,"Neon, rare gases production, (million liters)","Neon, produktion av ädelgaser",agent
+resource,,"Nickel, mine production","Nickel, gruvproduktion",agent
+resource,,"Niobium (Columbium), mine production","Niob, gruvproduktion",agent
+resource,,"Nitrogen (Fixed)—Ammonia, plant production","Kväve (ammoniak), fabriksproduktion",agent
+resource,,"Oil, production","Olja, produktion",agent
+resource,,"Peat, mine production","Torv, produktion",agent
+resource,,"Perlite, production","Perlit, produktion",agent
+resource,,"Phosphate Rock, mine production","Fosfat, gruvproduktion",agent
+resource,,"Potash, mine production","Kaliumsalter, gruvproduktion",agent
+resource,,"Pumice And Pumicite, mine production","Pimpsten, gruvproduktion",agent
+resource,,"Rare Earths, mine production","Sällsynta jordartsmetaller, gruvproduktion",agent
+resource,,"Rhenium, mine production","Rhenium, gruvproduktion",agent
+resource,,"Salt, mine production","Salt, gruvproduktion",agent
+resource,,"Sand And Gravel (Industrial), mine production","Sand och grus (industri), gruvproduktion",agent
+resource,,"Selenium, refinery production","Selen, raffinaderiproduktion",agent
+resource,,"Silicon, ferrosilicon, production","Kisel, ferrokisel, produktion",agent
+resource,,"Silicon, metal, production","Kisel, metall, produktion",agent
+resource,,"Silver, mine production","Silver, gruvproduktion",agent
+resource,,"Strontium, mine production","Strontium, gruvproduktion",agent
+resource,,"Sulfur, production, all forms","Svavel, produktion, alla former",agent
+resource,,"Talc And Pyrophyllite, mine production","Talk och pyrofyllit, gruvproduktion",agent
+resource,,"Tantalum, mine production","Tantal, gruvproduktion",agent
+resource,,"Tellurium, refinery production","Tellur, raffinaderiproduktion",agent
+resource,,"Tin, mine production","Tenn, gruvproduktion",agent
+resource,,"Titanium Sponge Metal, production","Titansvamp, produktion",agent
+resource,,"Tungsten, mine production","Volfram, gruvproduktion",agent
+resource,,"Vanadium, mine production","Vanadin, gruvproduktion",agent
+resource,,"Vermiculite, mine production","Vermikulit, gruvproduktion",agent
+resource,,"Wollastonite, mine production","Wollastonit, gruvproduktion",agent
+resource,,"Xenon, rare gases production, (million liters)","Xenon, produktion av ädelgaser",agent
+resource,,"Zeolites (Natural), mine production","Zeoliter (naturliga), gruvproduktion",agent
+resource,,"Zinc, mine production","Zink, gruvproduktion",agent
+resource,,"Zirconium, mineral concentrates, mine production (thousand metric tons, gross weight)","Zirkonium, mineralkoncentrat, gruvproduktion (bruttovikt)",agent
+status,,Autonomous territory of the Kingdom,Autonomt territorium inom kungariket,agent
+status,,British Overseas Territory,Brittiskt utomeuropeiskt territorium,agent
+status,,"British Overseas Territory, self-governing","Brittiskt utomeuropeiskt territorium, med självstyre",agent
+status,,British colony,Brittisk koloni,agent
+status,,"Constituent country of the Kingdom, self-governing at home","Land inom kungariket, med inre självstyre",agent
+status,,"Crown dependency: governs itself, while the UK handles defence","Brittisk kronbesittning: styr sig självt, medan Storbritannien sköter försvaret",agent
+status,,Dependent territory,Biland,agent
+status,,External territory,Externt territorium,agent
+status,,N/A,uppgift saknas,agent
+status,,Overseas collectivity,Utomeuropeiskt förvaltningsområde,agent
+status,,"Overseas collectivity, with wide self-rule","Utomeuropeiskt förvaltningsområde, med omfattande självstyre",agent
+status,,Overseas department and region,Utomeuropeiskt departement och region,agent
+status,,Part of New Zealand,Del av Nya Zeeland,agent
+status,,"Part of the Kingdom, under a treaty that gives other countries rights there","Del av kungariket, under ett avtal som ger andra länder rättigheter där",agent
+status,,Portuguese colony,Portugisisk koloni,agent
+status,,Self-governing territory of the Kingdom,Självstyrande territorium inom kungariket,agent
+status,,"Self-governing, in free association with New Zealand","Självstyrande, i fri association med Nya Zeeland",agent
+status,,Special administrative region,Särskild administrativ region,agent
+status,,"Special municipalities: Bonaire, Sint Eustatius and Saba","Särskilda kommuner: Bonaire, Sint Eustatius och Saba",agent
+status,,"Territory of its own kind, with some powers of its own",Territorium med särskild ställning och vissa egna befogenheter,agent
+status,,Unincorporated territory,Icke-införlivat territorium,agent
+status,,Unincorporated territory and commonwealth,Icke-införlivat territorium och samvälde,agent
+status,,"Unincorporated territory, with its own elected government","Icke-införlivat territorium, med egen vald regering",agent
+status,,colony,koloni,agent
+status,,dependency,besittning,agent
+status,,independent,självständigt,agent
+status,,mandate,mandat,agent
+status,,occupied,ockuperat,agent
+status,,protectorate,protektorat,agent
+text,, and , och ,agent
+text,,Africa,Afrika,agent
+text,,All pages,Alla sidor,agent
+text,,All sources and checks,Alla källor och kontroller,agent
+text,,Asia,Asien,agent
+text,,Basics,Grundfakta,agent
+text,,Birthplace,Födelseort,agent
+text,,Born,Född,agent
+text,,Caribbean,Karibien,agent
+text,,Certainty,Säkerhet,agent
+text,,Chamber,Kammare,agent
+text,,Checked {day},Kontrollerad {day},agent
+text,,Claimed by,Görs anspråk på av,agent
+text,,Controlled by,Kontrolleras av,agent
+text,,Country,Land,agent
+text,,Counts as,Räknas som,agent
+text,,Date,Datum,agent
+text,,Defence,Försvar,agent
+text,,Demographics,Befolkning,agent
+text,,Died,Död,agent
+text,,Disputed place,Omstritt område,agent
+text,,Disputed places,Omstridda områden,agent
+text,,Economy,Ekonomi,agent
+text,,Election,Val,agent
+text,,Elsewhere,Övriga platser,agent
+text,,Energy,Energi,agent
+text,,Europe,Europa,agent
+text,,Every change to this page,Alla ändringar av sidan,agent
+text,,Fact,Uppgift,agent
+text,,Flag of {country},Flagga: {country},agent
+text,,Flow,Riktning,agent
+text,,Former states,Tidigare stater,agent
+text,,From,Från,agent
+text,,Governed by,Styrs av,agent
+text,,Group,Grupp,agent
+text,,Head of government,Regeringschef,agent
+text,,Head of state,Statschef,agent
+text,,"Heads of state, heads of government and whoever holds real power. Search above for anybody who held one of these offices before.","Statschefer, regeringschefer och de som har den verkliga makten. Sök ovan efter den som haft något av ämbetena tidigare.",agent
+text,,Kind,Typ,agent
+text,,Language,Språk,agent
+text,,Leaders,Ledare,agent
+text,,Leaders today,Ledare i dag,agent
+text,,Leaders' parties,Ledarnas partier,agent
+text,,Level,Nivå,agent
+text,,Map,Karta,agent
+text,,Markdown file,Markdownfil,agent
+text,,Memberships,Medlemskap,agent
+text,,Mexico and Central America,Mexiko och Centralamerika,agent
+text,,Name,Namn,agent
+text,,Names,Namn,agent
+text,,North America,Nordamerika,agent
+text,,Note,Anmärkning,agent
+text,,Oceania,Oceanien,agent
+text,,Office,Ämbete,agent
+text,,Offices,Ämbeten,agent
+text,,Original name,Ursprungligt namn,agent
+text,,Other,Övrigt,agent
+text,,Page,Sida,agent
+text,,Parliament,Parlament,agent
+text,,Party,Parti,agent
+text,,Party names,Partiernas namn,agent
+text,,Party positions,Partiernas placering,agent
+text,,People,Folk,agent
+text,,Photo,Foto,agent
+text,,Place,Område,agent
+text,,Position,Placering,agent
+text,,Presidential elections,Presidentval,agent
+text,,Presidential elections won,Vunna presidentval,agent
+text,,Real power,Verklig makt,agent
+text,,Region,Region,agent
+text,,Region of {country},Region i {country},agent
+text,,Regions,Regioner,agent
+text,,Regions of {country},Regioner i {country},agent
+text,,Relations,Relationer,agent
+text,,Relations between countries,Relationer mellan länder,agent
+text,,Resource,Råvara,agent
+text,,Resources,Råvaror,agent
+text,,"Search above for a country, a leader, a party, a language or a resource. Or choose a page.","Sök ovan efter ett land, en ledare, ett parti, ett språk eller en råvara. Eller välj en sida.",agent
+text,,Seats,Mandat,agent
+text,,See it on the map,Visa på kartan,agent
+text,,Share,Andel,agent
+text,,Source,Källa,agent
+text,,South America,Sydamerika,agent
+text,,Status,Ställning,agent
+text,,"Tap {sign} beside a fact to see its source. Borders come from CShapes 2.0 and party seats from the Inter-Parliamentary Union, both under {licence}. This site is free and carries no ads.","Tryck på {sign} bredvid en uppgift för att se källan. Gränserna kommer från CShapes 2.0 och partiernas mandat från Interparlamentariska unionen, båda under {licence}. Webbplatsen är gratis och har ingen reklam. Inledande texter och citat är på engelska.",agent
+text,,Territories,Territorier,agent
+text,,Territory,Territorium,agent
+text,,Ties,Band,agent
+text,,To,Till,agent
+text,,Topic,Ämne,agent
+text,,Trade,Handel,agent
+text,,Upcoming elections,Kommande val,agent
+text,,Value,Värde,agent
+text,,"Waiting for its second check, so not on the map.",Väntar på en andra kontroll och visas därför inte på kartan.,agent
+text,,What,Vad,agent
+text,,Whoever is head of government,Den som är regeringschef,agent
+text,,Whoever is head of state,Den som är statschef,agent
+text,,Winner,Vinnare,agent
+text,,World share,Andel av världen,agent
+text,,Year,År,agent
+text,,billion,miljarder,agent
+text,,by a person,av en person,agent
+text,,by an agent,av en agent,agent
+text,,its name in {languages},namnet på {languages},agent
+text,,million,miljoner,agent
+text,,now,nu,agent
+text,,trillion,biljoner,agent
+text,,when it was fetched from the database,när den hämtades från databasen,agent
+text,,{n} countries,{n} länder,agent
+text,,{n} seat,{n} mandat,agent
+text,,{n} seats,{n} mandat,agent
+text,,{share} of the world,{share} av världen,agent
+topic,,Ethnic group,Etnisk grupp,agent
+topic,,Exports,Export,agent
+topic,,Imports,Import,agent
+topic,,Language,Språk,agent
+topic,,partner,handelspartner,agent
+topic,,product,vara,agent
+trade,,Aircraft and spacecraft,Flygplan och rymdfarkoster,agent
+trade,,Animal feed,Djurfoder,agent
+trade,,Art and antiques,Konst och antikviteter,agent
+trade,,Baked goods and cereal foods,Bakverk och spannmålsprodukter,agent
+trade,,Books and print,Böcker och trycksaker,agent
+trade,,Carpets,Mattor,agent
+trade,,Cars and other vehicles,Bilar och andra fordon,agent
+trade,,Ceramics,Keramik,agent
+trade,,Cereals,Spannmål,agent
+trade,,Clocks and watches,Klockor och ur,agent
+trade,,Cocoa,Kakao,agent
+trade,,"Coffee, tea and spices","Kaffe, te och kryddor",agent
+trade,,Copper,Koppar,agent
+trade,,Cotton,Bomull,agent
+trade,,"Dairy, eggs and honey","Mejerivaror, ägg och honung",agent
+trade,,Drinks,Drycker,agent
+trade,,Electronics and electrical equipment,Elektronik och elektrisk utrustning,agent
+trade,,Fats and oils,Fetter och oljor,agent
+trade,,Feathers and artificial flowers,Fjädrar och konstgjorda blommor,agent
+trade,,"Felt, rope and twine","Filt, rep och garn",agent
+trade,,Fertilisers,Gödselmedel,agent
+trade,,Fish and seafood,Fisk och skaldjur,agent
+trade,,"Flour, malt and starch","Mjöl, malt och stärkelse",agent
+trade,,Fruit and nuts,Frukt och nötter,agent
+trade,,Furniture and lamps,Möbler och lampor,agent
+trade,,Glass,Glas,agent
+trade,,Glues and enzymes,Lim och enzymer,agent
+trade,,"Gold, gems and jewellery","Guld, ädelstenar och smycken",agent
+trade,,Gums and resins,Gummi och hartser,agent
+trade,,Hats,Hattar,agent
+trade,,Hides and leather,Hudar och läder,agent
+trade,,Inorganic chemicals,Oorganiska kemikalier,agent
+trade,,Iron and steel,Järn och stål,agent
+trade,,Iron and steel articles,Varor av järn och stål,agent
+trade,,Knitted clothes,Stickade kläder,agent
+trade,,Knitted fabrics,Stickade tyger,agent
+trade,,Lead,Bly,agent
+trade,,Leather goods,Lädervaror,agent
+trade,,Live animals,Levande djur,agent
+trade,,Machinery and computers,Maskiner och datorer,agent
+trade,,Meat,Kött,agent
+trade,,Medicines,Läkemedel,agent
+trade,,Oil seeds and grains,Oljeväxter och frön,agent
+trade,,"Oil, gas, coal and electricity","Olja, gas, kol och el",agent
+trade,,Optical and medical instruments,Optiska och medicinska instrument,agent
+trade,,Ores,Malmer,agent
+trade,,Organic chemicals,Organiska kemikalier,agent
+trade,,Other animal products,Övriga animaliska produkter,agent
+trade,,Other base metals,Övriga oädla metaller,agent
+trade,,Other chemicals,Övriga kemikalier,agent
+trade,,Other manufactured goods,Övriga industrivaror,agent
+trade,,Other metal articles,Övriga metallvaror,agent
+trade,,Other plant fibres,Övriga växtfibrer,agent
+trade,,Other prepared food,Övriga beredda livsmedel,agent
+trade,,Other textiles,Övriga textilier,agent
+trade,,Paints and dyes,Färger och färgämnen,agent
+trade,,Paper,Papper,agent
+trade,,Perfume and cosmetics,Parfym och kosmetika,agent
+trade,,Plants and flowers,Växter och blommor,agent
+trade,,Plastics,Plast,agent
+trade,,Prepared meat and fish,Beredda kött- och fiskvaror,agent
+trade,,Prepared vegetables and fruit,Beredda grönsaker och frukter,agent
+trade,,Rubber,Gummi,agent
+trade,,"Salt, stone and cement","Salt, sten och cement",agent
+trade,,Ships,Fartyg,agent
+trade,,Shoes,Skor,agent
+trade,,Silk,Siden,agent
+trade,,Soap and wax,Tvål och vax,agent
+trade,,Stone and cement articles,Varor av sten och cement,agent
+trade,,Sugar,Socker,agent
+trade,,Synthetic filaments,Syntetiska filament,agent
+trade,,Synthetic staple fibres,Syntetiska stapelfibrer,agent
+trade,,Tin,Tenn,agent
+trade,,Tobacco,Tobak,agent
+trade,,Toys and sports goods,Leksaker och sportartiklar,agent
+trade,,Trains,Tåg,agent
+trade,,Vegetables,Grönsaker,agent
+trade,,Weapons,Vapen,agent
+trade,,Wood,Trä,agent
+trade,,Wood pulp,Pappersmassa,agent
+trade,,Wool,Ull,agent
+trade,,Woven clothes,Vävda kläder,agent
+trade,,Zinc,Zink,agent
+unit,,US dollars,US-dollar,agent
+unit,,barrels a day,fat om dagen,agent
+unit,,carats,karat,agent
+unit,,children,barn,agent
+unit,,constant 2015 US dollars,US-dollar i 2015 års priser,agent
+unit,,constant 2021 international dollars,internationella dollar i 2021 års priser,agent
+unit,,cubic metres,kubikmeter,agent
+unit,,cubic metres a year,kubikmeter om året,agent
+unit,,deaths per 1000 live births,döda per 1 000 levande födda,agent
+unit,,index from 0 to 100,index från 0 till 100,agent
+unit,,kg of oil equivalent,kg oljeekvivalenter,agent
+unit,,kilograms,kilogram,agent
+unit,,litres,liter,agent
+unit,,people,personer,agent
+unit,,people in a year,personer på ett år,agent
+unit,,people per square kilometre of land,personer per kvadratkilometer land,agent
+unit,,percent,procent,agent
+unit,,percent in a year,procent på ett år,agent
+unit,,percent of GDP,procent av BNP,agent
+unit,,percent of energy use,procent av energianvändningen,agent
+unit,,percent of people aged 15 and over,procent av alla som är 15 år och äldre,agent
+unit,,percent of population,procent av befolkningen,agent
+unit,,percent of the labour force,procent av arbetskraften,agent
+unit,,square kilometres,kvadratkilometer,agent
+unit,,tonnes,ton,agent
+unit,,tonnes a year,ton om året,agent
+unit,,tonnes in a year,ton på ett år,agent
+unit,,"tonnes, dry","ton, torrvikt",agent
+unit,,warheads ready for use or in store,stridsspetsar klara att använda eller i lager,agent
+unit,,years,år,agent

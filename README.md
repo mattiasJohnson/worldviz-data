@@ -13,6 +13,7 @@ The facts behind [WorldViz](https://worldviz.mattias.tech): who leads each count
 | `wiki/relations/` | Pages about two countries, written only after the owner accepts a request |
 | `series/` | Yearly figures, such as GDP and population |
 | `borders/` | Shapes from 1886 onwards, and the list of key countries |
+| `swedish/` | Swedish words for places, offices, parties and labels |
 | `review/` | Where the sources disagree with the wiki |
 | `backend/` | How to add the inbox, where visitors' flags and requests wait for the owner |
 | `worldviz/` | The tools that update, check and build |

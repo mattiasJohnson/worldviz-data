@@ -1,4 +1,4 @@
-"""Commands: python3 -m worldviz <check|update|verify|review|due|nightly|build|serve|inbox>"""
+"""Commands: python3 -m worldviz <check|update|verify|review|due|nightly|build|serve|inbox|swedish>"""
 from __future__ import annotations
 
 import argparse
@@ -116,6 +116,14 @@ def cmd_serve(a) -> int:
     return 0
 
 
+def cmd_swedish(_) -> int:
+    from . import language
+    for kind, found in language.missing(load_all()).items():
+        print(f"{kind}, {len(found)}: " + " | ".join(found[:30]))
+    print("These look the same in Swedish as in English. Most of them should: add only what has a Swedish word, in swedish/.")
+    return 0
+
+
 def cmd_inbox(a) -> int:
     from . import inbox
     box = inbox.Box()
@@ -155,6 +163,7 @@ def main() -> int:
     s.add_parser("build", help="check, then write the website to dist/")
     w = s.add_parser("serve", help="show dist/ on this computer")
     w.add_argument("--port", type=int, default=8000)
+    s.add_parser("swedish", help="what the Swedish site shows in English")
     i = s.add_parser("inbox", help="what visitors flagged or asked for")
     i.add_argument("action", choices=["list", "accept", "dismiss", "done", "serve"])
     i.add_argument("id", nargs="?")

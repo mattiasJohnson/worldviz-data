@@ -13,7 +13,7 @@ from http.server import ThreadingHTTPServer
 from pathlib import Path
 from unittest import mock
 
-from worldviz import build, check, due, htmltext, inbox, merge, model, nightly, people, review, verify
+from worldviz import build, check, due, htmltext, inbox, language, merge, model, nightly, people, review, verify
 from worldviz.feeds import factbook, german_states, minerals, parties, party_names, place_names, presidents, trade, wikidata, worldbank
 from worldviz.model import Page, Ref, holder, load, load_all, parse, render
 
@@ -775,6 +775,57 @@ class PlaceNames(unittest.TestCase):
 
     def test_sinhala_gets_its_joiner_back(self):
         self.assertEqual(party_names.tidy("\u0dc1\u0dca\u0dbb\u0dd3"), "\u0dc1\u0dca\u200d\u0dbb\u0dd3")
+
+
+class InSwedish(unittest.TestCase):
+    ROWS = [("office", "", "Premier", "premiärminister"), ("office", "testland", "Premier", "statsminister"), ("place", "", "Testland", "Provland"),
+            ("language", "", "Persian", "persiska"), ("common", "", "official", "officiellt"), ("religion", "", "Muslim", "muslimer")]
+
+    def setUp(self):
+        self.sv = language.Swedish([dict(zip(("kind", "page", "english", "swedish"), r)) for r in self.ROWS])
+
+    def test_a_page_can_have_its_own_word(self):
+        self.assertEqual((self.sv.word("office", "Premier", "testland"), self.sv.word("office", "Premier", "other")), ("statsminister", "premiärminister"))
+        words = language.for_map(self.sv, [page()])
+        self.assertEqual(words["office"]["testland|Premier"], "statsminister")
+        self.assertEqual(words["place"]["Testland"], "Provland")
+
+    def test_what_has_no_swedish_word_stays_as_it_is(self):
+        self.assertEqual(self.sv.word("office", "Doge"), "Doge")
+        self.assertIn(("office", "Doge"), self.sv.missing)
+
+    def test_groups_numbers_and_order(self):
+        self.assertEqual(self.sv.word("religion", "Muslim (official)"), "Muslimer (officiellt)")
+        self.assertEqual(self.sv.word("religion", "Muslim (unknown words)"), "Muslimer (unknown words)")
+        self.assertEqual((self.sv.word("language", "Persian"), self.sv.spoken("Persian")), ("Persiska", "persiska"))
+        self.assertEqual((self.sv.number("1,234.5"), self.sv.number("2026-12-30"), self.sv.percent("5")), ("1\u00a0234,5", "2026-12-30", "5\u00a0%"))
+        self.assertEqual(sorted(["Öland", "Åland", "Zambia", "Élan", "Ärla"], key=self.sv.order), ["Élan", "Zambia", "Åland", "Ärla", "Öland"])
+
+    def test_the_word_lists_are_well_formed(self):
+        self.assertEqual(language.check(), [])
+        row = {"kind": "text", "page": "", "english": "since {date}", "swedish": "sedan", "by": "agent"}
+        self.assertEqual(len(language.check([row, row])), 3)
+
+    def test_every_text_of_the_wiki_is_there(self):
+        used = set(re.findall(r'say\.text\("([^"]+)"', Path(build.__file__).read_text(encoding="utf-8")))
+        have = {r["english"] for r in language.read() if r["kind"] == "text"}
+        self.assertGreater(len(used), 20)
+        self.assertEqual(sorted(used - have), [])
+
+    @unittest.skipUnless((build.VIEW / "sv.json").exists(), "the website is not here")
+    def test_every_text_of_the_website_is_there(self):
+        have = json.loads((build.VIEW / "sv.json").read_text(encoding="utf-8"))
+        for f in ("app.js", "wiki.js", "flag.js"):
+            used = set(re.findall(r"\bT\('([^']+)'", (build.VIEW / f).read_text(encoding="utf-8")))
+            self.assertEqual(sorted(used - set(have)), [], f)
+        for en, sv in have.items():
+            self.assertEqual(sorted(re.findall(r"{\w+}", en)), sorted(re.findall(r"{\w+}", sv)), en)
+
+    def test_the_maps_page(self):
+        text = '<html lang="en"><style>a{}</style><a href="sv/" hreflang="sv" lang="sv" aria-label="Svenska">SV</a><b>Year</b><script src="app.js"></script>'
+        out = build.in_swedish(text, {"Year": "År"})
+        for part in ('lang="sv" data-up="../"', "<b>År</b>", 'href="../" hreflang="en"', '<script src="../sv.js"></script><script src="../app.js">'):
+            self.assertIn(part, out)
 
 
 class Dates(unittest.TestCase):
