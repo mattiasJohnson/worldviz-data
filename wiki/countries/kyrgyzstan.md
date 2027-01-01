@@ -18,6 +18,13 @@ government_office: Q2333371
 
 A republic where the president is head of state and of the government.[^power] A new constitution in 2021 strengthened the presidency.[^constitution-2021]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Кыргызстан | Kyrgyz | [^wikidata-name] | feed:place-names |
+| Кыргызстан | Russian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -143,6 +150,20 @@ A republic where the president is head of state and of the government.[^power] A
 | Parliament | Butun Kyrgyzstan (United) | 6 | 2021-11-28 | 2025-11-30 | [^ipu-2021-11-28] | feed:ipu |
 | Parliament | Yiman Nuru (Ray of Faith) | 5 | 2021-11-28 | 2025-11-30 | [^ipu-2021-11-28] | feed:ipu |
 | Parliament | Not listed by the source | 2 | 2021-11-28 | 2025-11-30 | [^ipu-2021-11-28] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Social Democratic Party | Кыргызстан социал-демократиялык партиясы | Kyrgyz | [^wikidata-party-names] | feed:party-names |
+| Kyrgyzstan Party | "Кыргызстан" саясий партиясы | Kyrgyz | [^wikidata-party-names] | feed:party-names |
+| Butun Kyrgyzstan (United) | Бүтүн Кыргызстан | Kyrgyz | [^wikidata-party-names] | feed:party-names |
+| Yiman Nuru (Ray of Faith) | Ыйман Нуру | Kyrgyz | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party of Kyrgyzstan | Кыргызстан социал-демократиялык партиясы | Kyrgyz | [^wikidata-party-names] | feed:party-names |
+| Communist Party of the Soviet Union | Коммунистическая партия Советского Союза | Russian | [^wikidata-party-names] | feed:party-names |
+| Ar-Namys | Ар-Намыс | Kyrgyz | [^wikidata-party-names] | feed:party-names |
+| Ak Jol | «Ак-Жол» саясий партиясы | Kyrgyz | [^wikidata-party-names] | feed:party-names |
+| Mekenchil | "Мекенчил" депутаттык тобу | Kyrgyz | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -365,3 +386,5 @@ A republic where the president is head of state and of the government.[^power] A
 [^worldbank-literacy]: [World Bank: Adult literacy, Kyrgyzstan](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=KG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Kyrgyzstan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Kyrgyzstan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KG) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Kyrgyzstan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ24511%20wd%3AQ21707885%20wd%3AQ42187322%20wd%3AQ106537837%20wd%3AQ79854%20wd%3AQ623457%20wd%3AQ413561%20wd%3AQ104778590%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ky%22%2C%20%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ky%22%2C%20%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Kyrgyzstan](https://www.wikidata.org/wiki/Q813) (checked 2027-01-01 by feed:place-names)

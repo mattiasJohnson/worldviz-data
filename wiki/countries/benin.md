@@ -18,6 +18,12 @@ government_office: Q2407810
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Bénin | French | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -96,6 +102,24 @@ A republic where the president is both head of state and head of government.[^po
 | Parliament | Democrats | 28 | 2023-01-08 | 2026-01-11 | [^ipu-2023-01-08] | feed:ipu |
 | Parliament | Progressive Union for Renewal | 60 | 2026-01-11 |  | [^ipu-2026-01-11] | feed:ipu |
 | Parliament | Republican Bloc (BR) | 49 | 2026-01-11 |  | [^ipu-2026-01-11] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Build the Nation Union (UN) | Union fait la Nation | French | [^wikidata-party-names] | feed:party-names |
+| Party for Democratic Renewal (PRD) | Parti du renouveau démocratique | French | [^wikidata-party-names] | feed:party-names |
+| National Alliance for Democracy and Development (AND) | Alliance nationale pour le développement et la démocratie | French | [^wikidata-party-names] | feed:party-names |
+| Sun Alliance | Alliance soleil | French | [^wikidata-party-names] | feed:party-names |
+| United Democratic Forces (FDU) | Forces démocratiques unies | French | [^wikidata-party-names] | feed:party-names |
+| Union for Benin (UB) | Union pour le Bénin | French | [^wikidata-party-names] | feed:party-names |
+| Alliance for a Triumphant Benin (ABT) | Alliance pour un Bénin triomphant | French | [^wikidata-party-names] | feed:party-names |
+| Republican Bloc (BR) | Bloc républicain | French | [^wikidata-party-names] | feed:party-names |
+| Progressive Union for Renewal | Union progressiste le renouveau | French | [^wikidata-party-names] | feed:party-names |
+| Republican Block (BR) | Bloc républicain | French | [^wikidata-party-names] | feed:party-names |
+| Democrats | Les Démocrates | French | [^wikidata-party-names] | feed:party-names |
+| People's Revolutionary Party of Benin | Parti de la révolution populaire du Bénin | French | [^wikidata-party-names] | feed:party-names |
+| Benin Rebirth Party | Renaissance du Bénin | French | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -316,3 +340,5 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-literacy]: [World Bank: Adult literacy, Benin](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BJ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Benin](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BJ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Benin](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BJ) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Benin](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ7885823%20wd%3AQ5255784%20wd%3AQ20982187%20wd%3AQ20982217%20wd%3AQ20647991%20wd%3AQ18356539%20wd%3AQ20982147%20wd%3AQ96273366%20wd%3AQ96332854%20wd%3AQ106486443%20wd%3AQ478120%20wd%3AQ4888024%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Benin](https://www.wikidata.org/wiki/Q962) (checked 2027-01-01 by feed:place-names)

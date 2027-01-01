@@ -14,6 +14,12 @@ government_office: Q15063567
 
 The empire that came before modern Turkey. The sultanate ended in 1922.[^about]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| دولت عالیه عثمانیه | Ottoman Turkish | [^wikidata-name] | feed:place-names |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -80,3 +86,4 @@ The empire that came before modern Turkey. The sultanate ended in 1922.[^about]
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Sultan)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15315411%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Grand Vizier)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15063567%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Ottoman Empire](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ367997%20wd%3AQ722306%20wd%3AQ2034890%20wd%3AQ315888%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)
+[^wikidata-name]: [Wikidata: Ottoman Empire](https://www.wikidata.org/wiki/Q12560) (checked 2027-01-01 by feed:place-names)

@@ -10,6 +10,12 @@ factbook: central-america-n-caribbean/rn.json
 
 # Saint Martin (French part)
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Saint-Martin | French | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -92,3 +98,4 @@ factbook: central-america-n-caribbean/rn.json
 [^worldbank-population-growth]: [World Bank: Population growth, Saint Martin (French part)](https://data.worldbank.org/indicator/SP.POP.GROW?locations=MF) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-population-density]: [World Bank: Population density, Saint Martin (French part)](https://data.worldbank.org/indicator/EN.POP.DNST?locations=MF) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Saint Martin (French part)](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MF) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Saint Martin (French part)](https://www.wikidata.org/wiki/Q126125) (checked 2027-01-01 by feed:place-names)

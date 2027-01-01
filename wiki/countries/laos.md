@@ -17,6 +17,12 @@ government_office: Q778651
 
 A one-party state, where the general secretary of the Lao People's Revolutionary Party is the real leader.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| ປະເທດລາວ | Lao | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -95,6 +101,13 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 | Parliament | Lao People's Revolutionary Party (LPRP) | 158 | 2021-02-21 | 2026-02-22 | [^ipu-2021-02-21] | feed:ipu |
 | Parliament | Independents | 6 | 2021-02-21 | 2026-02-22 | [^ipu-2021-02-21] | feed:ipu |
 | Parliament | Lao People's Revolutionary Party (LPRP) | 175 | 2026-02-22 |  | [^ipu-2026-02-22] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Lao People's Revolutionary Party (LPRP) | ພັກປະຊາຊົນປະຕິວັດລາວ | Lao | [^wikidata-party-names] | feed:party-names |
+| Lao People's Revolutionary Party | ພັກປະຊາຊົນປະຕິວັດລາວ | Lao | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -304,3 +317,5 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 [^worldbank-literacy]: [World Bank: Adult literacy, Laos](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=LA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Laos](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Laos](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LA) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Laos](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ756180%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22lo%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22lo%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Laos](https://www.wikidata.org/wiki/Q819) (checked 2027-01-01 by feed:place-names)

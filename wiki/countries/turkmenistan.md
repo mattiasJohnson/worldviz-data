@@ -18,6 +18,12 @@ government_office: Q1155759
 
 A country where the former president, Gurbanguly Berdimuhamedow, is seen as the real leader. His son Serdar has been president since 2022.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Türkmenistan | Turkmen | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -70,6 +76,14 @@ A country where the former president, Gurbanguly Berdimuhamedow, is seen as the 
 | Parliament | Groups of citizens of Turkmenistan | 28 | 2023-03-26 |  | [^ipu-2023-03-26] | feed:ipu |
 | Parliament | Agrarian Party | 24 | 2023-03-26 |  | [^ipu-2023-03-26] | feed:ipu |
 | Parliament | Party of Industrialists and Entrepreneurs | 8 | 2023-03-26 |  | [^ipu-2023-03-26] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Democratic Party of Turkmenistan (DPT) | Türkmenistanyň demokratik partiýasy | Turkmen | [^wikidata-party-names] | feed:party-names |
+| Party of Industrialists and Entrepreneurs | Senagatçylar we Telekeçiler partiýasy | Turkmen | [^wikidata-party-names] | feed:party-names |
+| Democratic Party of Turkmenistan | Türkmenistanyň demokratik partiýasy | Turkmen | [^wikidata-party-names] | feed:party-names |
 
 ## Defence
 
@@ -273,3 +287,5 @@ A country where the former president, Gurbanguly Berdimuhamedow, is seen as the 
 [^worldbank-literacy]: [World Bank: Adult literacy, Turkmenistan](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=TM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Turkmenistan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Turkmenistan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TM) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Turkmenistan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1152752%20wd%3AQ13628510%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22tk%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22tk%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Turkmenistan](https://www.wikidata.org/wiki/Q874) (checked 2027-01-01 by feed:place-names)

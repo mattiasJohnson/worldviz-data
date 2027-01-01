@@ -15,6 +15,12 @@ flag: in
 
 A federal republic where the prime minister governs and the president is the nominal head.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| भारत | Hindi | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -233,6 +239,19 @@ A federal republic where the prime minister governs and the president is the nom
 | Parliament | Apna Dal (Soneylal) | 1 | 2024-04-19 |  | [^ipu-2024-04-19] | feed:ipu |
 | Parliament | AJSU Party (AJSU) | 1 | 2024-04-19 |  | [^ipu-2024-04-19] | feed:ipu |
 | Parliament | All India Majlis-E-Ittehadul Muslimeen  (AIMIM) | 1 | 2024-04-19 |  | [^ipu-2024-04-19] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Bharatiya Janata Party (BJP) | भारतीय जनता पार्टी | Hindi | [^wikidata-party-names] | feed:party-names |
+| Indian National Congress (INC) | भारतीय राष्ट्रीय कांग्रेस | Hindi | [^wikidata-party-names] | feed:party-names |
+| Biju Janata Dal (BJD) | ବିଜୁ ଜନତା ଦଳ | Odia | [^wikidata-party-names] | feed:party-names |
+| Communist Party of India (Marxist) (CPI (M)) | भारतीय कम्युनिस्ट पार्टी (मार्क्सवादी) | Hindi | [^wikidata-party-names] | feed:party-names |
+| Aam Aadmi Party (AAP) | आम आदमी पार्टी | Hindi | [^wikidata-party-names] | feed:party-names |
+| Communist Party of India (CPI) | भारतीय कम्युनिस्ट पार्टी | Hindi | [^wikidata-party-names] | feed:party-names |
+| Indian National Congress | भारतीय राष्ट्रीय कांग्रेस | Hindi | [^wikidata-party-names] | feed:party-names |
+| Bharatiya Janata Party | भारतीय जनता पार्टी | Hindi | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -502,3 +521,5 @@ A federal republic where the prime minister governs and the president is the nom
 [^worldbank-literacy]: [World Bank: Adult literacy, India](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=IN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, India](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, India](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IN) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, India](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ10230%20wd%3AQ10225%20wd%3AQ859993%20wd%3AQ234277%20wd%3AQ129844%20wd%3AQ837159%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22hi%22%2C%20%22bn%22%2C%20%22ta%22%2C%20%22te%22%2C%20%22mr%22%2C%20%22ml%22%2C%20%22kn%22%2C%20%22pa%22%2C%20%22gu%22%2C%20%22or%22%2C%20%22as%22%2C%20%22ur%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22hi%22%2C%20%22bn%22%2C%20%22ta%22%2C%20%22te%22%2C%20%22mr%22%2C%20%22ml%22%2C%20%22kn%22%2C%20%22pa%22%2C%20%22gu%22%2C%20%22or%22%2C%20%22as%22%2C%20%22ur%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: India](https://www.wikidata.org/wiki/Q668) (checked 2027-01-01 by feed:place-names)

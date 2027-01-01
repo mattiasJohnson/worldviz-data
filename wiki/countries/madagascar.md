@@ -17,6 +17,12 @@ government_office: Q23782691
 
 A republic whose president, Michael Randrianirina, took office in October 2025 after an army unit overthrew Andry Rajoelina.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Madagasikara | Malagasy | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -124,6 +130,16 @@ A republic whose president, Michael Randrianirina, took office in October 2025 a
 | Parliament | Kolektifa | 1 | 2024-05-29 |  | [^ipu-2024-05-29] | feed:ipu |
 | Parliament | GJMP | 1 | 2024-05-29 |  | [^ipu-2024-05-29] | feed:ipu |
 | Parliament | Green Party | 1 | 2024-05-29 |  | [^ipu-2024-05-29] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Green Party | Parti vert Hasin'i Madagasikara | French | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party of Madagascar | Parti social-démocrate malgache | French | [^wikidata-party-names] | feed:party-names |
+| Judged by Your Work Party | Asa Vita Ifampitsarana | Malagasy | [^wikidata-party-names] | feed:party-names |
+| Young Malagasies Determined | Jeunes malgaches déterminés | French | [^wikidata-party-names] | feed:party-names |
+| Economic Liberalism and Democratic Action for National Recovery | Libéralisme économique et action démocratique pour la reconstruction nationale | French | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -342,3 +358,5 @@ A republic whose president, Michael Randrianirina, took office in October 2025 a
 [^worldbank-literacy]: [World Bank: Adult literacy, Madagascar](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=MG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Madagascar](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Madagascar](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MG) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Madagascar](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ15985228%20wd%3AQ7550585%20wd%3AQ2783589%20wd%3AQ8058262%20wd%3AQ5333394%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%2C%20%22mg%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%2C%20%22mg%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Madagascar](https://www.wikidata.org/wiki/Q1019) (checked 2027-01-01 by feed:place-names)

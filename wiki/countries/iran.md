@@ -15,6 +15,12 @@ flag: ir
 
 An Islamic republic with an elected president. Its constitution gives the last word to the supreme leader.[^power-leader] Since the war of 2026, the Revolutionary Guards are described as the main power.[^war-2026]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| ایران | Persian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -63,6 +69,15 @@ An Islamic republic with an elected president. Its constitution gives the last w
 | Ruhollah Khomeini | Islamic Republican Party | 1979 | 1987 | [^wikidata-parties] | feed:parties |
 | Ali Khamenei | Islamic Republican Party | 1979 | 1987 | [^wikidata-parties] | feed:parties |
 | Ali Khamenei | Independent | 1989 |  | [^wikidata-parties] | feed:parties |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Islamic Republican Party | حزب جمهوری اسلامی | Persian | [^wikidata-party-names] | feed:party-names |
+| Executives of Construction Party | حزب کارگزاران سازندگی ایران | Persian | [^wikidata-party-names] | feed:party-names |
+| Association of Combatant Clerics | مجمع روحانیون مبارز | Persian | [^wikidata-party-names] | feed:party-names |
+| Combatant Clergy Association | جامعه روحانیت مبارز | Persian | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -287,3 +302,5 @@ An Islamic republic with an elected president. Its constitution gives the last w
 [^worldbank-literacy]: [World Bank: Adult literacy, Iran](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=IR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Iran](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Iran](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IR) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Iran](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ640379%20wd%3AQ655126%20wd%3AQ2068291%20wd%3AQ1817687%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fa%22%2C%20%22prs%22%2C%20%22fa-af%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fa%22%2C%20%22prs%22%2C%20%22fa-af%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Iran](https://www.wikidata.org/wiki/Q794) (checked 2027-01-01 by feed:place-names)

@@ -17,6 +17,12 @@ government_office: Q30100647
 
 A monarchy where the emir holds all executive authority.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| قطر | Arabic | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -254,3 +260,4 @@ A monarchy where the emir holds all executive authority.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Qatar](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=QA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Qatar](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=QA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Qatar](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=QA) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Qatar](https://www.wikidata.org/wiki/Q846) (checked 2027-01-01 by feed:place-names)

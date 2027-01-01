@@ -17,6 +17,12 @@ government_office: Q274948
 
 A monarchy where the prime minister holds executive power under the constitution of 1947. The Allies occupied the country until 1952.[^power][^occupation]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| 日本 | Japanese | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -252,6 +258,33 @@ A monarchy where the prime minister holds executive power under the constitution
 | Parliament | Reiwa Shinsengumi | 1 | 2026-02-08 |  | [^ipu-2026-02-08] | feed:ipu |
 | Parliament | Genzei Nippon Yukoku Rengo | 1 | 2026-02-08 |  | [^ipu-2026-02-08] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Liberal Democratic Party (LDP) | 自由民主党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Constitutional Democratic Party of Japan | 立憲民主党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Kibo no To (Party of Hope) | 希望の党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Komeito | 公明党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Japanese Communist Party (JCP) | 日本共産党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Nippon Ishin (Japan Innovation Party) | 日本維新の会 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party (SDP) | 社会民主党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Democratic Party for the People | 国民民主党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Sanseito | 参政党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Conservative Party of Japan | 日本保守党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Centrist Reform Alliance | 中道改革連合 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Team Mirai | チームみらい | Japanese | [^wikidata-party-names] | feed:party-names |
+| Genzei Nippon Yukoku Rengo | 減税日本・ゆうこく連合 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Rikken Seiyūkai | 立憲政友会 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Rikken Dōshikai | 立憲同志会 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Kenseikai | 憲政会 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Constitutional Democratic Party | 立憲民政党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Imperial Rule Assistance Association | 大政翼賛会 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Liberal Democratic Party | 自由民主党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Democratic Party | 民主党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Japan Socialist Party | 日本社会党 | Japanese | [^wikidata-party-names] | feed:party-names |
+| Japan New Party | 日本新党 | Japanese | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -465,3 +498,5 @@ A monarchy where the prime minister holds executive power under the constitution
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Japan](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=JP) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Japan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=JP) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Japan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=JP) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Japan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ232595%20wd%3AQ99233271%20wd%3AQ41040535%20wd%3AQ1061354%20wd%3AQ641600%20wd%3AQ21499745%20wd%3AQ835109%20wd%3AQ99527550%20wd%3AQ113009668%20wd%3AQ122639399%20wd%3AQ137787102%20wd%3AQ134414127%20wd%3AQ137873854%20wd%3AQ705368%20wd%3AQ2915687%20wd%3AQ2915056%20wd%3AQ530365%20wd%3AQ714797%20wd%3AQ571956%20wd%3AQ1144146%20wd%3AQ1403968%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ja%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ja%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Japan](https://www.wikidata.org/wiki/Q17) (checked 2027-01-01 by feed:place-names)

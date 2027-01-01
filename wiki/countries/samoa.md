@@ -17,6 +17,12 @@ government_office: Q1277355
 
 A parliamentary democracy where the prime minister is head of government. The head of state's office is ceremonial.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Sāmoa | Samoan | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -258,3 +264,4 @@ A parliamentary democracy where the prime minister is head of government. The he
 [^worldbank-literacy]: [World Bank: Adult literacy, Samoa](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=WS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Samoa](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=WS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Samoa](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=WS) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Samoa](https://www.wikidata.org/wiki/Q683) (checked 2027-01-01 by feed:place-names)

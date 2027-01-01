@@ -136,6 +136,35 @@ A country ruled by a military junta since a coup in 2023, led by Abdourahamane T
 | Parliament | Alliance for Democracy and the Republic (ADR-Mahita) | 1 | 2020-12-27 | 2025-05-01 | [^ipu-2020-12-27] | feed:ipu |
 | Parliament | Nigerien Rally for Democracy and Peace (RNDP-Anneima Banizoubou) | 1 | 2020-12-27 | 2025-05-01 | [^ipu-2020-12-27] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Niger Party for Democracy and Socialism (PNDS Tarayya) | Parti nigérien pour la démocratie et le socialisme | French | [^wikidata-party-names] | feed:party-names |
+| Niger Democratic Movement for an African Federation (MODEN/FA-Lumana Africa) | Mouvement démocratique nigérien pour une fédération africaine | French | [^wikidata-party-names] | feed:party-names |
+| Patriotic Movement for the Republic (MPR-JAMHURIYA) | Mouvement patriotique pour la République | French | [^wikidata-party-names] | feed:party-names |
+| Niger Patriotic Movement (MPN- KISHIN KASSA) | Mouvement patriotique nigérien | French | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Rally (RSD Gaskiya) | Rassemblement social-démocrate | French | [^wikidata-party-names] | feed:party-names |
+| Congress for the Republic (CPR Inganci) | Congrès pour la République | French | [^wikidata-party-names] | feed:party-names |
+| Alliance of Movements for the Emergence of Niger (AMEN-AMIN) | Alliance des mouvements pour l'émergence du Niger | French | [^wikidata-party-names] | feed:party-names |
+| Alliance for Democratic Renewal (ARD Mutunci-Adalci) | Alliance pour le renouveau démocratique | French | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party (PSD Bassira) | Parti social-démocrate | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Alliance for Niger (ADN Fusaha) | Alliance Démocratique pour le Niger | French | [^wikidata-party-names] | feed:party-names |
+| Nigerien Democratic Movement for an African Federation (Moden Fa . Lumana Africa ) | Mouvement démocratique nigérien pour une fédération africaine | French | [^wikidata-party-names] | feed:party-names |
+| Congress for the Republic (CPR InganciI) | Congrès pour la République | French | [^wikidata-party-names] | feed:party-names |
+| Rally for Democracy and Progress (RDP-JAMA’A) | Rassemblement pour la démocratie et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Rally for Peace and Progress (RPP-Farilla) | Rassemblement pour la paix et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Movement for the Emergence of Niger (MDEN-Falala) | Mouvement démocratique pour l'émergence du Niger | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Alternation for Equity in Niger (ADEN-Karkara) | Alternance démocratique pour l'équité au Niger | French | [^wikidata-party-names] | feed:party-names |
+| Alliance for Democracy and the Republic (ADR-Mahita) | Alliance pour la démocratie et la république | French | [^wikidata-party-names] | feed:party-names |
+| Nigerien Rally for Democracy and Peace (RNDP-Anneima Banizoubou) | Rassemblement nigérien pour la démocratie et la paix | French | [^wikidata-party-names] | feed:party-names |
+| Niger Armed Forces | Forces armées nigériennes | French | [^wikidata-party-names] | feed:party-names |
+| National Movement for the Society of Development | Mouvement national pour la société de développement | French | [^wikidata-party-names] | feed:party-names |
+| Nigerien Party for Democracy and Socialism | Parti nigérien pour la démocratie et le socialisme | French | [^wikidata-party-names] | feed:party-names |
+| Rally for Democracy and Progress | Rassemblement pour la démocratie et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Supreme Council for the Restoration of Democracy | Conseil suprême pour la restauration de la démocratie | French | [^wikidata-party-names] | feed:party-names |
+| Democratic and Social Convention | Convention démocratique et sociale | French | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -353,3 +382,4 @@ A country ruled by a military junta since a coup in 2023, led by Abdourahamane T
 [^worldbank-literacy]: [World Bank: Adult literacy, Niger](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=NE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Niger](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Niger](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NE) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Niger](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1968253%20wd%3AQ1421495%20wd%3AQ23047556%20wd%3AQ23047570%20wd%3AQ2305322%20wd%3AQ23023091%20wd%3AQ23048035%20wd%3AQ23048037%20wd%3AQ23048040%20wd%3AQ23023107%20wd%3AQ1020868%20wd%3AQ105793928%20wd%3AQ105799751%20wd%3AQ105798913%20wd%3AQ105792817%20wd%3AQ105800507%20wd%3AQ692228%20wd%3AQ1968011%20wd%3AQ1499148%20wd%3AQ1186361%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

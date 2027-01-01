@@ -14,6 +14,12 @@ government_office: Q2335229
 
 A former state that joined West Germany on 3 October 1990. The leader of the Socialist Unity Party held the power for most of its history.[^about][^ulbricht]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Deutsche Demokratische Republik | German | [^wikidata-name] | feed:place-names |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -60,6 +66,14 @@ A former state that joined West Germany on 3 October 1990. The leader of the Soc
 | Walter Ulbricht | Socialist Unity Party of Germany | 1946 | 1973 | [^wikidata-parties] | feed:parties |
 | Hans Modrow | Party of Democratic Socialism | 1989 | 2007 | [^wikidata-parties] | feed:parties |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Socialist Unity Party of Germany | Sozialistische Einheitspartei Deutschlands | German | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic Union | Christlich-Demokratische Union Deutschlands | German | [^wikidata-party-names] | feed:party-names |
+| Party of Democratic Socialism | Partei des Demokratischen Sozialismus | German | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -81,3 +95,5 @@ A former state that joined West Germany on 3 October 1990. The leader of the Soc
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Chairman of the Council of Ministers)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2335229%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of ... German Democratic Republic (officially withdrew on 24 September 1990" (checked 2026-12-23 by agent)
 [^wikidata-parties]: [Wikidata: party membership of leaders, East Germany](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ2628%20wd%3AQ2610%20wd%3AQ2607%20wd%3AQ2602%20wd%3AQ57896%20wd%3AQ57241%20wd%3AQ57412%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-31 by feed:parties)
+[^wikidata-party-names]: [Wikidata: names of parties, East Germany](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ49750%20wd%3AQ49754%20wd%3AQ152554%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22de%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22de%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: East Germany](https://www.wikidata.org/wiki/Q16957) (checked 2027-01-01 by feed:place-names)

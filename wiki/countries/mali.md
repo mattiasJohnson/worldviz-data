@@ -140,6 +140,32 @@ A country ruled by a military junta since the coups of 2020 and 2021. Its leader
 | Parliament | Mali kanu Party (PMK) | 1 | 2020-03-29 | 2020-12-05 | [^ipu-2020-03-29] | feed:ipu |
 | Parliament | Party for Economic and Social Development (PDES) | 1 | 2020-03-29 | 2020-12-05 | [^ipu-2020-03-29] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Rally for Mali (RPM) | Rassemblement pour le Mali | French | [^wikidata-party-names] | feed:party-names |
+| Republic and Democracy Union (URD) | Union pour la république et la démocratie | French | [^wikidata-party-names] | feed:party-names |
+| Alliance for Democracy in Mali (ADEMA) | Alliance pour la démocratie au Mali – Parti africain pour la solidarité et la justice | French | [^wikidata-party-names] | feed:party-names |
+| Convergence for Mali’s Development (CODEM) | Convergence pour le développement du Mali | French | [^wikidata-party-names] | feed:party-names |
+| African Solidarity for Democracy and Independence (SADI) | Solidarité africaine pour la démocratie et l'indépendance | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Initiative National Congress of Mali (CNID) | Congrès national d'initiative démocratique | French | [^wikidata-party-names] | feed:party-names |
+| National Renaissance Party (PARENA) | Parti pour la renaissance nationale | French | [^wikidata-party-names] | feed:party-names |
+| Patriotic Movement for Renewal (MPR) | Mouvement patriotique pour le renouveau | French | [^wikidata-party-names] | feed:party-names |
+| Alliance for Solidarity in Mali (ASMA) | Alliance pour la solidarité au Mali – Convergence des forces patriotiques | French | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Convention (CDS) | Convention démocrate sociale | French | [^wikidata-party-names] | feed:party-names |
+| Movement for the Independence, Renaissance and Integration of Africa (MIRIA) | Mouvement pour l'indépendance, la renaissance et l'intégration africaine | French | [^wikidata-party-names] | feed:party-names |
+| Malian Union for the Democratic African Rally (UM RDA) | Union malienne du Rassemblement démocratique africain | French | [^wikidata-party-names] | feed:party-names |
+| Democracy and Development Union (UDD) | Union pour la démocratie et le développement | French | [^wikidata-party-names] | feed:party-names |
+| Alliance for Democracy in Mali (ADEMA) - PASJ | Alliance pour la démocratie au Mali – Parti africain pour la solidarité et la justice | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Alliance for Peace (ADP) - Maliba | Alliance démocratique pour la paix – Maliba | French | [^wikidata-party-names] | feed:party-names |
+| Party for National Renewal (PARENA) | Parti pour la renaissance nationale | French | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Convention (CDS- Mogotiguiya) | Convention démocrate sociale | French | [^wikidata-party-names] | feed:party-names |
+| Alliance for Democracy in Mali | Alliance pour la démocratie au Mali – Parti africain pour la solidarité et la justice | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Union of the Malian People | Union démocratique du peuple malien | French | [^wikidata-party-names] | feed:party-names |
+| Rally for Mali | Rassemblement pour le Mali | French | [^wikidata-party-names] | feed:party-names |
+| Patriotic Movement for Renewal | Mouvement patriotique pour le renouveau | French | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -360,3 +386,4 @@ A country ruled by a military junta since the coups of 2020 and 2021. Its leader
 [^worldbank-literacy]: [World Bank: Adult literacy, Mali](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=ML) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Mali](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=ML) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Mali](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ML) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Mali](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ3419939%20wd%3AQ3550438%20wd%3AQ2838240%20wd%3AQ2996380%20wd%3AQ3489436%20wd%3AQ2993172%20wd%3AQ3366626%20wd%3AQ958794%20wd%3AQ16965545%20wd%3AQ2996342%20wd%3AQ3326779%20wd%3AQ16948373%20wd%3AQ3550430%20wd%3AQ17108709%20wd%3AQ4157657%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

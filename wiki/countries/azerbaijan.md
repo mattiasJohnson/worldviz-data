@@ -17,6 +17,12 @@ government_office: Q946064
 
 An authoritarian state led by the president. The Aliyev family has dominated its politics since 1969.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Azərbaycan | Azerbaijani | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -117,6 +123,30 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 | Parliament | Azerbaijan National Independence Party | 1 | 2024-09-01 |  | [^ipu-2024-09-01] | feed:ipu |
 | Parliament | National Front Party | 1 | 2024-09-01 |  | [^ipu-2024-09-01] | feed:ipu |
 | Parliament | Azerbaijan Democratic Enlightenment Party | 1 | 2024-09-01 |  | [^ipu-2024-09-01] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| New Azerbaidjan Party (YAP) | Yeni Azərbaycan Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Civic Solidarity Party (VHP) | Vətəndaş Həmrəyliyi Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Democratic Enlightenment Party | Azərbaycan Demokratik Maarifçilik Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Democratic Reform Party | Demokratik İslahatlar Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| National Revival Movement Party | Milli Dirçəliş Hərəkatı Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Motherland party (Ana Vaten) | Ana Vətən Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Civil Solidarity Party (VHP) | Vətəndaş Həmrəyliyi Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Great Order Party (BQP) | Böyük Quruluş Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Motherland Party (AVP) | Ana Vətən Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Unity Party (VP) | Vəhdət Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Azerbaijan Democratic Enlightenment Party (ADMP) | Azərbaycan Demokratik Maarifçilik Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Justice, Law and Democracy Party | Ədalət, Hüquq, Demokratiya Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Great Azerbaijan Party | Böyük Azərbaycan Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Republican Alternative Party | Respublikaçı Alternativ Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Azerbaijan National Independence Party | Azərbaycan Milli İstiqlal Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| National Front Party | Milli Cəbhə Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Azerbaijan Democratic Enlightenment Party | Azərbaycan Demokratik Maarifçilik Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| New Azerbaijan Party | Yeni Azərbaycan Partiyası | Azerbaijani | [^wikidata-party-names] | feed:party-names |
+| Popular Front of Azerbaijan | Azərbaycan Xalq Cəbhəsi | Azerbaijani | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -350,3 +380,5 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 [^worldbank-literacy]: [World Bank: Adult literacy, Azerbaijan](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=AZ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Azerbaijan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AZ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Azerbaijan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AZ) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Azerbaijan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ876402%20wd%3AQ1021186%20wd%3AQ12836421%20wd%3AQ289893%20wd%3AQ12841929%20wd%3AQ1956023%20wd%3AQ5599720%20wd%3AQ12847378%20wd%3AQ7997515%20wd%3AQ124436291%20wd%3AQ22813390%20wd%3AQ1525051%20wd%3AQ97854795%20wd%3AQ12836621%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22az%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22az%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Azerbaijan](https://www.wikidata.org/wiki/Q227) (checked 2027-01-01 by feed:place-names)

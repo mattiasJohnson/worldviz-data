@@ -17,6 +17,13 @@ government_office: Q1776220
 
 A republic where the prime minister and cabinet govern.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Република Северна Македонија | Macedonian | [^wikidata-name] | feed:place-names |
+| Maqedonia e Veriut | Albanian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -120,6 +127,20 @@ A republic where the prime minister and cabinet govern.[^power]
 | Parliament | Coalition VLEN | 14 | 2024-05-08 |  | [^ipu-2024-05-08] | feed:ipu |
 | Parliament | ZNAM (Movement "I know": For our Macedonia) | 6 | 2024-05-08 |  | [^ipu-2024-05-08] | feed:ipu |
 | Parliament | The Left (Levica) | 6 | 2024-05-08 |  | [^ipu-2024-05-08] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Democratic Union for Integration (DUI) | Демократска унија за интеграција | Macedonian | [^wikidata-party-names] | feed:party-names |
+| BESA Movement | Движење Беса | Macedonian | [^wikidata-party-names] | feed:party-names |
+| Alliance of Albanians | Алијанса за Албанците | Macedonian | [^wikidata-party-names] | feed:party-names |
+| Democratic Party of Albanians (DPA) | Демократска партија на Албанците | Macedonian | [^wikidata-party-names] | feed:party-names |
+| The Left (Levica) | Левица | Macedonian | [^wikidata-party-names] | feed:party-names |
+| Coalition VLEN | ВРЕДИ | Macedonian | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Union of Macedonia | Социјалдемократски сојуз на Македонија | Macedonian | [^wikidata-party-names] | feed:party-names |
+| VMRO-DPMNE | Внатрешна македонска револуционерна организација - Демократска партија за македонско национално единство | Macedonian | [^wikidata-party-names] | feed:party-names |
+| Democratic Union for Integration | Демократска унија за интеграција | Macedonian | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -338,3 +359,5 @@ A republic where the prime minister and cabinet govern.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, North Macedonia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=MK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, North Macedonia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, North Macedonia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MK) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, North Macedonia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1186346%20wd%3AQ19604442%20wd%3AQ31360446%20wd%3AQ1785240%20wd%3AQ25553804%20wd%3AQ126192947%20wd%3AQ160188%20wd%3AQ945717%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22mk%22%2C%20%22sq%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22mk%22%2C%20%22sq%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: North Macedonia](https://www.wikidata.org/wiki/Q221) (checked 2027-01-01 by feed:place-names)

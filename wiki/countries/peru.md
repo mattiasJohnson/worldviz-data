@@ -18,6 +18,12 @@ government_office: Q5708511
 
 A republic led by a president who is both head of state and head of government.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Perú | Spanish | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -203,6 +209,44 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Popular Renewal (RP) | 15 | 2026-04-12 |  | [^ipu-2026-04-12] | feed:ipu |
 | Parliament | Civic Party OBRAS | 14 | 2026-04-12 |  | [^ipu-2026-04-12] | feed:ipu |
 | Parliament | Now Nation | 10 | 2026-04-12 |  | [^ipu-2026-04-12] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Popular Force | Fuerza Popular | Spanish | [^wikidata-party-names] | feed:party-names |
+| Broad Front for Justice, Life and Liberty | Frente Amplio | Spanish | [^wikidata-party-names] | feed:party-names |
+| Peruvians for Change | Peruanos Por el Kambio | Spanish | [^wikidata-party-names] | feed:party-names |
+| Alliance for Progress of Peru | Alianza para el Progreso | Spanish | [^wikidata-party-names] | feed:party-names |
+| Popular Action | Acción Popular | Spanish | [^wikidata-party-names] | feed:party-names |
+| Alliance for Progress | Alianza para el Progreso | Spanish | [^wikidata-party-names] | feed:party-names |
+| Agricultural People's Front (FRERAP) | Frente Popular Agrícola FIA del Perú | Spanish | [^wikidata-party-names] | feed:party-names |
+| Union for Peru | Unión por el Perú | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Party We Are Peru" | Somos Perú | Spanish | [^wikidata-party-names] | feed:party-names |
+| Purple Party | Partido Morado | Spanish | [^wikidata-party-names] | feed:party-names |
+| Free Peru (PL) | Perú Libre | Spanish | [^wikidata-party-names] | feed:party-names |
+| Popular Force (FP) | Fuerza Popular | Spanish | [^wikidata-party-names] | feed:party-names |
+| Popular Action (AP) | Acción Popular | Spanish | [^wikidata-party-names] | feed:party-names |
+| Alliance for Progress (APP) | Alianza para el Progreso | Spanish | [^wikidata-party-names] | feed:party-names |
+| Go on Country - Social Integration Party (AvP) | Avanza País - Partido de Integración Social | Spanish | [^wikidata-party-names] | feed:party-names |
+| Popular Renewal (RP) | Renovación Popular | Spanish | [^wikidata-party-names] | feed:party-names |
+| Together for Peru (JP) | Juntos por el Perú | Spanish | [^wikidata-party-names] | feed:party-names |
+| Party of Good Government | Partido del Buen Gobierno | Spanish | [^wikidata-party-names] | feed:party-names |
+| Civic Party OBRAS | Partido Cívico Obras | Spanish | [^wikidata-party-names] | feed:party-names |
+| Now Nation | Ahora Nación | Spanish | [^wikidata-party-names] | feed:party-names |
+| Constitutional Party | Partido Constitucional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Civil Party | Partido Civil | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Party | Partido Demócrata | Spanish | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic Party | Partido Demócrata Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Revolutionary Union | Unión Revolucionaria | Spanish | [^wikidata-party-names] | feed:party-names |
+| Peruvian Democratic Movement | Movimiento Democrático Peruano | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Democratic Front | Frente Democrático Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Odriist National Union | Unión Nacional Odriista | Spanish | [^wikidata-party-names] | feed:party-names |
+| American Popular Revolutionary Alliance | Alianza Popular Revolucionaria Americana | Spanish | [^wikidata-party-names] | feed:party-names |
+| Possible Peru | Perú Posible | Spanish | [^wikidata-party-names] | feed:party-names |
+| Peruvian Nationalist Party | Partido Nacionalista Peruano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Reformist Democratic Party | Partido Democrático Reformista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Free Peru | Perú Libre | Spanish | [^wikidata-party-names] | feed:party-names |
 
 ## Defence
 
@@ -438,3 +482,5 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-literacy]: [World Bank: Adult literacy, Peru](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Peru](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Peru](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PE) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Peru](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1472820%20wd%3AQ23774883%20wd%3AQ23783750%20wd%3AQ4732394%20wd%3AQ599149%20wd%3AQ4693916%20wd%3AQ2306078%20wd%3AQ5255708%20wd%3AQ48796385%20wd%3AQ102333715%20wd%3AQ5575030%20wd%3AQ101116021%20wd%3AQ76656948%20wd%3AQ130172024%20wd%3AQ27961548%20wd%3AQ130170951%20wd%3AQ5164300%20wd%3AQ474074%20wd%3AQ5255530%20wd%3AQ2723963%20wd%3AQ6157100%20wd%3AQ5948160%20wd%3AQ5391172%20wd%3AQ3550398%20wd%3AQ855669%20wd%3AQ1420702%20wd%3AQ669307%20wd%3AQ7307555%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Peru](https://www.wikidata.org/wiki/Q419) (checked 2027-01-01 by feed:place-names)

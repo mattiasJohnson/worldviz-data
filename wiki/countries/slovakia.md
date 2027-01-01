@@ -17,6 +17,12 @@ government_office: Q45369
 
 A republic where the prime minister and cabinet govern.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Slovensko | Slovak | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -108,6 +114,25 @@ A republic where the prime minister and cabinet govern.[^power]
 | Parliament | Christian Democratic Movement (KDH) | 12 | 2023-09-30 |  | [^ipu-2023-09-30] | feed:ipu |
 | Parliament | Freedom and Solidarity (SaS) | 11 | 2023-09-30 |  | [^ipu-2023-09-30] | feed:ipu |
 | Parliament | Slovak National Party (SNS) | 10 | 2023-09-30 |  | [^ipu-2023-09-30] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Smer - Social Democracy (Smer-SD) | SMER – sociálna demokracia | Slovak | [^wikidata-party-names] | feed:party-names |
+| Freedom and Solidarity (SaS) | Sloboda a Solidarita | Slovak | [^wikidata-party-names] | feed:party-names |
+| Slovak National Party (SNS) | Slovenská národná strana | Slovak | [^wikidata-party-names] | feed:party-names |
+| People's Party - Our Slovakia (L'SNS) | Kotlebovci – Ľudová strana Naše Slovensko | Slovak | [^wikidata-party-names] | feed:party-names |
+| Kotlebovci - People's Party Our Slovakia (L'SNS) | Kotlebovci – Ľudová strana Naše Slovensko | Slovak | [^wikidata-party-names] | feed:party-names |
+| Progressive Slovakia (PS) | Progresívne Slovensko | Slovak | [^wikidata-party-names] | feed:party-names |
+| Hlas (“Voice”) - SD | HLAS – sociálna demokracia | Slovak | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic Movement (KDH) | KDH – Kresťanskodemokratické hnutie | Slovak | [^wikidata-party-names] | feed:party-names |
+| People's Party – Movement for a Democratic Slovakia | Ľudová strana – Hnutie za demokratické Slovensko | Slovak | [^wikidata-party-names] | feed:party-names |
+| Slovakia Movement | Hnutie SLOVENSKO | Slovak | [^wikidata-party-names] | feed:party-names |
+| Republic Movement | REPUBLIKA | Slovak | [^wikidata-party-names] | feed:party-names |
+| Direction – Social Democracy | SMER – sociálna demokracia | Slovak | [^wikidata-party-names] | feed:party-names |
+| Slovak Democratic and Christian Union – Democratic Party | Slovenská demokratická a kresťanská únia – Demokratická strana | Slovak | [^wikidata-party-names] | feed:party-names |
+| Voice – Social Democracy | HLAS – sociálna demokracia | Slovak | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -328,3 +353,5 @@ A republic where the prime minister and cabinet govern.[^power]
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Slovakia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=SK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Slovakia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Slovakia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SK) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Slovakia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ821929%20wd%3AQ220847%20wd%3AQ221480%20wd%3AQ2532168%20wd%3AQ48844389%20wd%3AQ96754424%20wd%3AQ904070%20wd%3AQ828392%20wd%3AQ372043%20wd%3AQ1519778%20wd%3AQ837296%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22sk%22%2C%20%22hu%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22sk%22%2C%20%22hu%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Slovakia](https://www.wikidata.org/wiki/Q214) (checked 2027-01-01 by feed:place-names)

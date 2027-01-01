@@ -152,6 +152,23 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 | National Assembly | Pencil Alliance (LÁPIZ) | 1 | 2025-05-25 |  | [^assembly-2025] | agent |
 | National Assembly | Not listed by the source | 1 | 2025-05-25 |  | [^assembly-2025] | agent |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| United Socialist Party of Venezuela (PSUV) | Partido Socialista Unido de Venezuela | Spanish | [^wikidata-party-names] | feed:party-names |
+| Great Patriotic Pole (GPPSB) | Gran Polo Patriótico Simón Bolívar | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Action (AD) | Acción Democrática | Spanish | [^wikidata-party-names] | feed:party-names |
+| Neighborhood Force (FV) | Fuerza Vecinal | Spanish | [^wikidata-party-names] | feed:party-names |
+| Venezuela First (PV) | Primero Venezuela | Spanish | [^wikidata-party-names] | feed:party-names |
+| El Cambio | Esperanza por El Cambio | Spanish | [^wikidata-party-names] | feed:party-names |
+| Pencil Alliance (LÁPIZ) | Alianza del Lápiz | Spanish | [^wikidata-party-names] | feed:party-names |
+| Great Liberal Party of Venezuela | Partido Liberal | Spanish | [^wikidata-party-names] | feed:party-names |
+| Venezuelan Democratic Party | Partido Democrático Venezolano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Action | Acción Democrática | Spanish | [^wikidata-party-names] | feed:party-names |
+| Fifth Republic Movement | Movimiento V República | Spanish | [^wikidata-party-names] | feed:party-names |
+| United Socialist Party of Venezuela | Partido Socialista Unido de Venezuela | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -373,3 +390,4 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 [^worldbank-literacy]: [World Bank: Adult literacy, Venezuela](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=VE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Venezuela](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=VE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Venezuela](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=VE) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Venezuela](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ197864%20wd%3AQ5599744%20wd%3AQ339183%20wd%3AQ108389817%20wd%3AQ104041861%20wd%3AQ58368572%20wd%3AQ108855393%20wd%3AQ16150762%20wd%3AQ3727795%20wd%3AQ1336488%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

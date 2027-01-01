@@ -16,6 +16,12 @@ government_office: Q1145714
 
 A republic where both the president and the prime minister have power, and the presidency is generally seen as the stronger office.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Україна | Ukrainian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -129,6 +135,28 @@ A republic where both the president and the prime minister have power, and the p
 | Parliament | Samopomich | 1 | 2019-07-21 |  | [^ipu-2019-07-21] | feed:ipu |
 | Parliament | United Center | 1 | 2019-07-21 |  | [^ipu-2019-07-21] | feed:ipu |
 | Parliament | Bila Tserkva Together | 1 | 2019-07-21 |  | [^ipu-2019-07-21] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| People's Front | Народний фронт | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Opposition Bloc | Опозиційний блок | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Samopomich (Self Reliance) | Об'єднання «Самопоміч» | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Radical Party | Радикальна партія Олега Ляшка | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Servant of the People | Слуга народу | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Opposition Platform - For Life | Опозиційна платформа — За життя | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Fatherland | Всеукраїнське об'єднання «Батьківщина» | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| European Solidarity | Європейська Солідарність | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Voice (Holos) | Голос | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Svoboda | Всеукраїнське об'єднання «Свобода» | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Samopomich | Об'єднання «Самопоміч» | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Bila Tserkva Together | Біла Церква разом | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party of Ukraine | Соціал-демократична партія України | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Hromada | Всеукраїнське об'єднання «Громада» | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| People's Democratic Party | Народно-демократична партія | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Party of Regions | Партія регіонів | Ukrainian | [^wikidata-party-names] | feed:party-names |
+| Batkivshchyna | Всеукраїнське об'єднання «Батьківщина» | Ukrainian | [^wikidata-party-names] | feed:party-names |
 
 ## Defence
 
@@ -343,3 +371,5 @@ A republic where both the president and the prime minister have power, and the p
 [^worldbank-literacy]: [World Bank: Adult literacy, Ukraine](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=UA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Ukraine](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=UA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Ukraine](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=UA) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Ukraine](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ18015490%20wd%3AQ18121206%20wd%3AQ12139013%20wd%3AQ2355317%20wd%3AQ52292915%20wd%3AQ4127627%20wd%3AQ45376%20wd%3AQ4349891%20wd%3AQ63869413%20wd%3AQ4396%20wd%3AQ61116281%20wd%3AQ1499300%20wd%3AQ1984877%20wd%3AQ2636074%20wd%3AQ4266%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22uk%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22uk%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Ukraine](https://www.wikidata.org/wiki/Q212) (checked 2027-01-01 by feed:place-names)

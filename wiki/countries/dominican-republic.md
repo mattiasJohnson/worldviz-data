@@ -18,6 +18,12 @@ government_office: Q607982
 
 A republic led by a president who is both head of state and head of government.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| República Dominicana | Spanish | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -148,6 +154,33 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Dominican Liberation Party (PLD) | 4 | 2024-05-19 |  | [^ipu-2024-05-19] | feed:ipu |
 | Parliament | Dominican Revolutionary Party (PRD) and its allies | 2 | 2024-05-19 |  | [^ipu-2024-05-19] | feed:ipu |
 | Parliament | Civic Renovation Party (PCR) and its allies | 1 | 2024-05-19 |  | [^ipu-2024-05-19] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Dominican Liberation Party (PLD) | Partido de la Liberación Dominicana | Spanish | [^wikidata-party-names] | feed:party-names |
+| Modern Revolutionary Party (PRM) | Partido Revolucionario Moderno | Spanish | [^wikidata-party-names] | feed:party-names |
+| Social Christian Reformist Party (PRSC) | Partido Reformista Social Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Dominican Revolutionary Party (PRD) | Partido Revolucionario Dominicano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Broad Front (FRENTE) | Frente Amplio | Spanish | [^wikidata-party-names] | feed:party-names |
+| Quisqueyano Christian Democratic Party (PQDC) | Partido Quisqueyano Demócrata Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Alternative Democratic Movement (MODA) | Movimiento Democrático Alternativo | Spanish | [^wikidata-party-names] | feed:party-names |
+| People’s Force (FP) | Fuerza del Pueblo | Spanish | [^wikidata-party-names] | feed:party-names |
+| Broad Front (F. AMPLIO) | Frente Amplio | Spanish | [^wikidata-party-names] | feed:party-names |
+| Civic Renovation Party (PCR) | Partido Cívico Renovador | Spanish | [^wikidata-party-names] | feed:party-names |
+| Revolutionary Social Democratic Party (PRSD) | Partido Revolucionario Social Demócrata | Spanish | [^wikidata-party-names] | feed:party-names |
+| Modern Revolutionary Party (PRM) and its allies | Partido Revolucionario Moderno | Spanish | [^wikidata-party-names] | feed:party-names |
+| People’s Force (FP) and its allies | Fuerza del Pueblo | Spanish | [^wikidata-party-names] | feed:party-names |
+| Dominican Liberation Party (PLD) and its allies | Partido de la Liberación Dominicana | Spanish | [^wikidata-party-names] | feed:party-names |
+| Dominican Revolutionary Party (PRD) and its allies | Partido Revolucionario Dominicano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Blue Party | Partido Azul | Spanish | [^wikidata-party-names] | feed:party-names |
+| Red Party | Partido Rojo | Spanish | [^wikidata-party-names] | feed:party-names |
+| Dominican Party | Partido Dominicano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Dominican Revolutionary Party | Partido Revolucionario Dominicano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Social Christian Reformist Party | Partido Reformista Social Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Dominican Liberation Party | Partido de la Liberación Dominicana | Spanish | [^wikidata-party-names] | feed:party-names |
+| Modern Revolutionary Party | Partido Revolucionario Moderno | Spanish | [^wikidata-party-names] | feed:party-names |
 
 ## Defence
 
@@ -343,3 +376,5 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-literacy]: [World Bank: Adult literacy, Dominican Republic](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=DO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Dominican Republic](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=DO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Dominican Republic](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=DO) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Dominican Republic](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ2511535%20wd%3AQ17515858%20wd%3AQ2153476%20wd%3AQ31284%20wd%3AQ6926665%20wd%3AQ25406051%20wd%3AQ28455046%20wd%3AQ75670036%20wd%3AQ19903841%20wd%3AQ9056303%20wd%3AQ6682525%20wd%3AQ15980741%20wd%3AQ3366373%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Dominican Republic](https://www.wikidata.org/wiki/Q786) (checked 2027-01-01 by feed:place-names)

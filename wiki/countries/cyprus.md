@@ -18,6 +18,13 @@ government_office: Q841760
 
 A republic led by a president who is both head of state and head of government.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Κύπρος | Greek | [^wikidata-name] | feed:place-names |
+| Kıbrıs | Turkish | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -106,6 +113,25 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Democratic Party (DIKO) | 8 | 2026-05-24 |  | [^ipu-2026-05-24] | feed:ipu |
 | Parliament | Alma - Citizens for Cyprus | 4 | 2026-05-24 |  | [^ipu-2026-05-24] | feed:ipu |
 | Parliament | Direct Democracy Cyprus | 4 | 2026-05-24 |  | [^ipu-2026-05-24] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Democratic Rally (DISY) | Δημοκρατικός Συναγερμός | Greek | [^wikidata-party-names] | feed:party-names |
+| Democratic Party (DIKO) | Δημοκρατικό Κόμμα | Greek | [^wikidata-party-names] | feed:party-names |
+| Citizen's Alliance | Συμμαχία Πολιτών | Greek | [^wikidata-party-names] | feed:party-names |
+| National People's Front (ELAM) | Εθνικό Λαϊκό Μέτωπο | Greek | [^wikidata-party-names] | feed:party-names |
+| Progressive Party of the Working People (AKEL) | Ανορθωτικό Κόμμα Εργαζόμενου Λαού | Greek | [^wikidata-party-names] | feed:party-names |
+| National Popular Front (ELAM) | Εθνικό Λαϊκό Μέτωπο | Greek | [^wikidata-party-names] | feed:party-names |
+| Movement of Social Democrats (EDEK) | ΕΔΕΚ - Σοσιαλιστικό Κόμμα | Greek | [^wikidata-party-names] | feed:party-names |
+| Democratic Alignment (DIPA) | Δημοκρατική Παράταξη | Greek | [^wikidata-party-names] | feed:party-names |
+| Cyprus Green Party (KOP) | Κίνημα Οικολόγων-Συνεργασία Πολιτών | Greek | [^wikidata-party-names] | feed:party-names |
+| Alma - Citizens for Cyprus | Άλμα - Πολίτες για την Κύπρο | Greek | [^wikidata-party-names] | feed:party-names |
+| Direct Democracy Cyprus | Άμεση Δημοκρατία Κύπρου | Greek | [^wikidata-party-names] | feed:party-names |
+| Democratic Party | Δημοκρατικό Κόμμα | Greek | [^wikidata-party-names] | feed:party-names |
+| Democratic Rally | Δημοκρατικός Συναγερμός | Greek | [^wikidata-party-names] | feed:party-names |
+| Progressive Party of Working People | Ανορθωτικό Κόμμα Εργαζόμενου Λαού | Greek | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -326,3 +352,5 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-literacy]: [World Bank: Adult literacy, Cyprus](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CY) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Cyprus](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CY) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Cyprus](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CY) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Cyprus](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ644973%20wd%3AQ816863%20wd%3AQ20773826%20wd%3AQ2748384%20wd%3AQ212158%20wd%3AQ259800%20wd%3AQ60785287%20wd%3AQ1650110%20wd%3AQ139552238%20wd%3AQ138026801%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22el%22%2C%20%22tr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22el%22%2C%20%22tr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Cyprus](https://www.wikidata.org/wiki/Q229) (checked 2027-01-01 by feed:place-names)

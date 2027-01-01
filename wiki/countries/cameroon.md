@@ -17,6 +17,12 @@ government_office: Q17051823
 
 A republic led by the president. The prime minister is head of government in name, but in practice assists the president.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Cameroun | French | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -91,6 +97,25 @@ A republic led by the president. The prime minister is head of government in nam
 | Parliament | Front for the National Salvation of Cameroon (FSNC) | 3 | 2020-02-09 |  | [^ipu-2020-02-09] | feed:ipu |
 | Parliament | Movement for the Defense of the Republic (MDR) | 2 | 2020-02-09 |  | [^ipu-2020-02-09] | feed:ipu |
 | Parliament | Union of Socialist Movement (UMS) | 2 | 2020-02-09 |  | [^ipu-2020-02-09] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Cameroon People's Democratic Movement (RDPC/CPDM) | Rassemblement démocratique du peuple camerounais | French | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Front (SDF) | Front social démocrate | French | [^wikidata-party-names] | feed:party-names |
+| National Union for Democracy and Progress (UNDP) | Union nationale pour la démocratie et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Cameroon Democratic Union (UDC) | Union démocratique du Cameroun | French | [^wikidata-party-names] | feed:party-names |
+| Union of the Peoples of Cameroon (UPC) | Union des populations du Cameroun | French | [^wikidata-party-names] | feed:party-names |
+| Movement for the Defense of the Republic (MDR) | Mouvement pour la défense de la République | French | [^wikidata-party-names] | feed:party-names |
+| Cameroon Renaissance Movement (CRM) | Mouvement pour la renaissance du Cameroun | French | [^wikidata-party-names] | feed:party-names |
+| Cameroon Party for National Reconciliation (PCRN) | Parti camerounais pour la réconciliation nationale | French | [^wikidata-party-names] | feed:party-names |
+| Front for the National Salvation of Cameroon (FSNC) | Front pour le Salut National du Cameroun | French | [^wikidata-party-names] | feed:party-names |
+| Union of Socialist Movement (UMS) | Union des mouvements socialistes | French | [^wikidata-party-names] | feed:party-names |
+| Cameroon People's Democratic Movement | Rassemblement démocratique du peuple camerounais | French | [^wikidata-party-names] | feed:party-names |
+| Union of the Peoples of Cameroon | Union des populations du Cameroun | French | [^wikidata-party-names] | feed:party-names |
+| National Union for Democracy and Progress | Union nationale pour la démocratie et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Cameroonian National Union | Union nationale camerounaise | French | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -315,3 +340,5 @@ A republic led by the president. The prime minister is head of government in nam
 [^worldbank-literacy]: [World Bank: Adult literacy, Cameroon](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Cameroon](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Cameroon](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CM) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Cameroon](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ953447%20wd%3AQ1470113%20wd%3AQ6979097%20wd%3AQ3550257%20wd%3AQ1860584%20wd%3AQ15195678%20wd%3AQ20982150%20wd%3AQ97177912%20wd%3AQ111340112%20wd%3AQ117324885%20wd%3AQ1165335%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Cameroon](https://www.wikidata.org/wiki/Q1009) (checked 2027-01-01 by feed:place-names)

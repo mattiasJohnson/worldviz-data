@@ -10,6 +10,12 @@ factbook: central-america-n-caribbean/uc.json
 
 # Curaçao
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Kòrsou | Papiamento | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -129,3 +135,4 @@ factbook: central-america-n-caribbean/uc.json
 [^worldbank-population-density]: [World Bank: Population density, Curaçao](https://data.worldbank.org/indicator/EN.POP.DNST?locations=CW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Curaçao](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Curaçao](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CW) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Curaçao](https://www.wikidata.org/wiki/Q25279) (checked 2027-01-01 by feed:place-names)

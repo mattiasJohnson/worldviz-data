@@ -188,6 +188,30 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Greens, Regionalists and Humanists | 3 | 2025-11-16 |  | [^ipu-2025-11-16] | feed:ipu |
 | Parliament | Independents | 1 | 2025-11-16 |  | [^ipu-2025-11-16] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Broad Front (FA) | Frente Amplio | Spanish | [^wikidata-party-names] | feed:party-names |
+| New Social Pact (NPS) | Nuevo Pacto Social | Spanish | [^wikidata-party-names] | feed:party-names |
+| Christian Social Front (FSC) | Frente Social Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| People's Party (PDG) | Partido de la Gente | Spanish | [^wikidata-party-names] | feed:party-names |
+| Green Ecologist Party (PEV) | Partido Ecologista Verde de Chile | Spanish | [^wikidata-party-names] | feed:party-names |
+| United Independents (IU) | Independientes Unidos | Spanish | [^wikidata-party-names] | feed:party-names |
+| Unity for Chile | Unidad por Chile | Spanish | [^wikidata-party-names] | feed:party-names |
+| Change for Chile | Cambio por Chile | Spanish | [^wikidata-party-names] | feed:party-names |
+| Great and United Chile | Chile Grande y Unido | Spanish | [^wikidata-party-names] | feed:party-names |
+| Party of the People | Partido de la Gente | Spanish | [^wikidata-party-names] | feed:party-names |
+| Greens, Regionalists and Humanists | Verdes, Regionalistas y Humanistas | Spanish | [^wikidata-party-names] | feed:party-names |
+| Liberal Party | Partido Liberal | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Party | Partido Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Liberal Democratic Party | Partido Liberal Democrático | Spanish | [^wikidata-party-names] | feed:party-names |
+| Radical Party of Chile | Partido Radical de Chile | Spanish | [^wikidata-party-names] | feed:party-names |
+| Socialist Party of Chile | Partido Socialista de Chile | Spanish | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic Party | Partido Demócrata Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Party for Democracy | Partido por la Democracia | Spanish | [^wikidata-party-names] | feed:party-names |
+| Social Convergence | Convergencia Social | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -433,3 +457,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-literacy]: [World Bank: Adult literacy, Chile](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Chile](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Chile](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CL) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Chile](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ28469675%20wd%3AQ109623759%20wd%3AQ108046818%20wd%3AQ107012458%20wd%3AQ2354364%20wd%3AQ108165830%20wd%3AQ115130534%20wd%3AQ135898014%20wd%3AQ136226250%20wd%3AQ135898116%20wd%3AQ3027776%20wd%3AQ6974790%20wd%3AQ6540628%20wd%3AQ1759368%20wd%3AQ823648%20wd%3AQ1395049%20wd%3AQ1759292%20wd%3AQ63565503%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

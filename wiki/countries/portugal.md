@@ -248,6 +248,31 @@ A republic led in practice by the prime minister.[^power]
 | Parliament | Party for People, Animals and Nature (PAN) | 1 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
 | Parliament | Together for the People (JPP) | 1 | 2025-05-18 |  | [^ipu-2025-05-18] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Socialist Party (PS) | Partido Socialista | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Left Bloc (BE) | Bloco de Esquerda | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Communist Party - Green Coalition (PCP-PEV) | Coligação Democrática Unitária | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party (PPD/PSD) | Partido Social Democrata | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Party for People, Animals and Nature (PAN) | Pessoas–Animais–Natureza | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Liberal Initiative (IL) | Iniciativa Liberal | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Together for the People (JPP) | Juntos pelo Povo | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Democratic Party | Partido Democrático | Portuguese | [^wikidata-party-names] | feed:party-names |
+| National Republican Party | Partido Nacional Republicano | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Evolutionist Party | Partido Republicano Evolucionista | Portuguese | [^wikidata-party-names] | feed:party-names |
+| National Union | União Nacional | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Democratic Movement for the Liberation of Portugal | Movimento Democrático de Libertação de Portugal | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Socialist Party | Partido Socialista | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party | Partido Social Democrata | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Portuguese Republican Party | Partido Republicano Português | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Reconstitution Party | Partido Republicano da Reconstituição Nacional | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Nationalist Republican Party | Partido Republicano Nacionalista | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Democratic Leftwing Republican Party | Partido Republicano da Esquerda Democrática | Portuguese | [^wikidata-party-names] | feed:party-names |
+| CDS – People's Party | CDS – Partido Popular | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Democratic Renewal Party | Partido Renovador Democrático | Portuguese | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -489,3 +514,4 @@ A republic led in practice by the prime minister.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Portugal](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Portugal](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Portugal](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Portugal](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ847263%20wd%3AQ884840%20wd%3AQ572998%20wd%3AQ595575%20wd%3AQ2054840%20wd%3AQ46122950%20wd%3AQ19694667%20wd%3AQ1783440%20wd%3AQ1513692%20wd%3AQ1720273%20wd%3AQ954010%20wd%3AQ10332801%20wd%3AQ2054740%20wd%3AQ2054732%20wd%3AQ847883%20wd%3AQ3366682%20wd%3AQ1054298%20wd%3AQ980864%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22pt%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22pt%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

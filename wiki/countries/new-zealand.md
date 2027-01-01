@@ -17,6 +17,12 @@ government_office: Q1071117
 
 A constitutional monarchy where the prime minister is head of government and the king's role is largely ceremonial.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Aotearoa | Māori | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -344,3 +350,4 @@ A constitutional monarchy where the prime minister is head of government and the
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, New Zealand](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=NZ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, New Zealand](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NZ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, New Zealand](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NZ) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: New Zealand](https://www.wikidata.org/wiki/Q664) (checked 2027-01-01 by feed:place-names)

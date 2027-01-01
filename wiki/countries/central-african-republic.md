@@ -17,6 +17,13 @@ government_office: Q16773091
 
 A republic where the president appoints the prime minister and presides over the Council of Ministers.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| République centrafricaine | French | [^wikidata-name] | feed:place-names |
+| Ködörösêse tî Bêafrîka | Sango | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -156,6 +163,31 @@ A republic where the president appoints the prime minister and presides over the
 | Parliament | EMERGENCE | 5 | 2025-12-28 |  | [^ipu-2025-12-28] | feed:ipu |
 | Parliament | BEKOU (URCA, MLPC and Independents) | 5 | 2025-12-28 |  | [^ipu-2025-12-28] | feed:ipu |
 | Parliament | Not listed by the source | 1 | 2025-12-28 |  | [^ipu-2025-12-28] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| National Union for Democracy and Progress (UNDP) | Union nationale pour la démocratie et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Union for Central African Renewal (URCA) | Union pour le renouveau centrafricain | French | [^wikidata-party-names] | feed:party-names |
+| Movement for the Liberation of the Central African People (MLPC) | Mouvement de libération du peuple centrafricain | French | [^wikidata-party-names] | feed:party-names |
+| Central African Democratic Rally (RDC) | Rassemblement démocratique centrafricain | French | [^wikidata-party-names] | feed:party-names |
+| National Convergence Kwa Na Kwa" (KNK) | Convergence nationale – Kwa Na Kwa | French | [^wikidata-party-names] | feed:party-names |
+| African Party for a Radical Transformation and the Integration of States (PATRIE) | Parti africain pour une transformation radicale et l'intégration des États | French | [^wikidata-party-names] | feed:party-names |
+| Movement for Democracy and Development (MDD) | Mouvement pour la démocratie et le développement | French | [^wikidata-party-names] | feed:party-names |
+| National Union Party (PUN) | Parti de l'unité nationale | French | [^wikidata-party-names] | feed:party-names |
+| United Hearts Movement (MCU) | Mouvement Cœurs unis | French | [^wikidata-party-names] | feed:party-names |
+| National Movement of Independents (MOUNI) | Mouvement national des indépendants | French | [^wikidata-party-names] | feed:party-names |
+| Alliance for Democracy and Progress (ADP) | Alliance pour la démocratie et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Be Afrika ti é Kwè (Central Africa for Us All”, BTK) | Centrafrique pour nous tous | French | [^wikidata-party-names] | feed:party-names |
+| Movement for the Social Evolution of Black Africa | Mouvement d'évolution sociale de l'Afrique noire | French | [^wikidata-party-names] | feed:party-names |
+| Movement for the Liberation of the Central African People | Mouvement de libération du peuple centrafricain | French | [^wikidata-party-names] | feed:party-names |
+| Central African Democratic Rally | Rassemblement démocratique centrafricain | French | [^wikidata-party-names] | feed:party-names |
+| National Convergence "Kwa Na Kwa" | Convergence nationale – Kwa Na Kwa | French | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party | Parti social-démocrate | French | [^wikidata-party-names] | feed:party-names |
+| National Unity Party | Parti de l'unité nationale | French | [^wikidata-party-names] | feed:party-names |
+| Union for Central African Renewal | Union pour le renouveau centrafricain | French | [^wikidata-party-names] | feed:party-names |
+| United Hearts Movement | Mouvement Cœurs unis | French | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -363,3 +395,5 @@ A republic where the president appoints the prime minister and presides over the
 [^worldbank-literacy]: [World Bank: Adult literacy, Central African Republic](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CF) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Central African Republic](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CF) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Central African Republic](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CF) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Central African Republic](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ25338949%20wd%3AQ23900268%20wd%3AQ3326601%20wd%3AQ1582199%20wd%3AQ1968085%20wd%3AQ28499230%20wd%3AQ15984948%20wd%3AQ6979204%20wd%3AQ104581386%20wd%3AQ112098751%20wd%3AQ4732361%20wd%3AQ104551236%20wd%3AQ1951132%20wd%3AQ7550550%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Central African Republic](https://www.wikidata.org/wiki/Q929) (checked 2027-01-01 by feed:place-names)

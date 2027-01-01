@@ -17,6 +17,12 @@ government_office: Q52728003
 
 A republic where the president appoints military commanders, provincial governors and all judges.[^power] The rule of the governing party, CNDD–FDD, has been described as authoritarian.[^ruling-party]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Uburundi | Kirundi | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -118,6 +124,17 @@ A republic where the president appoints military commanders, provincial governor
 | Parliament | Union for National Progress (UPRONA) | 2 | 2020-05-20 | 2025-06-05 | [^ipu-2020-05-20] | feed:ipu |
 | Parliament | National Council for the Defense of Democracy - Front for the Defense of Democracy (CNDD-FDD) | 108 | 2025-06-05 |  | [^ipu-2025-06-05] | feed:ipu |
 | Parliament | Twas | 3 | 2025-06-05 |  | [^ipu-2025-06-05] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| National Council for the Defense of Democracy - Front for the Defense of Democracy (CNDD-FDD) | Conseil national pour la défense de la démocratie – Forces de défense de la démocratie | French | [^wikidata-party-names] | feed:party-names |
+| Union for National Progress (UPRONA) | Union pour le progrès national | French | [^wikidata-party-names] | feed:party-names |
+| National Congress for Liberty (CNL) | Congrès national pour la liberté | French | [^wikidata-party-names] | feed:party-names |
+| Union for National Progress | Union pour le progrès national | French | [^wikidata-party-names] | feed:party-names |
+| Front for Democracy in Burundi | Front pour la démocratie du Burundi | French | [^wikidata-party-names] | feed:party-names |
+| CNDD–FDD | Conseil national pour la défense de la démocratie – Forces de défense de la démocratie | French | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -318,3 +335,5 @@ A republic where the president appoints military commanders, provincial governor
 [^worldbank-literacy]: [World Bank: Adult literacy, Burundi](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Burundi](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Burundi](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BI) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Burundi](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ2271402%20wd%3AQ633163%20wd%3AQ96271186%20wd%3AQ647532%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Burundi](https://www.wikidata.org/wiki/Q967) (checked 2027-01-01 by feed:place-names)

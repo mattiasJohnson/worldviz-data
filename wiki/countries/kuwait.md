@@ -17,6 +17,12 @@ government_office: Q30100649
 
 A monarchy where the emir holds the most powerful office.[^power] The royal government has often dissolved the elected parliament, most recently in 2024.[^dissolved]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| الكويت | Arabic | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -260,3 +266,4 @@ A monarchy where the emir holds the most powerful office.[^power] The royal gove
 [^worldbank-literacy]: [World Bank: Adult literacy, Kuwait](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=KW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Kuwait](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Kuwait](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KW) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Kuwait](https://www.wikidata.org/wiki/Q817) (checked 2027-01-01 by feed:place-names)

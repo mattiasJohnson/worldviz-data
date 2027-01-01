@@ -17,6 +17,12 @@ government_office: Q30101458
 
 A country led by a general, Horta Inta-A Na Man, as transitional president since a coup in November 2025.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Guiné-Bissau | Portuguese | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -131,6 +137,22 @@ A country led by a general, Horta Inta-A Na Man, as transitional president since
 | Parliament | Party for Social Renewal (PRS) | 12 | 2023-06-04 | 2025-11-23 | [^ipu-2023-06-04] | feed:ipu |
 | Parliament | Bissau-Guinean Workers’ Party | 6 | 2023-06-04 | 2025-11-23 | [^ipu-2023-06-04] | feed:ipu |
 | Parliament | Assembly of the People United - Democratic Party of Guinea-Bissau (APU-PDGB) | 1 | 2023-06-04 | 2025-11-23 | [^ipu-2023-06-04] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| African Party for the Independence of Guinea and Cape Verde (PAIGC) | Partido Africano para a Independência da Guiné e Cabo Verde | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Democratic Convergence Party (PCD) | Partido da Convergência Democrática | Portuguese | [^wikidata-party-names] | feed:party-names |
+| New Democracy Party (PND) | Partido da Nova Democracia | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Movement for a Democratic Alternative (MADEM G.15) | Movimento para Alternância Democrática | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Movement for Democratic Alternation (MADEM G.15) | Movimento para Alternância Democrática | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Party for Social Renewal (PRS) | Partido de Renovação Social | Portuguese | [^wikidata-party-names] | feed:party-names |
+| United Social Democratic Party | Partido Unido Social Democrático | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Party for Social Renewal | Partido de Renovação Social | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Manifest Party of the People | Partido do Manifesto do Povo | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Republican Party for Independence and Development | Partido Republicano para a Independência e Desenvolvimento | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Assembly of the People United | Assembleia do Povo Unido - Partido Democrático da Guiné-Bissau | Portuguese | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -342,3 +364,5 @@ A country led by a general, Horta Inta-A Na Man, as transitional president since
 [^worldbank-literacy]: [World Bank: Adult literacy, Guinea-Bissau](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=GW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Guinea-Bissau](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Guinea-Bissau](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GW) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Guinea-Bissau](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ776352%20wd%3AQ17070796%20wd%3AQ16957358%20wd%3AQ62258541%20wd%3AQ461351%20wd%3AQ7889155%20wd%3AQ6749524%20wd%3AQ16968513%20wd%3AQ65086399%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22pt%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22pt%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Guinea-Bissau](https://www.wikidata.org/wiki/Q1007) (checked 2027-01-01 by feed:place-names)

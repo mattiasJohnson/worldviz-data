@@ -18,6 +18,14 @@ by_hand: Head of state
 
 A republic with three presidents, one Bosniak, one Croat and one Serb, who take turns as chair every eight months.[^presidency] An international High Representative can impose laws and remove officials, though these powers are contested.[^high-representative] Real power is left empty, because it is shared.
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Bosna i Hercegovina | Bosnian | [^wikidata-name] | feed:place-names |
+| Bosna i Hercegovina | Croatian | [^wikidata-name] | feed:place-names |
+| Босна и Херцеговина | Serbian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -142,6 +150,27 @@ A republic with three presidents, one Bosniak, one Croat and one Serb, who take 
 | Parliament | Democratic People's Alliance (DNS) - New Srpska (NS) | 1 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
 | Parliament | Democratic Alliance - DEMOS | 1 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
 | Parliament | United Srpska | 1 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Party of Democratic Action (SDA) | Stranka demokratske akcije | Bosnian | [^wikidata-party-names] | feed:party-names |
+| Alliance of Independent Social Democrats (SNSD) | Савез независних социјалдемократа | Serbian | [^wikidata-party-names] | feed:party-names |
+| Serb Democratic Party (SDS) | Српска демократска странка | Serbian | [^wikidata-party-names] | feed:party-names |
+| Union for a Better Future of BiH (SBB BiH) | Savez za bolju budućnost | Bosnian | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party of Bosnia and Herzegovina (SDP) | Socijaldemokratska partija Bosne i Hercegovine | Bosnian | [^wikidata-party-names] | feed:party-names |
+| Bosnian-Herzegovinian Patriotic Party (BSP) | Bosanskohercegovačka patriotska stranka | Bosnian | [^wikidata-party-names] | feed:party-names |
+| Movement of Democratic Action (PDA) | Pokret demokratske akcije | Bosnian | [^wikidata-party-names] | feed:party-names |
+| Party of Democratic Progress (PDP) | Партија демократског прогреса | Serbian | [^wikidata-party-names] | feed:party-names |
+| United Srpska | Ujedinjena Srpska | Bosnian | [^wikidata-party-names] | feed:party-names |
+| Croatian Democratic Union of Bosnia and Herzegovina | Hrvatska demokratska zajednica Bosne i Hercegovine | Croatian | [^wikidata-party-names] | feed:party-names |
+| Party of Democratic Action | Stranka demokratske akcije | Bosnian | [^wikidata-party-names] | feed:party-names |
+| Serb Democratic Party | Српска демократска странка | Serbian | [^wikidata-party-names] | feed:party-names |
+| Croatian Democratic Union 1990 | Hrvatska demokratska zajednica 1990 | Croatian | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party of Bosnia and Herzegovina | Socijaldemokratska partija Bosne i Hercegovine | Bosnian | [^wikidata-party-names] | feed:party-names |
+| Party of Democratic Progress | Партија демократског прогреса | Serbian | [^wikidata-party-names] | feed:party-names |
+| Alliance of Independent Social Democrats | Савез независних социјалдемократа | Serbian | [^wikidata-party-names] | feed:party-names |
 
 ## Defence
 
@@ -346,3 +375,5 @@ A republic with three presidents, one Bosniak, one Croat and one Serb, who take 
 [^worldbank-literacy]: [World Bank: Adult literacy, Bosnia and Herzegovina](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Bosnia and Herzegovina](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Bosnia and Herzegovina](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BA) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Bosnia and Herzegovina](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1132677%20wd%3AQ1258283%20wd%3AQ1164533%20wd%3AQ3612403%20wd%3AQ1143161%20wd%3AQ594292%20wd%3AQ57158006%20wd%3AQ1648272%20wd%3AQ25462198%20wd%3AQ16792%20wd%3AQ1289053%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22bs%22%2C%20%22sr%22%2C%20%22hr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22bs%22%2C%20%22sr%22%2C%20%22hr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Bosnia and Herzegovina](https://www.wikidata.org/wiki/Q225) (checked 2027-01-01 by feed:place-names)

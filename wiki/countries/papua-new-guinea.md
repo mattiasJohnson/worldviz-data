@@ -17,6 +17,12 @@ government_office: Q1074656
 
 A country where parliament elects the prime minister, who is head of government.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Papua Niugini | Tok Pisin | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -292,3 +298,4 @@ A country where parliament elects the prime minister, who is head of government.
 [^worldbank-literacy]: [World Bank: Adult literacy, Papua New Guinea](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Papua New Guinea](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Papua New Guinea](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Papua New Guinea](https://www.wikidata.org/wiki/Q691) (checked 2027-01-01 by feed:place-names)

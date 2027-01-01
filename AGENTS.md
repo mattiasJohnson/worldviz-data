@@ -53,7 +53,13 @@ The `Real power` table says who really rules, which can differ from the formal o
 
 - `Leaders' parties` comes from Wikidata. When it is wrong, add your own row for that person: Wikidata's is then left out. Use `Independent` for someone in no party. Many heads of state leave their party when they take office, so check.
 - `Party positions` says where a party of a leader in office stands today: `far left`, `left`, `centre-left`, `centre`, `centre-right`, `right`, `far right`, or a span such as `centre to centre-left`. It is a judgement, so use the source's own words and quote them. Leave it out when sources disagree, when a party rejects the scale, and where only one party is allowed.
-- `Party` must be spelled the same in both tables.
+- `Party names` gives each party's name in its own language, from Wikidata. `parties/ids.csv` says which entry a party is. When that is wrong, correct the line, put `agent` under `by`, delete the party's row on the page and run `python3 -m worldviz update party_names`. When only the name is wrong, write your own row with your own source.
+- A party that has changed its name since gets no id under its old one, because Wikidata gives today's name. Write your own row for it if you have a source.
+- `Party` must be spelled the same in all these tables.
+
+## What places are called
+
+`Names` gives the name of a country, territory or region in its own languages, from Wikidata. `LANGUAGES` in `worldviz/feeds/place_names.py` says which languages count, and `FIRST` which kind of name to use where the usual one does not fit. To correct one name, replace the row with your own and your own source. A new territory or region needs a line in `ENTRIES` there.
 
 ## Leaders' own pages
 

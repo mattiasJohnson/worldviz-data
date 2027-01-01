@@ -224,6 +224,33 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Citizen Agreement | 1 | 2025-02-09 |  | [^ipu-2025-02-09] | feed:ipu |
 | Parliament | United South Movement | 1 | 2025-02-09 |  | [^ipu-2025-02-09] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Social Christian Party (PSC) | Partido Social Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Left (ID) | Izquierda Democrática | Spanish | [^wikidata-party-names] | feed:party-names |
+| Society United for More Action (SUMA) | Partido SUMA | Spanish | [^wikidata-party-names] | feed:party-names |
+| Party of the Patriotic Society (PSP) | Partido Sociedad Patriótica | Spanish | [^wikidata-party-names] | feed:party-names |
+| Union for Hope (UNES) | Unión por la Esperanza | Spanish | [^wikidata-party-names] | feed:party-names |
+| Honesty Alliance | Alianza Honestidad | Spanish | [^wikidata-party-names] | feed:party-names |
+| Patriotic Society Party 21 January" (PSP) | Partido Sociedad Patriótica | Spanish | [^wikidata-party-names] | feed:party-names |
+| Ecuadorian Union | Unión Ecuatoriana | Spanish | [^wikidata-party-names] | feed:party-names |
+| Citizen Revolution Movement (RC) | Movimiento Revolución Ciudadana | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Democratic Action (ADN) | Acción Democrática Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Total Renewal Movement (RETO) | Movimiento RETO | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Center | Movimiento Centro Democrático | Spanish | [^wikidata-party-names] | feed:party-names |
+| Conservative Party | Partido Conservador Ecuatoriano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Ecuadorian Radical Liberal Party | Partido Liberal Radical Ecuatoriano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Christian Social Party | Partido Social Cristiano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Christian Democratic Union | Democracia Popular | Spanish | [^wikidata-party-names] | feed:party-names |
+| Patriotic Society Party | Partido Sociedad Patriótica | Spanish | [^wikidata-party-names] | feed:party-names |
+| Democratic Left | Izquierda Democrática | Spanish | [^wikidata-party-names] | feed:party-names |
+| Ecuadorian Roldosist Party | Partido Roldosista Ecuatoriano | Spanish | [^wikidata-party-names] | feed:party-names |
+| Alfarista Radical Front | Frente Radical Alfarista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Creating Opportunities | Movimiento CREO | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Democratic Action | Acción Democrática Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -454,3 +481,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-literacy]: [World Bank: Adult literacy, Ecuador](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Ecuador](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Ecuador](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=EC) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Ecuador](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ499377%20wd%3AQ915562%20wd%3AQ17630411%20wd%3AQ570082%20wd%3AQ100311176%20wd%3AQ104636716%20wd%3AQ59484898%20wd%3AQ55407092%20wd%3AQ120971997%20wd%3AQ109313311%20wd%3AQ25406692%20wd%3AQ1523085%20wd%3AQ2054656%20wd%3AQ913715%20wd%3AQ580666%20wd%3AQ1455526%20wd%3AQ3894843%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

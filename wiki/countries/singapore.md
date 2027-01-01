@@ -17,6 +17,14 @@ government_office: Q866756
 
 A republic where the cabinet, led by the prime minister, holds most executive power.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Singapura | Malay | [^wikidata-name] | feed:place-names |
+| 新加坡 | Chinese | [^wikidata-name] | feed:place-names |
+| சிங்கப்பூர் | Tamil | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -295,3 +303,4 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 [^worldbank-literacy]: [World Bank: Adult literacy, Singapore](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Singapore](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Singapore](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Singapore](https://www.wikidata.org/wiki/Q334) (checked 2027-01-01 by feed:place-names)

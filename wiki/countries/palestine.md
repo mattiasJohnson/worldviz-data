@@ -16,6 +16,12 @@ government_office: Q15041211
 
 Two territories, the West Bank and the Gaza Strip, both occupied by Israel.[^power] The Palestinian Authority governs parts of the West Bank, and Hamas took over Gaza in 2007.[^divided] Israel's army has held much of Gaza since the Gaza war.[^gaza-army] Real power is left empty, because control is split between Israel, the Palestinian Authority and Hamas.
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| فلسطين | Arabic | [^wikidata-name] | feed:place-names |
+
 ## Head of state
 
 | Name | Office | From | To | Ref | By |
@@ -56,6 +62,14 @@ Two territories, the West Bank and the Gaza Strip, both occupied by Israel.[^pow
 | Party | Position | Ref | By |
 |---|---|---|---|
 | Fatah | centre to centre-left | [^stands-fatah] | agent |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Fatah | حركة فتح | Arabic | [^wikidata-party-names] | feed:party-names |
+| Hamas | حركة حماس | Arabic | [^wikidata-party-names] | feed:party-names |
+| Third Way | الطريق الثالث | Arabic | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -221,3 +235,5 @@ Two territories, the West Bank and the Gaza Strip, both occupied by Israel.[^pow
 [^worldbank-literacy]: [World Bank: Adult literacy, Palestine](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Palestine](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Palestine](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PS) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Palestine](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ178888%20wd%3AQ38799%20wd%3AQ782016%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Palestine](https://www.wikidata.org/wiki/Q219060) (checked 2027-01-01 by feed:place-names)

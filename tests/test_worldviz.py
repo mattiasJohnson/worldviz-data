@@ -14,7 +14,7 @@ from pathlib import Path
 from unittest import mock
 
 from worldviz import build, check, due, htmltext, inbox, merge, model, nightly, people, review, verify
-from worldviz.feeds import factbook, german_states, minerals, parties, presidents, trade, wikidata, worldbank
+from worldviz.feeds import factbook, german_states, minerals, parties, party_names, place_names, presidents, trade, wikidata, worldbank
 from worldviz.model import Page, Ref, holder, load, load_all, parse, render
 
 PAGE = """---
@@ -504,8 +504,9 @@ class Reading(unittest.TestCase):
 
     def test_what_the_search_finds_is_on_the_page_it_leads_to(self):
         pages = load_all()
-        found = build.index(pages, {"wiki_url": "/wiki/", "files": "/wiki/"})
-        ids = [set(re.findall(r'id="([^"]+)"', build.body(p))) for p in pages]
+        cfg = {"wiki_url": "/wiki/", "map_url": "/", "files": "/wiki/", "source_url": ""}
+        found = build.index(pages, cfg)
+        ids = [set(re.findall(r'id="([^"]+)"', build.article(p, cfg, [], []))) for p in pages]
         self.assertGreater(len(found["facts"]), 1000)
         self.assertEqual([f for f in found["facts"] if f[3] not in ids[f[0]]], [])
 
@@ -700,6 +701,80 @@ class People(unittest.TestCase):
         for x in ("1940", "Town", "https://www.wikidata.org/wiki/Q2", "https://example.org/a", "https://example.org/w"):
             self.assertIn(x, shown)
         self.assertNotIn("<img", shown)
+
+
+class PartyNames(unittest.TestCase):
+    ENTRY = {"title": {"sv": "Moderaterna (Sverige)", "fi": "Maltillinen kokoomus"}, "native": {"sv": "Moderata samlingspartiet"}, "label": {"en": "Moderate Party", "sv": "Moderaterna"}}
+
+    def test_a_party_is_found_only_when_one_entry_fits(self):
+        found = {"Q1": {"Liberal Party of Canada"}, "Q2": {"Green Party"}, "Q3": {"Green Party"}}
+        self.assertEqual(party_names.choose("Liberal Party (LPC)", "Canada", found), "Q1")
+        self.assertEqual(party_names.choose("Green Party", "Canada", found), "")
+        self.assertEqual(party_names.choose("Liberal Democrats", "Canada", found), "")
+
+    def test_the_language_is_the_countrys_unless_the_entry_says_otherwise(self):
+        self.assertEqual(party_names.called(self.ENTRY, "sv"), [("sv", "Moderaterna")])
+        self.assertEqual(party_names.called(self.ENTRY, "fi sv?"), [("sv", "Moderaterna")])
+        self.assertEqual(party_names.called({"title": {"fr": "Les Verts", "de": "Grüne"}}, "de+fr"), [("de", "Grüne"), ("fr", "Les Verts")])
+        self.assertEqual(party_names.called({"title": {"fr": "Les Verts"}}, "nl? fr?"), [])
+
+    def test_a_name_in_the_wrong_letters_is_refused(self):
+        self.assertEqual(party_names.called({"title": {"el": "New Democracy"}, "label": {"el": "Νέα Δημοκρατία"}}, "el"), [("el", "Νέα Δημοκρατία")])
+
+    def test_marks_and_additions(self):
+        self.assertEqual(party_names.tidy('"Кыргызстан" партиясы'), '"Кыргызстан" партиясы')
+        self.assertEqual(party_names.tidy("«Голос»"), "Голос")
+        entry = {"title": {"hi": "भारतीय पार्टी (मार्क्सवादी)"}, "label": {"en": "Party of India (Marxist)"}}
+        self.assertEqual(party_names.called(entry, "hi"), [("hi", "भारतीय पार्टी (मार्क्सवादी)")])
+
+    def run_feed(self, p, title):
+        """One run for a page whose party is known, with this title on Wikipedia."""
+        with tempfile.TemporaryDirectory() as d, mock.patch.multiple(party_names, IDS=Path(d) / "ids.csv", KEPT=Path(d) / "names.json", LANGUAGES={"testland": "sv"}), \
+                mock.patch.object(party_names, "leaders_ids", return_value={("testland", "Moderate Party"): "Q1"}), \
+                mock.patch.object(party_names, "ask", return_value=[{"p": ("x/Q1", ""), "k": ("title", ""), "v": (title, "sv")}]):
+            return party_names.run([p], "2026-12-30")
+
+    def test_a_new_title_does_not_rename_a_party_by_itself(self):
+        p = page(PAGE.replace("[^a]: [A book]", """## Leaders' parties
+
+| Name | Party | From | To | Ref | By |
+|---|---|---|---|---|---|
+| Bo New | Moderate Party |  |  | [^a] | agent |
+
+[^a]: [A book]"""))
+        self.run_feed(p, "Moderaterna")
+        self.assertEqual([r["Original name"] for r in p.tables["Party names"]], ["Moderaterna"])
+        notes = self.run_feed(p, "Nya Moderaterna")
+        self.assertEqual([r["Original name"] for r in p.tables["Party names"]], ["Moderaterna"])
+        self.assertTrue(any("Nya Moderaterna" in n for n in notes))
+        shown = build.table(p, "Leaders' parties", model.TABLES["Leaders' parties"], [list(r.values()) for r in p.tables["Leaders' parties"]])
+        self.assertIn('Moderate Party <small lang="sv" dir="auto">Moderaterna</small>', shown)
+        self.assertIn("a wikidata-party-names", shown)
+
+
+class PlaceNames(unittest.TestCase):
+    def run_feed(self, p, titles):
+        with tempfile.TemporaryDirectory() as d, mock.patch.multiple(place_names, KEPT=Path(d) / "names.json", LANGUAGES={"testland": "be ru sv"}, ENTRIES={"testland": "Q1"}), \
+                mock.patch.object(party_names, "ask", return_value=[{"p": ("x/Q1", ""), "k": ("title", ""), "v": (t, lang)} for lang, t in titles.items()]):
+            return place_names.run([p], "2026-12-30")
+
+    def test_names_are_listed_unless_they_are_the_pages_own(self):
+        p = page()
+        self.run_feed(p, {"be": "Тэст", "ru": "Тэст", "sv": "testland"})
+        self.assertEqual([(r["Original name"], r["Language"]) for r in p.tables["Names"]], [("Тэст", "Belarusian"), ("Тэст", "Russian")])
+        self.assertEqual(build.own_line(p).count("Тэст"), 1)
+        self.assertIn("Belarusian and Russian", build.own_line(p))
+        p = parse(render(p), p.path)
+        self.assertNotIn("Тэст", build.body(p))
+        notes = self.run_feed(p, {"be": "Новы", "ru": "Тэст"})
+        self.assertEqual(p.tables["Names"][0]["Original name"], "Тэст")
+        self.assertTrue(any("Новы" in n for n in notes))
+
+    def test_a_zulu_prefix_stays_small(self):
+        self.assertEqual(party_names.called({"title": {"zu": "INingizimu Afrika"}}, "zu"), [("zu", "iNingizimu Afrika")])
+
+    def test_sinhala_gets_its_joiner_back(self):
+        self.assertEqual(party_names.tidy("\u0dc1\u0dca\u0dbb\u0dd3"), "\u0dc1\u0dca\u200d\u0dbb\u0dd3")
 
 
 class Dates(unittest.TestCase):

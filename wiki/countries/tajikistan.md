@@ -17,6 +17,12 @@ government_office: Q2734978
 
 An authoritarian republic governed by President Emomali Rahmon.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Тоҷикистон | Tajik | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -86,6 +92,19 @@ An authoritarian republic governed by President Emomali Rahmon.[^power]
 | Parliament | Party of Economic Reforms of Tajikistan (PERT) | 5 | 2025-03-02 |  | [^ipu-2025-03-02] | feed:ipu |
 | Parliament | Socialist Party of Tajikistan (SPT) | 1 | 2025-03-02 |  | [^ipu-2025-03-02] | feed:ipu |
 | Parliament | Democratic Party of Tajikistan (DPT) | 1 | 2025-03-02 |  | [^ipu-2025-03-02] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| People's Democratic Party of Tajikistan (PDPT) | Ҳизби халқии демократии Тоҷикистон | Tajik | [^wikidata-party-names] | feed:party-names |
+| Agrarian Party of Tajikistan (APT) | Ҳизби аграрии Тоҷикистон | Tajik | [^wikidata-party-names] | feed:party-names |
+| Party of Economic Reforms of Tajikistan (PERT) | Ҳизби ислоҳоти иқтисодии Тоҷикистон | Tajik | [^wikidata-party-names] | feed:party-names |
+| Socialist Party of Tajikistan (SPT) | Ҳизби сотсиалистии Тоҷикистон | Tajik | [^wikidata-party-names] | feed:party-names |
+| Communist Party of Tajikistan (CPT) | Ҳизби коммунистии Тоҷикистон | Tajik | [^wikidata-party-names] | feed:party-names |
+| Democratic Party of Tajikistan (DPT) | Ҳизби демократи Тоҷикистон | Tajik | [^wikidata-party-names] | feed:party-names |
+| Communist Party of Tajikistan | Ҳизби коммунистии Тоҷикистон | Tajik | [^wikidata-party-names] | feed:party-names |
+| People's Democratic Party of Tajikistan | Ҳизби халқии демократии Тоҷикистон | Tajik | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -304,3 +323,5 @@ An authoritarian republic governed by President Emomali Rahmon.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Tajikistan](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=TJ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Tajikistan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TJ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Tajikistan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TJ) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Tajikistan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1045162%20wd%3AQ4693757%20wd%3AQ11813078%20wd%3AQ7482830%20wd%3AQ1780620%20wd%3AQ5255697%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22tg%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22tg%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Tajikistan](https://www.wikidata.org/wiki/Q863) (checked 2027-01-01 by feed:place-names)

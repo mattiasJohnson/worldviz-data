@@ -86,6 +86,19 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 | Parliament | Andorra Forward (Andorra Endavant) | 3 | 2023-04-02 |  | [^ipu-2023-04-02] | feed:ipu |
 | Parliament | Social Democrat Party (PS) - Social Democracy and Progress (SDP) | 3 | 2023-04-02 |  | [^ipu-2023-04-02] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Democrats for Andorra (DA) | Demòcrates per Andorra | Catalan | [^wikidata-party-names] | feed:party-names |
+| Social Democracy and Progress (SDP) | Socialdemocràcia i Progrés d'Andorra | Catalan | [^wikidata-party-names] | feed:party-names |
+| Democrats for Andorra (DA) and its allies | Demòcrates per Andorra | Catalan | [^wikidata-party-names] | feed:party-names |
+| Conservative Party | Partit Conservador | Catalan | [^wikidata-party-names] | feed:party-names |
+| Liberals of Andorra | Liberals d'Andorra | Catalan | [^wikidata-party-names] | feed:party-names |
+| Democrats for Andorra | Demòcrates per Andorra | Catalan | [^wikidata-party-names] | feed:party-names |
+| National Democratic Group | Agrupament Nacional Democràtic | Catalan | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party | Partit Socialdemòcrata d'Andorra | Catalan | [^wikidata-party-names] | feed:party-names |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -237,3 +250,4 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Andorra](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=AD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Andorra](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Andorra](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AD) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Andorra](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ24863%20wd%3AQ19843090%20wd%3AQ27644038%20wd%3AQ1257276%20wd%3AQ6972221%20wd%3AQ24866%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ca%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ca%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

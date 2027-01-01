@@ -17,6 +17,12 @@ government_office: Q978708
 
 A republic where the prime minister heads the government. The president's executive powers are limited.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Timór Lorosa'e | Tetum | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -85,6 +91,17 @@ A republic where the prime minister heads the government. The president's execut
 | Parliament | Democratic Party (PD) | 6 | 2023-05-21 |  | [^ipu-2023-05-21] | feed:ipu |
 | Parliament | Kmanek Haburas Unidade Nasional Timor Oan (KHUNTO) | 5 | 2023-05-21 |  | [^ipu-2023-05-21] | feed:ipu |
 | Parliament | People's Liberation Party (PLP) | 4 | 2023-05-21 |  | [^ipu-2023-05-21] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Revolutionary Front for an independent East Timor (FRETILIN) | Frente Revolucionária de Timor-Leste Independente | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Democratic Party (PD) | Partido Democrático | Portuguese | [^wikidata-party-names] | feed:party-names |
+| National Congress for the Reconstruction of Timor-Leste (CNRT) | Congresso Nacional para a Reconstrução de Timor-Leste | Portuguese | [^wikidata-party-names] | feed:party-names |
+| People's Liberation Party (PLP) | Partido de Libertação Popular | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Fretilin | Frente Revolucionária de Timor-Leste Independente | Portuguese | [^wikidata-party-names] | feed:party-names |
+| National Congress for Timorese Reconstruction | Congresso Nacional para a Reconstrução de Timor-Leste | Portuguese | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -305,3 +322,5 @@ A republic where the prime minister heads the government. The president's execut
 [^worldbank-literacy]: [World Bank: Adult literacy, Timor-Leste](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=TL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Timor-Leste](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Timor-Leste](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TL) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Timor-Leste](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ935996%20wd%3AQ523216%20wd%3AQ1126036%20wd%3AQ25379578%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22pt%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22pt%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Timor-Leste](https://www.wikidata.org/wiki/Q574) (checked 2027-01-01 by feed:place-names)

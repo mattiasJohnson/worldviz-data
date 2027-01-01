@@ -17,6 +17,12 @@ government_office: Q1195270
 
 A republic where the prime minister and cabinet govern. Voters elect the president directly.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Hrvatska | Croatian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -127,6 +133,31 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 | Parliament | Focus | 1 | 2024-04-17 |  | [^ipu-2024-04-17] | feed:ipu |
 | Parliament | Law and Justice (Pravo i pravda) | 1 | 2024-04-17 |  | [^ipu-2024-04-17] | feed:ipu |
 | Parliament | The Independents (stranka Nezavisni) | 1 | 2024-04-17 |  | [^ipu-2024-04-17] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Croatian Democratic Union (HDZ) and its allies | Hrvatska demokratska zajednica | Croatian | [^wikidata-party-names] | feed:party-names |
+| Istrian Democratic Assembly (IDS) | Istarski demokratski sabor | Croatian | [^wikidata-party-names] | feed:party-names |
+| Croatian Democratic Party of Slavonia and Baranja (HDSSB) | Hrvatski demokratski savez Slavonije i Baranje | Croatian | [^wikidata-party-names] | feed:party-names |
+| Croatian People's Party - Liberal Democrats (HNS) | Hrvatska narodna stranka – liberalni demokrati | Croatian | [^wikidata-party-names] | feed:party-names |
+| Croatian Democratic Union (HDZ) | Hrvatska demokratska zajednica | Croatian | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party of Croatia (SDP) | Socijaldemokratska partija Hrvatske | Croatian | [^wikidata-party-names] | feed:party-names |
+| Homeland Movement (DP) | Domovinski pokret | Croatian | [^wikidata-party-names] | feed:party-names |
+| Centre | Centar | Croatian | [^wikidata-party-names] | feed:party-names |
+| Croatian Social Liberal Party (HSLS) | Hrvatska socijalno-liberalna stranka | Croatian | [^wikidata-party-names] | feed:party-names |
+| Civic Liberal Alliance (GLAS) | Građansko-liberalni savez | Croatian | [^wikidata-party-names] | feed:party-names |
+| Croatian Demochristian Party (HDS) | Hrvatska demokršćanska stranka | Croatian | [^wikidata-party-names] | feed:party-names |
+| Croatian Party of Pensioners (HSU) | Hrvatska stranka umirovljenika | Croatian | [^wikidata-party-names] | feed:party-names |
+| Croatian Peasant Party (HSS) | Hrvatska seljačka stranka | Croatian | [^wikidata-party-names] | feed:party-names |
+| Croatian People's Party – Liberal Democrats (HNS) | Hrvatska narodna stranka – liberalni demokrati | Croatian | [^wikidata-party-names] | feed:party-names |
+| Dalija Orešković and People with a First and Last Name (DO i SIP) | Dalija Orešković i ljudi s imenom i prezimenom | Croatian | [^wikidata-party-names] | feed:party-names |
+| Focus | Fokus | Croatian | [^wikidata-party-names] | feed:party-names |
+| Croatian Democratic Union | Hrvatska demokratska zajednica | Croatian | [^wikidata-party-names] | feed:party-names |
+| Croatian Peasant Party | Hrvatska seljačka stranka | Croatian | [^wikidata-party-names] | feed:party-names |
+| Croatian Independent Democrats | Hrvatski nezavisni demokrati | Croatian | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party of Croatia | Socijaldemokratska partija Hrvatske | Croatian | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -348,3 +379,5 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 [^worldbank-literacy]: [World Bank: Adult literacy, Croatia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=HR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Croatia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=HR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Croatia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=HR) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Croatia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ738439%20wd%3AQ1261390%20wd%3AQ1262429%20wd%3AQ1255803%20wd%3AQ830323%20wd%3AQ86756923%20wd%3AQ30324660%20wd%3AQ1249448%20wd%3AQ39046276%20wd%3AQ1055317%20wd%3AQ1244748%20wd%3AQ638194%20wd%3AQ107490246%20wd%3AQ107121702%20wd%3AQ1251497%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22hr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22hr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Croatia](https://www.wikidata.org/wiki/Q224) (checked 2027-01-01 by feed:place-names)

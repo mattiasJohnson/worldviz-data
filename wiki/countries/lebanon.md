@@ -17,6 +17,12 @@ government_office: Q14915225
 
 A republic where the top offices are divided between religious groups: the president is a Maronite Christian, the prime minister a Sunni Muslim and the speaker of parliament a Shia Muslim.[^power] Real power is left empty, because it is shared.
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| لبنان | Arabic | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -147,6 +153,19 @@ A republic where the top offices are divided between religious groups: the presi
 | Parliament | Projects Association bloc | 2 | 2022-05-15 |  | [^ipu-2022-05-15] | feed:ipu |
 | Parliament | Homeland of Man project bloc | 2 | 2022-05-15 |  | [^ipu-2022-05-15] | feed:ipu |
 | Parliament | Islamic Group | 1 | 2022-05-15 |  | [^ipu-2022-05-15] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Kataeb | حزب الكتائب اللبنانية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Islamic Group | الجماعة الإسلامية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Constitutional Bloc | الكتلة الدستورية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Kataeb Party | حزب الكتائب اللبنانية | Arabic | [^wikidata-party-names] | feed:party-names |
+| Free Patriotic Movement | التيار الوطني الحر | Arabic | [^wikidata-party-names] | feed:party-names |
+| Future Movement | تيار المستقبل | Arabic | [^wikidata-party-names] | feed:party-names |
+| National Salvation Front | جبهة الإنقاذ الوطني | Arabic | [^wikidata-party-names] | feed:party-names |
+| Dignity Movement | تيار الكرامة | Arabic | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -350,3 +369,5 @@ A republic where the top offices are divided between religious groups: the presi
 [^worldbank-literacy]: [World Bank: Adult literacy, Lebanon](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=LB) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Lebanon](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LB) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Lebanon](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LB) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Lebanon](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ502276%20wd%3AQ1679811%20wd%3AQ12191666%20wd%3AQ1454007%20wd%3AQ228720%20wd%3AQ2455738%20wd%3AQ4783205%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Lebanon](https://www.wikidata.org/wiki/Q822) (checked 2027-01-01 by feed:place-names)

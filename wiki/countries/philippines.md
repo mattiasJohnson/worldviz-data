@@ -18,6 +18,12 @@ government_office: Q1209571
 
 A republic where the president holds executive power and is both head of state and head of government.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Pilipinas | Filipino | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -344,3 +350,4 @@ A republic where the president holds executive power and is both head of state a
 [^worldbank-literacy]: [World Bank: Adult literacy, Philippines](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Philippines](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Philippines](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Philippines](https://www.wikidata.org/wiki/Q928) (checked 2027-01-01 by feed:place-names)

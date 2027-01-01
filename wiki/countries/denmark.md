@@ -15,6 +15,12 @@ flag: dk
 
 A monarchy governed by the prime minister and the cabinet.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Danmark | Danish | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -172,6 +178,25 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | Parliament | Alternative | 5 | 2026-03-24 |  | [^ipu-2026-03-24] | feed:ipu |
 | Parliament | Citizens' Party (BP) | 4 | 2026-03-24 |  | [^ipu-2026-03-24] | feed:ipu |
 | Parliament | Not listed by the source | 4 | 2026-03-24 |  | [^ipu-2026-03-24] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Social Democratic Party | Socialdemokratiet | Danish | [^wikidata-party-names] | feed:party-names |
+| Danish People's Party | Dansk Folkeparti | Danish | [^wikidata-party-names] | feed:party-names |
+| Unity List-Red-Green Alliance | Enhedslisten | Danish | [^wikidata-party-names] | feed:party-names |
+| Alternative | Alternativet | Danish | [^wikidata-party-names] | feed:party-names |
+| Social Liberal Party (RV) | Radikale Venstre | Danish | [^wikidata-party-names] | feed:party-names |
+| Socialist People's Party | Socialistisk Folkeparti | Danish | [^wikidata-party-names] | feed:party-names |
+| Conservative People's Party | Det Konservative Folkeparti | Danish | [^wikidata-party-names] | feed:party-names |
+| The New Right | Nye Borgerlige | Danish | [^wikidata-party-names] | feed:party-names |
+| Moderates (M) | Moderaterne | Danish | [^wikidata-party-names] | feed:party-names |
+| Green Left (Socialist People's Party, SF) | Socialistisk Folkeparti | Danish | [^wikidata-party-names] | feed:party-names |
+| Danish Democrats (Æ) | Danmarksdemokraterne | Danish | [^wikidata-party-names] | feed:party-names |
+| Citizens' Party (BP) | Borgernes Parti | Danish | [^wikidata-party-names] | feed:party-names |
+| Danish Social Liberal Party | Radikale Venstre | Danish | [^wikidata-party-names] | feed:party-names |
+| Social Democrats | Socialdemokratiet | Danish | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -371,3 +396,5 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Denmark](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=DK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Denmark](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=DK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Denmark](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=DK) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Denmark](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ212101%20wd%3AQ507170%20wd%3AQ25785%20wd%3AQ18042964%20wd%3AQ916161%20wd%3AQ615603%20wd%3AQ902619%20wd%3AQ23014672%20wd%3AQ107110050%20wd%3AQ112677506%20wd%3AQ131933143%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22da%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22da%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Denmark](https://www.wikidata.org/wiki/Q35) (checked 2027-01-01 by feed:place-names)

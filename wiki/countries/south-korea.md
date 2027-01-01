@@ -17,6 +17,12 @@ state_title: President
 
 A republic led by its president, who appoints a prime minister.[^pm][^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| 대한민국 | Korean | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -119,6 +125,31 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 | Parliament | New Reform Party | 3 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
 | Parliament | New Future Party | 1 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
 | Parliament | Progressive Party | 1 | 2024-04-10 |  | [^ipu-2024-04-10] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Minjoo Party of Korea | 더불어민주당 | Korean | [^wikidata-party-names] | feed:party-names |
+| People's Party | 국민의당 | Korean | [^wikidata-party-names] | feed:party-names |
+| Justice Party | 정의당 | Korean | [^wikidata-party-names] | feed:party-names |
+| Future Korea Party | 미래한국당 | Korean | [^wikidata-party-names] | feed:party-names |
+| People’s Party | 국민의당 | Korean | [^wikidata-party-names] | feed:party-names |
+| Democratic Party of Korea | 더불어민주당 | Korean | [^wikidata-party-names] | feed:party-names |
+| People Power Party | 국민의힘 | Korean | [^wikidata-party-names] | feed:party-names |
+| People Future Party | 국민의미래 | Korean | [^wikidata-party-names] | feed:party-names |
+| Democratic Alliance | 더불어민주연합 | Korean | [^wikidata-party-names] | feed:party-names |
+| Rebuilding Korea Party | 조국혁신당 | Korean | [^wikidata-party-names] | feed:party-names |
+| New Reform Party | 개혁신당 | Korean | [^wikidata-party-names] | feed:party-names |
+| New Future Party | 새미래민주당 | Korean | [^wikidata-party-names] | feed:party-names |
+| Progressive Party | 진보당 | Korean | [^wikidata-party-names] | feed:party-names |
+| Democratic Party | 더불어민주당 | Korean | [^wikidata-party-names] | feed:party-names |
+| Democratic Republican Party | 민주공화당 | Korean | [^wikidata-party-names] | feed:party-names |
+| Democratic Justice Party | 민주정의당 | Korean | [^wikidata-party-names] | feed:party-names |
+| New Korea Party | 신한국당 | Korean | [^wikidata-party-names] | feed:party-names |
+| Liberty Korea Party | 자유한국당 | Korean | [^wikidata-party-names] | feed:party-names |
+| National Association | 대한독립촉성국민회 | Korean | [^wikidata-party-names] | feed:party-names |
+| Liberal Party | 자유당 | Korean | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -356,3 +387,5 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, South Korea](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=KR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, South Korea](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, South Korea](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KR) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, South Korea](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ15978686%20wd%3AQ22262466%20wd%3AQ487520%20wd%3AQ84424483%20wd%3AQ86021688%20wd%3AQ85412437%20wd%3AQ125055993%20wd%3AQ124734409%20wd%3AQ124657368%20wd%3AQ124335482%20wd%3AQ124427745%20wd%3AQ42109033%20wd%3AQ483127%20wd%3AQ489162%20wd%3AQ7009697%20wd%3AQ20916%20wd%3AQ5047910%20wd%3AQ497541%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ko%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ko%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: South Korea](https://www.wikidata.org/wiki/Q884) (checked 2027-01-01 by feed:place-names)

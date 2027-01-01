@@ -17,6 +17,12 @@ government_office: Q369500
 
 A republic where the prime minister and cabinet govern, while the president's role is mostly formal.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Latvija | Latvian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -148,6 +154,33 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Parliament | National Alliance of All for Latvia!" - "For Fatherland and Freedom / LNNK" (NA) | 10 | 2026-10-03 |  | [^ipu-2026-10-03] | feed:ipu |
 | Parliament | Progressives | 10 | 2026-10-03 |  | [^ipu-2026-10-03] | feed:ipu |
 | Parliament | New Unity (VIENOTIBA) | 7 | 2026-10-03 |  | [^ipu-2026-10-03] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Social Democratic Party Harmony" (SDPS) | Saskaņa | Latvian | [^wikidata-party-names] | feed:party-names |
+| National Alliance of All for Latvia!" - "For Fatherland and Freedom / LNNK" (NA) | Nacionālā apvienība "Visu Latvijai!"—"Tēvzemei un Brīvībai/LNNK" | Latvian | [^wikidata-party-names] | feed:party-names |
+| New Conservative Party | Jaunā konservatīvā partija | Latvian | [^wikidata-party-names] | feed:party-names |
+| New Unity (VIENOTIBA) | Jaunā Vienotība | Latvian | [^wikidata-party-names] | feed:party-names |
+| United List - Latvian Green Party, Latvian Regional Alliance, Liepāja Party | Apvienotais saraksts | Latvian | [^wikidata-party-names] | feed:party-names |
+| For Stability! | Stabilitātei! | Latvian | [^wikidata-party-names] | feed:party-names |
+| Progressives | Progresīvie | Latvian | [^wikidata-party-names] | feed:party-names |
+| Latvia First | Latvija pirmajā vietā | Latvian | [^wikidata-party-names] | feed:party-names |
+| Latvian Social Democratic Workers' Party | Latvijas Sociāldemokrātiskā Strādnieku partija | Latvian | [^wikidata-party-names] | feed:party-names |
+| Democratic Centre | Demokrātiskais Centrs | Latvian | [^wikidata-party-names] | feed:party-names |
+| Latvian Peasant Union | Latviešu zemnieku savienība | Latvian | [^wikidata-party-names] | feed:party-names |
+| Latvian Farmers' Union | Latvijas Zemnieku savienība | Latvian | [^wikidata-party-names] | feed:party-names |
+| Reform Party | Reformu partija | Latvian | [^wikidata-party-names] | feed:party-names |
+| Latvian Green Party | Latvijas Zaļā partija | Latvian | [^wikidata-party-names] | feed:party-names |
+| New Farmers-Small Landowners Party | Latvijas Jaunsaimnieku un sīkgruntnieku partija | Latvian | [^wikidata-party-names] | feed:party-names |
+| Communist Party of the Soviet Union | Коммунистическая партия Советского Союза | Russian | [^wikidata-party-names] | feed:party-names |
+| Latvian Way | Latvijas Ceļš | Latvian | [^wikidata-party-names] | feed:party-names |
+| People's Party | Tautas partija | Latvian | [^wikidata-party-names] | feed:party-names |
+| For Fatherland and Freedom/LNNK | Tēvzemei un Brīvībai/LNNK | Latvian | [^wikidata-party-names] | feed:party-names |
+| Unity | Vienotība | Latvian | [^wikidata-party-names] | feed:party-names |
+| New Era Party | Jaunais laiks | Latvian | [^wikidata-party-names] | feed:party-names |
+| Liepāja Party | Liepājas partija | Latvian | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -373,3 +406,5 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^worldbank-literacy]: [World Bank: Adult literacy, Latvia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Latvia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Latvia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Latvia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ2167704%20wd%3AQ1576026%20wd%3AQ20575851%20wd%3AQ98104169%20wd%3AQ113163582%20wd%3AQ112227296%20wd%3AQ28966907%20wd%3AQ108096403%20wd%3AQ1573271%20wd%3AQ4157658%20wd%3AQ1807079%20wd%3AQ1474484%20wd%3AQ384826%20wd%3AQ1135496%20wd%3AQ15915441%20wd%3AQ79854%20wd%3AQ1507032%20wd%3AQ1250133%20wd%3AQ1479723%20wd%3AQ992046%20wd%3AQ1357342%20wd%3AQ11813060%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22lv%22%2C%20%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22lv%22%2C%20%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Latvia](https://www.wikidata.org/wiki/Q211) (checked 2027-01-01 by feed:place-names)

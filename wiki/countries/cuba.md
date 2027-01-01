@@ -98,6 +98,15 @@ A one-party state. The most powerful office is first secretary of the Communist 
 | Fulgencio Batista | Progressive Action Party | 1949 | 1959 | [^wikidata-parties] | feed:parties |
 | Fidel Castro | Communist Party of Cuba | 1965-10-03 |  | [^wikidata-parties] | feed:parties |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Partido Auténtico | Partido Revolucionario Cubano Auténtico | Spanish | [^wikidata-party-names] | feed:party-names |
+| Liberal Party of Cuba | Partido Liberal de Cuba | Spanish | [^wikidata-party-names] | feed:party-names |
+| Communist Party of Cuba | Partido Comunista de Cuba | Spanish | [^wikidata-party-names] | feed:party-names |
+| Progressive Action Party | Partido de Acción Progresista | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -291,3 +300,4 @@ A one-party state. The most powerful office is first secretary of the Communist 
 [^worldbank-literacy]: [World Bank: Adult literacy, Cuba](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=CU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Cuba](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Cuba](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CU) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Cuba](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ32752%20wd%3AQ2881637%20wd%3AQ371402%20wd%3AQ15980912%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

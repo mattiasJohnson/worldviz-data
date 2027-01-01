@@ -204,6 +204,41 @@ A republic led by a president who is both head of state and head of government.[
 | Parliament | Change | 1 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
 | Parliament | Coalition between Winaq and the URNG (National Revolutionary Unity of Guatemala) | 1 | 2023-06-25 |  | [^ipu-2023-06-25] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Democratic Renewed Liberty (LIDER) | Libertad Democrática Renovada | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Unity of Hope Party (UNE) | Unidad Nacional de la Esperanza | Spanish | [^wikidata-party-names] | feed:party-names |
+| Patriotic Party (PP) | Partido Patriota | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Convergence Front (FCN NACION) | Frente de Convergencia Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Vision with Values (VIVA) | Visión con Valores | Spanish | [^wikidata-party-names] | feed:party-names |
+| Convergence | Convergencia | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Advancement Party (PAN) | Partido de Avanzada Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Commitment, Renewal and Order (CREO) | Compromiso, Renovación y Orden | Spanish | [^wikidata-party-names] | feed:party-names |
+| Humanist Party of Guatemala (PHG) | Partido Humanista de Guatemala | Spanish | [^wikidata-party-names] | feed:party-names |
+| WINAQ | Partido WINAQ | Spanish | [^wikidata-party-names] | feed:party-names |
+| Citizen’s Prosperity (PC) | Prosperidad Ciudadana | Spanish | [^wikidata-party-names] | feed:party-names |
+| Unionist Party (UNIONISTA) | Partido Unionista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Guatemalan National Revolutionary Unity (URNG MAIZ) | Unidad Revolucionaria Nacional Guatemalteca | Spanish | [^wikidata-party-names] | feed:party-names |
+| Movement for the Liberation of Peoples (MLP) | Movimiento para la Liberación de los Pueblos | Spanish | [^wikidata-party-names] | feed:party-names |
+| Will, Opportunity and Solidarity (Vos) | Voluntad, Oportunidad y Solidaridad | Spanish | [^wikidata-party-names] | feed:party-names |
+| Blue Party | Partido Azul | Spanish | [^wikidata-party-names] | feed:party-names |
+| Elephant Community | Comunidad Elefante | Spanish | [^wikidata-party-names] | feed:party-names |
+| Unionist Party | Partido Unionista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Anti-Communist Unification Party | Partido de Unificación Anticomunista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Revolutionary Action Party | Partido Acción Revolucionaria | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Liberation Movement | Movimiento de Liberación Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Institutional Democratic Party | Partido Institucional Democrático | Spanish | [^wikidata-party-names] | feed:party-names |
+| Guatemalan Republican Front | Frente Republicano Guatemalteco | Spanish | [^wikidata-party-names] | feed:party-names |
+| Guatemalan Christian Democracy | Democracia Cristiana Guatemalteca | Spanish | [^wikidata-party-names] | feed:party-names |
+| Solidarity Action Movement | Movimiento de Acción Solidaria | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Advancement Party | Partido de Avanzada Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Solidarity Party | Solidaridad Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Unity of Hope | Unidad Nacional de la Esperanza | Spanish | [^wikidata-party-names] | feed:party-names |
+| Patriotic Party | Partido Patriota | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Convergence Front | Frente de Convergencia Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -413,3 +448,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-literacy]: [World Bank: Adult literacy, Guatemala](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=GT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Guatemala](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Guatemala](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GT) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Guatemala](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ5944368%20wd%3AQ1237557%20wd%3AQ1803640%20wd%3AQ5869416%20wd%3AQ6163926%20wd%3AQ5670939%20wd%3AQ2073191%20wd%3AQ5780134%20wd%3AQ56274973%20wd%3AQ8023686%20wd%3AQ56274979%20wd%3AQ2395412%20wd%3AQ430960%20wd%3AQ56274971%20wd%3AQ115800537%20wd%3AQ120719744%20wd%3AQ120719595%20wd%3AQ7141060%20wd%3AQ7318726%20wd%3AQ2185969%20wd%3AQ6041139%20wd%3AQ731414%20wd%3AQ2297948%20wd%3AQ80380629%20wd%3AQ6978607%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

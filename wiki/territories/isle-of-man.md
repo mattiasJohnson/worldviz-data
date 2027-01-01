@@ -10,6 +10,12 @@ factbook: europe/im.json
 
 # Isle of Man
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Mannin | Manx | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -96,3 +102,4 @@ factbook: europe/im.json
 [^worldbank-population-growth]: [World Bank: Population growth, Isle of Man](https://data.worldbank.org/indicator/SP.POP.GROW?locations=IM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-population-density]: [World Bank: Population density, Isle of Man](https://data.worldbank.org/indicator/EN.POP.DNST?locations=IM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Isle of Man](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IM) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Isle of Man](https://www.wikidata.org/wiki/Q9676) (checked 2027-01-01 by feed:place-names)

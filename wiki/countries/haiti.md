@@ -17,6 +17,13 @@ government_office: Q1064589
 
 A republic without a president since February 2026, when the transitional council that acted as one was dissolved.[^council] The acting prime minister leads the country alone.[^sole-leader]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Ayiti | Haitian Creole | [^wikidata-name] | feed:place-names |
+| Haïti | French | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -179,6 +186,20 @@ A republic without a president since February 2026, when the transitional counci
 | Parliament | Socialist Action Movement (MAS) | 1 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
 | Parliament | Haitian National Movement (MONHA) | 1 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
 | Parliament | Federalist Party (PF) | 1 | 2015-08-09 |  | [^ipu-2015-08-09] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Haitian Tet Kale Party (PHTK) | Parti haïtien Tèt Kale | French | [^wikidata-party-names] | feed:party-names |
+| People's Struggle Party (OPL) | Organisation du peuple en lutte | French | [^wikidata-party-names] | feed:party-names |
+| Alternative League for the Progress and Emancipation of Haiti (LAPEH) | Ligue alternative pour le progrès et l'émancipation haïtienne | French | [^wikidata-party-names] | feed:party-names |
+| Movement for the Organization of the Country | Mouvement pour l'organisation du pays | French | [^wikidata-party-names] | feed:party-names |
+| National Unity Party | Parti de l'Unité nationale | French | [^wikidata-party-names] | feed:party-names |
+| Rally of Progressive National Democrats | Rassemblement des démocrates nationaux progressistes | French | [^wikidata-party-names] | feed:party-names |
+| Haitian Tèt Kale Party | Parti haïtien Tèt Kale | French | [^wikidata-party-names] | feed:party-names |
+| Struggling People's Organization | Organisation du peuple en lutte | French | [^wikidata-party-names] | feed:party-names |
+| Democratic Alliance | Alliance démocratique | French | [^wikidata-party-names] | feed:party-names |
 
 ## People
 
@@ -362,3 +383,5 @@ A republic without a president since February 2026, when the transitional counci
 [^worldbank-literacy]: [World Bank: Adult literacy, Haiti](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=HT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Haiti](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=HT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Haiti](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=HT) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Haiti](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ21207600%20wd%3AQ3356033%20wd%3AQ21763166%20wd%3AQ97760438%20wd%3AQ16587373%20wd%3AQ3419888%20wd%3AQ5255547%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%2C%20%22ht%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%2C%20%22ht%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Haiti](https://www.wikidata.org/wiki/Q790) (checked 2027-01-01 by feed:place-names)

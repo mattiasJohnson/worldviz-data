@@ -17,6 +17,13 @@ government_office: Q20849513
 
 A republic with a strong president, who dominates the political system.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Tchad | French | [^wikidata-name] | feed:place-names |
+| تشاد | Arabic | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -118,6 +125,26 @@ A republic with a strong president, who dominates the political system.[^power]
 | Parliament | Movement of Chadian Patriots for the Republic (MPTR) | 2 | 2024-12-29 |  | [^ipu-2024-12-29] | feed:ipu |
 | Parliament | Party for Freedoms and Development (PLD) | 2 | 2024-12-29 |  | [^ipu-2024-12-29] | feed:ipu |
 | Parliament | Union for Renewal and Democracy (URD) | 2 | 2024-12-29 |  | [^ipu-2024-12-29] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Patriotic Salvation Movement (MPS) | Mouvement patriotique du salut | French | [^wikidata-party-names] | feed:party-names |
+| National Union for Democracy and Renewal (UNDR) | Union nationale pour le développement et le renouveau | French | [^wikidata-party-names] | feed:party-names |
+| Rally for Democracy and Progress (RDP) JAMAA | Rassemblement pour la démocratie et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Union for Renewal and Democracy (URD) | Union pour le renouveau et la démocratie | French | [^wikidata-party-names] | feed:party-names |
+| National Rally for Development and Progress (Viva-RNDP) | Rassemblement national pour le développement et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Rally for Democracy and Progress (RDP) | Rassemblement pour la démocratie et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| Movement of Chadian Patriots for the Republic (MPTR) | Mouvement des patriotes tchadiens pour la République | French | [^wikidata-party-names] | feed:party-names |
+| Party for Freedoms and Development (PLD) | Parti pour les libertés et le développement | French | [^wikidata-party-names] | feed:party-names |
+| FROLINAT | Front de libération nationale du Tchad | French | [^wikidata-party-names] | feed:party-names |
+| Patriotic Salvation Movement | Mouvement patriotique du salut | French | [^wikidata-party-names] | feed:party-names |
+| National Rally for Development and Progress | Rassemblement national pour le développement et le progrès | French | [^wikidata-party-names] | feed:party-names |
+| National Rally of Chadian Democrats | Rassemblement national des démocrates tchadiens - le réveil | French | [^wikidata-party-names] | feed:party-names |
+| National Union for Democracy and Renewal | Union nationale pour le développement et le renouveau | French | [^wikidata-party-names] | feed:party-names |
+| National Movement for the Cultural and Social Revolution | Mouvement national pour la révolution culturelle et sociale | French | [^wikidata-party-names] | feed:party-names |
+| Armed Forces of the North | Forces armées du Nord | French | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -350,3 +377,5 @@ A republic with a strong president, who dominates the political system.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Chad](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=TD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Chad](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Chad](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TD) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Chad](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1576278%20wd%3AQ1168907%20wd%3AQ3623619%20wd%3AQ669116%20wd%3AQ3658492%20wd%3AQ106509728%20wd%3AQ66898085%20wd%3AQ1075228%20wd%3AQ6975198%20wd%3AQ4314924%20wd%3AQ3076955%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Chad](https://www.wikidata.org/wiki/Q657) (checked 2027-01-01 by feed:place-names)

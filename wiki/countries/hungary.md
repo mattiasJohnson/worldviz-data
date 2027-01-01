@@ -17,6 +17,12 @@ government_office: Q3315094
 
 A parliamentary republic led by the prime minister, with a largely ceremonial president.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Magyarország | Hungarian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -186,6 +192,33 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 | Parliament | TISZA Party | 141 | 2026-04-12 |  | [^ipu-2026-04-12] | feed:ipu |
 | Parliament | Hungarian Civic Union-Christian Democratic People's Party (FIDESZ-KDNP) | 52 | 2026-04-12 |  | [^ipu-2026-04-12] | feed:ipu |
 | Parliament | Our Homeland (Mi Hazánk) | 6 | 2026-04-12 |  | [^ipu-2026-04-12] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Hungarian Civic Union-Christian Democratic People's Party (FIDESZ-KDNP) | Fidesz–KDNP Szövetség | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Movement for a Better Hungary (Jobbik) | Jobbik Magyarországért Mozgalom | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Democratic Coalition (DK) | Demokratikus Koalíció | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Politics Can Be Different (LMP) | LMP – Magyarország Zöld Pártja | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Together (EGYÜTT) | Együtt – a Korszakváltók Pártja | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Hungarian Socialist Party (MSZP) | Magyar Szocialista Párt | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Momentum | Momentum Mozgalom | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Our Homeland (Mi Hazánk) | Mi Hazánk Mozgalom | Hungarian | [^wikidata-party-names] | feed:party-names |
+| TISZA Party | Tisztelet és Szabadság Párt | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Fidesz | Fidesz – Magyar Polgári Szövetség | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Tisza Party | Tisztelet és Szabadság Párt | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Party of Independence and '48 | Függetlenségi és Negyvennyolcas Párt | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party of Hungary | Magyarországi Szociáldemokrata Párt | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Christian National Union Party | Keresztény Nemzeti Egyesülés Pártja | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Party of Hungarian Life | Magyar Élet Pártja | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Arrow Cross Party | Nyilaskeresztes Párt – Hungarista Mozgalom | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Hungarian Independence Party | Magyar Függetlenségi Párt | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Hungarian Socialist Workers' Party | Magyar Szocialista Munkáspárt | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Hungarian Democratic Forum | Magyar Demokrata Fórum | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Together | Együtt – a Korszakváltók Pártja | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Hungarian Working People's Party | Magyar Dolgozók Pártja | Hungarian | [^wikidata-party-names] | feed:party-names |
+| Hungarian Socialist Party | Magyar Szocialista Párt | Hungarian | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -436,3 +469,5 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 [^worldbank-literacy]: [World Bank: Adult literacy, Hungary](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=HU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Hungary](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=HU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Hungary](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=HU) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Hungary](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ50583624%20wd%3AQ633442%20wd%3AQ847504%20wd%3AQ54801%20wd%3AQ3054830%20wd%3AQ753223%20wd%3AQ28563736%20wd%3AQ55443054%20wd%3AQ125418097%20wd%3AQ387006%20wd%3AQ1006324%20wd%3AQ897658%20wd%3AQ1107502%20wd%3AQ7141085%20wd%3AQ160159%20wd%3AQ1161937%20wd%3AQ16412%20wd%3AQ766275%20wd%3AQ1073752%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22hu%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22hu%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Hungary](https://www.wikidata.org/wiki/Q28) (checked 2027-01-01 by feed:place-names)

@@ -17,6 +17,12 @@ government_office: Q852152
 
 A country ruled by Min Aung Hlaing since a military coup in February 2021. Min Aung Hlaing became president in April 2026.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| မြန်မာနိုင်ငံ | Burmese | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -128,6 +134,32 @@ A country ruled by Min Aung Hlaing since a military coup in February 2021. Min A
 | Parliament | Arakan Front Party | 1 | 2020-11-08 |  | [^ipu-2020-11-08] | feed:ipu |
 | Parliament | Wa National Party | 1 | 2020-11-08 |  | [^ipu-2020-11-08] | feed:ipu |
 | Parliament | Zomi Congress for Democracy (Zomi CD) | 1 | 2020-11-08 |  | [^ipu-2020-11-08] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| National League for Democracy (NLD) | အမျိုးသား ဒီမိုကရေစီ အဖွဲ့ချုပ် | Burmese | [^wikidata-party-names] | feed:party-names |
+| Union Solidarity and Development Party (USDP) | ပြည်ထောင်စုကြံ့ခိုင်ရေးနှင့် ဖွံ့ဖြိုးရေးပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Shan Nationalities League for Democracy (SNLD) | ရှမ်းတိုင်းရင်းသားများ ဒီမိုကရေစီအဖွဲ့ချုပ် | Burmese | [^wikidata-party-names] | feed:party-names |
+| Arakan National Party (ANP) | ရခိုင်အမျိုးသားပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Pa-O National Organisation (Pa O NO) | ပအိုဝ်း အမျိုးသား အဖွဲ့ချုပ် | Burmese | [^wikidata-party-names] | feed:party-names |
+| Ta'ang National Party (Ta'ang NP) | တအောင်းအမျိုးသားပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Lisu National Development Party (Lisu NDP) | လီဆူအမျိုးသားဖွံ့ဖြိုးတိုးတက်ရေးပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Zomi Congress for Democracy (Zomi CD) | ဇိုမီးဒီမိုကရေစီအဖွဲ့ချုပ် | Burmese | [^wikidata-party-names] | feed:party-names |
+| Kokang Democracy and Unity Party (Kokang DUP) | ကိုးကန့် ဒီမိုကရေစီနှင့် ညီညွတ်ရေးပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Kachin State Democracy Party (Kachin SDP) | ကချင်ပြည်နယ်ဒီမိုကရေစီပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Wa Democratic Party (Wa DP) | ဝ ဒီမိုကရက်တစ်ပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Shan National League for Democracy (SNLD) | ရှမ်းတိုင်းရင်းသားများ ဒီမိုကရေစီအဖွဲ့ချုပ် | Burmese | [^wikidata-party-names] | feed:party-names |
+| Mon Unity Party | မွန်ညီညွတ်ရေးပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Kayah State Democratic Party | ကရင်နီပြည်နယ်ဒီမိုကရက်တစ်ပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Kachin State People's Party | ကချင်ပြည်နယ်ပြည်သူ့ပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Arakan Front Party | ရခိုင့်ဦးဆောင်ပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Anti-Fascist People's Freedom League | ဖက်ဆစ်ဆန့်ကျင်ရေး ပြည်သူ့လွတ်လပ်ရေး အဖွဲ့ချုပ် | Burmese | [^wikidata-party-names] | feed:party-names |
+| Burma Socialist Programme Party | မြန်မာ့ဆိုရှယ်လစ်လမ်းစဉ်ပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Tatmadaw Government | နိုင်ငံတော်အေးချမ်းသာယာရေးနှင့်ဖွံ့ဖြိုးရေးကောင်စီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| Union Solidarity and Development Party | ပြည်ထောင်စုကြံ့ခိုင်ရေးနှင့် ဖွံ့ဖြိုးရေးပါတီ | Burmese | [^wikidata-party-names] | feed:party-names |
+| National League for Democracy | အမျိုးသား ဒီမိုကရေစီ အဖွဲ့ချုပ် | Burmese | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -339,3 +371,5 @@ A country ruled by Min Aung Hlaing since a military coup in February 2021. Min A
 [^worldbank-literacy]: [World Bank: Adult literacy, Myanmar](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=MM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Myanmar](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Myanmar](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MM) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Myanmar](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ849603%20wd%3AQ1318070%20wd%3AQ12453949%20wd%3AQ17068348%20wd%3AQ7121300%20wd%3AQ19711157%20wd%3AQ21500221%20wd%3AQ21451699%20wd%3AQ6426556%20wd%3AQ21468592%20wd%3AQ13080970%20wd%3AQ98503967%20wd%3AQ102059586%20wd%3AQ135499211%20wd%3AQ102104637%20wd%3AQ574639%20wd%3AQ2464703%20wd%3AQ1062377%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22my%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22my%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Myanmar](https://www.wikidata.org/wiki/Q836) (checked 2027-01-01 by feed:place-names)

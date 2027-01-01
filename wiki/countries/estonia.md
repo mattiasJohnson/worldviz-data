@@ -17,6 +17,12 @@ government_office: Q737115 Q493018 Q12372127 Q7241200
 
 A republic where the prime minister and cabinet govern.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Eesti | Estonian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -144,6 +150,33 @@ A republic where the prime minister and cabinet govern.[^power]
 | Parliament | Estonia 200 (Eesti 200) | 14 | 2023-03-05 |  | [^ipu-2023-03-05] | feed:ipu |
 | Parliament | Social Democratic Party | 9 | 2023-03-05 |  | [^ipu-2023-03-05] | feed:ipu |
 | Parliament | Pro Patria (Isamaa) | 8 | 2023-03-05 |  | [^ipu-2023-03-05] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Reform Party | Eesti Reformierakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| Centre Party | Eesti Keskerakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| Estonian Social Democratic Party (SDE) | Sotsiaaldemokraatlik Erakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| Free Party (EV) | Eesti Vabaerakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| Conservative People's Party (EKRE) | EKRE – Eesti Konservatiivne Rahvaerakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| Estonia 200 (Eesti 200) | Erakond Eesti 200 | Estonian | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party | Sotsiaaldemokraatlik Erakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| Pro Patria (Isamaa) | Isamaa Erakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| Farmers' Assemblies | Põllumeeste Kogud | Estonian | [^wikidata-party-names] | feed:party-names |
+| Estonian Labour Party | Eesti Tööerakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| National Centre Party | Rahvuslik Keskerakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| Estonian People's Party | Eesti Rahvaerakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| Christian People's Party | Kristlik Rahvaerakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| National Front for the Implementation of the Constitution | Põhiseaduse Elluviimise Rahvarinne | Estonian | [^wikidata-party-names] | feed:party-names |
+| Communist Party of the Soviet Union | Коммунистическая партия Советского Союза | Russian | [^wikidata-party-names] | feed:party-names |
+| Estonian Reform Party | Eesti Reformierakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| Estonian Coalition Party | Eesti Koonderakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| Pro Patria National Coalition Party | Rahvuslik Koonderakond Isamaa | Estonian | [^wikidata-party-names] | feed:party-names |
+| People's Union of Estonia | Eestimaa Rahvaliit | Estonian | [^wikidata-party-names] | feed:party-names |
+| Pro Patria Union | Erakond Isamaaliit | Estonian | [^wikidata-party-names] | feed:party-names |
+| Estonian Centre Party | Eesti Keskerakond | Estonian | [^wikidata-party-names] | feed:party-names |
+| Res Publica Party | Erakond Res Publica | Estonian | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -360,3 +393,5 @@ A republic where the prime minister and cabinet govern.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Estonia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Estonia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Estonia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=EE) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Estonia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ738947%20wd%3AQ928652%20wd%3AQ913551%20wd%3AQ19276353%20wd%3AQ794028%20wd%3AQ56249403%20wd%3AQ163347%20wd%3AQ2120649%20wd%3AQ285035%20wd%3AQ2127493%20wd%3AQ991414%20wd%3AQ1650899%20wd%3AQ12373098%20wd%3AQ79854%20wd%3AQ1370312%20wd%3AQ3896837%20wd%3AQ774470%20wd%3AQ1428217%20wd%3AQ1471814%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22et%22%2C%20%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22et%22%2C%20%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Estonia](https://www.wikidata.org/wiki/Q191) (checked 2027-01-01 by feed:place-names)

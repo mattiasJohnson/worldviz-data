@@ -54,6 +54,15 @@ A republic with two heads of state, the Captains Regent, who change every six mo
 | Parliament | Reformist Alliance (AR) | 4 | 2024-06-09 |  | [^ipu-2024-06-09] | feed:ipu |
 | Parliament | R.E.T.E. Citizens' Movement | 3 | 2024-06-09 |  | [^ipu-2024-06-09] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Christian Democratic Party of San Marino (PDCS) | Partito Democratico Cristiano Sammarinese | Italian | [^wikidata-party-names] | feed:party-names |
+| Future Republic (RF) | Repubblica Futura | Italian | [^wikidata-party-names] | feed:party-names |
+| Party of Socialists and Democrats (PSD) | Partito dei Socialisti e dei Democratici | Italian | [^wikidata-party-names] | feed:party-names |
+| Reformist Alliance (AR) | Alleanza Riformista | Italian | [^wikidata-party-names] | feed:party-names |
+
 ## People
 
 | Topic | Group | Share | Year | Ref | By |
@@ -194,3 +203,4 @@ A republic with two heads of state, the Captains Regent, who change every six mo
 [^worldbank-literacy]: [World Bank: Adult literacy, San Marino](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, San Marino](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, San Marino](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SM) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, San Marino](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ44282%20wd%3AQ39056971%20wd%3AQ44102%20wd%3AQ126946890%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22it%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22it%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

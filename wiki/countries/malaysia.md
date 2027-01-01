@@ -113,6 +113,25 @@ A federal constitutional monarchy with a prime minister as head of government.[^
 | Parliament | Kesejahteraan Demokratik Masyarakat (KDM) | 1 | 2022-11-19 |  | [^ipu-2022-11-19] | feed:ipu |
 | Parliament | Malaysian United Democratic Alliance (MUDA) | 1 | 2022-11-19 |  | [^ipu-2022-11-19] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| People's Justice Party (PKR) | Parti Keadilan Rakyat | Malay | [^wikidata-party-names] | feed:party-names |
+| National Front (BN) | Barisan Nasional | Malay | [^wikidata-party-names] | feed:party-names |
+| Pan-Malaysian Islamic Party (PAS) | Parti Islam Se-Malaysia | Malay | [^wikidata-party-names] | feed:party-names |
+| Democratic Action Party (DAP) | Parti Tindakan Demokratik | Malay | [^wikidata-party-names] | feed:party-names |
+| Sabah Heritage Party (WARISAN) | Parti Warisan | Malay | [^wikidata-party-names] | feed:party-names |
+| Homeland Solidarity Party (SOLIDARITI) | Parti Solidariti Tanah Airku | Malay | [^wikidata-party-names] | feed:party-names |
+| National Alliance (PN) | Perikatan Nasional | Malay | [^wikidata-party-names] | feed:party-names |
+| Sarawak Parties Alliance (GPS) | Gabungan Parti Sarawak | Malay | [^wikidata-party-names] | feed:party-names |
+| Heritage Party (WARISAN) | Parti Warisan | Malay | [^wikidata-party-names] | feed:party-names |
+| Kesejahteraan Demokratik Masyarakat (KDM) | Parti Kesejahteraan Demokratik Masyarakat | Malay | [^wikidata-party-names] | feed:party-names |
+| Malaysian United Democratic Alliance (MUDA) | Ikatan Demokratik Malaysia | Malay | [^wikidata-party-names] | feed:party-names |
+| UMNO | Pertubuhan Kebangsaan Melayu Bersatu | Malay | [^wikidata-party-names] | feed:party-names |
+| People's Justice Party | Parti Keadilan Rakyat | Malay | [^wikidata-party-names] | feed:party-names |
+| Malaysian United Indigenous Party | Parti Pribumi Bersatu Malaysia | Malay | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -323,3 +342,4 @@ A federal constitutional monarchy with a prime minister as head of government.[^
 [^worldbank-literacy]: [World Bank: Adult literacy, Malaysia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=MY) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Malaysia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MY) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Malaysia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MY) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Malaysia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1756601%20wd%3AQ808210%20wd%3AQ1547025%20wd%3AQ1185837%20wd%3AQ27547071%20wd%3AQ30591536%20wd%3AQ86890510%20wd%3AQ54929147%20wd%3AQ111085385%20wd%3AQ99442238%20wd%3AQ1668154%20wd%3AQ26871088%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ms%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ms%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

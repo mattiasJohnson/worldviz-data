@@ -106,6 +106,28 @@ A republic led by its president.[^power]
 | Parliament | National Mandate Party (PAN) | 48 | 2024-02-14 |  | [^ipu-2024-02-14] | feed:ipu |
 | Parliament | Democratic Party (PD) | 44 | 2024-02-14 |  | [^ipu-2024-02-14] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Golkar | Partai Golongan Karya | Indonesian | [^wikidata-party-names] | feed:party-names |
+| Gerindra (Great Indonesia Movement") | Partai Gerakan Indonesia Raya | Indonesian | [^wikidata-party-names] | feed:party-names |
+| Democratic Party (PD) | Partai Demokrat | Indonesian | [^wikidata-party-names] | feed:party-names |
+| National Mandate Party (PAN) | Partai Amanat Nasional | Indonesian | [^wikidata-party-names] | feed:party-names |
+| National Awakening Party (PKB) | Partai Kebangkitan Bangsa | Indonesian | [^wikidata-party-names] | feed:party-names |
+| Prosperous Justice Party (PKS) | Partai Keadilan Sejahtera | Indonesian | [^wikidata-party-names] | feed:party-names |
+| United Development Party (PPP) | Partai Persatuan Pembangunan | Indonesian | [^wikidata-party-names] | feed:party-names |
+| NasDem party | Partai NasDem | Indonesian | [^wikidata-party-names] | feed:party-names |
+| Hanura (People's Conscience Party) | Partai Hati Nurani Rakyat | Indonesian | [^wikidata-party-names] | feed:party-names |
+| Indonesian Democratic Party - Struggle (PDI-P) | Partai Demokrasi Indonesia Perjuangan | Indonesian | [^wikidata-party-names] | feed:party-names |
+| Party of Functional Groups (Golkar) | Partai Golongan Karya | Indonesian | [^wikidata-party-names] | feed:party-names |
+| Great Indonesia Movement (Gerindra) | Partai Gerakan Indonesia Raya | Indonesian | [^wikidata-party-names] | feed:party-names |
+| National Democratic Party (NasDem) | Partai NasDem | Indonesian | [^wikidata-party-names] | feed:party-names |
+| National Awakening Party | Partai Kebangkitan Bangsa | Indonesian | [^wikidata-party-names] | feed:party-names |
+| Democratic Party | Partai Demokrat | Indonesian | [^wikidata-party-names] | feed:party-names |
+| Indonesian Democratic Party of Struggle | Partai Demokrasi Indonesia Perjuangan | Indonesian | [^wikidata-party-names] | feed:party-names |
+| Gerindra Party | Partai Gerakan Indonesia Raya | Indonesian | [^wikidata-party-names] | feed:party-names |
+
 ## Memberships
 
 | Group | Note | From | To | Ref | By |
@@ -352,3 +374,4 @@ A republic led by its president.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Indonesia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=ID) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Indonesia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=ID) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Indonesia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ID) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Indonesia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1536552%20wd%3AQ4261459%20wd%3AQ1186227%20wd%3AQ2434365%20wd%3AQ1257317%20wd%3AQ1511101%20wd%3AQ2669302%20wd%3AQ4207219%20wd%3AQ4262041%20wd%3AQ1186306%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22id%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22id%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

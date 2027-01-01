@@ -18,6 +18,12 @@ government_office: Q5176750
 
 A federal republic led by its president.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Brasil | Portuguese | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -267,6 +273,52 @@ A federal republic led by its president.[^power]
 | Parliament | Solidarity (Solidariedade) | 2 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
 | Parliament | Missão | 1 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
 | Parliament | Sustainability Network (REDE) | 1 | 2026-10-04 |  | [^ipu-2026-10-04] | feed:ipu |
+
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Workers' Party (PT) | Partido dos Trabalhadores | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Brazilian Social Democratic Party (PSDB) | Partido da Social Democracia Brasileira | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party (PSD) | Partido Social Democrático | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Progressive Party (PP) | Progressistas | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Brazilian Socialist Party (PSB) | Partido Socialista Brasileiro | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Brazilian Labour Party (PTB) | Partido Trabalhista Brasileiro | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Democrats (DEM) | Democratas | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Democratic Labour Party (PDT) | Partido Democrático Trabalhista | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Solidality (SD) | Solidariedade | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Social Christian Party (PSC) | Partido Social Cristão | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Republican Party of the Social Order (PROS) | Partido Republicano da Ordem Social | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Communist Party of Brazil (PC do B) | Partido Comunista do Brasil | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Green Party (PV) | Partido Verde | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Socialism and Liberty Party (PSOL) | Partido Socialismo e Liberdade | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Humanist Party of Solidarity (PHS) | Partido Humanista da Solidariedade | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Progressive Republican Party (PRP) | Partido Republicano Progressista | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Social Liberal Party (PSL) | Partido Social Liberal | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Renewed Brazilian Labour Party (PRTB) | Partido Renovador Trabalhista Brasileiro | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Brazilian Democratic Movement (MDB) | Movimento Democrático Brasileiro | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Novo | Partido Novo | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Patriot (PATRI) | Patriota | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Christian Democracy (DC) | Democracia Cristã | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Sustainability Network (REDE) | Rede Sustentabilidade | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Free Fatherland Party (PPL) | Partido Pátria Livre | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Liberal Party (PL) | Partido Liberal | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Brazil Union (União) | União Brasil | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Democratic Renewal Party (PRD) | Partido Renovação Democrática | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Paulista Republican Party | Partido Republicano Paulista | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Mineiro Republican Party | Partido Republicano Mineiro | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Fluminense Republican Party | Partido Republicano Fluminense | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Conservative Republican Party | Partido Republicano Conservador | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Social Democratic Party | Partido Social Democrático | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Social Progressive Party | Partido Social Progressista | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Brazilian Social Democracy Party | Partido da Social Democracia Brasileira | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Brazilian Labour Party | Partido Trabalhista Brasileiro | Portuguese | [^wikidata-party-names] | feed:party-names |
+| National Renewal Alliance | Aliança Renovadora Nacional | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Brazilian Democratic Movement | Movimento Democrático Brasileiro | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Workers' Party | Partido dos Trabalhadores | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Social Liberal Party | Partido Social Liberal | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Alliance for Brazil | Aliança pelo Brasil | Portuguese | [^wikidata-party-names] | feed:party-names |
+| Liberal Party | Partido Liberal | Portuguese | [^wikidata-party-names] | feed:party-names |
 
 ## Memberships
 
@@ -546,3 +598,5 @@ A federal republic led by its president.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Brazil](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Brazil](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Brazil](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BR) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Brazil](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ657089%20wd%3AQ1322897%20wd%3AQ2054750%20wd%3AQ732852%20wd%3AQ2054789%20wd%3AQ1576143%20wd%3AQ1185830%20wd%3AQ1414708%20wd%3AQ20061311%20wd%3AQ2626213%20wd%3AQ15564211%20wd%3AQ504000%20wd%3AQ1234489%20wd%3AQ1754827%20wd%3AQ2453205%20wd%3AQ960955%20wd%3AQ2366265%20wd%3AQ2453861%20wd%3AQ1322751%20wd%3AQ18552710%20wd%3AQ10345629%20wd%3AQ2653287%20wd%3AQ10358279%20wd%3AQ5499876%20wd%3AQ2731720%20wd%3AQ108837483%20wd%3AQ115156140%20wd%3AQ7314669%20wd%3AQ834073%20wd%3AQ7335317%20wd%3AQ5163092%20wd%3AQ2626216%20wd%3AQ7550752%20wd%3AQ15980784%20wd%3AQ2745857%20wd%3AQ74813264%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22pt%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22pt%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Brazil](https://www.wikidata.org/wiki/Q155) (checked 2027-01-01 by feed:place-names)

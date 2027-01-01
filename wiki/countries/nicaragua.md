@@ -198,6 +198,22 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 | Parliament | Alliance for the Republic (APRE) | 1 | 2021-11-07 |  | [^ipu-2021-11-07] | feed:ipu |
 | Parliament | YATAMA (Sons of Mother Earth") | 1 | 2021-11-07 |  | [^ipu-2021-11-07] | feed:ipu |
 
+## Party names
+
+| Party | Original name | Language | Ref | By |
+|---|---|---|---|---|
+| Sandinista National Liberation Front (FSLN) | Frente Sandinista de Liberación Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Liberal and Constitutionalist Party (PLC) | Partido Liberal Constitucionalista | Spanish | [^wikidata-party-names] | feed:party-names |
+| Nicaraguan Liberal Alliance (ALN) | Alianza Liberal Nicaragüense | Spanish | [^wikidata-party-names] | feed:party-names |
+| Liberal Independent Party (PLI) | Partido Liberal Independiente | Spanish | [^wikidata-party-names] | feed:party-names |
+| Alliance for the Republic (APRE) | Alianza por la República | Spanish | [^wikidata-party-names] | feed:party-names |
+| Conservative Party (PC) | Partido Conservador | Spanish | [^wikidata-party-names] | feed:party-names |
+| Sandinista National Liberation Front | Frente Sandinista de Liberación Nacional | Spanish | [^wikidata-party-names] | feed:party-names |
+| Conservative Party | Partido Conservador | Spanish | [^wikidata-party-names] | feed:party-names |
+| Nationalist Liberal Party | Partido Liberal Nacionalista | Spanish | [^wikidata-party-names] | feed:party-names |
+| National Opposition Union | Unión Nacional Opositora | Spanish | [^wikidata-party-names] | feed:party-names |
+| Constitutionalist Liberal Party | Partido Liberal Constitucionalista | Spanish | [^wikidata-party-names] | feed:party-names |
+
 ## Defence
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -394,3 +410,4 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 [^worldbank-literacy]: [World Bank: Adult literacy, Nicaragua](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=NI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Nicaragua](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Nicaragua](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NI) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-party-names]: [Wikidata: names of parties, Nicaragua](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ27389%20wd%3AQ1422066%20wd%3AQ2729459%20wd%3AQ2054647%20wd%3AQ4732427%20wd%3AQ1816516%20wd%3AQ2054654%20wd%3AQ3784387%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)

@@ -11,6 +11,12 @@ skip: worldbank
 
 # Saint Pierre and Miquelon
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Saint-Pierre-et-Miquelon | French | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -61,3 +67,4 @@ skip: worldbank
 [^governed]: [Wikipedia: Saint Pierre and Miquelon](https://en.wikipedia.org/wiki/Saint_Pierre_and_Miquelon) "Cession from the United Kingdom 30 May 1814 ... overseas collectivity of France" (checked 2026-12-23 by agent)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Saint Pierre and Miquelon](https://github.com/factbook/factbook.json/blob/master/north-america/sb.json) (checked 2026-12-23 by feed:factbook)
+[^wikidata-name]: [Wikidata: Saint Pierre and Miquelon](https://www.wikidata.org/wiki/Q34617) (checked 2027-01-01 by feed:place-names)
