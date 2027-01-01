@@ -323,7 +323,7 @@ def shell(title: str, inner: str, cfg: dict, slug: str = "") -> str:
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>{esc(title)} · {esc(cfg['title'])}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="{files}favicon.svg"><link rel="stylesheet" href="{files}wiki.css">{script}</head>
-<body><nav><a href="{esc(cfg['map_url'])}"><b>{esc(cfg['title'])}</b> map</a><a href="{esc(cfg['wiki_url'])}">All pages</a></nav><main>{inner}</main>
+<body><nav><a href="{esc(cfg['map_url'])}"><b>{esc(cfg['title'])}</b> Map</a><a href="{esc(cfg['wiki_url'])}">All pages</a></nav><main>{inner}</main>
 <footer>Tap <span class="s">i</span> beside a fact to see its source. Borders come from CShapes 2.0 and party seats from the Inter-Parliamentary Union, both under
 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. This site is free and carries no ads.</footer></body></html>
 """
@@ -397,7 +397,9 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
     write(wiki / "pages.json", index([*states, *regions, *pairs, disputed], cfg))
     for f in ("wiki.css", "wiki.js", "flag.js", "favicon.svg"):
         shutil.copy(view / f, wiki / f)
-    shutil.copytree(view / "flags", wiki / "flags")
+    for d in ("flags", "fonts"):
+        if (view / d).is_dir():
+            shutil.copytree(view / d, wiki / d)
     lost = shell("Not found", "<h1>There is no such page</h1><p>Try the map, or the list of all pages.</p>", cfg)
     write(dist / "404.html", lost)
     if apart:
