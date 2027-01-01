@@ -124,7 +124,7 @@ def licences(files: list[str]) -> dict[str, dict]:
             if not p.get("imageinfo"):
                 continue
             info = p["imageinfo"][0]
-            m = {k: words(str(x["value"])) for k, x in info.get("extmetadata", {}).items()}
+            m = {k: words(str(x["value"])) for k, x in (info.get("extmetadata") or {}).items()}  # Commons sends [] when there is nothing
             out[was.get(p["title"], p["title"]).removeprefix("File:")] = {
                 "author": m.get("Attribution") or m.get("Artist", ""), "licence": m.get("LicenseShortName", ""), "licence url": m.get("LicenseUrl", ""), "small": info.get("thumburl", "").split("?")[0].replace("//thumb.", "//upload.")}
     return out
@@ -161,6 +161,7 @@ def update(pages: list[Page], today: str, most: int = 10**6) -> list[str]:
     for i in range(0, len(fresh), 50):
         try:
             notes += fetch(fresh[i:i + 50], photos, today)
+            print(f"{min(i + 50, len(fresh))} of {len(fresh)} photos tried", flush=True)
         finally:
             write("photos.csv", PHOTOS, list(photos.values()))
     return notes

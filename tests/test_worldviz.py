@@ -674,6 +674,11 @@ class People(unittest.TestCase):
         for licence, author, fine in (("CC BY-SA 4.0", "Ann", True), ("CC BY 3.0 de", "Ann", True), ("CC BY-SA 4.0", "", False), ("Public domain", "", True), ("CC BY-NC 4.0", "Ann", False), ("Fair use", "Ann", False), ("", "Ann", False)):
             self.assertEqual(people.usable({"licence": licence, "author": author}), fine, licence)
 
+    def test_a_file_without_a_known_licence_is_not_used(self):
+        answer = {"query": {"pages": [{"title": "File:A.jpg", "imageinfo": [{"thumburl": "https://upload.wikimedia.org/a.jpg", "extmetadata": []}]}]}}
+        with mock.patch.object(people, "get_json", return_value=answer):
+            self.assertFalse(people.usable(people.licences(["A.jpg"])["A.jpg"]))
+
     def test_answers_that_differ_are_not_used(self):
         self.assertEqual((people.one({"1940"}), people.one({"1940", "1941"}), people.one(set())), ("1940", "", ""))
 

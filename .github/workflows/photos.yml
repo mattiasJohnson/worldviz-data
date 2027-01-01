@@ -1,4 +1,4 @@
-# Temporary: fetches the leaders' photos once, because Wikimedia refuses most downloads from where the agent runs.
+# Temporary, and goes on where it stopped: fetches the leaders' photos once, because Wikimedia refuses most downloads from where the agent runs.
 name: Leader photos
 on:
   push:
