@@ -159,14 +159,16 @@ def update(pages: list[Page], today: str, most: int = 10**6) -> list[str]:
     fresh = [(q, f) for q in sorted(ids, key=lambda q: q not in now) if (f := found.get(q, {}).get("file")) and feed(photos.get(q))
              and (photos.get(q, {}).get("file") != f or not (HOME / "photos" / photos[q]["picture"]).is_file())][:most]
     for i in range(0, len(fresh), 50):
-        notes += fetch(fresh[i:i + 50], photos, today)
-        write("photos.csv", PHOTOS, list(photos.values()))
+        try:
+            notes += fetch(fresh[i:i + 50], photos, today)
+        finally:
+            write("photos.csv", PHOTOS, list(photos.values()))
     return notes
 
 
 def fetch(wanted: list[tuple[str, str]], photos: dict[str, dict], today: str) -> list[str]:
     """Saves the photos that may be used and adds them to `photos`."""
-    notes, folder = [], HOME / "photos"
+    notes, folder, refused = [], HOME / "photos", 0
     folder.mkdir(parents=True, exist_ok=True)
     about = licences(sorted({f for _, f in wanted}))
     for q, f in wanted:
@@ -179,7 +181,11 @@ def fetch(wanted: list[tuple[str, str]], photos: dict[str, dict], today: str) ->
             picture = get(x["small"], "image/*", tries=8)
         except OSError as e:
             notes.append(f"{q}: {f} did not download ({e})")
+            refused += 1
+            if refused == 10:  # Wikimedia does not want us now, so leave it alone
+                raise OSError("ten photos in a row did not download") from e
             continue
+        refused = 0
         kind = next((k for start, k in ((b"\xff\xd8\xff", "jpg"), (b"\x89PNG", "png")) if picture.startswith(start)), "")
         if not kind or len(picture) > LARGEST:
             notes.append(f"{q}: {f} is not used: {'too large' if kind else 'neither JPEG nor PNG'}")

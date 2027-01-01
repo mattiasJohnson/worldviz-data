@@ -9,13 +9,15 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 345
     env:
       WORLDVIZ_AGENT: "WorldVizBot/1.0 (https://worldviz.mattias.tech)"
-      PHOTOS: 20
+      PHOTOS: 5000
     steps:
       - uses: actions/checkout@v6
-      - run: python3 -u -m worldviz people --photos "$PHOTOS"
+      - run: python3 -u -m worldviz people --photos "$PHOTOS" | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+        timeout-minutes: 325
       - if: always()
         run: |
           git config user.name "github-actions[bot]"
