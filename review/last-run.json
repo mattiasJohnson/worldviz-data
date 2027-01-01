@@ -1,16 +1,16 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "answered": {
-  "electricity": "2026-12-31",
-  "eurostat": "2026-12-31",
-  "factbook": "2026-12-31",
-  "german_states": "2026-12-31",
-  "ipu": "2026-12-31",
-  "minerals": "2026-12-31",
-  "parties": "2026-12-31",
-  "presidents": "2026-12-31",
-  "trade": "2026-12-31",
-  "wikidata": "2026-12-31",
-  "worldbank": "2026-12-31"
+  "electricity": "2027-01-01",
+  "eurostat": "2027-01-01",
+  "factbook": "2027-01-01",
+  "german_states": "2027-01-01",
+  "ipu": "2027-01-01",
+  "minerals": "2027-01-01",
+  "parties": "2027-01-01",
+  "presidents": "2027-01-01",
+  "trade": "2027-01-01",
+  "wikidata": "2027-01-01",
+  "worldbank": "2027-01-01"
  }
 }
