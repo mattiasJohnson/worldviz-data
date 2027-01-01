@@ -12,6 +12,12 @@ government_title: Prime Minister
 
 Montenegro under Nicholas I, a principality that became a kingdom in 1910. Serbia absorbed it in 1918.[^about][^absorbed]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Краљевина Црна Гора | Serbian | [^wikidata-name] | feed:place-names |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -23,3 +29,4 @@ Montenegro under Nicholas I, a principality that became a kingdom in 1910. Serbi
 [^capitulation]: [Wikipedia: Prime Minister of Montenegro](https://en.wikipedia.org/wiki/Prime_Minister_of_Montenegro) "After the capitulation of Montenegro to the Central Powers on 15 January 1916" (checked 2026-12-23 by agent)
 [^about]: [Wikipedia: Kingdom of Montenegro](https://en.wikipedia.org/wiki/Kingdom_of_Montenegro) "proclaimed the Kingdom of Montenegro in Cetinje on 28 August 1910, elevating the country from the rank of a principality" (checked 2026-12-23 by agent)
 [^absorbed]: [Wikipedia: Kingdom of Serbia](https://en.wikipedia.org/wiki/Kingdom_of_Serbia) "On 28 November 1918, it absorbed the Kingdom of Montenegro at the Podgorica Assembly" (checked 2026-12-23 by agent)
+[^wikidata-name]: [Wikidata: Kingdom of Montenegro](https://www.wikidata.org/wiki/Q386496) (checked 2027-01-01 by feed:place-names)

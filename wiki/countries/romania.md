@@ -16,6 +16,12 @@ government_office: Q15304810
 
 A republic where the prime minister runs the government and the president has a role in foreign affairs and defence.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| România | Romanian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -498,3 +504,4 @@ A republic where the prime minister runs the government and the president has a 
 [^worldbank-internet-use]: [World Bank: Using the internet, Romania](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=RO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Romania](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=RO) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Romania](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ752435%20wd%3AQ686228%20wd%3AQ27108508%20wd%3AQ266582%20wd%3AQ26934816%20wd%3AQ15732550%20wd%3AQ97193048%20wd%3AQ113470144%20wd%3AQ130612277%20wd%3AQ256121%20wd%3AQ1470070%20wd%3AQ2307833%20wd%3AQ7165679%20wd%3AQ1855102%20wd%3AQ2064811%20wd%3AQ303668%20wd%3AQ259887%20wd%3AQ2455738%20wd%3AQ2891183%20wd%3AQ14923612%20wd%3AQ852402%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ro%22%2C%20%22hu%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ro%22%2C%20%22hu%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Romania](https://www.wikidata.org/wiki/Q218) (checked 2027-01-01 by feed:place-names)

@@ -57,6 +57,10 @@ The `Real power` table says who really rules, which can differ from the formal o
 - A party that has changed its name since gets no id under its old one, because Wikidata gives today's name. Write your own row for it if you have a source.
 - `Party` must be spelled the same in all these tables.
 
+## What places are called
+
+`Names` gives the name of a country, territory or region in its own languages, from Wikidata. `LANGUAGES` in `worldviz/feeds/place_names.py` says which languages count, and `FIRST` which kind of name to use where the usual one does not fit. To correct one name, replace the row with your own and your own source. A new territory or region needs a line in `ENTRIES` there.
+
 ## Leaders' own pages
 
 `build` makes a page for every leader from the country pages and the files in `people/`. There is no text to write: never add a biography.

@@ -17,6 +17,12 @@ government_office: Q3315094
 
 A parliamentary republic led by the prime minister, with a largely ceremonial president.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Magyarország | Hungarian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -464,3 +470,4 @@ A parliamentary republic led by the prime minister, with a largely ceremonial pr
 [^worldbank-internet-use]: [World Bank: Using the internet, Hungary](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=HU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Hungary](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=HU) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Hungary](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ50583624%20wd%3AQ633442%20wd%3AQ847504%20wd%3AQ54801%20wd%3AQ3054830%20wd%3AQ753223%20wd%3AQ28563736%20wd%3AQ55443054%20wd%3AQ125418097%20wd%3AQ387006%20wd%3AQ1006324%20wd%3AQ897658%20wd%3AQ1107502%20wd%3AQ7141085%20wd%3AQ160159%20wd%3AQ1161937%20wd%3AQ16412%20wd%3AQ766275%20wd%3AQ1073752%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22hu%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22hu%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Hungary](https://www.wikidata.org/wiki/Q28) (checked 2027-01-01 by feed:place-names)

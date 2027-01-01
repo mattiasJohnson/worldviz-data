@@ -18,6 +18,13 @@ leave_out: El-Ouali Mustapha Sayed
 
 A republic where the president is head of state and chief executive.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| الجزائر | Arabic | [^wikidata-name] | feed:place-names |
+| ⴷⵣⴰⵢⵔ | Tamazight | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -415,3 +422,4 @@ A republic where the president is head of state and chief executive.[^power]
 [^worldbank-internet-use]: [World Bank: Using the internet, Algeria](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=DZ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Algeria](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=DZ) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Algeria](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ204543%20wd%3AQ840321%20wd%3AQ1889454%20wd%3AQ3088407%20wd%3AQ605960%20wd%3AQ11401464%20wd%3AQ627196%20wd%3AQ1627773%20wd%3AQ2838210%20wd%3AQ3326573%20wd%3AQ7314690%20wd%3AQ400152%20wd%3AQ6974807%20wd%3AQ109956111%20wd%3AQ77343344%20wd%3AQ12207717%20wd%3AQ108263109%20wd%3AQ18414382%20wd%3AQ912180%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Algeria](https://www.wikidata.org/wiki/Q262) (checked 2027-01-01 by feed:place-names)

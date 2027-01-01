@@ -17,6 +17,12 @@ government_office: Q12376089
 
 A constitutional monarchy with a prime minister as head of government.[^power] Under the 2017 constitution, the junta appointed a senate that helped choose the prime minister.[^senate-2017] Real power is left empty, because no current source was found on how much the army still decides.
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| ประเทศไทย | Thai | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -447,3 +453,4 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 [^worldbank-internet-use]: [World Bank: Using the internet, Thailand](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TH) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Thailand](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TH) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Thailand](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1142913%20wd%3AQ55077745%20wd%3AQ50549434%20wd%3AQ1186248%20wd%3AQ855111%20wd%3AQ25543333%20wd%3AQ4924582%20wd%3AQ61365249%20wd%3AQ61367788%20wd%3AQ1000840%20wd%3AQ66490579%20wd%3AQ54936062%20wd%3AQ61365639%20wd%3AQ56500339%20wd%3AQ13017212%20wd%3AQ61364991%20wd%3AQ87647572%20wd%3AQ115864566%20wd%3AQ113907886%20wd%3AQ118582837%20wd%3AQ129187871%20wd%3AQ128605255%20wd%3AQ131747756%20wd%3AQ118582967%20wd%3AQ1127720%20wd%3AQ1067749%20wd%3AQ13017226%20wd%3AQ1568845%20wd%3AQ112051%20wd%3AQ13017228%20wd%3AQ1127730%20wd%3AQ1127756%20wd%3AQ1542181%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22th%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22th%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Thailand](https://www.wikidata.org/wiki/Q869) (checked 2027-01-01 by feed:place-names)

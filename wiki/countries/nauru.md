@@ -18,6 +18,12 @@ government_office: Q628102
 
 A republic where parliament elects the president, who is both head of state and head of government.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Naoero | Nauruan | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -291,3 +297,4 @@ A republic where parliament elects the president, who is both head of state and 
 [^worldbank-literacy]: [World Bank: Adult literacy, Nauru](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=NR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Nauru](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Nauru](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NR) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Nauru](https://www.wikidata.org/wiki/Q697) (checked 2027-01-01 by feed:place-names)

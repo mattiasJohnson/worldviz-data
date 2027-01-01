@@ -16,6 +16,12 @@ government_office: Q702650
 
 A democracy led by its president, who appoints the premier. China claims it: see [Disputed places](/wiki/disputed/).[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| 中華民國 | Chinese | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -301,3 +307,4 @@ A democracy led by its president, who appoints the premier. China claims it: see
 [^leader-chiang]: [Wikipedia: Chiang Kai-shek](https://en.wikipedia.org/wiki/Chiang_Kai-shek) "In office 1 March 1950 – 5 April 1975 ... This allowed Chiang to govern a one-party state" (checked 2026-12-28 by agent)
 [^leader-ching-kuo]: [Wikipedia: Chiang Ching-kuo](https://en.wikipedia.org/wiki/Chiang_Ching-kuo) "president of the Republic of China from 1978 until his death in 1988, and acted as a de facto leader of the country by serving as Premier from 1972 to 1978" (checked 2026-12-23 by agent)
 [^wikidata-party-names]: [Wikidata: names of parties, Taiwan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ31113%20wd%3AQ903822%20wd%3AQ66029902%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22zh-hant%22%2C%20%22zh-tw%22%2C%20%22zh%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22zh-hant%22%2C%20%22zh-tw%22%2C%20%22zh%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Taiwan](https://www.wikidata.org/wiki/Q865) (checked 2027-01-01 by feed:place-names)

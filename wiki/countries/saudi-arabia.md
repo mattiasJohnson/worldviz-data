@@ -16,6 +16,12 @@ appointed: yes
 
 A monarchy ruled in the king's name. The crown prince is considered its real ruler.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| السعودية | Arabic | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -256,3 +262,4 @@ A monarchy ruled in the king's name. The crown prince is considered its real rul
 [^worldbank-literacy]: [World Bank: Adult literacy, Saudi Arabia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Saudi Arabia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Saudi Arabia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SA) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Saudi Arabia](https://www.wikidata.org/wiki/Q851) (checked 2027-01-01 by feed:place-names)

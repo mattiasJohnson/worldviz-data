@@ -17,6 +17,12 @@ government_office: Q1826694
 
 A republic where the prime minister has full executive power.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Maurice | French | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -283,3 +289,4 @@ A republic where the prime minister has full executive power.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Mauritius](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=MU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Mauritius](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Mauritius](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MU) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Mauritius](https://www.wikidata.org/wiki/Q1027) (checked 2027-01-01 by feed:place-names)

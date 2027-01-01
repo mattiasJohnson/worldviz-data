@@ -17,6 +17,12 @@ government_office: Q14565638
 
 A republic where the prime minister is chief executive of the government.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| বাংলাদেশ | Bengali | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -345,3 +351,4 @@ A republic where the prime minister is chief executive of the government.[^power
 [^worldbank-internet-use]: [World Bank: Using the internet, Bangladesh](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Bangladesh](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BD) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Bangladesh](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1281480%20wd%3AQ1361491%20wd%3AQ496810%20wd%3AQ4382630%20wd%3AQ4907304%20wd%3AQ6164619%20wd%3AQ5521445%20wd%3AQ55604829%20wd%3AQ2475664%20wd%3AQ132406145%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22bn%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22bn%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Bangladesh](https://www.wikidata.org/wiki/Q902) (checked 2027-01-01 by feed:place-names)

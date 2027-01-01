@@ -17,6 +17,12 @@ government_office: Q946064
 
 An authoritarian state led by the president. The Aliyev family has dominated its politics since 1969.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Azərbaycan | Azerbaijani | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -375,3 +381,4 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 [^worldbank-internet-use]: [World Bank: Using the internet, Azerbaijan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AZ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Azerbaijan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AZ) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Azerbaijan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ876402%20wd%3AQ1021186%20wd%3AQ12836421%20wd%3AQ289893%20wd%3AQ12841929%20wd%3AQ1956023%20wd%3AQ5599720%20wd%3AQ12847378%20wd%3AQ7997515%20wd%3AQ124436291%20wd%3AQ22813390%20wd%3AQ1525051%20wd%3AQ97854795%20wd%3AQ12836621%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22az%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22az%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Azerbaijan](https://www.wikidata.org/wiki/Q227) (checked 2027-01-01 by feed:place-names)

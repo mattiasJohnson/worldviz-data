@@ -11,6 +11,12 @@ skip: worldbank
 
 # Saint Barthélemy
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Saint-Barthélemy | French | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -46,3 +52,4 @@ skip: worldbank
 
 [^governed]: [Wikipedia: Saint Barthélemy](https://en.wikipedia.org/wiki/Saint_Barth%C3%A9lemy) "Returned to France 16 March 1878 ... is an overseas collectivity of France" (checked 2026-12-23 by agent)
 [^factbook]: [CIA World Factbook, final edition: Saint Barthélemy](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/tb.json) (checked 2026-12-23 by feed:factbook)
+[^wikidata-name]: [Wikidata: Saint Barthélemy](https://www.wikidata.org/wiki/Q25362) (checked 2027-01-01 by feed:place-names)

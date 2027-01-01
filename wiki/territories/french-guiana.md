@@ -11,6 +11,12 @@ skip: worldbank
 
 # French Guiana
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Guyane | French | [^wikidata-name] | feed:place-names |
+
 ## Governed by
 
 | Country | Status | From | To | Ref | By |
@@ -45,3 +51,4 @@ skip: worldbank
 [^eurostat-gdp-euro]: [Eurostat, nama_10r_2gdp: French Guiana (FRY3)](https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table) (checked 2026-12-23 by feed:eurostat)
 [^eurostat-gdp-per-person-euro]: [Eurostat, nama_10r_2gdp: French Guiana (FRY3)](https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table) (checked 2026-12-23 by feed:eurostat)
 [^eurostat-population]: [Eurostat, demo_r_d2jan: French Guiana (FRY3)](https://ec.europa.eu/eurostat/databrowser/view/demo_r_d2jan/default/table) (checked 2026-12-23 by feed:eurostat)
+[^wikidata-name]: [Wikidata: French Guiana](https://www.wikidata.org/wiki/Q3769) (checked 2027-01-01 by feed:place-names)

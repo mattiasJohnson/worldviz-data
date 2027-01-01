@@ -17,6 +17,12 @@ government_office: Q844587 Q16020745
 
 A monarchy governed by the prime minister.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| España | Spanish | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -493,3 +499,4 @@ A monarchy governed by the prime minister.[^power]
 [^worldbank-internet-use]: [World Bank: Using the internet, Spain](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=ES) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Spain](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ES) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Spain](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ185088%20wd%3AQ138198%20wd%3AQ24039754%20wd%3AQ1129443%20wd%3AQ43093%20wd%3AQ1029761%20wd%3AQ62080880%20wd%3AQ62596367%20wd%3AQ2366462%20wd%3AQ885433%20wd%3AQ150068%20wd%3AQ1104327%20wd%3AQ1432791%20wd%3AQ1249339%20wd%3AQ3178479%20wd%3AQ3047700%20wd%3AQ2752891%20wd%3AQ2351459%20wd%3AQ2871932%20wd%3AQ79854%20wd%3AQ2603441%20wd%3AQ549209%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%2C%20%22ca%22%2C%20%22eu%22%2C%20%22gl%22%2C%20%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%2C%20%22ca%22%2C%20%22eu%22%2C%20%22gl%22%2C%20%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Spain](https://www.wikidata.org/wiki/Q29) (checked 2027-01-01 by feed:place-names)

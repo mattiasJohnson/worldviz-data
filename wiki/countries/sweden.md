@@ -16,6 +16,12 @@ flag: se
 
 A monarchy where the elected prime minister governs. The king lost his say over who governs in 1917.[^power-king][^power-pm]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Sverige | Swedish | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -383,3 +389,4 @@ A monarchy where the elected prime minister governs. The king lost his say over 
 [^worldbank-internet-use]: [World Bank: Using the internet, Sweden](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Sweden](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SE) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Sweden](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ105112%20wd%3AQ110843%20wd%3AQ504069%20wd%3AQ213451%20wd%3AQ110832%20wd%3AQ110837%20wd%3AQ213654%20wd%3AQ110857%20wd%3AQ7251368%20wd%3AQ1594086%20wd%3AQ3480145%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22sv%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22sv%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Sweden](https://www.wikidata.org/wiki/Q34) (checked 2027-01-01 by feed:place-names)

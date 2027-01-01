@@ -17,6 +17,12 @@ government_office: Q735575
 
 A federal republic with a parliamentary government,[^republic] where the head of the army is seen as the most powerful person.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| پاکستان | Urdu | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -458,3 +464,4 @@ A federal republic with a parliamentary government,[^republic] where the head of
 [^worldbank-internet-use]: [World Bank: Using the internet, Pakistan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Pakistan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PK) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Pakistan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ799577%20wd%3AQ7125678%20wd%3AQ284454%20wd%3AQ13211655%20wd%3AQ3065070%20wd%3AQ13212022%20wd%3AQ1475103%20wd%3AQ864345%20wd%3AQ3366388%20wd%3AQ13219795%20wd%3AQ3307120%20wd%3AQ13357969%20wd%3AQ659854%20wd%3AQ3130105%20wd%3AQ3130113%20wd%3AQ1410662%20wd%3AQ28129076%20wd%3AQ55604783%20wd%3AQ55757446%20wd%3AQ6146322%20wd%3AQ7314629%20wd%3AQ186591%20wd%3AQ6942926%20wd%3AQ7125640%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ur%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ur%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Pakistan](https://www.wikidata.org/wiki/Q843) (checked 2027-01-01 by feed:place-names)

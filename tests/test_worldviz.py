@@ -14,7 +14,7 @@ from pathlib import Path
 from unittest import mock
 
 from worldviz import build, check, due, htmltext, inbox, merge, model, nightly, people, review, verify
-from worldviz.feeds import factbook, german_states, minerals, parties, party_names, presidents, trade, wikidata, worldbank
+from worldviz.feeds import factbook, german_states, minerals, parties, party_names, place_names, presidents, trade, wikidata, worldbank
 from worldviz.model import Page, Ref, holder, load, load_all, parse, render
 
 PAGE = """---
@@ -745,6 +745,31 @@ class PartyNames(unittest.TestCase):
         shown = build.table(p, "Leaders' parties", model.TABLES["Leaders' parties"], [list(r.values()) for r in p.tables["Leaders' parties"]])
         self.assertIn('Moderate Party <small lang="sv" dir="auto">Moderaterna</small>', shown)
         self.assertIn("a wikidata-party-names", shown)
+
+
+class PlaceNames(unittest.TestCase):
+    def run_feed(self, p, titles):
+        with tempfile.TemporaryDirectory() as d, mock.patch.multiple(place_names, KEPT=Path(d) / "names.json", LANGUAGES={"testland": "be ru sv"}, ENTRIES={"testland": "Q1"}), \
+                mock.patch.object(party_names, "ask", return_value=[{"p": ("x/Q1", ""), "k": ("title", ""), "v": (t, lang)} for lang, t in titles.items()]):
+            return place_names.run([p], "2026-12-30")
+
+    def test_names_are_listed_unless_they_are_the_pages_own(self):
+        p = page()
+        self.run_feed(p, {"be": "Тэст", "ru": "Тэст", "sv": "testland"})
+        self.assertEqual([(r["Original name"], r["Language"]) for r in p.tables["Names"]], [("Тэст", "Belarusian"), ("Тэст", "Russian")])
+        self.assertEqual(build.own_line(p).count("Тэст"), 1)
+        self.assertIn("Belarusian and Russian", build.own_line(p))
+        p = parse(render(p), p.path)
+        self.assertNotIn("Тэст", build.body(p))
+        notes = self.run_feed(p, {"be": "Новы", "ru": "Тэст"})
+        self.assertEqual(p.tables["Names"][0]["Original name"], "Тэст")
+        self.assertTrue(any("Новы" in n for n in notes))
+
+    def test_a_zulu_prefix_stays_small(self):
+        self.assertEqual(party_names.called({"title": {"zu": "INingizimu Afrika"}}, "zu"), [("zu", "iNingizimu Afrika")])
+
+    def test_sinhala_gets_its_joiner_back(self):
+        self.assertEqual(party_names.tidy("\u0dc1\u0dca\u0dbb\u0dd3"), "\u0dc1\u0dca\u200d\u0dbb\u0dd3")
 
 
 class Dates(unittest.TestCase):

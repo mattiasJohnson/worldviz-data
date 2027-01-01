@@ -15,6 +15,15 @@ flag: ch
 
 A federal republic governed by seven people together. The yearly president is one of them and is largely ceremonial.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Schweiz | German | [^wikidata-name] | feed:place-names |
+| Suisse | French | [^wikidata-name] | feed:place-names |
+| Svizzera | Italian | [^wikidata-name] | feed:place-names |
+| Svizra | Romansh | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -293,3 +302,4 @@ A federal republic governed by seven people together. The yearly president is on
 [^worldbank-internet-use]: [World Bank: Using the internet, Switzerland](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CH) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Switzerland](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CH) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Switzerland](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ385258%20wd%3AQ303745%20wd%3AQ202638%20wd%3AQ659461%20wd%3AQ659739%20wd%3AQ545900%20wd%3AQ151768%20wd%3AQ668101%20wd%3AQ667718%20wd%3AQ661771%20wd%3AQ663580%20wd%3AQ667785%20wd%3AQ100934025%20wd%3AQ667836%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22de%22%2C%20%22fr%22%2C%20%22it%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22de%22%2C%20%22fr%22%2C%20%22it%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Switzerland](https://www.wikidata.org/wiki/Q39) (checked 2027-01-01 by feed:place-names)

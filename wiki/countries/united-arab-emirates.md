@@ -17,6 +17,12 @@ government_office: Q30101519
 
 A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin Zayed has been president and ruler of Abu Dhabi since 2022.[^power] He was already the de facto leader from 2014.[^before-president]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| الإمارات العربية المتحدة | Arabic | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -260,3 +266,4 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 [^worldbank-literacy]: [World Bank: Adult literacy, United Arab Emirates](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, United Arab Emirates](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, United Arab Emirates](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: United Arab Emirates](https://www.wikidata.org/wiki/Q878) (checked 2027-01-01 by feed:place-names)

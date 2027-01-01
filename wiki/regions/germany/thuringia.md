@@ -12,6 +12,12 @@ parliament: Landtag
 
 A state of the Federal Republic of Germany since 1990. Its capital is Erfurt.[^state]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Thüringen | German | [^wikidata-name] | feed:place-names |
+
 ## Head of government
 
 | Name | Office | From | To | Ref | By |
@@ -43,3 +49,4 @@ A state of the Federal Republic of Germany since 1990. Its capital is Erfurt.[^s
 [^eurostat-gdp-euro]: [Eurostat, nama_10r_2gdp: Thuringia (DEG)](https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table) (checked 2026-12-23 by feed:eurostat)
 [^eurostat-gdp-per-person-euro]: [Eurostat, nama_10r_2gdp: Thuringia (DEG)](https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table) (checked 2026-12-23 by feed:eurostat)
 [^eurostat-population]: [Eurostat, demo_r_d2jan: Thuringia (DEG)](https://ec.europa.eu/eurostat/databrowser/view/demo_r_d2jan/default/table) (checked 2026-12-23 by feed:eurostat)
+[^wikidata-name]: [Wikidata: Thuringia](https://www.wikidata.org/wiki/Q1205) (checked 2027-01-01 by feed:place-names)

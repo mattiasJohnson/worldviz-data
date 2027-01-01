@@ -10,6 +10,12 @@ factbook: east-n-southeast-asia/hk.json
 
 # Hong Kong
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| 香港 | Chinese | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -142,3 +148,4 @@ factbook: east-n-southeast-asia/hk.json
 [^worldbank-literacy]: [World Bank: Adult literacy, Hong Kong](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=HK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Hong Kong](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=HK) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Hong Kong](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=HK) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Hong Kong](https://www.wikidata.org/wiki/Q8646) (checked 2027-01-01 by feed:place-names)

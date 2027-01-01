@@ -10,6 +10,12 @@ factbook: australia-oceania/fp.json
 
 # French Polynesia
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Polynésie française | French | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -119,3 +125,4 @@ factbook: australia-oceania/fp.json
 [^worldbank-population-density]: [World Bank: Population density, French Polynesia](https://data.worldbank.org/indicator/EN.POP.DNST?locations=PF) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, French Polynesia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PF) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, French Polynesia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PF) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: French Polynesia](https://www.wikidata.org/wiki/Q30971) (checked 2027-01-01 by feed:place-names)

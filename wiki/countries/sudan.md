@@ -17,6 +17,12 @@ government_office: Q30100623
 
 A country at war since April 2023 between two factions of its military government.[^power] The army, led by Abdel Fattah al-Burhan, holds an estimated 60% of the country.[^army-holds] Real power is left empty, because no one rules the whole country.
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| السودان | Arabic | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -319,3 +325,4 @@ A country at war since April 2023 between two factions of its military governmen
 [^worldbank-internet-use]: [World Bank: Using the internet, Sudan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Sudan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SD) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Sudan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1471945%20wd%3AQ5255850%20wd%3AQ4116138%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Sudan](https://www.wikidata.org/wiki/Q1049) (checked 2027-01-01 by feed:place-names)

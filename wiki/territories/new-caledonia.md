@@ -10,6 +10,12 @@ factbook: australia-oceania/nc.json
 
 # New Caledonia
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Nouvelle-Calédonie | French | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -124,3 +130,4 @@ factbook: australia-oceania/nc.json
 [^worldbank-literacy]: [World Bank: Adult literacy, New Caledonia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=NC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, New Caledonia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, New Caledonia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NC) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: New Caledonia](https://www.wikidata.org/wiki/Q33788) (checked 2027-01-01 by feed:place-names)

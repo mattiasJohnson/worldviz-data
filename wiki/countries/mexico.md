@@ -18,6 +18,12 @@ government_office: Q628004
 
 A federal republic led by its president.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| México | Spanish | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -422,3 +428,4 @@ A federal republic led by its president.[^power]
 [^worldbank-internet-use]: [World Bank: Using the internet, Mexico](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MX) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Mexico](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MX) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Mexico](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ851087%20wd%3AQ682969%20wd%3AQ6064040%20wd%3AQ540320%20wd%3AQ10920094%20wd%3AQ767010%20wd%3AQ383718%20wd%3AQ3366487%20wd%3AQ613206%20wd%3AQ2604894%20wd%3AQ2788519%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Mexico](https://www.wikidata.org/wiki/Q96) (checked 2027-01-01 by feed:place-names)

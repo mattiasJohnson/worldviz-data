@@ -17,6 +17,13 @@ government_office: Q1476165
 
 A republic where the prime minister holds executive power and heads the cabinet.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| العراق | Arabic | [^wikidata-name] | feed:place-names |
+| عێراق | Central Kurdish | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -486,3 +493,4 @@ A republic where the prime minister holds executive power and heads the cabinet.
 [^worldbank-internet-use]: [World Bank: Using the internet, Iraq](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Iraq](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Iraq](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ47487622%20wd%3AQ1971776%20wd%3AQ781221%20wd%3AQ17003538%20wd%3AQ43033568%20wd%3AQ101210235%20wd%3AQ47487535%20wd%3AQ28715319%20wd%3AQ114978717%20wd%3AQ1644886%20wd%3AQ18161820%20wd%3AQ2994636%20wd%3AQ1878844%20wd%3AQ179933%20wd%3AQ16825331%20wd%3AQ60763877%20wd%3AQ7141097%20wd%3AQ15980859%20wd%3AQ60763897%20wd%3AQ60763879%20wd%3AQ1377438%20wd%3AQ940293%20wd%3AQ1572765%20wd%3AQ4808699%20wd%3AQ2618800%20wd%3AQ1048242%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%2C%20%22ckb%22%2C%20%22ku%22%2C%20%22ku-latn%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%2C%20%22ckb%22%2C%20%22ku%22%2C%20%22ku-latn%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Iraq](https://www.wikidata.org/wiki/Q796) (checked 2027-01-01 by feed:place-names)

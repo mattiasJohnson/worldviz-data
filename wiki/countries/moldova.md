@@ -17,6 +17,12 @@ government_office: Q1769526
 
 A republic where the government holds executive power. The president has an important say in foreign affairs.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Republica Moldova | Romanian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -365,3 +371,4 @@ A republic where the government holds executive power. The president has an impo
 [^worldbank-internet-use]: [World Bank: Using the internet, Moldova](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Moldova](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MD) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Moldova](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ2603304%20wd%3AQ663461%20wd%3AQ750116%20wd%3AQ1822918%20wd%3AQ61086544%20wd%3AQ3624010%20wd%3AQ24909066%20wd%3AQ135670828%20wd%3AQ7314695%20wd%3AQ4345957%20wd%3AQ3776593%20wd%3AQ2054893%20wd%3AQ1186294%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ro%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ro%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Moldova](https://www.wikidata.org/wiki/Q217) (checked 2027-01-01 by feed:place-names)

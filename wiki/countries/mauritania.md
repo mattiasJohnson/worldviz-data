@@ -17,6 +17,12 @@ government_office: Q30101469
 
 A republic where the constitution gives executive power to the president.[^power] It has had several military coups since independence in 1960.[^coups]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| موريتانيا | Arabic | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -363,3 +369,4 @@ A republic where the constitution gives executive power to the president.[^power
 [^worldbank-internet-use]: [World Bank: Using the internet, Mauritania](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Mauritania](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MR) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Mauritania](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ12184844%20wd%3AQ17002486%20wd%3AQ7165717%20wd%3AQ9091826%20wd%3AQ17001530%20wd%3AQ4732374%20wd%3AQ17013564%20wd%3AQ17002479%20wd%3AQ17002022%20wd%3AQ3366690%20wd%3AQ17002464%20wd%3AQ17002140%20wd%3AQ7550404%20wd%3AQ17002037%20wd%3AQ1698098%20wd%3AQ930378%20wd%3AQ112939010%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Mauritania](https://www.wikidata.org/wiki/Q1025) (checked 2027-01-01 by feed:place-names)

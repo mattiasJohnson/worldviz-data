@@ -14,6 +14,14 @@ government_title: Prime Minister
 
 A state of the southern Slavs, formed after the First World War. After it broke up, Serbia and Montenegro kept the name, and later a joint state, until 2006.[^about][^union-end]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Jugoslavija | Serbo-Croatian | [^wikidata-name] | feed:place-names |
+| Jugoslavija | Slovenian | [^wikidata-name] | feed:place-names |
+| Југославија | Macedonian | [^wikidata-name] | feed:place-names |
+
 ## Real power
 
 | Name | Office | From | To | Ref | By |
@@ -95,3 +103,4 @@ A state of the southern Slavs, formed after the First World War. After it broke 
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1419999%20wd%3AQ24944206%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-parties]: [Wikidata: party membership of leaders, Yugoslavia](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ9161%20wd%3AQ369612%20wd%3AQ47139%20wd%3AQ1438435%20wd%3AQ515684%20wd%3AQ955605%20wd%3AQ905523%20wd%3AQ219017%20wd%3AQ89188%20wd%3AQ16087374%20wd%3AQ236899%20wd%3AQ317547%20wd%3AQ162740%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-24 by feed:parties)
 [^wikidata-party-names]: [Wikidata: names of parties, Yugoslavia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1282536%20wd%3AQ1276547%20wd%3AQ6590291%20wd%3AQ641691%20wd%3AQ645681%20wd%3AQ752521%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22sh%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22sh%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Yugoslavia](https://www.wikidata.org/wiki/Q36704) (checked 2027-01-01 by feed:place-names)

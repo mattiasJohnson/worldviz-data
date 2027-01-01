@@ -17,6 +17,12 @@ government_office: Q4377230
 
 A parliamentary republic where the prime minister and cabinet play the central role.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Ελλάδα | Greek | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -568,3 +574,4 @@ A parliamentary republic where the prime minister and cabinet play the central r
 [^worldbank-internet-use]: [World Bank: Using the internet, Greece](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Greece](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GR) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Greece](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ222897%20wd%3AQ223153%20wd%3AQ82256%20wd%3AQ192406%20wd%3AQ15920068%20wd%3AQ3567209%20wd%3AQ50736163%20wd%3AQ61046702%20wd%3AQ46505372%20wd%3AQ119458066%20wd%3AQ118559247%20wd%3AQ24204945%20wd%3AQ937927%20wd%3AQ3366549%20wd%3AQ203934%20wd%3AQ19838806%20wd%3AQ782419%20wd%3AQ16919460%20wd%3AQ3544903%20wd%3AQ1343608%20wd%3AQ3558610%20wd%3AQ3563354%20wd%3AQ1371314%20wd%3AQ868748%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22el%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22el%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Greece](https://www.wikidata.org/wiki/Q41) (checked 2027-01-01 by feed:place-names)

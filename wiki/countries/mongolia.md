@@ -17,6 +17,12 @@ government_office: Q903751
 
 A republic where the prime minister heads the government.[^power] The president chairs the National Security Council and can veto laws.[^president]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Монгол | Mongolian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -386,3 +392,4 @@ A republic where the prime minister heads the government.[^power] The president 
 [^worldbank-internet-use]: [World Bank: Using the internet, Mongolia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Mongolia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MN) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Mongolia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1127178%20wd%3AQ1186234%20wd%3AQ6899651%20wd%3AQ97262303%20wd%3AQ17028413%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22mn%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22mn%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Mongolia](https://www.wikidata.org/wiki/Q711) (checked 2027-01-01 by feed:place-names)

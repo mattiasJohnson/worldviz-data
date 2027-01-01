@@ -19,6 +19,13 @@ skip: worldbank; trade
 
 A city state ruled by the pope, who holds supreme legislative, executive and judicial power.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Città del Vaticano | Italian | [^wikidata-name] | feed:place-names |
+| Civitas Vaticana | Latin | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -87,3 +94,4 @@ A city state ruled by the pope, who holds supreme legislative, executive and jud
 [^giovanni-lajolo]: [Wikipedia: Giovanni Lajolo](https://en.wikipedia.org/wiki/Giovanni_Lajolo) "President Emeritus of the Governorate of Vatican City State ... Appointed 15 September 2006 Term ended 1 October 2011" (checked 2026-12-23 by agent)
 [^fernando-vergez-alzaga]: [Wikipedia: Fernando Vérgez Alzaga](https://en.wikipedia.org/wiki/Fernando_V%C3%A9rgez_Alzaga) "President Emeritus of the Governorate of Vatican City State ... Installed 1 October 2021 Term ended 1 March 2025" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: Politics of Vatican City](https://en.wikipedia.org/wiki/Politics_of_Vatican_City) "the Pope ... exercises ex officio supreme legislative, executive, and judicial power over the Vatican City" (checked 2026-12-23 by agent)
+[^wikidata-name]: [Wikidata: Vatican City](https://www.wikidata.org/wiki/Q237) (checked 2027-01-01 by feed:place-names)

@@ -11,6 +11,12 @@ skip: worldbank
 
 # Wallis and Futuna
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Wallis-et-Futuna | French | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -48,3 +54,4 @@ skip: worldbank
 
 [^governed]: [Wikipedia: Wallis and Futuna](https://en.wikipedia.org/wiki/Wallis_and_Futuna) "Protectorate over Wallis 5 April 1887 Protectorate over Alo and Sigave 16 February 1888 ... Wallis and Futuna has been a French overseas collectivity" (checked 2026-12-23 by agent)
 [^factbook]: [CIA World Factbook, final edition: Wallis and Futuna](https://github.com/factbook/factbook.json/blob/master/australia-oceania/wf.json) (checked 2026-12-23 by feed:factbook)
+[^wikidata-name]: [Wikidata: Wallis and Futuna](https://www.wikidata.org/wiki/Q35555) (checked 2027-01-01 by feed:place-names)

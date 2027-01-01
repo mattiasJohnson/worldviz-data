@@ -84,6 +84,25 @@ def own_html(names: list[list]) -> str:
     return "".join(f' <small lang="{esc(code)}" dir="auto">{esc(n)}</small>' for n, code, _ in names)
 
 
+def place_names(page: Page, found: list[dict]) -> list[tuple[str, str, list[str], list[dict]]]:
+    """[(name, its language's code, the languages it is the name in, the rows)] for rows of the table "Names": some languages share a name."""
+    out: dict[str, list[dict]] = {}
+    for r in found:
+        out.setdefault(r.get("Original name") or r["original name"], []).append(r)
+    spoken = lambda r: r.get("Language") or r["language"]
+    return [(n, LANG.get(spoken(rs[0]), ""), [spoken(r) for r in rs], rs) for n, rs in out.items()]
+
+
+def own_line(page: Page) -> str:
+    """What a place is called in its own languages, for under its page's title."""
+    found = page.tables.get("Names", [])
+    if not found:
+        return ""
+    wait = "" if all(trusted(page, r) for r in found) else " wait"
+    return f'<p class="own{wait}">' + ", ".join(f'<span><bdi lang="{esc(code)}">{esc(n)}</bdi> <small>({esc(" and ".join(langs))})</small></span>' for n, code, langs, _ in place_names(page, found)) + " " \
+        + mark(list(dict.fromkeys(i for r in found for i in refs_in(r["Ref"]))), found[0]["By"]) + "</p>"
+
+
 def votes(page: Page) -> list[dict]:
     """The days on which its parliament was elected, each once."""
     out: dict[str, dict] = {}
@@ -240,6 +259,9 @@ def body(page: Page) -> str:
         elif m := re.match(r"(#{1,4}) (.*)", ln):
             flush()
             section = m[2].strip()
+            if section == "Names":  # shown under the title, by `own_line`
+                i += 1
+                continue
             out.append(f'<h{len(m[1])} id="{anchor(section)}">{inline(m[2])}</h{len(m[1])}>')
         elif ln.startswith("|"):
             flush()
@@ -247,7 +269,8 @@ def body(page: Page) -> str:
             while i < len(lines) and lines[i].startswith("|"):
                 found.append(cells(lines[i]))
                 i += 1
-            out.append(table(page, section, head, found))
+            if section != "Names":
+                out.append(table(page, section, head, found))
             continue
         elif ln.startswith("- "):
             if para:
@@ -293,7 +316,7 @@ def article(page: Page, cfg: dict, states: list[Page], regions: list[Page]) -> s
         rest += '<h2 id="regions">Regions</h2>' + listing(inside, cfg)
     on_map = f'<a class="go" href="{esc(cfg["map_url"])}#{page.slug}">See it on the map</a>' if page.kind in ("country", "territory") else ""
     jump = '<div class="jump">' + "".join(f'<a href="#{i}">{t}</a>' for i, t in parts) + "</div>" if len(parts) > 2 else ""
-    return f'<p class="crumbs">{crumbs}</p><header>{picture(page, cfg)}{title}</h1>{on_map}</header>{jump}{rest}{footnotes(page)}{history(page, cfg)}'
+    return f'<p class="crumbs">{crumbs}</p><header>{picture(page, cfg)}{title}</h1>{on_map}</header>{own_line(page)}{jump}{rest}{footnotes(page)}{history(page, cfg)}'
 
 
 # ---- a page for every leader: nothing but facts from the tables
@@ -412,6 +435,7 @@ def index(pages: list[Page], cfg: dict) -> dict:
     names = {p.slug: p.name for p in pages}
     facts = []
     for n, p in enumerate(pages):
+        facts += [[n, name, f"{p.name}, in {' and '.join(langs)}", ""] for name, _, langs, _ in place_names(p, rows(p, "Names"))]
         seen: dict[tuple, dict] = {}
         for section in ("Head of government", "Head of state", "Real power"):
             for r in reversed(p.tables.get(section, [])):
@@ -492,7 +516,8 @@ def build(dist: Path = DIST, pages: list[Page] | None = None, view: Path = VIEW)
 
     states, regions, pairs = ([p for p in pages if p.kind in k] for k in (("country", "territory"), ("region",), ("relation",)))
     shown = ("name", "map", "from", "to", "country", "flag", "state_title", "government_title")
-    places = lambda ps: {p.slug: {k: p.meta[k] for k in shown if p.meta.get(k)} | ({"territory": 1} if p.kind == "territory" else {}) for p in ps}
+    places = lambda ps: {p.slug: {k: p.meta[k] for k in shown if p.meta.get(k)} | ({"territory": 1} if p.kind == "territory" else {})
+                         | ({"own": [[n, code] for n, code, _, _ in place_names(p, named)], "ownSrc": [list(dict.fromkeys(i for x in named for i in x["src"])), sources(p, named)]} if (named := rows(p, "Names")) else {}) for p in ps}
     disputed = next(p for p in pages if p.slug == "disputed")
     index_data = {
         "built": date.today().isoformat(), "updated": last_run(), "version": os.environ.get("WORLDVIZ_VERSION", ""), "wiki": cfg["wiki_url"], "title": cfg["title"], "inbox": cfg["inbox_url"],

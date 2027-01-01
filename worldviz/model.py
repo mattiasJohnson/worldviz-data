@@ -18,6 +18,7 @@ DATA = ROOT
 
 LEADER = ["Name", "Office", "From", "To", "Ref", "By"]
 TABLES = {
+    "Names": ["Original name", "Language", "Ref", "By"],
     "Basics": ["Fact", "Value", "Unit", "Year", "Ref", "By"],
     "Governed by": ["Country", "Status", "From", "To", "Ref", "By"],
     "Real power": LEADER,
@@ -43,6 +44,7 @@ TABLES = {
 SERIES = ["country", "year", "value", "source", "retrieved"]  # columns of the files in series/
 # What makes a row "the same row" when a feed updates it.
 KEYS = {
+    "Names": ("Language",),
     "Basics": ("Fact",),
     "Governed by": ("From",),
     "Real power": ("From",),

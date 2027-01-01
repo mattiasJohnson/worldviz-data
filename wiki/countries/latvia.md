@@ -17,6 +17,12 @@ government_office: Q369500
 
 A republic where the prime minister and cabinet govern, while the president's role is mostly formal.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Latvija | Latvian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -401,3 +407,4 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^worldbank-internet-use]: [World Bank: Using the internet, Latvia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Latvia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Latvia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ2167704%20wd%3AQ1576026%20wd%3AQ20575851%20wd%3AQ98104169%20wd%3AQ113163582%20wd%3AQ112227296%20wd%3AQ28966907%20wd%3AQ108096403%20wd%3AQ1573271%20wd%3AQ4157658%20wd%3AQ1807079%20wd%3AQ1474484%20wd%3AQ384826%20wd%3AQ1135496%20wd%3AQ15915441%20wd%3AQ79854%20wd%3AQ1507032%20wd%3AQ1250133%20wd%3AQ1479723%20wd%3AQ992046%20wd%3AQ1357342%20wd%3AQ11813060%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22lv%22%2C%20%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22lv%22%2C%20%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Latvia](https://www.wikidata.org/wiki/Q211) (checked 2027-01-01 by feed:place-names)

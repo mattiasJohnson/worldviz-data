@@ -18,6 +18,7 @@ import re
 import unicodedata
 import urllib.parse
 from datetime import date
+from pathlib import Path
 
 from ..merge import STILL_FRESH, merge
 from ..model import ROOT, Page, Ref
@@ -64,16 +65,23 @@ CALLED = {
     "sl": "Slovenian", "so": "Somali", "sq": "Albanian", "sr": "Serbian", "sv": "Swedish", "sw": "Swahili", "ta": "Tamil", "te": "Telugu", "tg": "Tajik", "th": "Thai",
     "ti": "Tigrinya", "tk": "Turkmen", "tr": "Turkish", "uk": "Ukrainian", "ur": "Urdu", "uz": "Uzbek", "vi": "Vietnamese", "xh": "Xhosa", "zh-hans": "Chinese", "zh-hant": "Chinese",
     "zu": "Zulu",
+    # only for names of places
+    "ay": "Aymara", "bi": "Bislama", "ch": "Chamorro", "cnr": "Montenegrin", "crs": "Seychellois Creole", "fj": "Fijian", "fo": "Faroese", "gil": "Gilbertese", "gn": "Guarani",
+    "gv": "Manx", "hif": "Fiji Hindi", "ho": "Hiri Motu", "kl": "Greenlandic", "la": "Latin", "mh": "Marshallese", "mi": "Māori", "na": "Nauruan", "nd": "Northern Ndebele",
+    "niu": "Niuean", "nn": "Norwegian Nynorsk", "nr": "Southern Ndebele", "nso": "Northern Sotho", "ny": "Chewa", "ota": "Ottoman Turkish", "pap": "Papiamento", "pau": "Palauan",
+    "qu": "Quechua", "rar": "Cook Islands Māori", "rm": "Romansh", "rn": "Kirundi", "rw": "Kinyarwanda", "sg": "Sango", "sm": "Samoan", "sn": "Shona", "ss": "Swazi", "st": "Sotho",
+    "tet": "Tetum", "tkl": "Tokelauan", "tl": "Filipino", "tn": "Tswana", "to": "Tongan", "tpi": "Tok Pisin", "ts": "Tsonga", "tvl": "Tuvaluan", "ve": "Venda", "zgh": "Tamazight",
 }
-LATIN = set("af az bs ca cs cy da de es et eu fi fr ga gl hr ht hu id is it lb lt lv mg ms mt nb nl pl pt ro sh sk sl so sq sv sw tk tr uz vi xh zu".split())
+LATIN = set("af az bs ca cs cy da de es et eu fi fr ga gl hr ht hu id is it lb lt lv mg ms mt nb nl pl pt ro sh sk sl so sq sv sw tk tr uz vi xh zu "
+            "ay bi ch cnr crs fj fo gil gn gv hif ho kl la mh mi na nd niu nn nr nso ny pap pau qu rar rm rn rw sg sm sn ss st tet tkl tl tn to tpi ts tvl ve".split())
 # Wikidata writes some languages under several codes. The first that has a name counts.
-SPELLED = {"nb": ("nb", "no"), "zh-hans": ("zh-hans", "zh-cn", "zh"), "zh-hant": ("zh-hant", "zh-tw", "zh"), "fa": ("fa", "prs", "fa-af"), "ku": ("ku", "ku-latn")}
+SPELLED = {"nb": ("nb", "no"), "zh-hans": ("zh-hans", "zh-cn", "zh"), "zh-hant": ("zh-hant", "zh-tw", "zh"), "fa": ("fa", "prs", "fa-af"), "ku": ("ku", "ku-latn"), "tl": ("tl", "fil")}
 SKIP = re.compile(r"(independent|not listed|other|vacant|non-|no party|appointed|nominated|ex.officio|members? |seats? |representatives? |not in any)", re.I)
 SMALL = set("the of for and in a an to de du des la le les party s".split())
 
 LABELS = """SELECT ?p ?k ?v WHERE {
   { VALUES ?p { %(ids)s } ?p rdfs:label ?v BIND("label" AS ?k) } UNION { VALUES ?p { %(ids)s } ?p wdt:P1705|wdt:P1448 ?v BIND("native" AS ?k) }
-  UNION { VALUES ?p { %(ids)s } ?w schema:about ?p; schema:name ?v; schema:isPartOf/wikibase:wikiGroup "wikipedia" BIND("title" AS ?k) }
+  UNION { VALUES ?p { %(ids)s } ?w schema:about ?p; schema:name ?v; schema:isPartOf/wikibase:wikiGroup "wikipedia" BIND("title" AS ?k) }%(more)s
 }"""
 KINDS = "SELECT ?t WHERE { VALUES ?top { wd:Q7278 wd:Q388602 wd:Q6138528 } ?t wdt:P279* ?top }"  # parties, coalitions and lists of candidates
 MEMBERS = "SELECT ?p ?c WHERE { VALUES ?t { %s } ?p wdt:P31 ?t; wdt:P17 ?c }"  # of the whole world: to ask for one country takes Wikidata far longer
@@ -185,15 +193,16 @@ def fits(name: str, lang: str) -> bool:
 
 
 def tidy(name: str) -> str:
-    """Without the marks around a whole name, and without the strokes that only stretch Arabic letters."""
-    name = name.replace("\u0640", "").strip()
+    """Without the marks around a whole name, and without the strokes that only stretch Arabic letters.
+    Wikidata drops the invisible joiner that Sinhala needs to write "Sri" as one sign, so it is put back."""
+    name = re.sub("\u0dca(?=[\u0dba\u0dbb])", "\u0dca\u200d", name.replace("\u0640", "").strip())
     return name[1:-1] if name[:1] + name[-1:] in ('""', "“”", "„“", "„”", "«»") and not re.search(r'["“”„«»]', name[1:-1]) else name
 
 
-def called(entry: dict, langs: str) -> list[tuple[str, str]]:
-    """[(language, name)] for a party, where `langs` is its country's line in LANGUAGES."""
+def called(entry: dict, langs: str, first: str = "title") -> list[tuple[str, str]]:
+    """[(language, name)] for a party or a place, where `langs` is its country's line in LANGUAGES. `first` is the kind of name to try first."""
     def own(lang: str) -> str:
-        for kind in ("title", "native", "label"):
+        for kind in dict.fromkeys((first, "title", "native", "label")):
             if lang.startswith("zh") and kind == "title":
                 continue  # the Chinese Wikipedia mixes both ways of writing
             for code in SPELLED.get(lang, (lang,)):
@@ -201,6 +210,8 @@ def called(entry: dict, langs: str) -> list[tuple[str, str]]:
                 # "(Marxist)" belongs to a name in South Asia, and then the English label has it too. Elsewhere "(Sweden)" only keeps two articles apart.
                 n = tidy(n if lang in ("hi", "ne", "ur", "bn") and "(" in entry.get("label", {}).get("en", "") else bare(n))
                 if n and fits(n, lang):
+                    if lang in ("zu", "xh", "nr", "ss") and re.match("[AEIOU][A-Z][a-z]", n[0].upper() + n[1:]):
+                        return n[0].lower() + n[1:]  # iNingizimu Afrika: the prefix stays small
                     return n[0].upper() + n[1:] if lang in LATIN else n
         return ""
     if "+" in langs:
@@ -212,10 +223,11 @@ def called(entry: dict, langs: str) -> list[tuple[str, str]]:
     return [(x, n) for x in want if (n := own(x))]
 
 
-def names(wanted: dict[str, set[str]], today: str) -> tuple[dict[str, dict], str]:
+def names(wanted: dict[str, set[str]], today: str, file: Path | None = None, more: str = "") -> tuple[dict[str, dict], str]:
     """{entry: {title, native and label, each by language}}, and the day that was asked. `wanted` has the languages for each entry.
     Asked again when a month old, or for a new party."""
-    kept = json.loads(KEPT.read_text(encoding="utf-8")) if KEPT.exists() else {"asked": "", "names": {}}
+    file = file or KEPT
+    kept = json.loads(file.read_text(encoding="utf-8")) if file.exists() else {"asked": "", "names": {}}
     have = kept["names"]
     wanted = {q: langs | {"en"} for q, langs in wanted.items()}
     old = not kept["asked"] or (date.fromisoformat(today) - date.fromisoformat(kept["asked"])).days >= STILL_FRESH
@@ -226,14 +238,14 @@ def names(wanted: dict[str, set[str]], today: str) -> tuple[dict[str, dict], str
         return have, kept["asked"]
     found: dict[str, dict] = {q: {"in": " ".join(sorted(wanted[q]))} for q in need}
     for i in range(0, len(need), 250):
-        for b in ask(LABELS % {"ids": " ".join("wd:" + q for q in need[i:i + 250])}):
+        for b in ask(LABELS % {"more": more, "ids": " ".join("wd:" + q for q in need[i:i + 250])}):
             (name, lang), q = b["v"], last(b["p"][0])
             if lang in wanted[q]:
                 e = found[q].setdefault(b["k"][0], {})
                 e[lang] = min(name, e.get(lang, name))  # of two, always the same one
     everything = {q: {k: dict(sorted(x.items())) if k != "in" else x for k, x in sorted(e.items())} for q, e in sorted((have | found).items())}
     on = today if old else kept["asked"]
-    KEPT.write_text(json.dumps({"asked": on, "names": everything}, ensure_ascii=False, separators=(",", ":")).replace('},"Q', '},\n"Q') + "\n", encoding="utf-8")
+    file.write_text(json.dumps({"asked": on, "names": everything}, ensure_ascii=False, separators=(",", ":")).replace('},"Q', '},\n"Q') + "\n", encoding="utf-8")
     return everything, on
 
 

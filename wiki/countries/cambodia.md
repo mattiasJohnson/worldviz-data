@@ -17,6 +17,12 @@ government_office: Q1999325
 
 A constitutional monarchy, where Hun Sen has been seen as the real leader since about 1993.[^power] Hun Manet, a son of Hun Sen,[^hun-manet] has been prime minister since 2023.[^hun-manet-office]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| កម្ពុជា | Khmer | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -347,3 +353,4 @@ A constitutional monarchy, where Hun Sen has been seen as the real leader since 
 [^worldbank-internet-use]: [World Bank: Using the internet, Cambodia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KH) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Cambodia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KH) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Cambodia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ769308%20wd%3AQ5025162%20wd%3AQ117815%20wd%3AQ3073267%20wd%3AQ2401103%20wd%3AQ4925715%20wd%3AQ4922580%20wd%3AQ4921442%20wd%3AQ8711543%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22km%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22km%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Cambodia](https://www.wikidata.org/wiki/Q424) (checked 2027-01-01 by feed:place-names)

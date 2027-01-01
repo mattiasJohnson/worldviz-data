@@ -10,6 +10,12 @@ factbook: australia-oceania/cq.json
 
 # Northern Mariana Islands
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Notte Mariånas | Chamorro | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -92,3 +98,4 @@ factbook: australia-oceania/cq.json
 [^worldbank-population-density]: [World Bank: Population density, Northern Mariana Islands](https://data.worldbank.org/indicator/EN.POP.DNST?locations=MP) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Northern Mariana Islands](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MP) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Northern Mariana Islands](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MP) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Northern Mariana Islands](https://www.wikidata.org/wiki/Q16644) (checked 2027-01-01 by feed:place-names)

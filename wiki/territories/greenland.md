@@ -10,6 +10,12 @@ factbook: north-america/gl.json
 
 # Greenland
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Kalaallit Nunaat | Greenlandic | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -117,3 +123,4 @@ factbook: north-america/gl.json
 [^worldbank-population-density]: [World Bank: Population density, Greenland](https://data.worldbank.org/indicator/EN.POP.DNST?locations=GL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Greenland](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Greenland](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GL) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: Greenland](https://www.wikidata.org/wiki/Q223) (checked 2027-01-01 by feed:place-names)

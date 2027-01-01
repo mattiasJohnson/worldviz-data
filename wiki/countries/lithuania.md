@@ -17,6 +17,12 @@ government_office: Q845439
 
 A republic where the president and the government share executive power. The prime minister leads the government, and the president oversees foreign and security policy.[^power] Real power is left empty, because it is shared.
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Lietuva | Lithuanian | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -435,3 +441,4 @@ A republic where the president and the government share executive power. The pri
 [^worldbank-internet-use]: [World Bank: Using the internet, Lithuania](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Lithuania](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LT) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Lithuania](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ285817%20wd%3AQ81556%20wd%3AQ4362%20wd%3AQ1466907%20wd%3AQ1357218%20wd%3AQ81517%20wd%3AQ1142007%20wd%3AQ15977776%20wd%3AQ64252730%20wd%3AQ124472979%20wd%3AQ110966457%20wd%3AQ97216079%20wd%3AQ1819977%20wd%3AQ977089%20wd%3AQ6648410%20wd%3AQ79854%20wd%3AQ29266%20wd%3AQ29472%20wd%3AQ12663491%20wd%3AQ3896751%20wd%3AQ163734%20wd%3AQ63755%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22lt%22%2C%20%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22lt%22%2C%20%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Lithuania](https://www.wikidata.org/wiki/Q37) (checked 2027-01-01 by feed:place-names)

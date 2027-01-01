@@ -17,6 +17,12 @@ state_office: Q1064606
 
 A republic where the president is both head of state and head of government.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| ދިވެހިރާއްޖެ | Dhivehi | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -304,3 +310,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-internet-use]: [World Bank: Using the internet, Maldives](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MV) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Maldives](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MV) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Maldives](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ7248786%20wd%3AQ1778600%20wd%3AQ7314626%20wd%3AQ17070590%20wd%3AQ4682455%20wd%3AQ61750742%20wd%3AQ2477147%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22dv%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22dv%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Maldives](https://www.wikidata.org/wiki/Q826) (checked 2027-01-01 by feed:place-names)

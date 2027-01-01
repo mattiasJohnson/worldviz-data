@@ -10,6 +10,12 @@ factbook: australia-oceania/aq.json
 
 # American Samoa
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| Amerika Sāmoa | Samoan | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -107,3 +113,4 @@ factbook: australia-oceania/aq.json
 [^worldbank-population-density]: [World Bank: Population density, American Samoa](https://data.worldbank.org/indicator/EN.POP.DNST?locations=AS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-literacy]: [World Bank: Adult literacy, American Samoa](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=AS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, American Samoa](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AS) (checked 2026-12-28 by feed:worldbank)
+[^wikidata-name]: [Wikidata: American Samoa](https://www.wikidata.org/wiki/Q16641) (checked 2027-01-01 by feed:place-names)

@@ -17,6 +17,12 @@ government_office: Q1064106
 
 A republic where President Kais Saied suspended parliament and dismissed the prime minister in 2021 to gather power in his own hands.[^power]
 
+## Names
+
+| Original name | Language | Ref | By |
+|---|---|---|---|
+| تونس | Arabic | [^wikidata-name] | feed:place-names |
+
 ## Basics
 
 | Fact | Value | Unit | Year | Ref | By |
@@ -370,3 +376,4 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 [^worldbank-internet-use]: [World Bank: Using the internet, Tunisia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Tunisia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TN) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Tunisia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ929717%20wd%3AQ692022%20wd%3AQ1328991%20wd%3AQ382146%20wd%3AQ1460650%20wd%3AQ17197994%20wd%3AQ1630286%20wd%3AQ3326655%20wd%3AQ1969819%20wd%3AQ3366675%20wd%3AQ12184848%20wd%3AQ18618885%20wd%3AQ67263863%20wd%3AQ18205783%20wd%3AQ64245468%20wd%3AQ70395486%20wd%3AQ12183912%20wd%3AQ29059550%20wd%3AQ65227859%20wd%3AQ1507590%20wd%3AQ587187%20wd%3AQ1232615%20wd%3AQ1371752%20wd%3AQ1137248%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^wikidata-name]: [Wikidata: Tunisia](https://www.wikidata.org/wiki/Q948) (checked 2027-01-01 by feed:place-names)
