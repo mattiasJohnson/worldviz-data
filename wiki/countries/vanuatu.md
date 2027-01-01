@@ -267,11 +267,11 @@ A republic where the prime minister and the council of ministers govern, while t
 | Exports | partner | Thailand | 209277143 | US dollars | 65.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 34312959 | US dollars | 10.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 19288685 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 14180705 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 14180705 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Philippines | 9623656 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Fiji | 7123131 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Malaysia | 7077418 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 5897588 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 5897588 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Saudi Arabia | 4076385 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Australia | 2897321 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fish and seafood | 145129030 | US dollars | 45.2 | 2024 | [^baci-202601] | feed:trade |
@@ -293,7 +293,7 @@ A republic where the prime minister and the council of ministers govern, while t
 | Imports | partner | Thailand | 16483254 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 14339384 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 12531396 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 10954203 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 10954203 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 123142697 | US dollars | 23.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Ships | 65956853 | US dollars | 12.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 43713383 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
@@ -347,7 +347,6 @@ A republic where the prime minister and the council of ministers govern, while t
 [^ipu-2025-01-16]: [IPU Parline: Vanuatu, election of 2025-01-16](https://data.ipu.org/parliament/VU/VU-LC01/election/VU-LC01-E20250116) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Vanuatu, next expected election](https://data.ipu.org/parliament/VU/VU-LC01/election/VU-LC01-E20250116) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Vanuatu](https://github.com/factbook/factbook.json/blob/master/australia-oceania/nh.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Vanuatu, head of state](https://www.wikidata.org/wiki/Q686#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ878217%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Vanuatu, head of government](https://www.wikidata.org/wiki/Q686#P6) (checked 2026-12-23 by feed:wikidata)
@@ -387,3 +386,4 @@ A republic where the prime minister and the council of ministers govern, while t
 [^worldbank-literacy]: [World Bank: Adult literacy, Vanuatu](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=VU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Vanuatu](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=VU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Vanuatu](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=VU) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

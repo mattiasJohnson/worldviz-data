@@ -197,9 +197,9 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 | Exports | partner | Pakistan | 658722923 | US dollars | 40.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Uzbekistan | 44673509 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 42069907 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 34335559 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 34335559 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Saudi Arabia | 27404281 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 22802588 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 22802588 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Kazakhstan | 17393421 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 15887514 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 10033248 | US dollars | 0.6 | 2024 | [^baci-202601] | feed:trade |
@@ -219,7 +219,7 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 | Imports | partner | Kazakhstan | 527798583 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 333522300 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 228642909 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 210683437 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 210683437 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 71237590 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 50893685 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Kyrgyzstan | 50488994 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
@@ -278,7 +278,6 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^factbook]: [CIA World Factbook, final edition: Afghanistan](https://github.com/factbook/factbook.json/blob/master/south-asia/af.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Afghanistan, head of state](https://www.wikidata.org/wiki/Q889#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Supreme Leader)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ108130107%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Afghanistan, head of government](https://www.wikidata.org/wiki/Q889#P6) (checked 2026-12-23 by feed:wikidata)
@@ -319,3 +318,4 @@ A country ruled by the Taliban since 2021, where all power is concentrated in th
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Afghanistan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AF) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Afghanistan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ18379591%20wd%3AQ1186355%20wd%3AQ3364932%20wd%3AQ42418%20wd%3AQ3135107%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fa%22%2C%20%22prs%22%2C%20%22fa-af%22%2C%20%22ps%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fa%22%2C%20%22prs%22%2C%20%22fa-af%22%2C%20%22ps%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Afghanistan](https://www.wikidata.org/wiki/Q889) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

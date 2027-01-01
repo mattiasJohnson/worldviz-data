@@ -285,7 +285,7 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 3758937408 | US dollars | 45.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 3758937408 | US dollars | 45.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Mexico | 986883366 | US dollars | 11.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Canada | 554563256 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | El Salvador | 480108933 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
@@ -305,7 +305,7 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 | Exports | product | Sugar | 311377415 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Woven clothes | 270214112 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fish and seafood | 267380187 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 2866938040 | US dollars | 25.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 2866938040 | US dollars | 25.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 1647512269 | US dollars | 14.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Guatemala | 1059214373 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Mexico | 998580162 | US dollars | 8.8 | 2024 | [^baci-202601] | feed:trade |
@@ -373,7 +373,6 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 [^factbook]: [CIA World Factbook, final edition: Nicaragua](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/nu.json) (checked 2026-12-23 by feed:factbook)
 [^ipu-2016-11-06]: [IPU Parline: Nicaragua, election of 2016-11-06](https://data.ipu.org/parliament/NI/NI-LC01/election/NI-LC01-E20161106) (checked 2026-12-23 by feed:ipu)
 [^ipu-2021-11-07]: [IPU Parline: Nicaragua, election of 2021-11-07](https://data.ipu.org/parliament/NI/NI-LC01/election/NI-LC01-E20211107) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Nicaragua, head of state](https://www.wikidata.org/wiki/Q811#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ852448%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Nicaragua, head of government](https://www.wikidata.org/wiki/Q811#P6) (checked 2026-12-23 by feed:wikidata)
@@ -411,3 +410,4 @@ Led by two co-presidents, Daniel Ortega and Rosario Murillo.[^co-office] In July
 [^worldbank-internet-use]: [World Bank: Using the internet, Nicaragua](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Nicaragua](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NI) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Nicaragua](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ27389%20wd%3AQ1422066%20wd%3AQ2729459%20wd%3AQ2054647%20wd%3AQ4732427%20wd%3AQ1816516%20wd%3AQ2054654%20wd%3AQ3784387%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

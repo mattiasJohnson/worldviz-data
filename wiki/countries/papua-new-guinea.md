@@ -181,8 +181,8 @@ A country where parliament elects the prime minister, who is head of government.
 | Exports | partner | China | 3264291769 | US dollars | 23.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 3033442726 | US dollars | 21.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Australia | 2688861775 | US dollars | 19.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 1001642103 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Other Asia, nes | 951796517 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 1001642103 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 951796517 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 384189322 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Philippines | 319454113 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Singapore | 317294412 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
@@ -206,8 +206,8 @@ A country where parliament elects the prime minister, who is head of government.
 | Imports | partner | Indonesia | 216450592 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 211241575 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | New Zealand | 149491157 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 88084976 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 85998595 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 88084976 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 85998595 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 972775290 | US dollars | 17.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 895014458 | US dollars | 16.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cars and other vehicles | 432663004 | US dollars | 7.9 | 2024 | [^baci-202601] | feed:trade |
@@ -265,7 +265,6 @@ A country where parliament elects the prime minister, who is head of government.
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^factbook]: [CIA World Factbook, final edition: Papua New Guinea](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/pp.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Papua New Guinea, head of state](https://www.wikidata.org/wiki/Q691#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Monarch)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ34518124%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Papua New Guinea, head of government](https://www.wikidata.org/wiki/Q691#P6) (checked 2026-12-23 by feed:wikidata)
@@ -299,3 +298,4 @@ A country where parliament elects the prime minister, who is head of government.
 [^worldbank-internet-use]: [World Bank: Using the internet, Papua New Guinea](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Papua New Guinea](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PG) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Papua New Guinea](https://www.wikidata.org/wiki/Q691) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

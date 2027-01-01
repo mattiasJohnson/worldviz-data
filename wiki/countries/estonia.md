@@ -259,8 +259,8 @@ A republic where the prime minister and cabinet govern.[^power]
 | Exports | partner | Lithuania | 1636051622 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Sweden | 1548691931 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 1324935328 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 1054011882 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Russian Federation | 1028253857 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 1054011882 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Russia | 1028253857 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 976430577 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 669712805 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Norway | 655002258 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
@@ -281,7 +281,7 @@ A republic where the prime minister and cabinet govern.[^power]
 | Imports | partner | Latvia | 1807708914 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Poland | 1692582167 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Sweden | 1482685255 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 755564133 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 755564133 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 699061537 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 697644338 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 3146039149 | US dollars | 12.9 | 2024 | [^baci-202601] | feed:trade |
@@ -345,7 +345,6 @@ A republic where the prime minister and cabinet govern.[^power]
 [^ipu-2019-03-03]: [IPU Parline: Estonia, election of 2019-03-03](https://data.ipu.org/parliament/EE/EE-LC01/election/EE-LC01-E20190303) (checked 2026-12-23 by feed:ipu)
 [^ipu-2023-03-05]: [IPU Parline: Estonia, election of 2023-03-05](https://data.ipu.org/parliament/EE/EE-LC01/election/EE-LC01-E20230305) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Estonia, next expected election](https://data.ipu.org/parliament/EE/EE-LC01/election/EE-LC01-E20230305) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Estonia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=EE) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Estonia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=EE) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Estonia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=EE) (checked 2026-12-23 by feed:worldbank)
@@ -395,3 +394,4 @@ A republic where the prime minister and cabinet govern.[^power]
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Estonia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=EE) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Estonia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ738947%20wd%3AQ928652%20wd%3AQ913551%20wd%3AQ19276353%20wd%3AQ794028%20wd%3AQ56249403%20wd%3AQ163347%20wd%3AQ2120649%20wd%3AQ285035%20wd%3AQ2127493%20wd%3AQ991414%20wd%3AQ1650899%20wd%3AQ12373098%20wd%3AQ79854%20wd%3AQ1370312%20wd%3AQ3896837%20wd%3AQ774470%20wd%3AQ1428217%20wd%3AQ1471814%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22et%22%2C%20%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22et%22%2C%20%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Estonia](https://www.wikidata.org/wiki/Q191) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

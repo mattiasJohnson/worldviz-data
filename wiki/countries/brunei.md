@@ -118,7 +118,7 @@ An absolute monarchy where the sultan is both head of state and head of governme
 | Exports | partner | Singapore | 1405717294 | US dollars | 12.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Malaysia | 666126083 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 623441969 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 493408190 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 493408190 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Vietnam | 486803261 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Indonesia | 413210016 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Philippines | 318823674 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
@@ -133,13 +133,13 @@ An absolute monarchy where the sultan is both head of state and head of governme
 | Exports | product | Electronics and electrical equipment | 21688857 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Optical and medical instruments | 15082674 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 2522598108 | US dollars | 31.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 825832572 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 825832572 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 735592089 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Australia | 621520253 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Arab Emirates | 578369319 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 429490974 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 408390465 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 204061166 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 204061166 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Vietnam | 196764459 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Kazakhstan | 184928214 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 5079485137 | US dollars | 63.9 | 2024 | [^baci-202601] | feed:trade |
@@ -200,7 +200,6 @@ An absolute monarchy where the sultan is both head of state and head of governme
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Brunei](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=BN) (checked 2026-12-23 by feed:worldbank)
 [^ipu-next]: [IPU Parline: Brunei, next expected election](https://data.ipu.org/parliament/BN/BN-LC01/election/BN-LC01-E20230120) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Brunei](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/bx.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Sultan)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ889927%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Sultan)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ889927%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
@@ -226,3 +225,4 @@ An absolute monarchy where the sultan is both head of state and head of governme
 [^worldbank-literacy]: [World Bank: Adult literacy, Brunei](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Brunei](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Brunei](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BN) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

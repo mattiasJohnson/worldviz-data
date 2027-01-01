@@ -189,8 +189,8 @@ A republic where the president is both head of state and head of government.[^po
 | Exports | partner | Mauritius | 15417322 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 9842338 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Switzerland | 6429140 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 5372317 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 4691589 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 5372317 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 4691589 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fish and seafood | 101909116 | US dollars | 36.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Aircraft and spacecraft | 79143266 | US dollars | 28.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Prepared meat and fish | 39917256 | US dollars | 14.3 | 2024 | [^baci-202601] | feed:trade |
@@ -208,7 +208,7 @@ A republic where the president is both head of state and head of government.[^po
 | Imports | partner | Malaysia | 209226214 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Sri Lanka | 175879425 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 160342099 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 145798059 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 145798059 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 111304263 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 99144976 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 778145519 | US dollars | 18.0 | 2024 | [^baci-202601] | feed:trade |
@@ -275,7 +275,6 @@ A republic where the president is both head of state and head of government.[^po
 [^ipu-2024-04-21]: [IPU Parline: Maldives, election of 2024-04-21](https://data.ipu.org/parliament/MV/MV-LC01/election/MV-LC01-E20240421) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Maldives, next expected election](https://data.ipu.org/parliament/MV/MV-LC01/election/MV-LC01-E20240421) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Maldives](https://github.com/factbook/factbook.json/blob/master/south-asia/mv.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Maldives, head of state](https://www.wikidata.org/wiki/Q826#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1064606%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
@@ -311,3 +310,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Maldives](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MV) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Maldives](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ7248786%20wd%3AQ1778600%20wd%3AQ7314626%20wd%3AQ17070590%20wd%3AQ4682455%20wd%3AQ61750742%20wd%3AQ2477147%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22dv%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22dv%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Maldives](https://www.wikidata.org/wiki/Q826) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

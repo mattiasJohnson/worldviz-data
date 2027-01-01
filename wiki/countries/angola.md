@@ -178,7 +178,7 @@ A republic where the president is both head of state and head of government.[^po
 | Exports | partner | China | 16035662083 | US dollars | 37.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 5994459436 | US dollars | 14.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 2731556887 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 2705258387 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 2705258387 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 1751523580 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Indonesia | 1717672676 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Arab Emirates | 1241300201 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
@@ -198,9 +198,9 @@ A republic where the president is both head of state and head of government.[^po
 | Imports | partner | China | 2522676075 | US dollars | 17.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Portugal | 1314468619 | US dollars | 9.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 811008720 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 782527496 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 782527496 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 763539862 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 648655446 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 648655446 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 611963405 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 591509117 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 577626680 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
@@ -276,7 +276,6 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-energy-use]: [World Bank: Energy use per person, Angola](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=AO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Angola](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=AO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Angola](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=AO) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Angola, head of state](https://www.wikidata.org/wiki/Q916#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ846091%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Angola, head of government](https://www.wikidata.org/wiki/Q916#P6) (checked 2026-12-23 by feed:wikidata)
@@ -311,3 +310,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-internet-use]: [World Bank: Using the internet, Angola](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AO) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Angola](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AO) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Angola](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ28551%20wd%3AQ28699%20wd%3AQ1129430%20wd%3AQ1674856%20wd%3AQ907051%20wd%3AQ113624556%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22pt%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22pt%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

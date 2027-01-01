@@ -175,7 +175,7 @@ A republic where the prime minister has full executive power.[^power]
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | France | 285548976 | US dollars | 11.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 232782338 | US dollars | 9.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 232782338 | US dollars | 9.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | South Africa | 214368564 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Zimbabwe | 203975597 | US dollars | 8.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Madagascar | 203438249 | US dollars | 8.0 | 2024 | [^baci-202601] | feed:trade |
@@ -255,7 +255,6 @@ A republic where the prime minister has full executive power.[^power]
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Mauritius](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=MU) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-use]: [World Bank: Energy use per person, Mauritius](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=MU) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Mauritius](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=MU) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Mauritius, head of state](https://www.wikidata.org/wiki/Q1027#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3286988%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1826694%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -290,3 +289,4 @@ A republic where the prime minister has full executive power.[^power]
 [^worldbank-internet-use]: [World Bank: Using the internet, Mauritius](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Mauritius](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MU) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Mauritius](https://www.wikidata.org/wiki/Q1027) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

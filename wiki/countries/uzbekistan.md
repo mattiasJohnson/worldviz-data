@@ -181,10 +181,10 @@ A republic where the constitution gives the president supreme executive power. T
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | Switzerland | 6144401150 | US dollars | 26.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 3533442439 | US dollars | 15.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Russian Federation | 2984775655 | US dollars | 13.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Russia | 2984775655 | US dollars | 13.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 2016719821 | US dollars | 8.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Kazakhstan | 1278705047 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 1159020629 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 1159020629 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Afghanistan | 921753039 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Kyrgyzstan | 506816282 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Brazil | 436274822 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
@@ -200,10 +200,10 @@ A republic where the constitution gives the president supreme executive power. T
 | Exports | product | Machinery and computers | 428412226 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Cars and other vehicles | 419643752 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 11320019083 | US dollars | 29.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 7705242367 | US dollars | 20.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 7705242367 | US dollars | 20.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Kazakhstan | 2857298045 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 2183475274 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 1989853557 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 2183475274 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 1989853557 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 1088944725 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Turkmenistan | 1016844590 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 779397814 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
@@ -290,7 +290,6 @@ A republic where the constitution gives the president supreme executive power. T
 [^ipu-next]: [IPU Parline: Uzbekistan, next expected election](https://data.ipu.org/parliament/UZ/UZ-LC01/election/UZ-LC01-E20241027) (checked 2026-12-23 by feed:ipu)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^factbook]: [CIA World Factbook, final edition: Uzbekistan](https://github.com/factbook/factbook.json/blob/master/central-asia/uz.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Uzbekistan, head of state](https://www.wikidata.org/wiki/Q265#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ7466263%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
@@ -333,3 +332,4 @@ A republic where the constitution gives the president supreme executive power. T
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Uzbekistan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=UZ) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Uzbekistan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1029663%20wd%3AQ7076484%20wd%3AQ6317086%20wd%3AQ86674609%20wd%3AQ2945416%20wd%3AQ1146334%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22uz%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22uz%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Uzbekistan](https://www.wikidata.org/wiki/Q265) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

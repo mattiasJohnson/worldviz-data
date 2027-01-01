@@ -138,7 +138,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | Greece | 10081034 | US dollars | 38.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Barbados | 6764139 | US dollars | 25.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 6086174 | US dollars | 23.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 6086174 | US dollars | 23.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 900673 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 772115 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 244506 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
@@ -156,14 +156,14 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Exports | product | Art and antiques | 627366 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Paper | 549901 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fruit and nuts | 531836 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 125500861 | US dollars | 35.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 125500861 | US dollars | 35.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 38886151 | US dollars | 10.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 33437106 | US dollars | 9.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 24763830 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 23372036 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Barbados | 12789024 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 12439556 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 10596669 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 10596669 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 10059966 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Canada | 6546608 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Ships | 65305457 | US dollars | 18.3 | 2024 | [^baci-202601] | feed:trade |
@@ -217,7 +217,6 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^ipu-2020-11-05]: [IPU Parline: Saint Vincent and the Grenadines, election of 2020-11-05](https://data.ipu.org/parliament/VC/VC-LC01/election/VC-LC01-E20201105) (checked 2026-12-23 by feed:ipu)
 [^ipu-2025-11-27]: [IPU Parline: Saint Vincent and the Grenadines, election of 2025-11-27](https://data.ipu.org/parliament/VC/VC-LC01/election/VC-LC01-E20251127) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Saint Vincent and the Grenadines, next expected election](https://data.ipu.org/parliament/VC/VC-LC01/election/VC-LC01-E20251127) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Saint Vincent and the Grenadines, head of state](https://www.wikidata.org/wiki/Q757#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Monarch)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ26869653%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30101507%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -246,3 +245,4 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=VC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=VC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Saint Vincent and the Grenadines](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=VC) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

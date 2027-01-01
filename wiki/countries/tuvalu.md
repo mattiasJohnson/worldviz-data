@@ -128,13 +128,13 @@ A country where the prime minister heads the government, which holds executive p
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | Thailand | 73397166 | US dollars | 91.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Philippines | 3193014 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 1430587 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 1430587 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Ecuador | 669400 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 333253 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Czechia | 189436 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Portugal | 166802 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Chile | 152983 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 150553 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 150553 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Fiji | 97411 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fish and seafood | 59429694 | US dollars | 74.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Ships | 19300000 | US dollars | 24.1 | 2024 | [^baci-202601] | feed:trade |
@@ -150,9 +150,9 @@ A country where the prime minister heads the government, which holds executive p
 | Imports | partner | China | 19679187 | US dollars | 26.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Australia | 8578281 | US dollars | 11.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | New Zealand | 7443747 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 5083417 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 5083417 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Switzerland | 2133301 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 1684262 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 1684262 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 836768 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 640036 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 546798 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
@@ -189,7 +189,6 @@ A country where the prime minister heads the government, which holds executive p
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Tuvalu](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=TV) (checked 2026-12-23 by feed:worldbank)
 [^ipu-next]: [IPU Parline: Tuvalu, next expected election](https://data.ipu.org/parliament/TV/TV-LC01/election/TV-LC01-E20240126) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Tuvalu](https://github.com/factbook/factbook.json/blob/master/australia-oceania/tv.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Tuvalu, head of state](https://www.wikidata.org/wiki/Q672#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Tuvalu, head of government](https://www.wikidata.org/wiki/Q672#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ592866%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -216,3 +215,4 @@ A country where the prime minister heads the government, which holds executive p
 [^worldbank-literacy]: [World Bank: Adult literacy, Tuvalu](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=TV) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Tuvalu](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TV) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Tuvalu](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TV) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

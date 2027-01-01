@@ -229,7 +229,7 @@ A republic where the prime minister and cabinet govern.[^power]
 | Exports | partner | France | 2098774553 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 1619159190 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Serbia | 1296161584 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Russian Federation | 1267014142 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Russia | 1267014142 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Medicines | 25752363167 | US dollars | 38.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Cars and other vehicles | 6166046531 | US dollars | 9.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 6078637313 | US dollars | 9.0 | 2024 | [^baci-202601] | feed:trade |
@@ -245,10 +245,10 @@ A republic where the prime minister and cabinet govern.[^power]
 | Imports | partner | Germany | 7178893430 | US dollars | 10.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 6108397537 | US dollars | 8.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Austria | 4185445725 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 2643524600 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 2643524600 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Croatia | 2508842471 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Hungary | 1664814434 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 1510540153 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 1510540153 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Poland | 1445874686 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Organic chemicals | 13864449457 | US dollars | 19.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Medicines | 11005101275 | US dollars | 15.4 | 2024 | [^baci-202601] | feed:trade |
@@ -313,7 +313,6 @@ A republic where the prime minister and cabinet govern.[^power]
 [^ipu-2022-04-24]: [IPU Parline: Slovenia, election of 2022-04-24](https://data.ipu.org/parliament/SI/SI-LC01/election/SI-LC01-E20220424) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-03-22]: [IPU Parline: Slovenia, election of 2026-03-22](https://data.ipu.org/parliament/SI/SI-LC01/election/SI-LC01-E20260322) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Slovenia, next expected election](https://data.ipu.org/parliament/SI/SI-LC01/election/SI-LC01-E20260322) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Slovenia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SI) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Slovenia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=SI) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Slovenia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SI) (checked 2026-12-23 by feed:worldbank)
@@ -361,3 +360,4 @@ A republic where the prime minister and cabinet govern.[^power]
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Slovenia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SI) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Slovenia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ526294%20wd%3AQ53678274%20wd%3AQ917211%20wd%3AQ17118212%20wd%3AQ17061458%20wd%3AQ1113577%20wd%3AQ1049922%20wd%3AQ106704283%20wd%3AQ131279103%20wd%3AQ1258564%20wd%3AQ1258672%20wd%3AQ6926672%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22sl%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22sl%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Slovenia](https://www.wikidata.org/wiki/Q215) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

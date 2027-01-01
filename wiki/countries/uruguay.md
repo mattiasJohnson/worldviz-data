@@ -285,10 +285,10 @@ A republic led by a president who is both head of state and head of government.[
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 2485211251 | US dollars | 20.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Brazil | 2224488958 | US dollars | 18.1 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 1201668482 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 1201668482 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Argentina | 669511856 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 445209089 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 402147585 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 402147585 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 367757695 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 358203664 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Chile | 236992801 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
@@ -306,7 +306,7 @@ A republic led by a president who is both head of state and head of government.[
 | Imports | partner | China | 2962795319 | US dollars | 22.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 2765452209 | US dollars | 21.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Argentina | 1576971404 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 923381757 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 923381757 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Nigeria | 394810626 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 341267721 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Spain | 301897724 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
@@ -383,7 +383,6 @@ A republic led by a president who is both head of state and head of government.[
 [^ipu-2019-10-27]: [IPU Parline: Uruguay, election of 2019-10-27](https://data.ipu.org/parliament/UY/UY-LC01/election/UY-LC01-E20191027) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-10-27]: [IPU Parline: Uruguay, election of 2024-10-27](https://data.ipu.org/parliament/UY/UY-LC01/election/UY-LC01-E20241027) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Uruguay, next expected election](https://data.ipu.org/parliament/UY/UY-LC01/election/UY-LC01-E20241027) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Uruguay, head of state](https://www.wikidata.org/wiki/Q77#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ4524807%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Uruguay, head of government](https://www.wikidata.org/wiki/Q77#P6) (checked 2026-12-23 by feed:wikidata)
@@ -419,3 +418,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-internet-use]: [World Bank: Using the internet, Uruguay](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=UY) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Uruguay](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=UY) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Uruguay](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1066799%20wd%3AQ1549793%20wd%3AQ1430823%20wd%3AQ2012277%20wd%3AQ63495952%20wd%3AQ17166476%20wd%3AQ127347656%20wd%3AQ1581223%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

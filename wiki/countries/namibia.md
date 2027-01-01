@@ -198,7 +198,7 @@ A republic where the president is both head of state and head of government.[^po
 | Exports | partner | Belgium | 704789455 | US dollars | 8.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Zambia | 507680020 | US dollars | 6.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 267102374 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 259385953 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 259385953 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 216060491 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | DR Congo | 215700643 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 194992368 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
@@ -217,7 +217,7 @@ A republic where the president is both head of state and head of government.[^po
 | Imports | partner | Zambia | 365168267 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Arab Emirates | 316168913 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 299685778 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 299477751 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 299477751 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Peru | 234041218 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 215318594 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Oman | 207971221 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
@@ -294,7 +294,6 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-energy-use]: [World Bank: Energy use per person, Namibia](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=NA) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Namibia](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=NA) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Namibia](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=NA) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Namibia, head of state](https://www.wikidata.org/wiki/Q1030#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Namibia, head of government](https://www.wikidata.org/wiki/Q1030#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Namibia](https://en.wikipedia.org/wiki/Politics_of_Namibia) "the President of Namibia is both head of state and head of government" (checked 2026-12-23 by agent)
@@ -326,3 +325,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-literacy]: [World Bank: Adult literacy, Namibia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=NA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Namibia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Namibia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NA) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

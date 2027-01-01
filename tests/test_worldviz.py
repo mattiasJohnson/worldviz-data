@@ -244,6 +244,19 @@ class Feeds(unittest.TestCase):
         self.assertNotIn(("8", "Exports", "partner"), got)
 
 
+class TradePartners(unittest.TestCase):
+    def test_partners_are_called_what_their_pages_are_called(self):
+        codes = [dict(zip(("country_code", "country_name", "country_iso3"), c)) for c in (
+            ("384", "C\u00c3\u00b4te d'Ivoire", "CIV"), ("999", "Rep. of Testland", "TST"), ("998", "Testland (...1990)", "TST"), ("4", "Cura\u00e7ao", "CUW"))]
+        p = page()
+        p.meta["iso3"] = "TST"
+        self.assertEqual(trade.partner_names(codes, [p]), {"384": "Côte d'Ivoire", "999": "Testland", "998": "Testland (...1990)", "4": "Curaçao"})
+
+    def test_no_page_has_letters_that_were_encoded_twice(self):
+        broken = {r["Name"] for p in load_all() for r in p.tables.get("Trade", []) if trade.legible(r["Name"]) != r["Name"]}
+        self.assertEqual(broken, set())
+
+
 class WorldBankIndicators(unittest.TestCase):
     def test_new_indicators_are_routed_to_the_right_map_data(self):
         names = {file: section for file, _, section, _, _ in worldbank.WANTED}

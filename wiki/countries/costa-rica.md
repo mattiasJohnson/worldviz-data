@@ -271,7 +271,7 @@ A republic led by a president who is both head of state and head of government.[
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 9839897294 | US dollars | 40.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 9839897294 | US dollars | 40.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 1823962985 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Guatemala | 1004572036 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Belgium | 929849437 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
@@ -291,7 +291,7 @@ A republic led by a president who is both head of state and head of government.[
 | Exports | product | Coffee, tea and spices | 464903908 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Rubber | 347028692 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Machinery and computers | 330185675 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 8639648292 | US dollars | 36.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 8639648292 | US dollars | 36.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 4042683557 | US dollars | 17.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Mexico | 1494957114 | US dollars | 6.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Guatemala | 685745946 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
@@ -369,7 +369,6 @@ A republic led by a president who is both head of state and head of government.[
 [^ipu-2022-02-06]: [IPU Parline: Costa Rica, election of 2022-02-06](https://data.ipu.org/parliament/CR/CR-LC01/election/CR-LC01-E20220206) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-02-01]: [IPU Parline: Costa Rica, election of 2026-02-01](https://data.ipu.org/parliament/CR/CR-LC01/election/CR-LC01-E20260201) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Costa Rica, next expected election](https://data.ipu.org/parliament/CR/CR-LC01/election/CR-LC01-E20260201) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Costa Rica, head of state](https://www.wikidata.org/wiki/Q800#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ27977064%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Costa Rica, head of government](https://www.wikidata.org/wiki/Q800#P6) (checked 2026-12-23 by feed:wikidata)
@@ -402,3 +401,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-internet-use]: [World Bank: Using the internet, Costa Rica](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Costa Rica](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CR) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Costa Rica](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ82591%20wd%3AQ6106529%20wd%3AQ2033977%20wd%3AQ1056879%20wd%3AQ3366300%20wd%3AQ15984889%20wd%3AQ403054%20wd%3AQ109717771%20wd%3AQ61862296%20wd%3AQ60823489%20wd%3AQ135553930%20wd%3AQ6063988%20wd%3AQ2974906%20wd%3AQ3366267%20wd%3AQ6064303%20wd%3AQ6064213%20wd%3AQ3896654%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -205,9 +205,9 @@ The People's Republic of China. Real power lies with the leader of the Communist
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | United States | 455362147978 | US dollars | 12.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 279178192649 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 279178192649 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 161705205151 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Viet Nam | 158769089340 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Vietnam | 158769089340 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 149480011357 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | South Korea | 138865135438 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 122730539723 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
@@ -231,7 +231,7 @@ The People's Republic of China. Real power lies with the leader of the Communist
 | Imports | partner | Japan | 124174046699 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Taiwan | 104628118464 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 95639289252 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Viet Nam | 94032779790 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Vietnam | 94032779790 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 90179531116 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 87803472800 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 489635701194 | US dollars | 23.4 | 2024 | [^baci-202601] | feed:trade |
@@ -372,7 +372,6 @@ The People's Republic of China. Real power lies with the leader of the Communist
 [^leader-jiang]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "Jiang Zemin ... 24 June 1989 ... 15 November 2002" (checked 2026-12-23 by agent)
 [^leader-hu]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "Hu Jintao ... 15 November 2002 ... 15 November 2012" (checked 2026-12-23 by agent)
 [^leader-xi]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "The current paramount leader is Xi Jinping ... the most powerful position in the Chinese political system is the CCP general secretary" (checked 2026-12-23 by agent)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^hua-chairman]: [Wikipedia: Paramount leader](https://en.wikipedia.org/wiki/Paramount_leader) "Chairman of the CCP Central Committee 7 October 1976 – 28 June 1981" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, China](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ148%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
 [^wikidata-parties]: [Wikidata: party membership of leaders, China](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ5816%20wd%3AQ16988%20wd%3AQ968038%20wd%3AQ22513%20wd%3AQ504372%20wd%3AQ311413%20wd%3AQ377935%20wd%3AQ16597%20wd%3AQ15029%20wd%3AQ15031%20wd%3AQ17410%20wd%3AQ41570%20wd%3AQ99829%20wd%3AQ18301%20wd%3AQ18285%20wd%3AQ16628%20wd%3AQ18111%20wd%3AQ4414390%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-23 by feed:parties)
@@ -405,3 +404,4 @@ The People's Republic of China. Real power lies with the leader of the Communist
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, China](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CN) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, China](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ17427%20wd%3AQ1185348%20wd%3AQ1133626%20wd%3AQ1348513%20wd%3AQ1133583%20wd%3AQ1133577%20wd%3AQ1202612%20wd%3AQ197765%20wd%3AQ1185330%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22zh-hans%22%2C%20%22zh-cn%22%2C%20%22zh%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22zh-hans%22%2C%20%22zh-cn%22%2C%20%22zh%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: China](https://www.wikidata.org/wiki/Q148) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

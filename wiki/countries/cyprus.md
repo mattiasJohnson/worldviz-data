@@ -237,7 +237,7 @@ A republic led by a president who is both head of state and head of government.[
 | Exports | product | Prepared vegetables and fruit | 83650294 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Drinks | 73662975 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Greece | 3213915669 | US dollars | 20.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 2518341354 | US dollars | 15.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 2518341354 | US dollars | 15.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 1214165197 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 1051836613 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 805639731 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
@@ -305,7 +305,6 @@ A republic led by a president who is both head of state and head of government.[
 [^ipu-2021-05-30]: [IPU Parline: Cyprus, election of 2021-05-30](https://data.ipu.org/parliament/CY/CY-LC01/election/CY-LC01-E20210530) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-05-24]: [IPU Parline: Cyprus, election of 2026-05-24](https://data.ipu.org/parliament/CY/CY-LC01/election/CY-LC01-E20260524) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Cyprus, next expected election](https://data.ipu.org/parliament/CY/CY-LC01/election/CY-LC01-E20260524) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Cyprus](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CY) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Cyprus](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CY) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Cyprus](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=CY) (checked 2026-12-23 by feed:worldbank)
@@ -354,3 +353,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Cyprus](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CY) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Cyprus](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ644973%20wd%3AQ816863%20wd%3AQ20773826%20wd%3AQ2748384%20wd%3AQ212158%20wd%3AQ259800%20wd%3AQ60785287%20wd%3AQ1650110%20wd%3AQ139552238%20wd%3AQ138026801%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22el%22%2C%20%22tr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22el%22%2C%20%22tr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Cyprus](https://www.wikidata.org/wiki/Q229) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

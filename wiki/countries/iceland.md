@@ -240,7 +240,7 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | Netherlands | 2282282627 | US dollars | 28.9 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 924805854 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 924805854 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 728318080 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 556981783 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 493563887 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
@@ -262,7 +262,7 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Imports | partner | Norway | 1057881565 | US dollars | 10.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 1032484511 | US dollars | 10.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 841256861 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 817972352 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 817972352 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Denmark | 723544377 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 655972676 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Sweden | 439117504 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
@@ -333,7 +333,6 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^ipu-2021-09-25]: [IPU Parline: Iceland, election of 2021-09-25](https://data.ipu.org/parliament/IS/IS-LC01/election/IS-LC01-E20210925) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-11-30]: [IPU Parline: Iceland, election of 2024-11-30](https://data.ipu.org/parliament/IS/IS-LC01/election/IS-LC01-E20241130) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Iceland, next expected election](https://data.ipu.org/parliament/IS/IS-LC01/election/IS-LC01-E20241130) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Iceland](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Iceland](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=IS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Iceland](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=IS) (checked 2026-12-23 by feed:worldbank)
@@ -384,3 +383,4 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Iceland](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IS) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Iceland](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ218303%20wd%3AQ1130754%20wd%3AQ1046777%20wd%3AQ1141127%20wd%3AQ41280154%20wd%3AQ198403%20wd%3AQ23789296%20wd%3AQ27273216%20wd%3AQ1753703%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22is%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22is%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Iceland](https://www.wikidata.org/wiki/Q189) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

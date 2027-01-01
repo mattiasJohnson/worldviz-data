@@ -214,7 +214,7 @@ A republic where the prime minister and cabinet govern.[^power]
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | Italy | 340321508 | US dollars | 27.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Serbia | 207110424 | US dollars | 16.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 94955107 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 94955107 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Bosnia and Herzegovina | 65458677 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 43005863 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Switzerland | 42640223 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
@@ -239,7 +239,7 @@ A republic where the prime minister and cabinet govern.[^power]
 | Imports | partner | Croatia | 327244277 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 316596138 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Greece | 264971354 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 200158330 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 200158330 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Poland | 138098861 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Slovenia | 112743315 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 633682526 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
@@ -299,7 +299,6 @@ A republic where the prime minister and cabinet govern.[^power]
 [^ipu-2020-08-30]: [IPU Parline: Montenegro, election of 2020-08-30](https://data.ipu.org/parliament/ME/ME-LC01/election/ME-LC01-E20200830) (checked 2026-12-23 by feed:ipu)
 [^ipu-2023-06-11]: [IPU Parline: Montenegro, election of 2023-06-11](https://data.ipu.org/parliament/ME/ME-LC01/election/ME-LC01-E20230611) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Montenegro, next expected election](https://data.ipu.org/parliament/ME/ME-LC01/election/ME-LC01-E20230611) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Montenegro](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ME) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Montenegro](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=ME) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Montenegro](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=ME) (checked 2026-12-23 by feed:worldbank)
@@ -346,3 +345,4 @@ A republic where the prime minister and cabinet govern.[^power]
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Montenegro](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ME) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Montenegro](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ648211%20wd%3AQ347411%20wd%3AQ2713129%20wd%3AQ4947380%20wd%3AQ5187103%20wd%3AQ98078617%20wd%3AQ113453660%20wd%3AQ107556628%20wd%3AQ21029989%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22sr%22%2C%20%22hr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22sr%22%2C%20%22hr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Montenegro](https://www.wikidata.org/wiki/Q236) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

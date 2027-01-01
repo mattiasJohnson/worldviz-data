@@ -224,9 +224,9 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | TÃ¼rkiye | 616188726 | US dollars | 20.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 616188726 | US dollars | 20.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Uzbekistan | 220248509 | US dollars | 7.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 170825218 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 170825218 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 163131520 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Armenia | 162152258 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Azerbaijan | 126176903 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
@@ -244,8 +244,8 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 | Exports | product | Gold, gems and jewellery | 109630544 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fruit and nuts | 104556612 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Cars and other vehicles | 89705525 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 2730306252 | US dollars | 20.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 1601467319 | US dollars | 12.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 2730306252 | US dollars | 20.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 1601467319 | US dollars | 12.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 1099184262 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 786955782 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Azerbaijan | 675065073 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
@@ -320,7 +320,6 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 [^ipu-2020-10-31]: [IPU Parline: Georgia, election of 2020-10-31](https://data.ipu.org/parliament/GE/GE-LC01/election/GE-LC01-E20201031) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-10-26]: [IPU Parline: Georgia, election of 2024-10-26](https://data.ipu.org/parliament/GE/GE-LC01/election/GE-LC01-E20241026) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Georgia, next expected election](https://data.ipu.org/parliament/GE/GE-LC01/election/GE-LC01-E20241026) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Georgia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GE) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Georgia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=GE) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Georgia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=GE) (checked 2026-12-23 by feed:worldbank)
@@ -376,3 +375,4 @@ The prime minister heads the government.[^prime-minister] But the founder of the
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Georgia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GE) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Georgia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1057495%20wd%3AQ22093572%20wd%3AQ46516%20wd%3AQ28408322%20wd%3AQ84628662%20wd%3AQ48988210%20wd%3AQ107074183%20wd%3AQ1509468%20wd%3AQ130386204%20wd%3AQ107053787%20wd%3AQ12867161%20wd%3AQ639395%20wd%3AQ2607801%20wd%3AQ115806730%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ka%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ka%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Georgia](https://www.wikidata.org/wiki/Q230) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

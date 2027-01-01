@@ -226,13 +226,13 @@ A constitutional monarchy where the prime minister is head of government and the
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 11027091125 | US dollars | 24.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 5606101061 | US dollars | 12.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 5606101061 | US dollars | 12.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Australia | 5364143184 | US dollars | 11.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 2496476472 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 1560235506 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 1560235506 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Indonesia | 1221807154 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 1077016840 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Other Asia, nes | 1033099565 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 1033099565 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Singapore | 995620414 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Malaysia | 963861265 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Dairy, eggs and honey | 12827309223 | US dollars | 28.4 | 2024 | [^baci-202601] | feed:trade |
@@ -247,8 +247,8 @@ A constitutional monarchy where the prime minister is head of government and the
 | Exports | product | Electronics and electrical equipment | 1076908243 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 9890728710 | US dollars | 21.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Australia | 5712415691 | US dollars | 12.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 4665077392 | US dollars | 10.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 3829934021 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 4665077392 | US dollars | 10.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 3829934021 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 2740294293 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 2550048738 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 1854200521 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
@@ -320,7 +320,6 @@ A constitutional monarchy where the prime minister is head of government and the
 [^ipu-next]: [IPU Parline: New Zealand, next expected election](https://data.ipu.org/parliament/NZ/NZ-LC01/election/NZ-LC01-E20261107) (checked 2026-12-23 by feed:ipu)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^factbook]: [CIA World Factbook, final edition: New Zealand](https://github.com/factbook/factbook.json/blob/master/australia-oceania/nz.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: New Zealand, head of state](https://www.wikidata.org/wiki/Q664#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: New Zealand, head of government](https://www.wikidata.org/wiki/Q664#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1071117%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -351,3 +350,4 @@ A constitutional monarchy where the prime minister is head of government and the
 [^worldbank-internet-use]: [World Bank: Using the internet, New Zealand](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NZ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, New Zealand](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NZ) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: New Zealand](https://www.wikidata.org/wiki/Q664) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

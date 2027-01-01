@@ -185,7 +185,7 @@ An authoritarian state.[^authoritarian] The constitution gives President Teodoro
 | Exports | partner | Italy | 297448034 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 199108635 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 196859436 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 188980829 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 188980829 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Indonesia | 171700732 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 143925424 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 142843106 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
@@ -201,11 +201,11 @@ An authoritarian state.[^authoritarian] The constitution gives President Teodoro
 | Exports | product | Electronics and electrical equipment | 660429 | US dollars | 0.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 170081311 | US dollars | 16.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Spain | 156368603 | US dollars | 15.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 93504639 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 93504639 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Angola | 92446117 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 58733915 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Nigeria | 51824357 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 38054902 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 38054902 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 30284732 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 30131337 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 26865548 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
@@ -282,7 +282,6 @@ An authoritarian state.[^authoritarian] The constitution gives President Teodoro
 [^worldbank-energy-use]: [World Bank: Energy use per person, Equatorial Guinea](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=GQ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Equatorial Guinea](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=GQ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Equatorial Guinea](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=GQ) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Equatorial Guinea, head of state](https://www.wikidata.org/wiki/Q983#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Equatorial Guinea, head of government](https://www.wikidata.org/wiki/Q983#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2351213%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -320,3 +319,4 @@ An authoritarian state.[^authoritarian] The constitution gives President Teodoro
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Equatorial Guinea](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GQ) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Equatorial Guinea](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ945167%20wd%3AQ9006697%20wd%3AQ1606430%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Equatorial Guinea](https://www.wikidata.org/wiki/Q983) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

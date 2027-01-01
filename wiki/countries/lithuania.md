@@ -300,7 +300,7 @@ A republic where the president and the government share executive power. The pri
 | Exports | partner | Poland | 3758795698 | US dollars | 9.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 3366943314 | US dollars | 8.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 2504639482 | US dollars | 6.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 2087179131 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 2087179131 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Estonia | 1962199903 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 1698878547 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Sweden | 1530152179 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
@@ -324,7 +324,7 @@ A republic where the president and the government share executive power. The pri
 | Imports | partner | Netherlands | 2172950399 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 2042250105 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Sweden | 1797188639 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 1796810452 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 1796810452 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Estonia | 1636051622 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 8009661762 | US dollars | 18.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cars and other vehicles | 4540100836 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
@@ -391,7 +391,6 @@ A republic where the president and the government share executive power. The pri
 [^ipu-2020-10-11]: [IPU Parline: Lithuania, election of 2020-10-11](https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20201011) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-10-13]: [IPU Parline: Lithuania, election of 2024-10-13](https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20241013) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Lithuania, next expected election](https://data.ipu.org/parliament/LT/LT-LC01/election/LT-LC01-E20241013) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Lithuania](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=LT) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Lithuania](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=LT) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Lithuania](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=LT) (checked 2026-12-23 by feed:worldbank)
@@ -442,3 +441,4 @@ A republic where the president and the government share executive power. The pri
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Lithuania](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LT) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Lithuania](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ285817%20wd%3AQ81556%20wd%3AQ4362%20wd%3AQ1466907%20wd%3AQ1357218%20wd%3AQ81517%20wd%3AQ1142007%20wd%3AQ15977776%20wd%3AQ64252730%20wd%3AQ124472979%20wd%3AQ110966457%20wd%3AQ97216079%20wd%3AQ1819977%20wd%3AQ977089%20wd%3AQ6648410%20wd%3AQ79854%20wd%3AQ29266%20wd%3AQ29472%20wd%3AQ12663491%20wd%3AQ3896751%20wd%3AQ163734%20wd%3AQ63755%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22lt%22%2C%20%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22lt%22%2C%20%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Lithuania](https://www.wikidata.org/wiki/Q37) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

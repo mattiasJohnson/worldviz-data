@@ -244,11 +244,11 @@ A republic where the president is head of state and of the government.[^power] A
 | Exports | partner | China | 2782564755 | US dollars | 28.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 2421304767 | US dollars | 24.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Switzerland | 1847193564 | US dollars | 19.0 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Russian Federation | 976059109 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Russia | 976059109 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Kazakhstan | 480697352 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Uzbekistan | 343331583 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 160597332 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 131106947 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 160597332 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 131106947 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Arab Emirates | 111428214 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 73828918 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Gold, gems and jewellery | 7164720867 | US dollars | 73.8 | 2024 | [^baci-202601] | feed:trade |
@@ -262,15 +262,15 @@ A republic where the president is head of state and of the government.[^power] A
 | Exports | product | Cars and other vehicles | 91977239 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Plastics | 72265904 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 17522581987 | US dollars | 60.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 2309737583 | US dollars | 8.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 1786841510 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 1403548009 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 2309737583 | US dollars | 8.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 1786841510 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 1403548009 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Kazakhstan | 1302049816 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 702196457 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Uzbekistan | 506816282 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 391566997 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Poland | 308414624 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 215304650 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 215304650 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cars and other vehicles | 5979261779 | US dollars | 20.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 2542297014 | US dollars | 8.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Woven clothes | 2514694003 | US dollars | 8.7 | 2024 | [^baci-202601] | feed:trade |
@@ -348,7 +348,6 @@ A republic where the president is head of state and of the government.[^power] A
 [^ipu-next]: [IPU Parline: Kyrgyzstan, next expected election](https://data.ipu.org/parliament/KG/KG-LC01/election/KG-LC01-E20251130) (checked 2026-12-23 by feed:ipu)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^factbook]: [CIA World Factbook, final edition: Kyrgyzstan](https://github.com/factbook/factbook.json/blob/master/central-asia/kg.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Kyrgyzstan, head of state](https://www.wikidata.org/wiki/Q813#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ853036%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Kyrgyzstan, head of government](https://www.wikidata.org/wiki/Q813#P6) (checked 2026-12-23 by feed:wikidata)
@@ -388,3 +387,4 @@ A republic where the president is head of state and of the government.[^power] A
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Kyrgyzstan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KG) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Kyrgyzstan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ24511%20wd%3AQ21707885%20wd%3AQ42187322%20wd%3AQ106537837%20wd%3AQ79854%20wd%3AQ623457%20wd%3AQ413561%20wd%3AQ104778590%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ky%22%2C%20%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ky%22%2C%20%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Kyrgyzstan](https://www.wikidata.org/wiki/Q813) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

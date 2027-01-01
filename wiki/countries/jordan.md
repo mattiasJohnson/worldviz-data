@@ -219,7 +219,7 @@ A monarchy where power is centralised in the hands of the king.[^power]
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 3364193013 | US dollars | 32.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 3364193013 | US dollars | 32.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 1674737185 | US dollars | 16.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Saudi Arabia | 1494335876 | US dollars | 14.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 441645805 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
@@ -241,8 +241,8 @@ A monarchy where power is centralised in the hands of the king.[^power]
 | Exports | product | Vegetables | 179476778 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 4808978323 | US dollars | 22.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Saudi Arabia | 2124505389 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 1754346797 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 1037546414 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 1754346797 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 1037546414 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 954246418 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 911822186 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Egypt | 751535785 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
@@ -315,7 +315,6 @@ A monarchy where power is centralised in the hands of the king.[^power]
 [^worldbank-energy-use]: [World Bank: Energy use per person, Jordan](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=JO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Jordan](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=JO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Jordan](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=JO) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (King)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ14625123%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Jordan, head of government](https://www.wikidata.org/wiki/Q810#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ7243300%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -348,3 +347,4 @@ A monarchy where power is centralised in the hands of the king.[^power]
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Jordan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=JO) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Jordan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1674114%20wd%3AQ6942878%20wd%3AQ54888269%20wd%3AQ54888244%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Jordan](https://www.wikidata.org/wiki/Q810) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

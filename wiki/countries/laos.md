@@ -189,13 +189,13 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 4159085139 | US dollars | 38.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 3358727622 | US dollars | 31.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 845218375 | US dollars | 7.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 845218375 | US dollars | 7.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Australia | 431147898 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 285219164 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Cambodia | 239138795 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Switzerland | 194943776 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 156931878 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 95418031 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 95418031 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Mexico | 84772436 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 2374375150 | US dollars | 22.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Ores | 1126727237 | US dollars | 10.5 | 2024 | [^baci-202601] | feed:trade |
@@ -209,13 +209,13 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 | Exports | product | Wood pulp | 290474986 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 4928924248 | US dollars | 56.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 3185661594 | US dollars | 36.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 105264770 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 105264770 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 90599436 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 62908264 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 37405296 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 37405296 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 35310814 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 25341604 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 24229539 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 24229539 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 23796092 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 1487753701 | US dollars | 17.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 1140732910 | US dollars | 13.0 | 2024 | [^baci-202601] | feed:trade |
@@ -282,7 +282,6 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 [^ipu-next]: [IPU Parline: Laos, next expected election](https://data.ipu.org/parliament/LA/LA-LC01/election/LA-LC01-E20260222) (checked 2026-12-23 by feed:ipu)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^factbook]: [CIA World Factbook, final edition: Laos](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/la.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ904139%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Laos, head of government](https://www.wikidata.org/wiki/Q819#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ778651%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -319,3 +318,4 @@ A one-party state, where the general secretary of the Lao People's Revolutionary
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Laos](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LA) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Laos](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ756180%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22lo%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22lo%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Laos](https://www.wikidata.org/wiki/Q819) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -323,7 +323,7 @@ A republic led by a president who is both head of state and head of government.[
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 24147204933 | US dollars | 32.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 9468751116 | US dollars | 12.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 9468751116 | US dollars | 12.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 4727073703 | US dollars | 6.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Canada | 3966509601 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 3387852905 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
@@ -331,7 +331,7 @@ A republic led by a president who is both head of state and head of government.[
 | Exports | partner | Netherlands | 2437539743 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Chile | 2120828153 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 2110239240 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 2097987960 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 2097987960 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Ores | 28429282359 | US dollars | 37.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Gold, gems and jewellery | 13450964396 | US dollars | 17.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fruit and nuts | 6706921135 | US dollars | 8.9 | 2024 | [^baci-202601] | feed:trade |
@@ -343,7 +343,7 @@ A republic led by a president who is both head of state and head of government.[
 | Exports | product | Knitted clothes | 1138630301 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fish and seafood | 1134524508 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 15889244193 | US dollars | 29.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 10150251522 | US dollars | 18.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 10150251522 | US dollars | 18.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 3252951622 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Argentina | 2843137666 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Mexico | 1666863460 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
@@ -449,7 +449,6 @@ A republic led by a president who is both head of state and head of government.[
 [^ipu-2021-04-11]: [IPU Parline: Peru, election of 2021-04-11](https://data.ipu.org/parliament/PE/PE-LC01/election/PE-LC01-E20210411) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-04-12]: [IPU Parline: Peru, election of 2026-04-12](https://data.ipu.org/parliament/PE/PE-LC01/election/PE-LC01-E20260412) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Peru, next expected election](https://data.ipu.org/parliament/PE/PE-LC01/election/PE-LC01-E20260412) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Peru, head of state](https://www.wikidata.org/wiki/Q419#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ5708511%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Peru, head of government](https://www.wikidata.org/wiki/Q419#P6) (checked 2026-12-23 by feed:wikidata)
@@ -484,3 +483,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Peru](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PE) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Peru](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1472820%20wd%3AQ23774883%20wd%3AQ23783750%20wd%3AQ4732394%20wd%3AQ599149%20wd%3AQ4693916%20wd%3AQ2306078%20wd%3AQ5255708%20wd%3AQ48796385%20wd%3AQ102333715%20wd%3AQ5575030%20wd%3AQ101116021%20wd%3AQ76656948%20wd%3AQ130172024%20wd%3AQ27961548%20wd%3AQ130170951%20wd%3AQ5164300%20wd%3AQ474074%20wd%3AQ5255530%20wd%3AQ2723963%20wd%3AQ6157100%20wd%3AQ5948160%20wd%3AQ5391172%20wd%3AQ3550398%20wd%3AQ855669%20wd%3AQ1420702%20wd%3AQ669307%20wd%3AQ7307555%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Peru](https://www.wikidata.org/wiki/Q419) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

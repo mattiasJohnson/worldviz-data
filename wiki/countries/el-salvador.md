@@ -235,7 +235,7 @@ A republic led by a president who is both head of state and head of government.[
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 2099934061 | US dollars | 31.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 2099934061 | US dollars | 31.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Guatemala | 1294464044 | US dollars | 19.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Honduras | 1033095340 | US dollars | 15.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Nicaragua | 582637013 | US dollars | 8.7 | 2024 | [^baci-202601] | feed:trade |
@@ -244,7 +244,7 @@ A republic led by a president who is both head of state and head of government.[
 | Exports | partner | Dominican Republic | 138921327 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Panama | 124456462 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 74477698 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 64787446 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 64787446 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Knitted clothes | 1590474940 | US dollars | 23.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Plastics | 550239287 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 384917801 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
@@ -255,7 +255,7 @@ A republic led by a president who is both head of state and head of government.[
 | Exports | product | Medicines | 207162486 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Iron and steel | 182283272 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Drinks | 178296541 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 4422013904 | US dollars | 27.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 4422013904 | US dollars | 27.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 2707410858 | US dollars | 16.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Guatemala | 1903515093 | US dollars | 11.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Mexico | 1362914184 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
@@ -264,7 +264,7 @@ A republic led by a president who is both head of state and head of government.[
 | Imports | partner | Nicaragua | 480108933 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 338981279 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 282483621 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 281852534 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 281852534 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 2471515692 | US dollars | 15.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 1215758337 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 1171446764 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
@@ -336,7 +336,6 @@ A republic led by a president who is both head of state and head of government.[
 [^ipu-2021-02-28]: [IPU Parline: El Salvador, election of 2021-02-28](https://data.ipu.org/parliament/SV/SV-LC01/election/SV-LC01-E20210228) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-02-04]: [IPU Parline: El Salvador, election of 2024-02-04](https://data.ipu.org/parliament/SV/SV-LC01/election/SV-LC01-E20240204) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: El Salvador, next expected election](https://data.ipu.org/parliament/SV/SV-LC01/election/SV-LC01-E20240204) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: El Salvador, head of state](https://www.wikidata.org/wiki/Q792#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ878151%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: El Salvador, head of government](https://www.wikidata.org/wiki/Q792#P6) (checked 2026-12-23 by feed:wikidata)
@@ -372,3 +371,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-internet-use]: [World Bank: Using the internet, El Salvador](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SV) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, El Salvador](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SV) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, El Salvador](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1146480%20wd%3AQ648924%20wd%3AQ5594236%20wd%3AQ1123900%20wd%3AQ1953774%20wd%3AQ2728438%20wd%3AQ57986086%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

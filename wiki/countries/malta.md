@@ -180,11 +180,11 @@ A republic where the prime minister directs the government.[^power]
 | Exports | partner | Nigeria | 821029609 | US dollars | 11.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 371415582 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Greece | 370987961 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 341294650 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 341294650 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Singapore | 271204948 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 227259683 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Other Asia, nes | 198539951 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 197672524 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 198539951 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 197672524 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 190469991 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 2009239205 | US dollars | 28.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 1519311050 | US dollars | 21.4 | 2024 | [^baci-202601] | feed:trade |
@@ -197,15 +197,15 @@ A republic where the prime minister directs the government.[^power]
 | Exports | product | Toys and sports goods | 160308125 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Optical and medical instruments | 153628012 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 3336935610 | US dollars | 20.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 2313709819 | US dollars | 14.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 2313709819 | US dollars | 14.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 2116111824 | US dollars | 13.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 1332530363 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Spain | 795597457 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 669378417 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 620113447 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 401184350 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 401184350 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 398008664 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 337929059 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 337929059 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Ships | 6475583845 | US dollars | 40.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 2352269153 | US dollars | 14.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 1210087089 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
@@ -255,7 +255,6 @@ A republic where the prime minister directs the government.[^power]
 [^ipu-2022-03-26]: [IPU Parline: Malta, election of 2022-03-26](https://data.ipu.org/parliament/MT/MT-LC01/election/MT-LC01-E20220326) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-05-30]: [IPU Parline: Malta, election of 2026-05-30](https://data.ipu.org/parliament/MT/MT-LC01/election/MT-LC01-E20260530) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Malta, next expected election](https://data.ipu.org/parliament/MT/MT-LC01/election/MT-LC01-E20260530) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Malta](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=MT) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Malta](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=MT) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Malta](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=MT) (checked 2026-12-23 by feed:worldbank)
@@ -304,3 +303,4 @@ A republic where the prime minister directs the government.[^power]
 [^worldbank-internet-use]: [World Bank: Using the internet, Malta](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Malta](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MT) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Malta](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ684886%20wd%3AQ594056%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22mt%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22mt%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

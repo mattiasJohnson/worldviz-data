@@ -142,7 +142,7 @@ An absolute monarchy headed by the ruling Khalifa family.[^power]
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | Saudi Arabia | 2933068647 | US dollars | 16.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Arab Emirates | 1706449232 | US dollars | 9.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 1188331787 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 1188331787 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | South Africa | 1016036805 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 744614571 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Singapore | 630309525 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
@@ -166,7 +166,7 @@ An absolute monarchy headed by the ruling Khalifa family.[^power]
 | Imports | partner | United Arab Emirates | 1181097348 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 1101695045 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 992819239 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 918518979 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 918518979 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 700023282 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 678177416 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 409239012 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
@@ -233,7 +233,6 @@ An absolute monarchy headed by the ruling Khalifa family.[^power]
 [^worldbank-energy-use]: [World Bank: Energy use per person, Bahrain](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=BH) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Bahrain](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=BH) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Bahrain](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=BH) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Bahrain, head of state](https://www.wikidata.org/wiki/Q398#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (King)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ42719346%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Bahrain, head of government](https://www.wikidata.org/wiki/Q398#P6) (checked 2026-12-23 by feed:wikidata)
@@ -262,3 +261,4 @@ An absolute monarchy headed by the ruling Khalifa family.[^power]
 [^worldbank-internet-use]: [World Bank: Using the internet, Bahrain](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BH) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Bahrain](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BH) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Bahrain](https://www.wikidata.org/wiki/Q398) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

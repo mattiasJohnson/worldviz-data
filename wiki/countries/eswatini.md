@@ -167,14 +167,14 @@ An absolute monarchy where the king holds executive authority over all branches 
 | Exports | product | Machinery and computers | 37412428 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | South Africa | 1689392802 | US dollars | 86.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 50511898 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 42206826 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 42206826 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 20479564 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 19365924 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Mozambique | 19011634 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 13905289 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Nigeria | 10670353 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Egypt | 8108836 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 7877301 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 7877301 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 347013903 | US dollars | 17.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 120787492 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cars and other vehicles | 120628520 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
@@ -233,7 +233,6 @@ An absolute monarchy where the king holds executive authority over all branches 
 [^worldbank-energy-use]: [World Bank: Energy use per person, Eswatini](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=SZ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Eswatini](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=SZ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Eswatini](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=SZ) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Eswatini, head of state](https://www.wikidata.org/wiki/Q1050#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (King)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ29570674%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Eswatini, head of government](https://www.wikidata.org/wiki/Q1050#P6) (checked 2026-12-23 by feed:wikidata)
@@ -265,3 +264,4 @@ An absolute monarchy where the king holds executive authority over all branches 
 [^worldbank-literacy]: [World Bank: Adult literacy, Eswatini](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SZ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Eswatini](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SZ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Eswatini](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SZ) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -126,10 +126,10 @@ A republic where the president is both head of state and head of government.[^po
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | Italy | 9582555 | US dollars | 48.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Greece | 5487361 | US dollars | 27.9 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 1572500 | US dollars | 8.0 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 1504454 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Other Asia, nes | 541018 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 388243 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 1572500 | US dollars | 8.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 1504454 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 541018 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 388243 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 273347 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | El Salvador | 73271 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 56881 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
@@ -147,10 +147,10 @@ A republic where the president is both head of state and head of government.[^po
 | Imports | partner | China | 42113862 | US dollars | 24.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 27506377 | US dollars | 16.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 19339756 | US dollars | 11.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 18010350 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 16926506 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 12400149 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 7357319 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 18010350 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 16926506 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 12400149 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 7357319 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 6768167 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Greece | 5711990 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Philippines | 4253467 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
@@ -198,7 +198,6 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Palau](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=PW) (checked 2026-12-23 by feed:worldbank)
 [^ipu-next]: [IPU Parline: Palau, next expected election](https://data.ipu.org/parliament/PW/PW-LC01/election/PW-LC01-E20241105) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Palau](https://github.com/factbook/factbook.json/blob/master/australia-oceania/ps.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Palau, head of state](https://www.wikidata.org/wiki/Q695#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ878329%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Palau, head of government](https://www.wikidata.org/wiki/Q695#P6) (checked 2026-12-23 by feed:wikidata)
@@ -228,3 +227,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-internet-use]: [World Bank: Using the internet, Palau](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Palau](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PW) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Palau](https://www.wikidata.org/wiki/Q695) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

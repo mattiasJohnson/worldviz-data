@@ -120,10 +120,10 @@ Two territories, the West Bank and the Gaza Strip, both occupied by Israel.[^pow
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | TÃ¼rkiye | 21147081 | US dollars | 21.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 21147081 | US dollars | 21.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 12512654 | US dollars | 12.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Saudi Arabia | 7712076 | US dollars | 7.9 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 7238619 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 7238619 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 6953932 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Qatar | 5314665 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 4400384 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
@@ -140,7 +140,7 @@ Two territories, the West Bank and the Gaza Strip, both occupied by Israel.[^pow
 | Exports | product | Shoes | 1143274 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Machinery and computers | 1049059 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Woven clothes | 984887 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 795121965 | US dollars | 39.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 795121965 | US dollars | 39.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Egypt | 460850798 | US dollars | 23.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 154441834 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 105598886 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
@@ -199,7 +199,6 @@ Two territories, the West Bank and the Gaza Strip, both occupied by Israel.[^pow
 [^worldbank-under-15]: [World Bank: Aged under 15, Palestine](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=PS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-fertility]: [World Bank: Births per woman, Palestine](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=PS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Palestine](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=PS) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Palestine, head of state](https://www.wikidata.org/wiki/Q219060#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Palestine, head of government](https://www.wikidata.org/wiki/Q219060#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15041211%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -237,3 +236,4 @@ Two territories, the West Bank and the Gaza Strip, both occupied by Israel.[^pow
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Palestine](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PS) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Palestine](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ178888%20wd%3AQ38799%20wd%3AQ782016%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Palestine](https://www.wikidata.org/wiki/Q219060) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -180,7 +180,7 @@ A constitutional monarchy where the government, led by the prime minister, holds
 | Exports | partner | Malaysia | 13366387 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Switzerland | 12285630 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 9374699 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 7080412 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 7080412 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | New Zealand | 5943071 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Wood | 306714212 | US dollars | 45.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Ores | 114661459 | US dollars | 16.9 | 2024 | [^baci-202601] | feed:trade |
@@ -200,8 +200,8 @@ A constitutional monarchy where the government, led by the prime minister, holds
 | Imports | partner | New Zealand | 20686186 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 15834835 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 15681573 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 15625107 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 11333368 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 15625107 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 11333368 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 108232018 | US dollars | 19.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 60951222 | US dollars | 11.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 45199366 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
@@ -254,7 +254,6 @@ A constitutional monarchy where the government, led by the prime minister, holds
 [^ipu-2024-04-17]: [IPU Parline: Solomon Islands, election of 2024-04-17](https://data.ipu.org/parliament/SB/SB-LC01/election/SB-LC01-E20240407) (checked 2027-01-01 by feed:ipu)
 [^ipu-next]: [IPU Parline: Solomon Islands, next expected election](https://data.ipu.org/parliament/SB/SB-LC01/election/SB-LC01-E20240407) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Solomon Islands](https://github.com/factbook/factbook.json/blob/master/australia-oceania/bp.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Solomon Islands, head of state](https://www.wikidata.org/wiki/Q685#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Monarch)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ34518009%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1425954%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -288,3 +287,4 @@ A constitutional monarchy where the government, led by the prime minister, holds
 [^worldbank-literacy]: [World Bank: Adult literacy, Solomon Islands](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SB) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Solomon Islands](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SB) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Solomon Islands](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SB) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

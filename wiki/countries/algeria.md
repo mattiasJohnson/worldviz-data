@@ -271,12 +271,12 @@ A republic where the president is head of state and chief executive.[^power]
 | Exports | partner | Italy | 11776821466 | US dollars | 24.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 6918102957 | US dollars | 14.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 6006510969 | US dollars | 12.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 3633265301 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 2514823664 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 3633265301 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 2514823664 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Tunisia | 1947233766 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 1621641132 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 1603795399 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 1472246924 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 1472246924 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Brazil | 1465973631 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 43635674074 | US dollars | 90.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fertilisers | 1048466733 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
@@ -291,12 +291,12 @@ A republic where the president is head of state and chief executive.[^power]
 | Imports | partner | China | 11671496696 | US dollars | 26.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 5172582608 | US dollars | 11.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 2930026321 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 2871302463 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 2871302463 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 2567007389 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 2215899787 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Saudi Arabia | 1084648717 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Egypt | 995302145 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 986958329 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 986958329 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Canada | 959271169 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 6790773343 | US dollars | 15.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cars and other vehicles | 3931362092 | US dollars | 9.0 | 2024 | [^baci-202601] | feed:trade |
@@ -384,7 +384,6 @@ A republic where the president is head of state and chief executive.[^power]
 [^worldbank-energy-use]: [World Bank: Energy use per person, Algeria](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=DZ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Algeria](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=DZ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Algeria](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=DZ) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Algeria, head of state](https://www.wikidata.org/wiki/Q262#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2914452%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-26 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Algeria, head of government](https://www.wikidata.org/wiki/Q262#P6) (checked 2026-12-23 by feed:wikidata)
@@ -423,3 +422,4 @@ A republic where the president is head of state and chief executive.[^power]
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Algeria](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=DZ) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Algeria](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ204543%20wd%3AQ840321%20wd%3AQ1889454%20wd%3AQ3088407%20wd%3AQ605960%20wd%3AQ11401464%20wd%3AQ627196%20wd%3AQ1627773%20wd%3AQ2838210%20wd%3AQ3326573%20wd%3AQ7314690%20wd%3AQ400152%20wd%3AQ6974807%20wd%3AQ109956111%20wd%3AQ77343344%20wd%3AQ12207717%20wd%3AQ108263109%20wd%3AQ18414382%20wd%3AQ912180%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Algeria](https://www.wikidata.org/wiki/Q262) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

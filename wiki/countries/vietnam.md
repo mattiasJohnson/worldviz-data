@@ -202,11 +202,11 @@ A one-party state, where the general secretary of the Communist Party is the cou
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 140489324345 | US dollars | 27.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 140489324345 | US dollars | 27.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 94032779790 | US dollars | 18.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 28443529612 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 28443529612 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 26477206242 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 21034079939 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 21034079939 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 15448446519 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Mexico | 13213620580 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 10804720414 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
@@ -223,12 +223,12 @@ A one-party state, where the general secretary of the Communist Party is the cou
 | Exports | product | Fruit and nuts | 7834073421 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Rubber | 7334041309 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 158769089340 | US dollars | 42.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 58315763804 | US dollars | 15.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | China, Hong Kong SAR | 19701640891 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 58315763804 | US dollars | 15.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Hong Kong | 19701640891 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 17048857213 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 15857905174 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 14204420593 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 12571504939 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 14204420593 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 12571504939 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 11762015583 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 11760220390 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 9507961252 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
@@ -304,7 +304,6 @@ A one-party state, where the general secretary of the Communist Party is the cou
 [^ipu-next]: [IPU Parline: Vietnam, next expected election](https://data.ipu.org/parliament/VN/VN-LC01/election/VN-LC01-E20260315) (checked 2026-12-23 by feed:ipu)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^factbook]: [CIA World Factbook, final edition: Vietnam](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/vm.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Vietnam, head of state](https://www.wikidata.org/wiki/Q881#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ866680%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Vietnam, head of government](https://www.wikidata.org/wiki/Q881#P6) (checked 2026-12-23 by feed:wikidata)
@@ -347,3 +346,4 @@ A one-party state, where the general secretary of the Communist Party is the cou
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Vietnam](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=VN) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Vietnam](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ427325%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22vi%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22vi%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Vietnam](https://www.wikidata.org/wiki/Q881) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

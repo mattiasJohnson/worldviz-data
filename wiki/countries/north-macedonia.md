@@ -250,7 +250,7 @@ A republic where the prime minister and cabinet govern.[^power]
 | Imports | partner | China | 1157411907 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Greece | 1102896022 | US dollars | 8.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Serbia | 1001622912 | US dollars | 8.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 820916950 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 820916950 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Bulgaria | 710400268 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 503346438 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Poland | 447765283 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
@@ -313,7 +313,6 @@ A republic where the prime minister and cabinet govern.[^power]
 [^ipu-2020-07-15]: [IPU Parline: North Macedonia, election of 2020-07-15](https://data.ipu.org/parliament/MK/MK-LC01/election/MK-LC01-E20200715) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-05-08]: [IPU Parline: North Macedonia, election of 2024-05-08](https://data.ipu.org/parliament/MK/MK-LC01/election/MK-LC01-E20240508) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: North Macedonia, next expected election](https://data.ipu.org/parliament/MK/MK-LC01/election/MK-LC01-E20240508) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, North Macedonia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=MK) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, North Macedonia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=MK) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, North Macedonia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=MK) (checked 2026-12-23 by feed:worldbank)
@@ -361,3 +360,4 @@ A republic where the prime minister and cabinet govern.[^power]
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, North Macedonia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MK) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, North Macedonia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1186346%20wd%3AQ19604442%20wd%3AQ31360446%20wd%3AQ1785240%20wd%3AQ25553804%20wd%3AQ126192947%20wd%3AQ160188%20wd%3AQ945717%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22mk%22%2C%20%22sq%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22mk%22%2C%20%22sq%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: North Macedonia](https://www.wikidata.org/wiki/Q221) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

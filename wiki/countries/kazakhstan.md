@@ -192,14 +192,14 @@ A republic where the president appoints the ministers, and the prime minister se
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 15047985780 | US dollars | 17.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Russian Federation | 9545229952 | US dollars | 10.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Russia | 9545229952 | US dollars | 10.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 6174417576 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 5873496808 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 5280636383 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Greece | 3886642337 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 3720330739 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Switzerland | 3705891934 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 3696433417 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 3696433417 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Uzbekistan | 2857298045 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 41112676090 | US dollars | 47.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Gold, gems and jewellery | 9816387506 | US dollars | 11.3 | 2024 | [^baci-202601] | feed:trade |
@@ -212,11 +212,11 @@ A republic where the president appoints the ministers, and the prime minister se
 | Exports | product | Electronics and electrical equipment | 1283417401 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Aircraft and spacecraft | 943838326 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 22218941669 | US dollars | 31.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 18235638119 | US dollars | 26.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 3303238322 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 18235638119 | US dollars | 26.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 3303238322 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 3098089362 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 2485735366 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 1684627788 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 2485735366 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 1684627788 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 1567361708 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Uzbekistan | 1278705047 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 1261360921 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
@@ -316,7 +316,6 @@ A republic where the president appoints the ministers, and the prime minister se
 [^ipu-next]: [IPU Parline: Kazakhstan, next expected election](https://data.ipu.org/parliament/KZ/KZ-LC01/election/KZ-LC01-E20260823) (checked 2026-12-23 by feed:ipu)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^factbook]: [CIA World Factbook, final edition: Kazakhstan](https://github.com/factbook/factbook.json/blob/master/central-asia/kz.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Kazakhstan, head of state](https://www.wikidata.org/wiki/Q232#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Kazakhstan, head of government](https://www.wikidata.org/wiki/Q232#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2416315%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -356,3 +355,4 @@ A republic where the president appoints the ministers, and the prime minister se
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Kazakhstan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KZ) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Kazakhstan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1186246%20wd%3AQ111077075%20wd%3AQ4736147%20wd%3AQ2166484%20wd%3AQ1569210%20wd%3AQ139694496%20wd%3AQ1195092%20wd%3AQ9392328%20wd%3AQ7165800%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22kk%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22kk%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Kazakhstan](https://www.wikidata.org/wiki/Q232) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

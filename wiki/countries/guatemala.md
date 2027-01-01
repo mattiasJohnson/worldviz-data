@@ -308,7 +308,7 @@ A republic led by a president who is both head of state and head of government.[
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 4997865706 | US dollars | 32.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 4997865706 | US dollars | 32.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | El Salvador | 1903515093 | US dollars | 12.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Honduras | 1629435267 | US dollars | 10.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Nicaragua | 1059214373 | US dollars | 6.8 | 2024 | [^baci-202601] | feed:trade |
@@ -328,7 +328,7 @@ A republic led by a president who is both head of state and head of government.[
 | Exports | product | Drinks | 432096073 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Medicines | 421632100 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Vegetables | 416483162 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 9771373576 | US dollars | 30.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 9771373576 | US dollars | 30.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 5988046253 | US dollars | 18.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Mexico | 3332889812 | US dollars | 10.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | El Salvador | 1294464044 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
@@ -413,7 +413,6 @@ A republic led by a president who is both head of state and head of government.[
 [^ipu-2019-06-16]: [IPU Parline: Guatemala, election of 2019-06-16](https://data.ipu.org/parliament/GT/GT-LC01/election/GT-LC01-E20190616) (checked 2026-12-23 by feed:ipu)
 [^ipu-2023-06-25]: [IPU Parline: Guatemala, election of 2023-06-25](https://data.ipu.org/parliament/GT/GT-LC01/election/GT-LC01-E20230625) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Guatemala, next expected election](https://data.ipu.org/parliament/GT/GT-LC01/election/GT-LC01-E20230625) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Guatemala, head of state](https://www.wikidata.org/wiki/Q774#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ6085537%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Guatemala, head of government](https://www.wikidata.org/wiki/Q774#P6) (checked 2026-12-23 by feed:wikidata)
@@ -449,3 +448,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-internet-use]: [World Bank: Using the internet, Guatemala](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Guatemala](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GT) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Guatemala](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ5944368%20wd%3AQ1237557%20wd%3AQ1803640%20wd%3AQ5869416%20wd%3AQ6163926%20wd%3AQ5670939%20wd%3AQ2073191%20wd%3AQ5780134%20wd%3AQ56274973%20wd%3AQ8023686%20wd%3AQ56274979%20wd%3AQ2395412%20wd%3AQ430960%20wd%3AQ56274971%20wd%3AQ115800537%20wd%3AQ120719744%20wd%3AQ120719595%20wd%3AQ7141060%20wd%3AQ7318726%20wd%3AQ2185969%20wd%3AQ6041139%20wd%3AQ731414%20wd%3AQ2297948%20wd%3AQ80380629%20wd%3AQ6978607%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

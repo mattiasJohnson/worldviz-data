@@ -218,7 +218,7 @@ A republic where the prime minister is chief executive of the government.[^power
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 8685023121 | US dollars | 14.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 8685023121 | US dollars | 14.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 8567843279 | US dollars | 14.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 4290883212 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 4171465120 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
@@ -244,10 +244,10 @@ A republic where the prime minister is chief executive of the government.[^power
 | Imports | partner | Singapore | 2928637029 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 2586919929 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 2468166639 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 2177453883 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 2177453883 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 1457972239 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Australia | 1317805750 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 1300537667 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 1300537667 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 8817147931 | US dollars | 13.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cotton | 7676905152 | US dollars | 12.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 4400944981 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
@@ -317,7 +317,6 @@ A republic where the prime minister is chief executive of the government.[^power
 [^ipu-2026-02-12]: [IPU Parline: Bangladesh, election of 2026-02-12](https://data.ipu.org/parliament/BD/BD-LC01/election/BD-LC01-E20260212) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Bangladesh, next expected election](https://data.ipu.org/parliament/BD/BD-LC01/election/BD-LC01-E20260212) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Bangladesh](https://github.com/factbook/factbook.json/blob/master/south-asia/bg.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Bangladesh, head of state](https://www.wikidata.org/wiki/Q902#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ596123%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Bangladesh, head of government](https://www.wikidata.org/wiki/Q902#P6) (checked 2026-12-23 by feed:wikidata)
@@ -352,3 +351,4 @@ A republic where the prime minister is chief executive of the government.[^power
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Bangladesh](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BD) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Bangladesh](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1281480%20wd%3AQ1361491%20wd%3AQ496810%20wd%3AQ4382630%20wd%3AQ4907304%20wd%3AQ6164619%20wd%3AQ5521445%20wd%3AQ55604829%20wd%3AQ2475664%20wd%3AQ132406145%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22bn%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22bn%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Bangladesh](https://www.wikidata.org/wiki/Q902) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -273,7 +273,7 @@ A republic where the president is both head of state and head of government.[^po
 | Imports | partner | Nigeria | 2546582682 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Saudi Arabia | 2498220358 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 2409137566 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | United Rep. of Tanzania | 2295049633 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Tanzania | 2295049633 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 19769446029 | US dollars | 19.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 13443190365 | US dollars | 13.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 10535144265 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
@@ -362,7 +362,6 @@ A republic where the president is both head of state and head of government.[^po
 [^ipu-2014-05-07]: [IPU Parline: South Africa, election of 2014-05-07](https://data.ipu.org/parliament/ZA/ZA-LC01/election/ZA-LC01-E20140507) (checked 2026-12-23 by feed:ipu)
 [^ipu-2019-05-08]: [IPU Parline: South Africa, election of 2019-05-08](https://data.ipu.org/parliament/ZA/ZA-LC01/election/ZA-LC01-E20190508) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: South Africa, next expected election](https://data.ipu.org/parliament/ZA/ZA-LC01/election/ZA-LC01-E20240529) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: South Africa, head of state](https://www.wikidata.org/wiki/Q258#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Head of state)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ890030%20wd%3AQ273884%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: South Africa, head of government](https://www.wikidata.org/wiki/Q258#P6) (checked 2026-12-23 by feed:wikidata)
@@ -402,3 +401,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, South Africa](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ZA) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, South Africa](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ761877%20wd%3AQ740718%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22af%22%2C%20%22zu%22%2C%20%22xh%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22af%22%2C%20%22zu%22%2C%20%22xh%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: South Africa](https://www.wikidata.org/wiki/Q258) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -911,7 +911,6 @@ place,,Belgrade,Belgrad,agent
 place,,Bishkek,Bisjkek,agent
 place,,Bokhara,Buchara,agent
 place,,Bosnia,Bosnien,agent
-place,,Bosnia Herzegovina,Bosnien och Hercegovina,agent
 place,,Bosnia and Herzegovina,Bosnien och Hercegovina,agent
 place,,Brazil,Brasilien,agent
 place,,British Bechuanaland,Brittiska Bechuanaland,agent
@@ -940,8 +939,6 @@ place,,Chelyabinsk,Tjeljabinsk,agent
 place,,Chernihiv,Tjernihiv,agent
 place,,Chernivtsi,Tjernivtsi,agent
 place,,China,Kina,agent
-place,,"China, Hong Kong SAR",Hongkong,agent
-place,,"China, Macao SAR",Macao,agent
 place,,China; India,Kina; Indien,agent
 place,,China; Taiwan; Vietnam,Kina; Taiwan; Vietnam,agent
 place,,Christmas Island,Julön,agent
@@ -956,11 +953,9 @@ place,,Corfu,Korfu,agent
 place,,Crimea,Krim,agent
 place,,Croatia,Kroatien,agent
 place,,Cuba,Kuba,agent
-place,,CuraÃ§ao,Curaçao,agent
 place,,Cyprus,Cypern,agent
 place,,Czechia,Tjeckien,agent
 place,,Czechoslovakia,Tjeckoslovakien,agent
-place,,CÃ´te d'Ivoire,Elfenbenskusten,agent
 place,,Côte d'Ivoire,Elfenbenskusten,agent
 place,,DR Congo,Kongo-Kinshasa,agent
 place,,Damascus,Damaskus,agent
@@ -1112,7 +1107,6 @@ place,,Noumea,Nouméa,agent
 place,,Nuremberg,Nürnberg,agent
 place,,Oil Rivers Protectorate,Oil Rivers-protektoratet,agent
 place,,Orange Free State,Oranjefristaten,agent
-place,,"Other Asia, nes",Övriga Asien,agent
 place,,Ottoman Empire,Osmanska riket,agent
 place,,Oulu,Uleåborg,agent
 place,,Paimio,Pemar,agent
@@ -1134,7 +1128,6 @@ place,,Prague,Prag,agent
 place,,Pretoria (administrative capital); Cape Town (legislative capital); Bloemfontein (judicial capital),Pretoria (administrativ huvudstad); Kapstaden (lagstiftande huvudstad); Bloemfontein (rättslig huvudstad),agent
 place,,Pushkin,Pusjkin,agent
 place,,Red Sea,Röda havet,agent
-place,,Rep. of Korea,Sydkorea,agent
 place,,Republic of the Congo,Kongo-Brazzaville,agent
 place,,Reunion,Réunion,agent
 place,,Rhineland-Palatinate,Rheinland-Pfalz,agent
@@ -1146,7 +1139,6 @@ place,,"Russia, about 80%; Ukraine, the rest","Ryssland, omkring 80 %; Ukraina, 
 place,,"Russia, almost all","Ryssland, nästan allt",agent
 place,,"Russia; Japan, the southern islands","Ryssland; Japan, de södra öarna",agent
 place,,Russian Empire,Kejsardömet Ryssland,agent
-place,,Russian Federation,Ryssland,agent
 place,,"Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension och Tristan da Cunha",agent
 place,,Saint Kitts and Nevis,Saint Kitts och Nevis,agent
 place,,Saint Martin (French part),Saint Martin (franska delen),agent
@@ -1214,7 +1206,6 @@ place,,Trinidad and Tobago,Trinidad och Tobago,agent
 place,,Tunisia,Tunisien,agent
 place,,Turks and Caicos Islands,Turks- och Caicosöarna,agent
 place,,Turku,Åbo,agent
-place,,TÃ¼rkiye,Turkiet,agent
 place,,Türkiye,Turkiet,agent
 place,,U.S. Virgin Islands,Amerikanska Jungfruöarna,agent
 place,,Ukraine,Ukraina,agent
@@ -1226,7 +1217,6 @@ place,,United Arab Emirates,Förenade Arabemiraten,agent
 place,,United Kingdom,Storbritannien,agent
 place,,United Kingdom; Argentina,Storbritannien; Argentina,agent
 place,,United Kingdom; Spain,Storbritannien; Spanien,agent
-place,,United Rep. of Tanzania,Tanzania,agent
 place,,United States,USA,agent
 place,,Uusikaupunki,Nystad,agent
 place,,Vatican City,Vatikanstaten,agent
@@ -1234,7 +1224,6 @@ place,,Veliky Novgorod,Novgorod,agent
 place,,Venice,Venedig,agent
 place,,Veteli,Vetil,agent
 place,,Vienna,Wien,agent
-place,,Viet Nam,Vietnam,agent
 place,,Vyborg,Viborg,agent
 place,,Wallis and Futuna,Wallis och Futuna,agent
 place,,Warsaw,Warszawa,agent

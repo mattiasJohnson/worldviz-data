@@ -240,13 +240,13 @@ A republic where the prime minister heads the government.[^power] The president 
 | Exports | partner | China | 13641972602 | US dollars | 92.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Switzerland | 857173703 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 64521156 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 35371481 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 24311347 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 35371481 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 24311347 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Finland | 24128824 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 21643026 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 20533463 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 18197610 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 14803080 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 14803080 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 8720141104 | US dollars | 58.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Ores | 4269674262 | US dollars | 28.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Gold, gems and jewellery | 862354838 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
@@ -259,11 +259,11 @@ A republic where the prime minister heads the government.[^power] The president 
 | Exports | product | Oil seeds and grains | 42710705 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 4523636310 | US dollars | 54.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 1095317988 | US dollars | 13.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 581800559 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 380373860 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 581800559 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 380373860 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 234730186 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 230572650 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 136880605 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 136880605 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Kazakhstan | 120156403 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Switzerland | 112865770 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Poland | 89296747 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
@@ -345,7 +345,6 @@ A republic where the prime minister heads the government.[^power] The president 
 [^ipu-next]: [IPU Parline: Mongolia, next expected election](https://data.ipu.org/parliament/MN/MN-LC01/election/MN-LC01-E20240628) (checked 2026-12-23 by feed:ipu)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^factbook]: [CIA World Factbook, final edition: Mongolia](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/mg.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Mongolia, head of state](https://www.wikidata.org/wiki/Q711#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ756265%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Mongolia, head of government](https://www.wikidata.org/wiki/Q711#P6) (checked 2026-12-23 by feed:wikidata)
@@ -393,3 +392,4 @@ A republic where the prime minister heads the government.[^power] The president 
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Mongolia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MN) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Mongolia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1127178%20wd%3AQ1186234%20wd%3AQ6899651%20wd%3AQ97262303%20wd%3AQ17028413%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22mn%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22mn%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Mongolia](https://www.wikidata.org/wiki/Q711) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

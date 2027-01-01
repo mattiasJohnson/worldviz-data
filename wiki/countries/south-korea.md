@@ -222,9 +222,9 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 136024403509 | US dollars | 18.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United States | 130693747714 | US dollars | 18.1 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Viet Nam | 58315763804 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Vietnam | 58315763804 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Taiwan | 38836657149 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 36250162556 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 36250162556 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 29977090340 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Singapore | 23226085650 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 19631868504 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
@@ -246,7 +246,7 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 | Imports | partner | Saudi Arabia | 31510008261 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Australia | 29240254108 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Taiwan | 28981756827 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Viet Nam | 28443529612 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Vietnam | 28443529612 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 20581489163 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Arab Emirates | 17930839369 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Qatar | 14208423371 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
@@ -353,7 +353,6 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 [^ipu-2020-04-15]: [IPU Parline: South Korea, election of 2020-04-15](https://data.ipu.org/parliament/KR/KR-LC01/election/KR-LC01-E20200415) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-04-10]: [IPU Parline: South Korea, election of 2024-04-10](https://data.ipu.org/parliament/KR/KR-LC01/election/KR-LC01-E20240410) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: South Korea, next expected election](https://data.ipu.org/parliament/KR/KR-LC01/election/KR-LC01-E20240410) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: South Korea, head of state](https://www.wikidata.org/wiki/Q884#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: South Korea, head of government](https://www.wikidata.org/wiki/Q884#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of South Korea](https://en.wikipedia.org/wiki/President_of_South_Korea) "The President of South Korea wields significant power with limited checks and balances" (checked 2026-12-23 by agent)
@@ -389,3 +388,4 @@ A republic led by its president, who appoints a prime minister.[^pm][^power]
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, South Korea](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KR) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, South Korea](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ15978686%20wd%3AQ22262466%20wd%3AQ487520%20wd%3AQ84424483%20wd%3AQ86021688%20wd%3AQ85412437%20wd%3AQ125055993%20wd%3AQ124734409%20wd%3AQ124657368%20wd%3AQ124335482%20wd%3AQ124427745%20wd%3AQ42109033%20wd%3AQ483127%20wd%3AQ489162%20wd%3AQ7009697%20wd%3AQ20916%20wd%3AQ5047910%20wd%3AQ497541%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ko%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ko%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: South Korea](https://www.wikidata.org/wiki/Q884) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

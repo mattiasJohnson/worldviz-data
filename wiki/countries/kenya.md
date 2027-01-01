@@ -190,7 +190,7 @@ A republic where the president is both head of state and head of government.[^po
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | Uganda | 962926151 | US dollars | 11.1 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 764287334 | US dollars | 8.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 764287334 | US dollars | 8.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Arab Emirates | 753876959 | US dollars | 8.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 631284049 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Pakistan | 570435666 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
@@ -213,10 +213,10 @@ A republic where the president is both head of state and head of government.[^po
 | Imports | partner | India | 2934756259 | US dollars | 11.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Arab Emirates | 2516594422 | US dollars | 10.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 1425253719 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 1142343176 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 1142343176 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 851135076 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | South Africa | 591797628 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 589782185 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 589782185 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Uganda | 532578550 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Oman | 531507203 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 5381431039 | US dollars | 21.7 | 2024 | [^baci-202601] | feed:trade |
@@ -285,7 +285,6 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-energy-use]: [World Bank: Energy use per person, Kenya](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=KE) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Kenya](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=KE) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Kenya](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=KE) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Kenya, head of state](https://www.wikidata.org/wiki/Q114#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ14784066%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^jomo-kenyatta]: [Wikipedia: Jomo Kenyatta](https://en.wikipedia.org/wiki/Jomo_Kenyatta) "Prime Minister of Kenya In office 1 June 1963 – 12 December 1964" (checked 2026-12-23 by agent)
@@ -317,3 +316,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-literacy]: [World Bank: Adult literacy, Kenya](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=KE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Kenya](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Kenya](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KE) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

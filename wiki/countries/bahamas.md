@@ -142,7 +142,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 1007820490 | US dollars | 42.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 1007820490 | US dollars | 42.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Zimbabwe | 731658697 | US dollars | 31.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 170065838 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 100191060 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
@@ -162,14 +162,14 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Exports | product | Organic chemicals | 23109986 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Optical and medical instruments | 19020597 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Machinery and computers | 17908252 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 4473323454 | US dollars | 55.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 4473323454 | US dollars | 55.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 1218515241 | US dollars | 15.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Colombia | 439100273 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 277663991 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Canada | 180392516 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 150494511 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Poland | 127490576 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 119725090 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 119725090 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 101079001 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Greece | 91828718 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 3278043086 | US dollars | 40.4 | 2024 | [^baci-202601] | feed:trade |
@@ -225,7 +225,6 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^ipu-2021-09-16]: [IPU Parline: Bahamas, election of 2021-09-16](https://data.ipu.org/parliament/BS/BS-LC01/election/BS-LC01-E20210916) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-05-12]: [IPU Parline: Bahamas, election of 2026-05-12](https://data.ipu.org/parliament/BS/BS-LC01/election/BS-LC01-E20260512) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Bahamas, next expected election](https://data.ipu.org/parliament/BS/BS-LC01/election/BS-LC01-E20260512) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Bahamas, head of state](https://www.wikidata.org/wiki/Q778#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Monarch)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ26869642%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Bahamas, head of government](https://www.wikidata.org/wiki/Q778#P6) (checked 2026-12-23 by feed:wikidata)
@@ -253,3 +252,4 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Bahamas](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=BS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Bahamas](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Bahamas](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BS) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

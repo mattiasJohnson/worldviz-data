@@ -234,7 +234,7 @@ A republic where the president is head of state, head of government and commande
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 3098750060 | US dollars | 22.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 3098750060 | US dollars | 22.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 1015550756 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 867944739 | US dollars | 6.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 795076031 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
@@ -259,10 +259,10 @@ A republic where the president is head of state, head of government and commande
 | Imports | partner | United Arab Emirates | 1353818367 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 1272965213 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 722453573 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 539440901 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 539440901 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Pakistan | 454808887 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 447950280 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 441740573 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 441740573 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Oman | 389981772 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 4021391732 | US dollars | 21.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 1528472976 | US dollars | 8.0 | 2024 | [^baci-202601] | feed:trade |
@@ -331,7 +331,6 @@ A republic where the president is head of state, head of government and commande
 [^ipu-2024-11-14]: [IPU Parline: Sri Lanka, election of 2024-11-14](https://data.ipu.org/parliament/LK/LK-LC01/election/LK-LC01-E20241114) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Sri Lanka, next expected election](https://data.ipu.org/parliament/LK/LK-LC01/election/LK-LC01-E20241114) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Sri Lanka](https://github.com/factbook/factbook.json/blob/master/south-asia/ce.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Sri Lanka, head of state](https://www.wikidata.org/wiki/Q854#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2914380%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1758894%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -369,3 +368,4 @@ A republic where the president is head of state, head of government and commande
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Sri Lanka](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LK) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Sri Lanka](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1321770%20wd%3AQ2724491%20wd%3AQ3522458%20wd%3AQ1682545%20wd%3AQ2496425%20wd%3AQ28456145%20wd%3AQ85847146%20wd%3AQ104901719%20wd%3AQ1591064%20wd%3AQ4728658%20wd%3AQ7006885%20wd%3AQ3269564%20wd%3AQ19736641%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22si%22%2C%20%22ta%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22si%22%2C%20%22ta%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Sri Lanka](https://www.wikidata.org/wiki/Q854) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

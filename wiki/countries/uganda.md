@@ -194,7 +194,7 @@ A republic that President Yoweri Museveni has ruled since 1986. Our source descr
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | United Arab Emirates | 2609435061 | US dollars | 29.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 1016708183 | US dollars | 11.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 1016708183 | US dollars | 11.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 808809604 | US dollars | 9.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Kenya | 532578550 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | South Sudan | 490069618 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
@@ -293,7 +293,6 @@ A republic that President Yoweri Museveni has ruled since 1986. Our source descr
 [^worldbank-energy-use]: [World Bank: Energy use per person, Uganda](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=UG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Uganda](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=UG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Uganda](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=UG) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Uganda, head of state](https://www.wikidata.org/wiki/Q1036#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ18204367%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2462330%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -328,3 +327,4 @@ A republic that President Yoweri Museveni has ruled since 1986. Our source descr
 [^worldbank-literacy]: [World Bank: Adult literacy, Uganda](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=UG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Uganda](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=UG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Uganda](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=UG) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

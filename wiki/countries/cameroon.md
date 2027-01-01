@@ -206,7 +206,7 @@ A republic led by the president. The prime minister is head of government in nam
 | Exports | partner | Germany | 497257207 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 472944665 | US dollars | 6.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 422784333 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 255487914 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 255487914 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Uganda | 248604718 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Central African Republic | 205912806 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 3529747158 | US dollars | 51.0 | 2024 | [^baci-202601] | feed:trade |
@@ -224,8 +224,8 @@ A republic led by the president. The prime minister is head of government in nam
 | Imports | partner | India | 532578472 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 414347578 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 278386661 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 194628922 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 184506251 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 194628922 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 184506251 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 179974770 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 176851510 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 140620454 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
@@ -308,7 +308,6 @@ A republic led by the president. The prime minister is head of government in nam
 [^worldbank-energy-use]: [World Bank: Energy use per person, Cameroon](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=CM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Cameroon](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=CM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Cameroon](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=CM) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Cameroon, head of state](https://www.wikidata.org/wiki/Q1009#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Cameroon, head of government](https://www.wikidata.org/wiki/Q1009#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ17051823%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -342,3 +341,4 @@ A republic led by the president. The prime minister is head of government in nam
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Cameroon](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CM) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Cameroon](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ953447%20wd%3AQ1470113%20wd%3AQ6979097%20wd%3AQ3550257%20wd%3AQ1860584%20wd%3AQ15195678%20wd%3AQ20982150%20wd%3AQ97177912%20wd%3AQ111340112%20wd%3AQ117324885%20wd%3AQ1165335%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Cameroon](https://www.wikidata.org/wiki/Q1009) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

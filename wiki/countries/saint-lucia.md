@@ -151,14 +151,14 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | Barbados | 5891596 | US dollars | 25.9 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 5266633 | US dollars | 23.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 5266633 | US dollars | 23.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Belize | 2391068 | US dollars | 10.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 1878349 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 1673369 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 1476628 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Bahamas | 1202532 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Canada | 644550 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Other Asia, nes | 374012 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 374012 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Australia | 345066 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Drinks | 5150290 | US dollars | 22.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Paper | 2165872 | US dollars | 9.5 | 2024 | [^baci-202601] | feed:trade |
@@ -170,7 +170,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Exports | product | Machinery and computers | 1000255 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Aluminium | 925201 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Organic chemicals | 828468 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 912135816 | US dollars | 73.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 912135816 | US dollars | 73.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 58871554 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 42929924 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 36707640 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
@@ -231,7 +231,6 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^ipu-2021-07-26]: [IPU Parline: Saint Lucia, election of 2021-07-26](https://data.ipu.org/parliament/LC/LC-LC01/election/LC-LC01-E20210726) (checked 2026-12-23 by feed:ipu)
 [^ipu-2025-12-01]: [IPU Parline: Saint Lucia, election of 2025-12-01](https://data.ipu.org/parliament/LC/LC-LC01/election/LC-LC01-E20251201) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Saint Lucia, next expected election](https://data.ipu.org/parliament/LC/LC-LC01/election/LC-LC01-E20251201) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Saint Lucia, head of state](https://www.wikidata.org/wiki/Q760#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Saint Lucia, head of government](https://www.wikidata.org/wiki/Q760#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30101433%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -261,3 +260,4 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Saint Lucia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=LC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Saint Lucia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Saint Lucia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LC) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

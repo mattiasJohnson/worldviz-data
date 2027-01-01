@@ -258,7 +258,7 @@ A republic without a president since February 2026, when the transitional counci
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 637429166 | US dollars | 78.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 637429166 | US dollars | 78.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Canada | 37230912 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Mexico | 21172397 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 20755289 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
@@ -278,7 +278,7 @@ A republic without a president since February 2026, when the transitional counci
 | Exports | product | Drinks | 8167957 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 8083131 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Copper | 5820055 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 1131212246 | US dollars | 33.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 1131212246 | US dollars | 33.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Dominican Republic | 895576841 | US dollars | 26.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 449564177 | US dollars | 13.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 109016922 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
@@ -349,7 +349,6 @@ A republic without a president since February 2026, when the transitional counci
 [^factbook]: [CIA World Factbook, final edition: Haiti](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/ha.json) (checked 2026-12-23 by feed:factbook)
 [^ipu-2015-08-09]: [IPU Parline: Haiti, election of 2015-08-09](https://data.ipu.org/parliament/HT/HT-LC01/election/HT-LC01-E20150809) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Haiti, next expected election](https://data.ipu.org/parliament/HT/HT-LC01/election/HT-LC01-E20150809) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Haiti, head of state](https://www.wikidata.org/wiki/Q790#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3290543%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Haiti, head of government](https://www.wikidata.org/wiki/Q790#P6) (checked 2026-12-23 by feed:wikidata)
@@ -385,3 +384,4 @@ A republic without a president since February 2026, when the transitional counci
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Haiti](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=HT) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Haiti](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ21207600%20wd%3AQ3356033%20wd%3AQ21763166%20wd%3AQ97760438%20wd%3AQ16587373%20wd%3AQ3419888%20wd%3AQ5255547%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%2C%20%22ht%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%2C%20%22ht%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Haiti](https://www.wikidata.org/wiki/Q790) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

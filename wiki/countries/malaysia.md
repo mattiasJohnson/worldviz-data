@@ -215,12 +215,12 @@ A federal constitutional monarchy with a prime minister as head of government.[^
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 87803472800 | US dollars | 21.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Singapore | 51926956261 | US dollars | 12.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 50115848142 | US dollars | 12.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 21623968071 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 50115848142 | US dollars | 12.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 21623968071 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 19361528027 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Other Asia, nes | 14560743804 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 14560743804 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 13697422377 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 13394510364 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 13394510364 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 12271516431 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Vietnam | 11762015583 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 132479219214 | US dollars | 32.5 | 2024 | [^baci-202601] | feed:trade |
@@ -235,12 +235,12 @@ A federal constitutional monarchy with a prime minister as head of government.[^
 | Exports | product | Other chemicals | 6032737199 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 73566437867 | US dollars | 24.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 35479073122 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 27339563962 | US dollars | 9.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 17186342820 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 27339563962 | US dollars | 9.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 17186342820 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 14986906649 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 13506813150 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 12719196630 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 11574913592 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 11574913592 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Saudi Arabia | 8215837111 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 8184084486 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 80921974642 | US dollars | 26.7 | 2024 | [^baci-202601] | feed:trade |
@@ -309,7 +309,6 @@ A federal constitutional monarchy with a prime minister as head of government.[^
 [^ipu-next]: [IPU Parline: Malaysia, next expected election](https://data.ipu.org/parliament/MY/MY-LC01/election/MY-LC01-E20221119) (checked 2026-12-23 by feed:ipu)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^factbook]: [CIA World Factbook, final edition: Malaysia](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/my.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Malaysia, head of state](https://www.wikidata.org/wiki/Q833#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Yang di-Pertuan Agong (King))](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ174156%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Malaysia, head of government](https://www.wikidata.org/wiki/Q833#P6) (checked 2026-12-23 by feed:wikidata)
@@ -343,3 +342,4 @@ A federal constitutional monarchy with a prime minister as head of government.[^
 [^worldbank-internet-use]: [World Bank: Using the internet, Malaysia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MY) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Malaysia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MY) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Malaysia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1756601%20wd%3AQ808210%20wd%3AQ1547025%20wd%3AQ1185837%20wd%3AQ27547071%20wd%3AQ30591536%20wd%3AQ86890510%20wd%3AQ54929147%20wd%3AQ111085385%20wd%3AQ99442238%20wd%3AQ1668154%20wd%3AQ26871088%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ms%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ms%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -149,7 +149,7 @@ A republic where the prime minister and cabinet govern, and the president acts o
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 105412537 | US dollars | 23.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 105412537 | US dollars | 23.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Jamaica | 34106451 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 31391300 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Trinidad and Tobago | 29771522 | US dollars | 6.8 | 2024 | [^baci-202601] | feed:trade |
@@ -169,7 +169,7 @@ A republic where the prime minister and cabinet govern, and the president acts o
 | Exports | product | Optical and medical instruments | 16301141 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Paper | 15527401 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Cars and other vehicles | 13492214 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 823348247 | US dollars | 34.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 823348247 | US dollars | 34.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Trinidad and Tobago | 456316249 | US dollars | 19.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 125407403 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 117390808 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
@@ -237,7 +237,6 @@ A republic where the prime minister and cabinet govern, and the president acts o
 [^ipu-2022-01-19]: [IPU Parline: Barbados, election of 2022-01-19](https://data.ipu.org/parliament/BB/BB-LC01/election/BB-LC01-E20220119) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-02-11]: [IPU Parline: Barbados, election of 2026-02-11](https://data.ipu.org/parliament/BB/BB-LC01/election/BB-LC01-E20260211) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Barbados, next expected election](https://data.ipu.org/parliament/BB/BB-LC01/election/BB-LC01-E20260211) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Barbados, head of state](https://www.wikidata.org/wiki/Q244#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Barbados, head of government](https://www.wikidata.org/wiki/Q244#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15921525%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -270,3 +269,4 @@ A republic where the prime minister and cabinet govern, and the president acts o
 [^worldbank-literacy]: [World Bank: Adult literacy, Barbados](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BB) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Barbados](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BB) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Barbados](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BB) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

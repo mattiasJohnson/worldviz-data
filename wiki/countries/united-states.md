@@ -256,7 +256,7 @@ A federal republic where the president is both head of state and head of governm
 | Imports | partner | Canada | 400582505653 | US dollars | 12.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 160374328955 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 140997199870 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Viet Nam | 140489324345 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Vietnam | 140489324345 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | South Korea | 130693747714 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Taiwan | 94710510540 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 84856671220 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
@@ -410,7 +410,6 @@ A federal republic where the president is both head of state and head of governm
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, United States](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=US) (checked 2026-12-23 by feed:worldbank)
 [^power-president]: [Wikipedia: President of the United States](https://en.wikipedia.org/wiki/President_of_the_United_States) "Article II of the Constitution establishes the executive branch of the federal government and vests executive power in the president." (checked 2026-12-23 by agent)
 [^election-2028]: [Wikipedia: 2028 United States presidential election](https://en.wikipedia.org/wiki/2028_United_States_presidential_election) "to elect members of the Electoral College will be held on November 7, 2028" (checked 2026-12-23 by agent)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^roosevelt]: [Wikipedia: President of the United States](https://en.wikipedia.org/wiki/President_of_the_United_States) "Historians believe Roosevelt permanently changed the political system by strengthening the presidency" (checked 2026-12-23 by agent)
 [^roosevelt-start]: [Wikipedia: Theodore Roosevelt](https://en.wikipedia.org/wiki/Theodore_Roosevelt) "In office September 14, 1901 – March 4, 1909" (checked 2026-12-23 by agent)
 [^wikidata-elections]: [Wikidata: presidential elections, United States](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ30%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-23 by feed:presidents)
@@ -442,3 +441,4 @@ A federal republic where the president is both head of state and head of governm
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, United States](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=US) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, United States](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=US) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, United States](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=US) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

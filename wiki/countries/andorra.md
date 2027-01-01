@@ -164,8 +164,8 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 | Exports | partner | El Salvador | 6106180 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Nigeria | 5099692 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Switzerland | 4777685 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 3772200 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 3232386 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 3772200 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 3232386 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Norway | 2977517 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Belgium | 2853439 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 41837662 | US dollars | 38.2 | 2024 | [^baci-202601] | feed:trade |
@@ -216,7 +216,6 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 [^ipu-2019-04-07]: [IPU Parline: Andorra, election of 2019-04-07](https://data.ipu.org/parliament/AD/AD-LC01/election/AD-LC01-E20190407) (checked 2026-12-23 by feed:ipu)
 [^ipu-2023-04-02]: [IPU Parline: Andorra, election of 2023-04-02](https://data.ipu.org/parliament/AD/AD-LC01/election/AD-LC01-E20230402) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Andorra, next expected election](https://data.ipu.org/parliament/AD/AD-LC01/election/AD-LC01-E20230402) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Andorra](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AD) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Andorra](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=AD) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-population]: [World Bank: Population, Andorra](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AD) (checked 2026-12-23 by feed:worldbank)
@@ -251,3 +250,4 @@ A small state with two heads of state, the Bishop of Urgell and the President of
 [^worldbank-internet-use]: [World Bank: Using the internet, Andorra](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AD) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Andorra](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AD) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Andorra](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ24863%20wd%3AQ19843090%20wd%3AQ27644038%20wd%3AQ1257276%20wd%3AQ6972221%20wd%3AQ24866%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ca%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ca%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

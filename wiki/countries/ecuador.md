@@ -330,7 +330,7 @@ A republic led by a president who is both head of state and head of government.[
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 8577616723 | US dollars | 21.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 8577616723 | US dollars | 21.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 7639791357 | US dollars | 18.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Panama | 5789534687 | US dollars | 14.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Peru | 1640659571 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
@@ -350,13 +350,13 @@ A republic led by a president who is both head of state and head of government.[
 | Exports | product | Plants and flowers | 968160849 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Wood | 567342488 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Prepared vegetables and fruit | 309673489 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 6631576209 | US dollars | 23.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 6631576209 | US dollars | 23.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 6587135269 | US dollars | 23.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Colombia | 2028648436 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Peru | 1050605178 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 1047533800 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 883418727 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 766307812 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 766307812 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Argentina | 762808872 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Spain | 698686767 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Canada | 636133346 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
@@ -445,7 +445,6 @@ A republic led by a president who is both head of state and head of government.[
 [^ipu-2023-08-20]: [IPU Parline: Ecuador, election of 2023-08-20](https://data.ipu.org/parliament/EC/EC-LC01/election/EC-LC01-E20230820) (checked 2026-12-23 by feed:ipu)
 [^ipu-2025-02-09]: [IPU Parline: Ecuador, election of 2025-02-09](https://data.ipu.org/parliament/EC/EC-LC01/election/EC-LC01-E20250209) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Ecuador, next expected election](https://data.ipu.org/parliament/EC/EC-LC01/election/EC-LC01-E20250209) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Ecuador, head of state](https://www.wikidata.org/wiki/Q736#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ732562%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Ecuador, head of government](https://www.wikidata.org/wiki/Q736#P6) (checked 2026-12-23 by feed:wikidata)
@@ -482,3 +481,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-internet-use]: [World Bank: Using the internet, Ecuador](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=EC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Ecuador](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=EC) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Ecuador](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ499377%20wd%3AQ915562%20wd%3AQ17630411%20wd%3AQ570082%20wd%3AQ100311176%20wd%3AQ104636716%20wd%3AQ59484898%20wd%3AQ55407092%20wd%3AQ120971997%20wd%3AQ109313311%20wd%3AQ25406692%20wd%3AQ1523085%20wd%3AQ2054656%20wd%3AQ913715%20wd%3AQ580666%20wd%3AQ1455526%20wd%3AQ3894843%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

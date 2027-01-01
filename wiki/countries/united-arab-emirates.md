@@ -142,13 +142,13 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 | Exports | partner | India | 55733794960 | US dollars | 18.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 36814443601 | US dollars | 11.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 36275898865 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 19745134876 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 17930839369 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 19745134876 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 17930839369 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 17361834942 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Switzerland | 13121439455 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Singapore | 12837207039 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Saudi Arabia | 12429546515 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 7361508759 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 7361508759 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 176676705387 | US dollars | 57.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Gold, gems and jewellery | 75281980349 | US dollars | 24.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Aluminium | 8532512765 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
@@ -161,14 +161,14 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 | Exports | product | Aircraft and spacecraft | 2381483714 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 64659214838 | US dollars | 21.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 37101727898 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 22172582563 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 22172582563 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Saudi Arabia | 18691552986 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | China, Hong Kong SAR | 14517143813 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Hong Kong | 14517143813 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 12226752952 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Switzerland | 11259304844 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 10260901176 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 8410671577 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 8214743430 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 8214743430 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Gold, gems and jewellery | 61496185740 | US dollars | 20.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 46523110208 | US dollars | 15.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 36961002641 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
@@ -230,7 +230,6 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 [^worldbank-energy-use]: [World Bank: Energy use per person, United Arab Emirates](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=AE) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, United Arab Emirates](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=AE) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, United Arab Emirates](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=AE) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: United Arab Emirates, head of state](https://www.wikidata.org/wiki/Q878#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ955006%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30101519%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -267,3 +266,4 @@ A federation of seven emirates, each with its own ruler.[^emirates] Mohamed bin 
 [^worldbank-internet-use]: [World Bank: Using the internet, United Arab Emirates](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, United Arab Emirates](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AE) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: United Arab Emirates](https://www.wikidata.org/wiki/Q878) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

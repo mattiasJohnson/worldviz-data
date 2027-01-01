@@ -135,7 +135,7 @@ A republic where the president is both head of state and head of government.[^po
 | Exports | partner | Indonesia | 7704032 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 4925495 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Philippines | 3184343 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 2510212 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 2510212 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 2064656 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 1667118 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Fiji | 1006095 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
@@ -155,8 +155,8 @@ A republic where the president is both head of state and head of government.[^po
 | Imports | partner | Japan | 22020513 | US dollars | 11.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Australia | 21224474 | US dollars | 11.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | New Zealand | 13234611 | US dollars | 7.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 10562984 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 8374530 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 10562984 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 8374530 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 6642277 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 4318051 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 3625019 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
@@ -219,7 +219,6 @@ A republic where the president is both head of state and head of government.[^po
 [^ipu-2020-04-14]: [IPU Parline: Kiribati, election of 2020-04-14](https://data.ipu.org/parliament/KI/KI-LC01/election/KI-LC01-E20200414) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Kiribati, next expected election](https://data.ipu.org/parliament/KI/KI-LC01/election/KI-LC01-E20240814) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Kiribati](https://github.com/factbook/factbook.json/blob/master/australia-oceania/kr.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Kiribati, head of state](https://www.wikidata.org/wiki/Q710#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ878250%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Kiribati, head of government](https://www.wikidata.org/wiki/Q710#P6) (checked 2026-12-23 by feed:wikidata)
@@ -250,3 +249,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-literacy]: [World Bank: Adult literacy, Kiribati](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=KI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Kiribati](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Kiribati](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KI) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

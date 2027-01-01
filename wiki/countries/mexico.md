@@ -293,7 +293,7 @@ A federal republic led by its president.[^power]
 | Imports | partner | Germany | 18743982288 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | South Korea | 14605019305 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 13779591385 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Viet Nam | 13213620580 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Vietnam | 13213620580 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Taiwan | 9240095219 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 7893669355 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 7551673837 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
@@ -390,7 +390,6 @@ A federal republic led by its president.[^power]
 [^ipu-2021-06-06]: [IPU Parline: Mexico, election of 2021-06-06](https://data.ipu.org/parliament/MX/MX-LC01/election/MX-LC01-E20210606) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-06-02]: [IPU Parline: Mexico, election of 2024-06-02](https://data.ipu.org/parliament/MX/MX-LC01/election/MX-LC01-E20240602) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Mexico, next expected election](https://data.ipu.org/parliament/MX/MX-LC01/election/MX-LC01-E20240602) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Mexico, head of state](https://www.wikidata.org/wiki/Q96#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ628004%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Mexico, head of government](https://www.wikidata.org/wiki/Q96#P6) (checked 2026-12-23 by feed:wikidata)
@@ -429,3 +428,4 @@ A federal republic led by its president.[^power]
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Mexico](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MX) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Mexico](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ851087%20wd%3AQ682969%20wd%3AQ6064040%20wd%3AQ540320%20wd%3AQ10920094%20wd%3AQ767010%20wd%3AQ383718%20wd%3AQ3366487%20wd%3AQ613206%20wd%3AQ2604894%20wd%3AQ2788519%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Mexico](https://www.wikidata.org/wiki/Q96) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

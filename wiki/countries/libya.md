@@ -181,7 +181,7 @@ A country split between rival governments. One, recognised by the UN, controls t
 | Exports | partner | Greece | 2621439177 | US dollars | 8.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 2546801770 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 2281486912 | US dollars | 7.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 1491944296 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 1491944296 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 1161529181 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 979828510 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Austria | 689673532 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
@@ -196,7 +196,7 @@ A country split between rival governments. One, recognised by the UN, controls t
 | Exports | product | Salt, stone and cement | 19575286 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fish and seafood | 17844817 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 3583209253 | US dollars | 17.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 2798283206 | US dollars | 13.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 2798283206 | US dollars | 13.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 2425917695 | US dollars | 11.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Egypt | 1948130443 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Greece | 1186683153 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
@@ -265,7 +265,6 @@ A country split between rival governments. One, recognised by the UN, controls t
 [^worldbank-energy-use]: [World Bank: Energy use per person, Libya](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=LY) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Libya](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=LY) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Libya](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=LY) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Libya, head of state](https://www.wikidata.org/wiki/Q1016#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Libya, head of government](https://www.wikidata.org/wiki/Q1016#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15305714%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -306,3 +305,4 @@ A country split between rival governments. One, recognised by the UN, controls t
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Libya](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LY) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Libya](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ303024%20wd%3AQ1338697%20wd%3AQ1968205%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Libya](https://www.wikidata.org/wiki/Q1016) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

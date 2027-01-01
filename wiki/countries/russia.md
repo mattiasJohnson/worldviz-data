@@ -205,7 +205,7 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 | Exports | partner | Armenia | 9237566939 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Uzbekistan | 7705242367 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | South Korea | 6870122686 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 6429105897 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 6429105897 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Egypt | 6007182808 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 234418044359 | US dollars | 62.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Gold, gems and jewellery | 18816473060 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
@@ -352,7 +352,6 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 [^ipu-2016-09-18]: [IPU Parline: Russia, election of 2016-09-18](https://data.ipu.org/parliament/RU/RU-LC01/election/RU-LC01-E20160918) (checked 2026-12-23 by feed:ipu)
 [^ipu-2021-09-19]: [IPU Parline: Russia, election of 2021-09-19](https://data.ipu.org/parliament/RU/RU-LC01/election/RU-LC01-E20210919) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Russia, next expected election](https://data.ipu.org/parliament/RU/RU-LC01/election/RU-LC01-E20260918) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Russia, head of state](https://www.wikidata.org/wiki/Q159#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Russia, head of government](https://www.wikidata.org/wiki/Q159#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: President of Russia](https://en.wikipedia.org/wiki/President_of_Russia) "The current president is Vladimir Putin, who has been the de facto leader of the federation since 1999." (checked 2026-12-23 by agent)
@@ -396,3 +395,4 @@ A federal republic. Vladimir Putin has led it in practice since 1999, including 
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Russia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=RU) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Russia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ151469%20wd%3AQ192187%20wd%3AQ212115%20wd%3AQ210692%20wd%3AQ1021381%20wd%3AQ98842815%20wd%3AQ1958474%20wd%3AQ15332%20wd%3AQ46243%20wd%3AQ4488786%20wd%3AQ1957669%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Russia](https://www.wikidata.org/wiki/Q159) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -169,7 +169,7 @@ A state ruled by a single party and led by three generations of the Kim family.[
 | Imports | partner | Nigeria | 1935624 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Uganda | 1623544 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United States | 1528597 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | CÃ´te d'Ivoire | 535759 | US dollars | 0.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Côte d'Ivoire | 535759 | US dollars | 0.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Austria | 478412 | US dollars | 0.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Poland | 318069 | US dollars | 0.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Spain | 113473 | US dollars | 0.0 | 2024 | [^baci-202601] | feed:trade |
@@ -230,7 +230,6 @@ A state ruled by a single party and led by three generations of the Kim family.[
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, North Korea](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=KP) (checked 2026-12-23 by feed:worldbank)
 [^ipu-2014-03-09]: [IPU Parline: North Korea, election of 2014-03-09](https://data.ipu.org/parliament/KP/KP-LC01/election/KP-LC01-E20140309) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: North Korea, next expected election](https://data.ipu.org/parliament/KP/KP-LC01/election/KP-LC01-E20260315) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: North Korea, head of state](https://www.wikidata.org/wiki/Q423#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: North Korea, head of government](https://www.wikidata.org/wiki/Q423#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Premier)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ7240364%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -252,3 +251,4 @@ A state ruled by a single party and led by three generations of the Kim family.[
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, North Korea](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KP) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, North Korea](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ49623%20wd%3AQ49624%20wd%3AQ49626%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ko%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ko%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: North Korea](https://www.wikidata.org/wiki/Q423) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

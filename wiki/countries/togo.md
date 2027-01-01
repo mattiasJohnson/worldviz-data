@@ -211,7 +211,7 @@ A republic where most executive power lies with the president of the Council of 
 | Exports | partner | Benin | 178474961 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | South Africa | 123674018 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Burkina Faso | 98324673 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 97178108 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 97178108 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Pakistan | 88438134 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Nigeria | 82631887 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Angola | 79399628 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
@@ -230,12 +230,12 @@ A republic where most executive power lies with the president of the Council of 
 | Imports | partner | India | 2709481612 | US dollars | 24.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Nigeria | 576805611 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 446450090 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | China, Hong Kong SAR | 418846390 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Hong Kong | 418846390 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 342380487 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 311386905 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 281148382 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 281148382 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Angola | 246052638 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 236284470 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 236284470 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 4327825663 | US dollars | 38.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 810515701 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cars and other vehicles | 697869667 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
@@ -308,7 +308,6 @@ A republic where most executive power lies with the president of the Council of 
 [^worldbank-energy-use]: [World Bank: Energy use per person, Togo](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=TG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Togo](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=TG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Togo](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TG) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Togo, head of state](https://www.wikidata.org/wiki/Q945#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ28015471%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30100661%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -342,3 +341,4 @@ A republic where most executive power lies with the president of the Council of 
 [^worldbank-internet-use]: [World Bank: Using the internet, Togo](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Togo](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TG) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Togo](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ22080618%20wd%3AQ2151805%20wd%3AQ22080481%20wd%3AQ104844434%20wd%3AQ6926745%20wd%3AQ5255671%20wd%3AQ4732444%20wd%3AQ2838206%20wd%3AQ2985355%20wd%3AQ2800838%20wd%3AQ1514253%20wd%3AQ2996378%20wd%3AQ4677086%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

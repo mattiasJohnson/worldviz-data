@@ -199,15 +199,15 @@ A republic led by a president who is both head of state and head of government.[
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | Switzerland | 1317770972 | US dollars | 79.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 89474096 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 89474096 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 60975737 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Canada | 36700559 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 33319202 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 30263225 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 16540202 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Malaysia | 11561950 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 8182893 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Macao SAR | 6578521 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 8182893 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Macau | 6578521 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Gold, gems and jewellery | 1331813143 | US dollars | 80.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Wood | 94588568 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fish and seafood | 93433325 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
@@ -219,12 +219,12 @@ A republic led by a president who is both head of state and head of government.[
 | Exports | product | Copper | 6310463 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 5028198 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 362753918 | US dollars | 24.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 356986110 | US dollars | 24.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 356986110 | US dollars | 24.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 238235670 | US dollars | 16.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 65480350 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 54588292 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 47451629 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 38653033 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 38653033 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 33134787 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 24771738 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 22060571 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
@@ -296,7 +296,6 @@ A republic led by a president who is both head of state and head of government.[
 [^ipu-2020-05-25]: [IPU Parline: Suriname, election of 2020-05-25](https://data.ipu.org/parliament/SR/SR-LC01/election/SR-LC01-E20200525) (checked 2026-12-23 by feed:ipu)
 [^ipu-2025-05-25]: [IPU Parline: Suriname, election of 2025-05-25](https://data.ipu.org/parliament/SR/SR-LC01/election/SR-LC01-E20250525) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Suriname, next expected election](https://data.ipu.org/parliament/SR/SR-LC01/election/SR-LC01-E20250525) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Suriname, head of state](https://www.wikidata.org/wiki/Q730#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ878254%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Suriname, head of government](https://www.wikidata.org/wiki/Q730#P6) (checked 2026-12-23 by feed:wikidata)
@@ -328,3 +327,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-internet-use]: [World Bank: Using the internet, Suriname](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Suriname](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SR) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Suriname](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ2420320%20wd%3AQ2130965%20wd%3AQ2411463%20wd%3AQ1916205%20wd%3AQ2188402%20wd%3AQ3634106%20wd%3AQ2564279%20wd%3AQ2011736%20wd%3AQ94812020%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22nl%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22nl%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

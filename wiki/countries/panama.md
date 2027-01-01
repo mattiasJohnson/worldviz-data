@@ -255,16 +255,16 @@ A republic led by a president who is both head of state and head of government.[
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 488425931 | US dollars | 13.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 488425931 | US dollars | 13.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Costa Rica | 376143808 | US dollars | 10.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Denmark | 222978354 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 219170352 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 162386231 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 154732500 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 149139809 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 154732500 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 149139809 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Guatemala | 130143192 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Ecuador | 120205321 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Other Asia, nes | 111839433 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 111839433 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Ships | 682235386 | US dollars | 18.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fruit and nuts | 302795135 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fish and seafood | 290737077 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
@@ -276,12 +276,12 @@ A republic led by a president who is both head of state and head of government.[
 | Exports | product | Machinery and computers | 117159679 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Aluminium | 104417681 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 8881707968 | US dollars | 19.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 8748610822 | US dollars | 19.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 8748610822 | US dollars | 19.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Ecuador | 5789534687 | US dollars | 13.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 4487544284 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Colombia | 4317910441 | US dollars | 9.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Spain | 2228448519 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 1463439426 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 1463439426 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 917603386 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Mexico | 731044879 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Peru | 616736406 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
@@ -347,7 +347,6 @@ A republic led by a president who is both head of state and head of government.[
 [^ipu-2019-05-05]: [IPU Parline: Panama, election of 2019-05-05](https://data.ipu.org/parliament/PA/PA-LC01/election/PA-LC01-E20190505) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-05-05]: [IPU Parline: Panama, election of 2024-05-05](https://data.ipu.org/parliament/PA/PA-LC01/election/PA-LC01-E20240505) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Panama, next expected election](https://data.ipu.org/parliament/PA/PA-LC01/election/PA-LC01-E20240505) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Panama, head of state](https://www.wikidata.org/wiki/Q804#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ886965%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Panama, head of government](https://www.wikidata.org/wiki/Q804#P6) (checked 2026-12-23 by feed:wikidata)
@@ -389,3 +388,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Panama](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PA) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Panama](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1630365%20wd%3AQ5255581%20wd%3AQ628468%20wd%3AQ3326718%20wd%3AQ106319619%20wd%3AQ112828175%20wd%3AQ50537343%20wd%3AQ2732443%20wd%3AQ5163060%20wd%3AQ6974101%20wd%3AQ6974827%20wd%3AQ7314627%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Panama](https://www.wikidata.org/wiki/Q804) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

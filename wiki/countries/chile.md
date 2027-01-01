@@ -290,10 +290,10 @@ A republic led by a president who is both head of state and head of government.[
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 37847776880 | US dollars | 37.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 15639074964 | US dollars | 15.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 15639074964 | US dollars | 15.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 8365418743 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Brazil | 5070842226 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 4682973058 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 4682973058 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 2558530889 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 1949337265 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 1859908928 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
@@ -310,7 +310,7 @@ A republic led by a president who is both head of state and head of government.[
 | Exports | product | Drinks | 1699565402 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Meat | 1305285736 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 19893807643 | US dollars | 24.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 15979902548 | US dollars | 19.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 15979902548 | US dollars | 19.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Argentina | 7174623782 | US dollars | 8.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 6987343761 | US dollars | 8.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 3340169972 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
@@ -422,7 +422,6 @@ A republic led by a president who is both head of state and head of government.[
 [^ipu-2021-11-21]: [IPU Parline: Chile, election of 2021-11-21](https://data.ipu.org/parliament/CL/CL-LC01/election/CL-LC01-E20211121) (checked 2026-12-23 by feed:ipu)
 [^ipu-2025-11-16]: [IPU Parline: Chile, election of 2025-11-16](https://data.ipu.org/parliament/CL/CL-LC01/election/CL-LC01-E20251116) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Chile, next expected election](https://data.ipu.org/parliament/CL/CL-LC01/election/CL-LC01-E20251116) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Chile, head of state](https://www.wikidata.org/wiki/Q298#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ466956%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Chile, head of government](https://www.wikidata.org/wiki/Q298#P6) (checked 2026-12-23 by feed:wikidata)
@@ -458,3 +457,4 @@ A republic led by a president who is both head of state and head of government.[
 [^worldbank-internet-use]: [World Bank: Using the internet, Chile](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Chile](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CL) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Chile](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ28469675%20wd%3AQ109623759%20wd%3AQ108046818%20wd%3AQ107012458%20wd%3AQ2354364%20wd%3AQ108165830%20wd%3AQ115130534%20wd%3AQ135898014%20wd%3AQ136226250%20wd%3AQ135898116%20wd%3AQ3027776%20wd%3AQ6974790%20wd%3AQ6540628%20wd%3AQ1759368%20wd%3AQ823648%20wd%3AQ1395049%20wd%3AQ1759292%20wd%3AQ63565503%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

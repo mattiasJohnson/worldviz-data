@@ -169,7 +169,7 @@ A republic where the president holds executive power, advised by a cabinet.[^pow
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 5436785131 | US dollars | 29.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 5436785131 | US dollars | 29.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 2972371789 | US dollars | 16.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 2521123680 | US dollars | 13.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 1231702540 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
@@ -189,14 +189,14 @@ A republic where the president holds executive power, advised by a cabinet.[^pow
 | Exports | product | Sugar | 15191195 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Machinery and computers | 7735818 | US dollars | 0.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fruit and nuts | 6917859 | US dollars | 0.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 1226437912 | US dollars | 30.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 1226437912 | US dollars | 30.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 975707808 | US dollars | 24.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 383371274 | US dollars | 9.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 199606094 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 175581195 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 147724286 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 100997922 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 91710947 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 91710947 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Sweden | 68103693 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Dominican Republic | 64739221 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 1189770256 | US dollars | 29.6 | 2024 | [^baci-202601] | feed:trade |
@@ -258,7 +258,6 @@ A republic where the president holds executive power, advised by a cabinet.[^pow
 [^ipu-2020-03-02]: [IPU Parline: Guyana, election of 2020-03-02](https://data.ipu.org/parliament/GY/GY-LC01/election/GY-LC01-E20200302) (checked 2026-12-23 by feed:ipu)
 [^ipu-2025-09-01]: [IPU Parline: Guyana, election of 2025-09-01](https://data.ipu.org/parliament/GY/GY-LC01/election/GY-LC01-E20250901) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Guyana, next expected election](https://data.ipu.org/parliament/GY/GY-LC01/election/GY-LC01-E20250901) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Guyana, head of state](https://www.wikidata.org/wiki/Q734#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ685925%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Guyana, head of government](https://www.wikidata.org/wiki/Q734#P6) (checked 2026-12-23 by feed:wikidata)
@@ -291,3 +290,4 @@ A republic where the president holds executive power, advised by a cabinet.[^pow
 [^worldbank-literacy]: [World Bank: Adult literacy, Guyana](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=GY) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Guyana](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GY) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Guyana](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GY) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -243,10 +243,10 @@ A country ruled by Min Aung Hlaing since a military coup in February 2021. Min A
 | Exports | partner | India | 1443023841 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 1271784450 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 911909647 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 632619565 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 632619565 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 619856223 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Indonesia | 581184511 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 532702845 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 532702845 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 447423088 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Woven clothes | 3663904385 | US dollars | 18.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 3229772010 | US dollars | 16.2 | 2024 | [^baci-202601] | feed:trade |
@@ -266,7 +266,7 @@ A country ruled by Min Aung Hlaing since a military coup in February 2021. Min A
 | Imports | partner | India | 675950063 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 644953060 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Spain | 343137599 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 342355633 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 342355633 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 322691345 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 5531260544 | US dollars | 26.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 1242057130 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
@@ -320,7 +320,6 @@ A country ruled by Min Aung Hlaing since a military coup in February 2021. Min A
 [^ipu-2015-11-08]: [IPU Parline: Myanmar, election of 2015-11-08](https://data.ipu.org/parliament/MM/MM-LC01/election/MM-LC01-E20151108) (checked 2026-12-23 by feed:ipu)
 [^ipu-2020-11-08]: [IPU Parline: Myanmar, election of 2020-11-08](https://data.ipu.org/parliament/MM/MM-LC01/election/MM-LC01-E20201108) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Myanmar](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/bm.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ887124%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Myanmar, head of government](https://www.wikidata.org/wiki/Q836#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ852152%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -373,3 +372,4 @@ A country ruled by Min Aung Hlaing since a military coup in February 2021. Min A
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Myanmar](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MM) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Myanmar](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ849603%20wd%3AQ1318070%20wd%3AQ12453949%20wd%3AQ17068348%20wd%3AQ7121300%20wd%3AQ19711157%20wd%3AQ21500221%20wd%3AQ21451699%20wd%3AQ6426556%20wd%3AQ21468592%20wd%3AQ13080970%20wd%3AQ98503967%20wd%3AQ102059586%20wd%3AQ135499211%20wd%3AQ102104637%20wd%3AQ574639%20wd%3AQ2464703%20wd%3AQ1062377%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22my%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22my%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Myanmar](https://www.wikidata.org/wiki/Q836) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

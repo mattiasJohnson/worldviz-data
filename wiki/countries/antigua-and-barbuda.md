@@ -143,7 +143,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Exports | partner | Poland | 80739650 | US dollars | 37.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 30638614 | US dollars | 14.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 29813474 | US dollars | 13.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 16847203 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 16847203 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Bahamas | 10161973 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Mauritius | 7763488 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Dominican Republic | 7679958 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
@@ -160,7 +160,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Exports | product | Cereals | 1862374 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Aluminium | 1820062 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil seeds and grains | 1591964 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 492628418 | US dollars | 49.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 492628418 | US dollars | 49.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 112823679 | US dollars | 11.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Poland | 86140132 | US dollars | 8.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 36348558 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
@@ -223,7 +223,6 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^ipu-2023-01-18]: [IPU Parline: Antigua and Barbuda, election of 2023-01-18](https://data.ipu.org/parliament/AG/AG-LC01/election/AG-LC01-E20230118) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-04-30]: [IPU Parline: Antigua and Barbuda, election of 2026-04-30](https://data.ipu.org/parliament/AG/AG-LC01/election/AG-LC01-E20260430) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Antigua and Barbuda, next expected election](https://data.ipu.org/parliament/AG/AG-LC01/election/AG-LC01-E20260430) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Antigua and Barbuda, head of state](https://www.wikidata.org/wiki/Q781#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Monarch)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ26869636%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ20682527%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -249,3 +248,4 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Antigua and Barbuda](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=AG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Antigua and Barbuda](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Antigua and Barbuda](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AG) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

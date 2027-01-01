@@ -210,7 +210,7 @@ A republic where the president is both head of state and head of government.[^po
 | Exports | partner | India | 190817879 | US dollars | 13.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 181025125 | US dollars | 12.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Pakistan | 148786372 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 70895967 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 70895967 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Denmark | 68507884 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Chad | 35394871 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Nigeria | 33955489 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
@@ -229,11 +229,11 @@ A republic where the president is both head of state and head of government.[^po
 | Imports | partner | India | 860643496 | US dollars | 18.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 659983390 | US dollars | 14.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 337160595 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 282244205 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 282244205 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Morocco | 239320919 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Nigeria | 188897164 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Togo | 178474961 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 158306603 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 158306603 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 127311421 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Côte d'Ivoire | 116507212 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cereals | 1014120947 | US dollars | 22.0 | 2024 | [^baci-202601] | feed:trade |
@@ -302,7 +302,6 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-energy-use]: [World Bank: Energy use per person, Benin](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=BJ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Benin](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=BJ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Benin](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=BJ) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Benin, head of state](https://www.wikidata.org/wiki/Q962#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Benin, head of government](https://www.wikidata.org/wiki/Q962#P6) (checked 2026-12-23 by feed:wikidata)
 [^hubert-maga]: [Wikipedia: Hubert Maga](https://en.wikipedia.org/wiki/Hubert_Maga) "President of Dahomey In office August 1, 1960 – October 28, 1963" (checked 2026-12-23 by agent)
@@ -342,3 +341,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Benin](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BJ) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Benin](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ7885823%20wd%3AQ5255784%20wd%3AQ20982187%20wd%3AQ20982217%20wd%3AQ20647991%20wd%3AQ18356539%20wd%3AQ20982147%20wd%3AQ96273366%20wd%3AQ96332854%20wd%3AQ106486443%20wd%3AQ478120%20wd%3AQ4888024%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Benin](https://www.wikidata.org/wiki/Q962) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

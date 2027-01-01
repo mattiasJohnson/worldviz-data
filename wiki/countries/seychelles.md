@@ -166,7 +166,7 @@ A republic where the president is both head of state and head of government.[^po
 | Exports | partner | Spain | 52025590 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 48843936 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 26466796 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 25863457 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 25863457 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Malta | 23386180 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fish and seafood | 295762879 | US dollars | 32.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Prepared meat and fish | 237464946 | US dollars | 26.4 | 2024 | [^baci-202601] | feed:trade |
@@ -250,7 +250,6 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Seychelles](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=SC) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-use]: [World Bank: Energy use per person, Seychelles](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=SC) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Seychelles](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=SC) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Seychelles, head of state](https://www.wikidata.org/wiki/Q1042#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ18463915%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^france-albert-rene]: [Wikipedia: France-Albert René](https://en.wikipedia.org/wiki/France-Albert_Ren%C3%A9) "Prime Minister of Seychelles In office 29 June 1976 – 5 June 1977" (checked 2026-12-23 by agent)
@@ -282,3 +281,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-literacy]: [World Bank: Adult literacy, Seychelles](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=SC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Seychelles](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SC) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Seychelles](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SC) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

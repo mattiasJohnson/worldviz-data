@@ -137,7 +137,7 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 15781800 | US dollars | 39.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 15781800 | US dollars | 39.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Malta | 15404409 | US dollars | 38.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Switzerland | 1257939 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 1191605 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
@@ -157,13 +157,13 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 | Exports | product | Other manufactured goods | 391529 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Live animals | 201279 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Ships | 195896 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 141478240 | US dollars | 48.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 141478240 | US dollars | 48.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 26793076 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 22305635 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 10139300 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 8269034 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Barbados | 7437650 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 7401939 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 7401939 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 7019170 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Canada | 6848605 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 6175675 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
@@ -218,7 +218,6 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 [^ipu-2020-06-05]: [IPU Parline: Saint Kitts and Nevis, election of 2020-06-05](https://data.ipu.org/parliament/KN/KN-LC01/election/KN-LC01-E20200605) (checked 2026-12-23 by feed:ipu)
 [^ipu-2022-08-05]: [IPU Parline: Saint Kitts and Nevis, election of 2022-08-05](https://data.ipu.org/parliament/KN/KN-LC01/election/KN-LC01-E20220805) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Saint Kitts and Nevis, next expected election](https://data.ipu.org/parliament/KN/KN-LC01/election/KN-LC01-E20220805) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Saint Kitts and Nevis, head of state](https://www.wikidata.org/wiki/Q763#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Monarch)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ26869650%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30101336%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -246,3 +245,4 @@ A federation of two islands and a constitutional monarchy, where the prime minis
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Saint Kitts and Nevis](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=KN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Saint Kitts and Nevis](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KN) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Saint Kitts and Nevis](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KN) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -187,7 +187,7 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 | Exports | partner | Uzbekistan | 519868541 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 510469225 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Azerbaijan | 455835738 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 234334939 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 234334939 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Lithuania | 209800323 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Norway | 196637423 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 165588569 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
@@ -204,7 +204,7 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 | Exports | product | Machinery and computers | 184148933 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 6501175477 | US dollars | 39.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Poland | 2358213536 | US dollars | 14.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 1613955645 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 1613955645 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 1571842784 | US dollars | 9.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Lithuania | 1132264138 | US dollars | 6.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 395055965 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
@@ -279,7 +279,6 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 [^ipu-2019-11-17]: [IPU Parline: Belarus, election of 2019-11-17](https://data.ipu.org/parliament/BY/BY-LC01/election/BY-LC01-E20191117) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-02-25]: [IPU Parline: Belarus, election of 2024-02-25](https://data.ipu.org/parliament/BY/BY-LC01/election/BY-LC01-E20240225) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Belarus, next expected election](https://data.ipu.org/parliament/BY/BY-LC01/election/BY-LC01-E20240225) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Belarus](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BY) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Belarus](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BY) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Belarus](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=BY) (checked 2026-12-23 by feed:worldbank)
@@ -330,3 +329,4 @@ An authoritarian state led by President Alexander Lukashenko.[^authoritarian] Th
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Belarus](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BY) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Belarus](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ325413%20wd%3AQ1977920%20wd%3AQ2436636%20wd%3AQ2994036%20wd%3AQ396177%20wd%3AQ174439%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22be%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22be%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Belarus](https://www.wikidata.org/wiki/Q184) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

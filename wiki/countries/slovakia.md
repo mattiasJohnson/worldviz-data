@@ -216,7 +216,7 @@ A republic where the prime minister and cabinet govern.[^power]
 | Exports | partner | Czechia | 12332268968 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Hungary | 9123887639 | US dollars | 7.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 7862594927 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 7421810818 | US dollars | 6.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 7421810818 | US dollars | 6.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 5917887047 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Austria | 5440088618 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 5335866426 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
@@ -237,11 +237,11 @@ A republic where the prime minister and cabinet govern.[^power]
 | Imports | partner | Poland | 10091911659 | US dollars | 8.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Hungary | 7572924414 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 7242647396 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Viet Nam | 4726745591 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 4719358608 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Vietnam | 4726745591 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 4719358608 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Austria | 3983015323 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 3949404395 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 3761855151 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 3761855151 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 21390694260 | US dollars | 18.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cars and other vehicles | 18250984621 | US dollars | 16.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 13639390013 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
@@ -307,7 +307,6 @@ A republic where the prime minister and cabinet govern.[^power]
 [^ipu-2020-02-29]: [IPU Parline: Slovakia, election of 2020-02-29](https://data.ipu.org/parliament/SK/SK-LC01/election/SK-LC01-E20200229) (checked 2026-12-23 by feed:ipu)
 [^ipu-2023-09-30]: [IPU Parline: Slovakia, election of 2023-09-30](https://data.ipu.org/parliament/SK/SK-LC01/election/SK-LC01-E20230930) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Slovakia, next expected election](https://data.ipu.org/parliament/SK/SK-LC01/election/SK-LC01-E20230930) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Slovakia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SK) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Slovakia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=SK) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Slovakia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=SK) (checked 2026-12-23 by feed:worldbank)
@@ -355,3 +354,4 @@ A republic where the prime minister and cabinet govern.[^power]
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Slovakia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SK) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Slovakia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ821929%20wd%3AQ220847%20wd%3AQ221480%20wd%3AQ2532168%20wd%3AQ48844389%20wd%3AQ96754424%20wd%3AQ904070%20wd%3AQ828392%20wd%3AQ372043%20wd%3AQ1519778%20wd%3AQ837296%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22sk%22%2C%20%22hu%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22sk%22%2C%20%22hu%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Slovakia](https://www.wikidata.org/wiki/Q214) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

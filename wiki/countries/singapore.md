@@ -177,15 +177,15 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | China, Hong Kong SAR | 51358534568 | US dollars | 15.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 51358534568 | US dollars | 15.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 41668103821 | US dollars | 12.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Malaysia | 35479073122 | US dollars | 10.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 28145244262 | US dollars | 8.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 28145244262 | US dollars | 8.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Indonesia | 22062690179 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Vietnam | 17048857213 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 11009169102 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 11009169102 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Australia | 10728303564 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Other Asia, nes | 10113018268 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 10113018268 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 9139078989 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 101560600419 | US dollars | 30.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 58888112181 | US dollars | 17.8 | 2024 | [^baci-202601] | feed:trade |
@@ -198,10 +198,10 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 | Exports | product | Other chemicals | 6339129589 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Other prepared food | 5673593234 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 57728157799 | US dollars | 13.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 53070169629 | US dollars | 12.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 53070169629 | US dollars | 12.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 51926956261 | US dollars | 12.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 42377664767 | US dollars | 9.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 23226085650 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 42377664767 | US dollars | 9.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 23226085650 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 20100558048 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 14804686370 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 13245633941 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
@@ -268,7 +268,6 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 [^ipu-2025-05-03]: [IPU Parline: Singapore, election of 2025-05-03](https://data.ipu.org/parliament/SG/SG-LC01/election/SG-LC01-E20250503) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Singapore, next expected election](https://data.ipu.org/parliament/SG/SG-LC01/election/SG-LC01-E20250503) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Singapore](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/sn.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Singapore, head of state](https://www.wikidata.org/wiki/Q334#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ39021%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Singapore, head of government](https://www.wikidata.org/wiki/Q334#P6) (checked 2026-12-23 by feed:wikidata)
@@ -304,3 +303,4 @@ A republic where the cabinet, led by the prime minister, holds most executive po
 [^worldbank-internet-use]: [World Bank: Using the internet, Singapore](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Singapore](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SG) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Singapore](https://www.wikidata.org/wiki/Q334) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

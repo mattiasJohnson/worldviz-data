@@ -166,7 +166,7 @@ A republic where the cabinet governs, led by the prime minister.[^power]
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 3440536975 | US dollars | 31.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 3440536975 | US dollars | 31.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 862998699 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Chile | 521586848 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 517849758 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
@@ -186,7 +186,7 @@ A republic where the cabinet governs, led by the prime minister.[^power]
 | Exports | product | Baked goods and cereal foods | 34198514 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Paper | 32048756 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Ores | 29767044 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 2686741042 | US dollars | 44.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 2686741042 | US dollars | 44.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 644036723 | US dollars | 10.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 387484225 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 351540553 | US dollars | 5.8 | 2024 | [^baci-202601] | feed:trade |
@@ -195,7 +195,7 @@ A republic where the cabinet governs, led by the prime minister.[^power]
 | Imports | partner | Germany | 124464415 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 115812916 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 102149314 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 96939225 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 96939225 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 1441487015 | US dollars | 23.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 693735520 | US dollars | 11.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cars and other vehicles | 489101354 | US dollars | 8.0 | 2024 | [^baci-202601] | feed:trade |
@@ -265,7 +265,6 @@ A republic where the cabinet governs, led by the prime minister.[^power]
 [^ipu-2020-08-10]: [IPU Parline: Trinidad and Tobago, election of 2020-08-10](https://data.ipu.org/parliament/TT/TT-LC01/election/TT-LC01-E20200810) (checked 2026-12-23 by feed:ipu)
 [^ipu-2025-04-28]: [IPU Parline: Trinidad and Tobago, election of 2025-04-28](https://data.ipu.org/parliament/TT/TT-LC01/election/TT-LC01-E20250428) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Trinidad and Tobago, next expected election](https://data.ipu.org/parliament/TT/TT-LC01/election/TT-LC01-E20250428) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Trinidad and Tobago, head of state](https://www.wikidata.org/wiki/Q754#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ2522739%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Trinidad and Tobago, head of government](https://www.wikidata.org/wiki/Q754#P6) (checked 2026-12-23 by feed:wikidata)
@@ -299,3 +298,4 @@ A republic where the cabinet governs, led by the prime minister.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Trinidad and Tobago](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=TT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Trinidad and Tobago](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Trinidad and Tobago](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TT) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

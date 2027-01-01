@@ -229,12 +229,12 @@ A federal republic where the prime minister heads the government, which holds ex
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 409299720 | US dollars | 12.8 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 409207241 | US dollars | 12.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 409207241 | US dollars | 12.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Saudi Arabia | 376338722 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 249761089 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 214320316 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 129619549 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 125901501 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 125901501 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 117188167 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 113215029 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Kenya | 99569534 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
@@ -251,11 +251,11 @@ A federal republic where the prime minister heads the government, which holds ex
 | Imports | partner | China | 3142043611 | US dollars | 43.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 747720436 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 443274541 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 385922158 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 385922158 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 379618130 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 190323276 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 190323276 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 173995478 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 147716658 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 147716658 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 139400548 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 136423456 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 1751371404 | US dollars | 24.2 | 2024 | [^baci-202601] | feed:trade |
@@ -331,7 +331,6 @@ A federal republic where the prime minister heads the government, which holds ex
 [^worldbank-energy-use]: [World Bank: Energy use per person, Ethiopia](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=ET) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Ethiopia](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=ET) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Ethiopia](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=ET) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Ethiopia, head of state](https://www.wikidata.org/wiki/Q115#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3409186%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Ethiopia, head of government](https://www.wikidata.org/wiki/Q115#P6) (checked 2026-12-23 by feed:wikidata)
@@ -375,3 +374,4 @@ A federal republic where the prime minister heads the government, which holds ex
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Ethiopia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ET) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Ethiopia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1145280%20wd%3AQ382122%20wd%3AQ78108696%20wd%3AQ627213%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22am%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22am%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Ethiopia](https://www.wikidata.org/wiki/Q115) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -177,7 +177,7 @@ A monarchy where the prime minister leads the government, which holds executive 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | South Africa | 466687074 | US dollars | 42.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 254782284 | US dollars | 23.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 254782284 | US dollars | 23.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Belgium | 240840746 | US dollars | 21.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 45596242 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 29328439 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
@@ -198,14 +198,14 @@ A monarchy where the prime minister leads the government, which holds executive 
 | Exports | product | Flour, malt and starch | 22862858 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | South Africa | 1490688577 | US dollars | 78.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 203687067 | US dollars | 10.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 61439983 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 61439983 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 27939677 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 19450843 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Mozambique | 10789783 | US dollars | 0.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Zambia | 9810418 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | China, Hong Kong SAR | 9268857 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Hong Kong | 9268857 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Botswana | 8915105 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 8593715 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 8593715 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 284888709 | US dollars | 14.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 155361946 | US dollars | 8.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 115958296 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
@@ -266,7 +266,6 @@ A monarchy where the prime minister leads the government, which holds executive 
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Lesotho](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=LS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-use]: [World Bank: Energy use per person, Lesotho](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=LS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Lesotho](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=LS) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Lesotho, head of state](https://www.wikidata.org/wiki/Q1013#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (King)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ41542585%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Lesotho, head of government](https://www.wikidata.org/wiki/Q1013#P6) (checked 2026-12-23 by feed:wikidata)
@@ -302,3 +301,4 @@ A monarchy where the prime minister leads the government, which holds executive 
 [^worldbank-literacy]: [World Bank: Adult literacy, Lesotho](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=LS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Lesotho](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Lesotho](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LS) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

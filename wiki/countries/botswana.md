@@ -171,12 +171,12 @@ A republic where the president is both head of state and head of government.[^po
 | Exports | partner | China | 768616090 | US dollars | 18.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Belgium | 725114451 | US dollars | 17.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | South Africa | 486561615 | US dollars | 11.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 413685363 | US dollars | 9.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 413685363 | US dollars | 9.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Israel | 149830000 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 68819344 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 68819344 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 50204696 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Zimbabwe | 44646745 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Other Asia, nes | 40251640 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 40251640 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Gold, gems and jewellery | 2752960177 | US dollars | 66.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Ores | 821820405 | US dollars | 19.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 163098494 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
@@ -193,7 +193,7 @@ A republic where the president is both head of state and head of government.[^po
 | Imports | partner | Canada | 192164384 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 158738470 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Zambia | 128270161 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 69703716 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 69703716 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 68067817 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 42588225 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Zimbabwe | 39103299 | US dollars | 0.6 | 2024 | [^baci-202601] | feed:trade |
@@ -261,7 +261,6 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-energy-use]: [World Bank: Energy use per person, Botswana](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=BW) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Botswana](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=BW) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Botswana](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=BW) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Botswana, head of state](https://www.wikidata.org/wiki/Q963#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ866725%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Botswana, head of government](https://www.wikidata.org/wiki/Q963#P6) (checked 2026-12-23 by feed:wikidata)
@@ -293,3 +292,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-literacy]: [World Bank: Adult literacy, Botswana](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Botswana](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Botswana](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BW) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

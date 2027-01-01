@@ -153,11 +153,11 @@ A republic where the prime minister leads the government.[^power]
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | Bahamas | 4243306 | US dollars | 14.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 4204845 | US dollars | 14.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 4204845 | US dollars | 14.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Saudi Arabia | 3372877 | US dollars | 11.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 2806824 | US dollars | 9.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 1928060 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 1652456 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 1652456 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 1112746 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Indonesia | 1037224 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 1007000 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
@@ -172,10 +172,10 @@ A republic where the prime minister leads the government.[^power]
 | Exports | product | Machinery and computers | 1182645 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Tobacco | 922307 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fruit and nuts | 630764 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 55081281 | US dollars | 22.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 55081281 | US dollars | 22.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 44620781 | US dollars | 18.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 33140403 | US dollars | 13.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 18769473 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 18769473 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Egypt | 12026912 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 7351000 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 5838905 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
@@ -244,7 +244,6 @@ A republic where the prime minister leads the government.[^power]
 [^ipu-2022-12-06]: [IPU Parline: Dominica, election of 2022-12-06](https://data.ipu.org/parliament/DM/DM-LC01/election/DM-LC01-E20221206) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-12-16]: [IPU Parline: Dominica, election of 2026-12-16](https://data.ipu.org/parliament/DM/DM-LC01/election/DM-LC01-E20261216) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Dominica, next expected election](https://data.ipu.org/parliament/DM/DM-LC01/election/DM-LC01-E20261216) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Dominica, head of state](https://www.wikidata.org/wiki/Q784#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Dominica, head of government](https://www.wikidata.org/wiki/Q784#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1756747%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -270,3 +269,4 @@ A republic where the prime minister leads the government.[^power]
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Dominica](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=DM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Dominica](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=DM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Dominica](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=DM) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

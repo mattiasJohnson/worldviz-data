@@ -201,10 +201,10 @@ A republic where the president is both head of state and head of government.[^po
 | Exports | partner | India | 82405302 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | South Africa | 63664991 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 54279613 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 53351849 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 53351849 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Zimbabwe | 50649327 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Egypt | 48181676 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 39537251 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 39537251 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 36396928 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 35925084 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Tobacco | 578038322 | US dollars | 57.7 | 2024 | [^baci-202601] | feed:trade |
@@ -289,7 +289,6 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-under-15]: [World Bank: Aged under 15, Malawi](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=MW) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-fertility]: [World Bank: Births per woman, Malawi](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=MW) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Malawi](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=MW) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15921529%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ4381726%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^lazarus-chakwera]: [Wikipedia: Lazarus Chakwera](https://en.wikipedia.org/wiki/Lazarus_Chakwera) "President of Malawi In office 28 June 2020 – 4 October 2025" (checked 2026-12-23 by agent)
@@ -323,3 +322,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-internet-use]: [World Bank: Using the internet, Malawi](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Malawi](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MW) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Malawi](https://www.wikidata.org/wiki/Q1020) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

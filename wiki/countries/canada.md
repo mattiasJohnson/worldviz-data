@@ -249,7 +249,7 @@ A federal monarchy where the prime minister governs.[^power]
 | Imports | partner | Germany | 14545170893 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 13983720484 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | South Korea | 11053122041 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Viet Nam | 10351380767 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Vietnam | 10351380767 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 7359224389 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 7212429324 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 6454465861 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
@@ -344,7 +344,6 @@ A federal monarchy where the prime minister governs.[^power]
 [^ipu-2021-09-20]: [IPU Parline: Canada, election of 2021-09-20](https://data.ipu.org/parliament/CA/CA-LC01/election/CA-LC01-E20210920) (checked 2026-12-23 by feed:ipu)
 [^ipu-2025-04-28]: [IPU Parline: Canada, election of 2025-04-28](https://data.ipu.org/parliament/CA/CA-LC01/election/CA-LC01-E20250428) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Canada, next expected election](https://data.ipu.org/parliament/CA/CA-LC01/election/CA-LC01-E20250428) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Canada, head of state](https://www.wikidata.org/wiki/Q16#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Canada, head of government](https://www.wikidata.org/wiki/Q16#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Canada](https://en.wikipedia.org/wiki/Prime_Minister_of_Canada) "meaning the prime minister effectively carries out those duties ascribed to the sovereign or governor general, leaving the latter to act in predominantly ceremonial fashions" (checked 2026-12-23 by agent)
@@ -376,3 +375,4 @@ A federal monarchy where the prime minister governs.[^power]
 [^worldbank-internet-use]: [World Bank: Using the internet, Canada](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Canada](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CA) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Canada](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ138345%20wd%3AQ488523%20wd%3AQ130765%20wd%3AQ691730%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

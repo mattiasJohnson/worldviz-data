@@ -204,15 +204,15 @@ A republic where the president holds executive power and is both head of state a
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 17107554450 | US dollars | 17.8 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 14224823916 | US dollars | 14.8 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 11529407323 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 14224823916 | US dollars | 14.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 11529407323 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 9930075695 | US dollars | 10.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 4414959558 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 4414959558 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 4249402425 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Singapore | 4120541317 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 3246486880 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Mexico | 2642227993 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Other Asia, nes | 2466939949 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 2466939949 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 46602294977 | US dollars | 48.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Machinery and computers | 14128778389 | US dollars | 14.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Gold, gems and jewellery | 4058316955 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
@@ -226,13 +226,13 @@ A republic where the president holds executive power and is both head of state a
 | Imports | partner | China | 39404979892 | US dollars | 27.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 11597543451 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 10451044463 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 10230319563 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 8858964198 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 10230319563 | US dollars | 7.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 8858964198 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 8305564004 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 6258157857 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 6255051506 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Vietnam | 5724323971 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 4349699123 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 4349699123 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 28064587684 | US dollars | 19.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 19666398980 | US dollars | 13.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 12209507570 | US dollars | 8.6 | 2024 | [^baci-202601] | feed:trade |
@@ -316,7 +316,6 @@ A republic where the president holds executive power and is both head of state a
 [^ipu-next]: [IPU Parline: Philippines, next expected election](https://data.ipu.org/parliament/PH/PH-LC01/election/PH-LC01-E20250512) (checked 2026-12-23 by feed:ipu)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^factbook]: [CIA World Factbook, final edition: Philippines](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/rp.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Philippines, head of state](https://www.wikidata.org/wiki/Q928#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Philippines, head of government](https://www.wikidata.org/wiki/Q928#P6) (checked 2026-12-23 by feed:wikidata)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
@@ -351,3 +350,4 @@ A republic where the president holds executive power and is both head of state a
 [^worldbank-internet-use]: [World Bank: Using the internet, Philippines](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Philippines](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PH) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Philippines](https://www.wikidata.org/wiki/Q928) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -151,7 +151,7 @@ A republic where the president is both head of state and head of government.[^po
 | Exports | partner | Japan | 9125518 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 1314953 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 839007 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 801936 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 801936 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Ukraine | 795394 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Switzerland | 432734 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 304224 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
@@ -168,10 +168,10 @@ A republic where the president is both head of state and head of government.[^po
 | Imports | partner | Uganda | 490069618 | US dollars | 43.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Kenya | 219817285 | US dollars | 19.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 166173531 | US dollars | 14.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 57389239 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 57389239 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 30504219 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 25386182 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 21905557 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 21905557 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malta | 15559569 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Egypt | 12573781 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Tanzania | 10055885 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
@@ -233,7 +233,6 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-energy-use]: [World Bank: Energy use per person, South Sudan](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=SS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, South Sudan](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=SS) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, South Sudan](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=SS) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^salva-kiir]: [Wikipedia: Salva Kiir Mayardit](https://en.wikipedia.org/wiki/Salva_Kiir_Mayardit) "President of South Sudan Incumbent Assumed office 9 July 2011" (checked 2026-12-23 by agent)
 [^power]: [Wikipedia: President of South Sudan](https://en.wikipedia.org/wiki/President_of_South_Sudan) "is the head of state and head of government of South Sudan" (checked 2026-12-23 by agent)
 [^election-president]: [Wikipedia: List of next general elections](https://en.wikipedia.org/wiki/List_of_next_general_elections) "Legislative election Presidential election ... Term Last Next Term Last Next ... South Sudan 4 — N/a 11 Feb 2027 4 — N/a 11 Feb 2027" (checked 2026-12-23 by agent)
@@ -258,3 +257,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, South Sudan](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=SS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, South Sudan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, South Sudan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SS) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

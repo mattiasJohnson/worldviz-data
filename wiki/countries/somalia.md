@@ -204,7 +204,7 @@ A federal republic where the president is head of state, commands the armed forc
 | Exports | partner | Saudi Arabia | 352157274 | US dollars | 69.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 34712956 | US dollars | 6.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Qatar | 22417898 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 21180011 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 21180011 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Bahrain | 16089936 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Kuwait | 10534335 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 7307840 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
@@ -223,14 +223,14 @@ A federal republic where the president is head of state, commands the armed forc
 | Exports | product | Electronics and electrical equipment | 4491883 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 968414410 | US dollars | 30.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 803324929 | US dollars | 25.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 356187907 | US dollars | 11.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 356187907 | US dollars | 11.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 154092422 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Kenya | 129803205 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Egypt | 122919925 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 98530691 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 96885582 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Pakistan | 90574241 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 39175935 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 39175935 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Sugar | 450359755 | US dollars | 14.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cereals | 302349537 | US dollars | 9.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 165601032 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
@@ -285,7 +285,6 @@ A federal republic where the president is head of state, commands the armed forc
 [^worldbank-under-15]: [World Bank: Aged under 15, Somalia](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=SO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-fertility]: [World Bank: Births per woman, Somalia](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=SO) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Somalia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=SO) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Somalia, head of state](https://www.wikidata.org/wiki/Q1045#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ19364214%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Somalia, head of government](https://www.wikidata.org/wiki/Q1045#P6) (checked 2026-12-23 by feed:wikidata)
@@ -316,3 +315,4 @@ A federal republic where the president is head of state, commands the armed forc
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Somalia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SO) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Somalia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1458148%20wd%3AQ619530%20wd%3AQ946770%20wd%3AQ332065%20wd%3AQ2054264%20wd%3AQ7690301%20wd%3AQ2005674%20wd%3AQ134450%20wd%3AQ60775601%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22so%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22so%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Somalia](https://www.wikidata.org/wiki/Q1045) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

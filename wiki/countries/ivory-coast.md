@@ -207,12 +207,12 @@ A republic with strong executive power in the hands of its president.[^power]
 | Exports | partner | Netherlands | 2738954091 | US dollars | 10.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Mali | 1669188129 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 1312651278 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 1204598640 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 1204598640 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 1001245235 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 940670461 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Malaysia | 923798914 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Burkina Faso | 833594411 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Viet Nam | 830663721 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Vietnam | 830663721 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Cocoa | 9112512572 | US dollars | 35.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Gold, gems and jewellery | 5862554857 | US dollars | 22.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 3380308921 | US dollars | 13.0 | 2024 | [^baci-202601] | feed:trade |
@@ -228,11 +228,11 @@ A republic with strong executive power in the hands of its president.[^power]
 | Imports | partner | France | 1301426532 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 884912011 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 879599204 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 799261097 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 799261097 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Morocco | 514143831 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 447991589 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 441875009 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Viet Nam | 413005593 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 441875009 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Vietnam | 413005593 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 4454545557 | US dollars | 24.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 1675099860 | US dollars | 9.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cereals | 1372078350 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
@@ -310,7 +310,6 @@ A republic with strong executive power in the hands of its president.[^power]
 [^worldbank-energy-use]: [World Bank: Energy use per person, Côte d'Ivoire](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=CI) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Côte d'Ivoire](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=CI) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Côte d'Ivoire](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=CI) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Côte d'Ivoire, head of state](https://www.wikidata.org/wiki/Q1008#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3409195%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Côte d'Ivoire, head of government](https://www.wikidata.org/wiki/Q1008#P6) (checked 2026-12-23 by feed:wikidata)
@@ -350,3 +349,4 @@ A republic with strong executive power in the hands of its president.[^power]
 [^worldbank-internet-use]: [World Bank: Using the internet, Côte d'Ivoire](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CI) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Côte d'Ivoire](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CI) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Côte d'Ivoire](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ3550425%20wd%3AQ142200247%20wd%3AQ1455532%20wd%3AQ109023679%20wd%3AQ2723943%20wd%3AQ1669673%20wd%3AQ2132038%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

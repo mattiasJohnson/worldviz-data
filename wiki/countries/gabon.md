@@ -215,7 +215,7 @@ A republic where the president leads the government. The office of prime ministe
 | Exports | partner | Italy | 341938525 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 256126328 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 226331237 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 178779281 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 178779281 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 5439397353 | US dollars | 67.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Ores | 1686948316 | US dollars | 21.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Wood | 713995947 | US dollars | 8.9 | 2024 | [^baci-202601] | feed:trade |
@@ -228,9 +228,9 @@ A republic where the president leads the government. The office of prime ministe
 | Exports | product | Other chemicals | 3414280 | US dollars | 0.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 720644399 | US dollars | 27.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 603660939 | US dollars | 22.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 144857758 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 144857758 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 112374334 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 95523055 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 95523055 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 90672021 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 87935415 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 78974522 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
@@ -313,7 +313,6 @@ A republic where the president leads the government. The office of prime ministe
 [^worldbank-energy-use]: [World Bank: Energy use per person, Gabon](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=GA) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Gabon](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=GA) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Gabon](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=GA) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Gabon, head of state](https://www.wikidata.org/wiki/Q1000#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ19109718%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Gabon, head of government](https://www.wikidata.org/wiki/Q1000#P6) (checked 2026-12-23 by feed:wikidata)
@@ -349,3 +348,4 @@ A republic where the president leads the government. The office of prime ministe
 [^worldbank-internet-use]: [World Bank: Using the internet, Gabon](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GA) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Gabon](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GA) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Gabon](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1762536%20wd%3AQ3419915%20wd%3AQ2945546%20wd%3AQ22074584%20wd%3AQ60750915%20wd%3AQ22080862%20wd%3AQ134311805%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

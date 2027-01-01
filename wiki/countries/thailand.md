@@ -315,7 +315,7 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 63574782753 | US dollars | 18.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 63574782753 | US dollars | 18.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 41889639951 | US dollars | 12.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 23971377080 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Australia | 13827702205 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
@@ -323,7 +323,7 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 | Exports | partner | Malaysia | 12719196630 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 12463003316 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Vietnam | 11760220390 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 10987976665 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 10987976665 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Indonesia | 9811595978 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 65870702646 | US dollars | 19.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Machinery and computers | 61321423775 | US dollars | 18.0 | 2024 | [^baci-202601] | feed:trade |
@@ -337,12 +337,12 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 | Exports | product | Fruit and nuts | 6845079894 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 83758317214 | US dollars | 28.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 27105133776 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 18743573175 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 18743573175 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Arab Emirates | 17361834942 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 14225614392 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 14225614392 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 13697422377 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Vietnam | 9145939743 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 8512446010 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 8512446010 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 8316447170 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 7219833474 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 56920460323 | US dollars | 19.5 | 2024 | [^baci-202601] | feed:trade |
@@ -411,7 +411,6 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 [^ipu-next]: [IPU Parline: Thailand, next expected election](https://data.ipu.org/parliament/TH/TH-LC01/election/TH-LC01-E20260208) (checked 2026-12-23 by feed:ipu)
 [^usgs-minerals]: [USGS Mineral Commodity Summaries 2026, as one table](https://github.com/datasets/world-mineral-production/blob/main/data/mineral-statistics.csv) (checked 2026-12-23 by feed:minerals)
 [^factbook]: [CIA World Factbook, final edition: Thailand](https://github.com/factbook/factbook.json/blob/master/east-n-southeast-asia/th.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Thailand, head of state](https://www.wikidata.org/wiki/Q869#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (King)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ27330121%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ12376089%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -454,3 +453,4 @@ A constitutional monarchy with a prime minister as head of government.[^power] U
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Thailand](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TH) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Thailand](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1142913%20wd%3AQ55077745%20wd%3AQ50549434%20wd%3AQ1186248%20wd%3AQ855111%20wd%3AQ25543333%20wd%3AQ4924582%20wd%3AQ61365249%20wd%3AQ61367788%20wd%3AQ1000840%20wd%3AQ66490579%20wd%3AQ54936062%20wd%3AQ61365639%20wd%3AQ56500339%20wd%3AQ13017212%20wd%3AQ61364991%20wd%3AQ87647572%20wd%3AQ115864566%20wd%3AQ113907886%20wd%3AQ118582837%20wd%3AQ129187871%20wd%3AQ128605255%20wd%3AQ131747756%20wd%3AQ118582967%20wd%3AQ1127720%20wd%3AQ1067749%20wd%3AQ13017226%20wd%3AQ1568845%20wd%3AQ112051%20wd%3AQ13017228%20wd%3AQ1127730%20wd%3AQ1127756%20wd%3AQ1542181%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22th%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22th%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Thailand](https://www.wikidata.org/wiki/Q869) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

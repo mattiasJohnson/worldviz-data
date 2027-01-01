@@ -190,7 +190,7 @@ In practice a one-party state, governed by the Rwandan Patriotic Front and its l
 | Exports | partner | Poland | 50228284 | US dollars | 8.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 38450770 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Pakistan | 33322909 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 30304245 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 30304245 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Malaysia | 29240651 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 25551577 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Kenya | 24869751 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
@@ -210,10 +210,10 @@ In practice a one-party state, governed by the Rwandan Patriotic Front and its l
 | Imports | partner | Uganda | 269282417 | US dollars | 12.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Tanzania | 163777079 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 100612684 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 85410109 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 85410109 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 71214374 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 70202871 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | China, Hong Kong SAR | 63359237 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Hong Kong | 63359237 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Egypt | 48977078 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 260299022 | US dollars | 12.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cars and other vehicles | 159779368 | US dollars | 7.6 | 2024 | [^baci-202601] | feed:trade |
@@ -289,7 +289,6 @@ In practice a one-party state, governed by the Rwandan Patriotic Front and its l
 [^worldbank-energy-use]: [World Bank: Energy use per person, Rwanda](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=RW) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Rwanda](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=RW) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Rwanda](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=RW) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Rwanda, head of state](https://www.wikidata.org/wiki/Q1037#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ12374379%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Rwanda, head of government](https://www.wikidata.org/wiki/Q1037#P6) (checked 2026-12-23 by feed:wikidata)
@@ -324,3 +323,4 @@ In practice a one-party state, governed by the Rwandan Patriotic Front and its l
 [^worldbank-literacy]: [World Bank: Adult literacy, Rwanda](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=RW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Rwanda](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=RW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Rwanda](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=RW) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

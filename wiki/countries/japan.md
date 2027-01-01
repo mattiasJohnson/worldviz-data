@@ -360,7 +360,7 @@ A monarchy where the prime minister holds executive power under the constitution
 | Exports | partner | China | 124174046699 | US dollars | 17.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Taiwan | 44990863539 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | South Korea | 41218783901 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 35388635482 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 35388635482 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 27105133776 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Singapore | 20100558048 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 19559065548 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
@@ -383,7 +383,7 @@ A monarchy where the prime minister holds executive power under the constitution
 | Imports | partner | South Korea | 29977090340 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Saudi Arabia | 29847694348 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Taiwan | 27825464090 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Viet Nam | 26477206242 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Vietnam | 26477206242 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 23971377080 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 22187591509 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 166527369787 | US dollars | 23.3 | 2024 | [^baci-202601] | feed:trade |
@@ -466,7 +466,6 @@ A monarchy where the prime minister holds executive power under the constitution
 [^ipu-2024-10-27]: [IPU Parline: Japan, election of 2024-10-27](https://data.ipu.org/parliament/JP/JP-LC01/election/JP-LC01-E20241027) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-02-08]: [IPU Parline: Japan, election of 2026-02-08](https://data.ipu.org/parliament/JP/JP-LC01/election/JP-LC01-E20260208) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Japan, next expected election](https://data.ipu.org/parliament/JP/JP-LC01/election/JP-LC01-E20260208) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Japan, head of state](https://www.wikidata.org/wiki/Q17#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Emperor)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ208233%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Japan, head of government](https://www.wikidata.org/wiki/Q17#P6) (checked 2026-12-23 by feed:wikidata)
@@ -500,3 +499,4 @@ A monarchy where the prime minister holds executive power under the constitution
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Japan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=JP) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Japan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ232595%20wd%3AQ99233271%20wd%3AQ41040535%20wd%3AQ1061354%20wd%3AQ641600%20wd%3AQ21499745%20wd%3AQ835109%20wd%3AQ99527550%20wd%3AQ113009668%20wd%3AQ122639399%20wd%3AQ137787102%20wd%3AQ134414127%20wd%3AQ137873854%20wd%3AQ705368%20wd%3AQ2915687%20wd%3AQ2915056%20wd%3AQ530365%20wd%3AQ714797%20wd%3AQ571956%20wd%3AQ1144146%20wd%3AQ1403968%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ja%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ja%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Japan](https://www.wikidata.org/wiki/Q17) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

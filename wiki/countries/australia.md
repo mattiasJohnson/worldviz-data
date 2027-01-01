@@ -281,7 +281,7 @@ A federal monarchy where the prime minister governs.[^power]
 | Imports | partner | Germany | 12295952049 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 11322609390 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 10728303564 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Viet Nam | 7872225780 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Vietnam | 7872225780 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 7729436663 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cars and other vehicles | 42776117829 | US dollars | 14.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 40100299483 | US dollars | 14.0 | 2024 | [^baci-202601] | feed:trade |
@@ -376,7 +376,6 @@ A federal monarchy where the prime minister governs.[^power]
 [^ipu-2022-05-21]: [IPU Parline: Australia, election of 2022-05-21](https://data.ipu.org/parliament/AU/AU-LC01/election/AU-LC01-E20220521) (checked 2026-12-23 by feed:ipu)
 [^ipu-2025-05-03]: [IPU Parline: Australia, election of 2025-05-03](https://data.ipu.org/parliament/AU/AU-LC01/election/AU-LC01-E20250503) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Australia, next expected election](https://data.ipu.org/parliament/AU/AU-LC01/election/AU-LC01-E20250503) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Australia, head of state](https://www.wikidata.org/wiki/Q408#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Australia, head of government](https://www.wikidata.org/wiki/Q408#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Government of Australia](https://en.wikipedia.org/wiki/Government_of_Australia) "The prime minister is the head of the federal government and is a role which exists by constitutional convention, rather than by law." (checked 2026-12-23 by agent)
@@ -405,3 +404,4 @@ A federal monarchy where the prime minister governs.[^power]
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Australia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=AU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Australia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AU) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Australia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AU) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

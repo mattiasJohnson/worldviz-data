@@ -148,10 +148,10 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 122122614 | US dollars | 28.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 122122614 | US dollars | 28.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 71523016 | US dollars | 16.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 39741333 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | CÃ´te d'Ivoire | 24322479 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Côte d'Ivoire | 24322479 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Trinidad and Tobago | 18524550 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Honduras | 14898528 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Guatemala | 14437091 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
@@ -168,7 +168,7 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Exports | product | Electronics and electrical equipment | 7455916 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Drinks | 6705432 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Live animals | 6027446 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 678431405 | US dollars | 40.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 678431405 | US dollars | 40.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 287036731 | US dollars | 17.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Guatemala | 152902793 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Mexico | 148996113 | US dollars | 9.0 | 2024 | [^baci-202601] | feed:trade |
@@ -237,7 +237,6 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^ipu-2020-11-11]: [IPU Parline: Belize, election of 2020-11-11](https://data.ipu.org/parliament/BZ/BZ-LC01/election/BZ-LC01-E20201111) (checked 2026-12-23 by feed:ipu)
 [^ipu-2025-03-12]: [IPU Parline: Belize, election of 2025-03-12](https://data.ipu.org/parliament/BZ/BZ-LC01/election/BZ-LC01-E20250312) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Belize, next expected election](https://data.ipu.org/parliament/BZ/BZ-LC01/election/BZ-LC01-E20250312) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Belize, head of state](https://www.wikidata.org/wiki/Q242#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Belize, head of government](https://www.wikidata.org/wiki/Q242#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Politics of Belize](https://en.wikipedia.org/wiki/Politics_of_Belize) "the prime minister is the head of government ... Executive power is exercised by the government." (checked 2026-12-23 by agent)
@@ -265,3 +264,4 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Belize](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BZ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Belize](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BZ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Belize](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BZ) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

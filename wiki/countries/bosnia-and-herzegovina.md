@@ -270,7 +270,7 @@ A republic with three presidents, one Bosniak, one Croat and one Serb, who take 
 | Imports | partner | Germany | 1786888033 | US dollars | 10.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 1502564703 | US dollars | 9.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Croatia | 1429309449 | US dollars | 8.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 921219168 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 921219168 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Slovenia | 707812720 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Austria | 623064127 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Poland | 527811910 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
@@ -326,7 +326,6 @@ A republic with three presidents, one Bosniak, one Croat and one Serb, who take 
 [^ipu-2022-10-02]: [IPU Parline: Bosnia and Herzegovina, election of 2022-10-02](https://data.ipu.org/parliament/BA/BA-LC01/election/BA-LC01-E20221002) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-10-04]: [IPU Parline: Bosnia and Herzegovina, election of 2026-10-04](https://data.ipu.org/parliament/BA/BA-LC01/election/BA-LC01-E20261004) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Bosnia and Herzegovina, next expected election](https://data.ipu.org/parliament/BA/BA-LC01/election/BA-LC01-E20261004) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Bosnia and Herzegovina](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BA) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Bosnia and Herzegovina](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BA) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Bosnia and Herzegovina](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=BA) (checked 2026-12-23 by feed:worldbank)
@@ -377,3 +376,4 @@ A republic with three presidents, one Bosniak, one Croat and one Serb, who take 
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Bosnia and Herzegovina](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BA) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Bosnia and Herzegovina](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1132677%20wd%3AQ1258283%20wd%3AQ1164533%20wd%3AQ3612403%20wd%3AQ1143161%20wd%3AQ594292%20wd%3AQ57158006%20wd%3AQ1648272%20wd%3AQ25462198%20wd%3AQ16792%20wd%3AQ1289053%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22bs%22%2C%20%22sr%22%2C%20%22hr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22bs%22%2C%20%22sr%22%2C%20%22hr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Bosnia and Herzegovina](https://www.wikidata.org/wiki/Q225) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

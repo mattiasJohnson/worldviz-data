@@ -267,13 +267,13 @@ A republic where President Denis Sassou Nguesso dominates politics.[^power] He h
 | Exports | product | Machinery and computers | 8423632 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 1654058569 | US dollars | 37.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 390572618 | US dollars | 8.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 227786154 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 227786154 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Angola | 216144968 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 169183191 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 122916217 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 119862783 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 117269650 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 115897248 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 115897248 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 113591862 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 650108361 | US dollars | 14.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 442466605 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
@@ -347,7 +347,6 @@ A republic where President Denis Sassou Nguesso dominates politics.[^power] He h
 [^worldbank-energy-use]: [World Bank: Energy use per person, Republic of the Congo](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=CG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Republic of the Congo](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=CG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Republic of the Congo](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=CG) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Republic of the Congo, head of state](https://www.wikidata.org/wiki/Q971#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ10353660%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Republic of the Congo, head of government](https://www.wikidata.org/wiki/Q971#P6) (checked 2026-12-23 by feed:wikidata)
@@ -386,3 +385,4 @@ A republic where President Denis Sassou Nguesso dominates politics.[^power] He h
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Republic of the Congo](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CG) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Republic of the Congo](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1785816%20wd%3AQ3550401%20wd%3AQ3326534%20wd%3AQ4677129%20wd%3AQ17075186%20wd%3AQ5122579%20wd%3AQ5136089%20wd%3AQ113748480%20wd%3AQ7886568%20wd%3AQ3366689%20wd%3AQ113746441%20wd%3AQ23303455%20wd%3AQ5160547%20wd%3AQ7287081%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Republic of the Congo](https://www.wikidata.org/wiki/Q971) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

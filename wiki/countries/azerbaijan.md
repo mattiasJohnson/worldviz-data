@@ -237,8 +237,8 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | Italy | 8639254474 | US dollars | 31.9 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 5114782814 | US dollars | 18.9 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Russian Federation | 1178347394 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 5114782814 | US dollars | 18.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Russia | 1178347394 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Greece | 1148279666 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Czechia | 1103706176 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Croatia | 982966700 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
@@ -257,10 +257,10 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 | Exports | product | Cars and other vehicles | 190146346 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fertilisers | 160431322 | US dollars | 0.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 3719203951 | US dollars | 15.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 3617206057 | US dollars | 14.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 2924386864 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 3617206057 | US dollars | 14.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 2924386864 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 2279168258 | US dollars | 9.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 1545412180 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 1545412180 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Australia | 1463472291 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 779538661 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Kazakhstan | 643610208 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
@@ -332,7 +332,6 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 [^ipu-2020-02-09]: [IPU Parline: Azerbaijan, election of 2020-02-09](https://data.ipu.org/parliament/AZ/AZ-LC01/election/AZ-LC01-E20200209) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-09-01]: [IPU Parline: Azerbaijan, election of 2024-09-01](https://data.ipu.org/parliament/AZ/AZ-LC01/election/AZ-LC01-E20240901) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Azerbaijan, next expected election](https://data.ipu.org/parliament/AZ/AZ-LC01/election/AZ-LC01-E20240901) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Azerbaijan](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AZ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Azerbaijan](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=AZ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Azerbaijan](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AZ) (checked 2026-12-23 by feed:worldbank)
@@ -382,3 +381,4 @@ An authoritarian state led by the president. The Aliyev family has dominated its
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Azerbaijan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AZ) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Azerbaijan](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ876402%20wd%3AQ1021186%20wd%3AQ12836421%20wd%3AQ289893%20wd%3AQ12841929%20wd%3AQ1956023%20wd%3AQ5599720%20wd%3AQ12847378%20wd%3AQ7997515%20wd%3AQ124436291%20wd%3AQ22813390%20wd%3AQ1525051%20wd%3AQ97854795%20wd%3AQ12836621%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22az%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22az%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Azerbaijan](https://www.wikidata.org/wiki/Q227) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

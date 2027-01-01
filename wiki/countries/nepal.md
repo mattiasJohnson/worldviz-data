@@ -287,7 +287,7 @@ A republic where the prime minister manages the government. The president's role
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | India | 867584541 | US dollars | 70.0 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 125693319 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 125693319 | US dollars | 10.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 35243202 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 27442293 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 22032557 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
@@ -310,11 +310,11 @@ A republic where the prime minister manages the government. The president's role
 | Imports | partner | China | 2157966363 | US dollars | 21.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 241644678 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Australia | 100290654 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 94146606 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | China, Hong Kong SAR | 76467247 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 94146606 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Hong Kong | 76467247 | US dollars | 0.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 61655151 | US dollars | 0.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Israel | 49715000 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 46105491 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 46105491 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 41599913 | US dollars | 0.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 2196291203 | US dollars | 21.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 823542762 | US dollars | 8.0 | 2024 | [^baci-202601] | feed:trade |
@@ -384,7 +384,6 @@ A republic where the prime minister manages the government. The president's role
 [^ipu-2026-03-05]: [IPU Parline: Nepal, election of 2026-03-05](https://data.ipu.org/parliament/NP/NP-LC01/election/NP-LC01-E20260305) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Nepal, next expected election](https://data.ipu.org/parliament/NP/NP-LC01/election/NP-LC01-E20260305) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Nepal](https://github.com/factbook/factbook.json/blob/master/south-asia/np.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Nepal, head of state](https://www.wikidata.org/wiki/Q837#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Nepal, head of government](https://www.wikidata.org/wiki/Q837#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30100626%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -439,3 +438,4 @@ A republic where the prime minister manages the government. The president's role
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Nepal](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NP) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Nepal](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ426963%20wd%3AQ216660%20wd%3AQ30635746%20wd%3AQ25113120%20wd%3AQ1782937%20wd%3AQ24909182%20wd%3AQ4589354%20wd%3AQ112895056%20wd%3AQ2632719%20wd%3AQ92259330%20wd%3AQ108140275%20wd%3AQ96384180%20wd%3AQ111023640%20wd%3AQ1800560%20wd%3AQ136716194%20wd%3AQ136541534%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ne%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ne%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Nepal](https://www.wikidata.org/wiki/Q837) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -244,7 +244,7 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 | Exports | partner | Bosnia and Herzegovina | 1429309449 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Austria | 1347496255 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Serbia | 1262014903 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 998910236 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 998910236 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Slovakia | 632411504 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 582518694 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 2473292689 | US dollars | 10.2 | 2024 | [^baci-202601] | feed:trade |
@@ -330,7 +330,6 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 [^ipu-2020-07-05]: [IPU Parline: Croatia, election of 2020-07-05](https://data.ipu.org/parliament/HR/HR-LC01/election/HR-LC01-E20200705) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-04-17]: [IPU Parline: Croatia, election of 2024-04-17](https://data.ipu.org/parliament/HR/HR-LC01/election/HR-LC01-E20240417) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Croatia, next expected election](https://data.ipu.org/parliament/HR/HR-LC01/election/HR-LC01-E20240417) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Croatia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=HR) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Croatia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=HR) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Croatia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=HR) (checked 2026-12-23 by feed:worldbank)
@@ -381,3 +380,4 @@ A republic where the prime minister and cabinet govern. Voters elect the preside
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Croatia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=HR) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Croatia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ738439%20wd%3AQ1261390%20wd%3AQ1262429%20wd%3AQ1255803%20wd%3AQ830323%20wd%3AQ86756923%20wd%3AQ30324660%20wd%3AQ1249448%20wd%3AQ39046276%20wd%3AQ1055317%20wd%3AQ1244748%20wd%3AQ638194%20wd%3AQ107490246%20wd%3AQ107121702%20wd%3AQ1251497%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22hr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22hr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Croatia](https://www.wikidata.org/wiki/Q224) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

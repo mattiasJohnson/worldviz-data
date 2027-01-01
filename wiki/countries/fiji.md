@@ -176,13 +176,13 @@ A republic where the cabinet holds executive power, led by the prime minister.[^
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 377651847 | US dollars | 31.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 377651847 | US dollars | 31.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Australia | 170289730 | US dollars | 14.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | New Zealand | 72028239 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Tonga | 70737402 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 49206565 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 41225526 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 37700185 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 37700185 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Samoa | 34898950 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Vanuatu | 33486550 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | American Samoa | 29373619 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
@@ -200,8 +200,8 @@ A republic where the cabinet holds executive power, led by the prime minister.[^
 | Imports | partner | China | 546291448 | US dollars | 15.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | New Zealand | 476073276 | US dollars | 13.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Australia | 463814374 | US dollars | 13.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 218813633 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 177253951 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 218813633 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 177253951 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 111833041 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 96572242 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 95590709 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
@@ -258,7 +258,6 @@ A republic where the cabinet holds executive power, led by the prime minister.[^
 [^ipu-2022-12-14]: [IPU Parline: Fiji, election of 2022-12-14](https://data.ipu.org/parliament/FJ/FJ-LC01/election/FJ-LC01-E20221214) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Fiji, next expected election](https://data.ipu.org/parliament/FJ/FJ-LC01/election/FJ-LC01-E20221214) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Fiji](https://github.com/factbook/factbook.json/blob/master/australia-oceania/fj.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ76292543%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Fiji, head of government](https://www.wikidata.org/wiki/Q712#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1469153%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -294,3 +293,4 @@ A republic where the cabinet holds executive power, led by the prime minister.[^
 [^worldbank-internet-use]: [World Bank: Using the internet, Fiji](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=FJ) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Fiji](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=FJ) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Fiji](https://www.wikidata.org/wiki/Q712) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -253,7 +253,7 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 | Exports | partner | Belgium | 18912554431 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 17168473340 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Arab Emirates | 12226752952 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 11155135185 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 11155135185 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 10852895285 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Machinery and computers | 80103592153 | US dollars | 18.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Cars and other vehicles | 48155244533 | US dollars | 11.4 | 2024 | [^baci-202601] | feed:trade |
@@ -341,7 +341,6 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 [^ipu-2019-12-12]: [IPU Parline: United Kingdom, election of 2019-12-12](https://data.ipu.org/parliament/GB/GB-LC01/election/GB-LC01-E20191212) (checked 2026-12-23 by feed:ipu)
 [^ipu-2024-07-04]: [IPU Parline: United Kingdom, election of 2024-07-04](https://data.ipu.org/parliament/GB/GB-LC01/election/GB-LC01-E20240704) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: United Kingdom, next expected election](https://data.ipu.org/parliament/GB/GB-LC01/election/GB-LC01-E20240704) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: United Kingdom, head of state](https://www.wikidata.org/wiki/Q145#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: United Kingdom, head of government](https://www.wikidata.org/wiki/Q145#P6) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ14211%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -381,3 +380,4 @@ A monarchy governed by the prime minister and the cabinet.[^power]
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, United Kingdom](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=GB) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, United Kingdom](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GB) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, United Kingdom](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GB) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

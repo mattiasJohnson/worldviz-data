@@ -278,9 +278,9 @@ A republic where the president appoints the prime minister and presides over the
 | Exports | partner | Egypt | 11779351 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Portugal | 10755123 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Belgium | 10288196 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 7791055 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 7791055 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 6664908 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 6030506 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 6030506 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Aircraft and spacecraft | 115179112 | US dollars | 47.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Wood | 52803854 | US dollars | 21.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Gold, gems and jewellery | 21717504 | US dollars | 8.9 | 2024 | [^baci-202601] | feed:trade |
@@ -294,7 +294,7 @@ A republic where the president appoints the prime minister and presides over the
 | Imports | partner | Cameroon | 205912806 | US dollars | 24.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 174227033 | US dollars | 21.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 56126148 | US dollars | 6.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 48446240 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 48446240 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 32878524 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Arab Emirates | 27460012 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 25786397 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
@@ -359,7 +359,6 @@ A republic where the president appoints the prime minister and presides over the
 [^worldbank-under-15]: [World Bank: Aged under 15, Central African Republic](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=CF) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-fertility]: [World Bank: Births per woman, Central African Republic](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=CF) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Central African Republic](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CF) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Central African Republic, head of state](https://www.wikidata.org/wiki/Q929#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ15710848%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Central African Republic, head of government](https://www.wikidata.org/wiki/Q929#P6) (checked 2026-12-23 by feed:wikidata)
@@ -397,3 +396,4 @@ A republic where the president appoints the prime minister and presides over the
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Central African Republic](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CF) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Central African Republic](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ25338949%20wd%3AQ23900268%20wd%3AQ3326601%20wd%3AQ1582199%20wd%3AQ1968085%20wd%3AQ28499230%20wd%3AQ15984948%20wd%3AQ6979204%20wd%3AQ104581386%20wd%3AQ112098751%20wd%3AQ4732361%20wd%3AQ104551236%20wd%3AQ1951132%20wd%3AQ7550550%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Central African Republic](https://www.wikidata.org/wiki/Q929) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

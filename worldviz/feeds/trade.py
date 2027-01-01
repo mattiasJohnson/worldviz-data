@@ -13,7 +13,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from ..merge import merge
-from ..model import Ref
+from ..model import Ref, load_all
 from ..net import get, save_to
 
 PAGE = "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37"
@@ -136,6 +136,28 @@ def add_up(rows, wanted: set[str]) -> dict:
     return out
 
 
+def legible(name: str) -> str:
+    """BACI's list of countries has letters that were encoded twice, such as "CÃ´te d'Ivoire"."""
+    try:
+        return name.encode("cp1252").decode("utf-8")
+    except UnicodeError:
+        return name
+
+
+def partner_names(codes: list[dict], everywhere) -> dict[str, str]:
+    """{BACI's code: what to call the place}: the name of its page if it has one, whether or not that page is being updated."""
+    out = {c["country_code"]: legible(c["country_name"]) for c in codes}
+    by_iso = iso_codes(codes)
+    for p in everywhere:
+        if p.meta.get("iso3") and not p.meta.get("to") and (code := OTHER_CODES.get(p.meta["iso3"]) or by_iso.get(p.meta["iso3"])):
+            out[code] = p.name
+    return out
+
+
+def iso_codes(codes: list[dict]) -> dict[str, str]:
+    return {c["country_iso3"]: c["country_code"] for c in reversed(codes) if "..." not in c["country_name"]}  # "(...1990)" marks a former state
+
+
 def run(pages, today: str) -> list[str]:
     notes: list[str] = []
     pages = [p for p in pages if p.kind == "country" and p.meta.get("iso3") and not p.meta.get("to")]
@@ -153,10 +175,8 @@ def run(pages, today: str) -> list[str]:
             names = {n.split("_")[0] if n.startswith("country") else n: n for n in z.namelist()}
             with z.open(names["country"]) as f:
                 codes = list(csv.DictReader(io.TextIOWrapper(f, "utf-8")))
-            called = {c["country_code"]: c["country_name"] for c in codes}
-            by_iso = {c["country_iso3"]: c["country_code"] for c in reversed(codes) if "..." not in c["country_name"]}  # "(...1990)" marks a former state
+            called, by_iso = partner_names(codes, load_all()), iso_codes(codes)
             code = {p.slug: OTHER_CODES.get(p.meta["iso3"]) or by_iso.get(p.meta["iso3"]) for p in pages}
-            ours = {c: next(p.name for p in pages if p.slug == s) for s, c in code.items() if c}
             newest = max(n for n in names if "_Y" in n)
             year = re.search(r"_Y(\d{4})_", newest)[1]
             with z.open(newest) as f:
@@ -171,7 +191,7 @@ def run(pages, today: str) -> list[str]:
                 found = totals.get((code[page.slug], flow, kind), {})
                 total = sum(found.values())
                 for key, v in sorted(found.items(), key=lambda x: -x[1])[:TOP]:
-                    who = (ours.get(key) or called.get(key, key)) if kind == "partner" else CHAPTERS.get(key, f"Chapter {key}")
+                    who = called.get(key, key) if kind == "partner" else CHAPTERS.get(key, f"Chapter {key}")
                     table.append({"Flow": flow, "Kind": kind, "Name": who, "Value": f"{v * 1000:.0f}", "Unit": "US dollars", "Share": f"{v / total * 100:.1f}", "Year": year, "Ref": f"[^{version}]"})
         if table:
             notes += merge(page, "Trade", "trade", table, [ref])

@@ -307,7 +307,7 @@ A republic where the elected president commands the armed forces and appoints go
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 21593151117 | US dollars | 73.0 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 965972774 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 965972774 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 863945372 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Saudi Arabia | 861078855 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 734087239 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
@@ -315,7 +315,7 @@ A republic where the elected president commands the armed forces and appoints go
 | Exports | partner | Belgium | 442950741 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 410728537 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 371363722 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 326369624 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 326369624 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Copper | 20679175351 | US dollars | 69.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Ores | 3862971457 | US dollars | 13.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Other base metals | 3050697136 | US dollars | 10.3 | 2024 | [^baci-202601] | feed:trade |
@@ -333,7 +333,7 @@ A republic where the elected president commands the armed forces and appoints go
 | Imports | partner | Uganda | 478332049 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 372609232 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Tanzania | 313312365 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 240431637 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 240431637 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Kenya | 235922819 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 222172275 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 1788224907 | US dollars | 15.5 | 2024 | [^baci-202601] | feed:trade |
@@ -406,7 +406,6 @@ A republic where the elected president commands the armed forces and appoints go
 [^worldbank-energy-use]: [World Bank: Energy use per person, DR Congo](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=CD) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, DR Congo](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=CD) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, DR Congo](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=CD) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: DR Congo, head of state](https://www.wikidata.org/wiki/Q974#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3409199%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-24 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: DR Congo, head of government](https://www.wikidata.org/wiki/Q974#P6) (checked 2026-12-23 by feed:wikidata)
@@ -447,3 +446,4 @@ A republic where the elected president commands the armed forces and appoints go
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, DR Congo](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=CD) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, DR Congo](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1235589%20wd%3AQ1629663%20wd%3AQ3326837%20wd%3AQ144806%20wd%3AQ3087061%20wd%3AQ65156393%20wd%3AQ3366406%20wd%3AQ86724166%20wd%3AQ125375910%20wd%3AQ109023680%20wd%3AQ1666735%20wd%3AQ1670999%20wd%3AQ1856755%20wd%3AQ2367261%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: DR Congo](https://www.wikidata.org/wiki/Q974) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

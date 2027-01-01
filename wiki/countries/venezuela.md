@@ -250,12 +250,12 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 6299940597 | US dollars | 46.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 6299940597 | US dollars | 46.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 2040855054 | US dollars | 15.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 1603809344 | US dollars | 11.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 1445856363 | US dollars | 10.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Brazil | 472273498 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 356054741 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 356054741 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 295823098 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 226967248 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Colombia | 134010327 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
@@ -271,10 +271,10 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 | Exports | product | Cocoa | 108202834 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Drinks | 73817156 | US dollars | 0.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 4799066184 | US dollars | 35.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 4125735044 | US dollars | 30.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 4125735044 | US dollars | 30.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 1199818689 | US dollars | 8.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Colombia | 1003528282 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 306820545 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 306820545 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Spain | 222850148 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 216598351 | US dollars | 1.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 186674651 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
@@ -355,7 +355,6 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 [^factbook]: [CIA World Factbook, final edition: Venezuela](https://github.com/factbook/factbook.json/blob/master/south-america/ve.json) (checked 2026-12-23 by feed:factbook)
 [^ipu-2015-12-06]: [IPU Parline: Venezuela, election of 2015-12-06](https://data.ipu.org/parliament/VE/VE-LC01/election/VE-LC01-E20151206) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Venezuela, next expected election](https://data.ipu.org/parliament/VE/VE-LC01/election/VE-LC01-E20250525) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ11942698%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ11942698%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^acting-president]: [Wikipedia: President of Venezuela](https://en.wikipedia.org/wiki/President_of_Venezuela) "president Nicolás Maduro was captured by and taken to the United States, Rodríguez was appointed acting president by order of the Supreme Tribunal of Justice ... Both Rodríguez and Maduro have asserted that the latter remains the legal officeholder." (checked 2026-12-23 by agent)
@@ -391,3 +390,4 @@ The United States captured President Nicolás Maduro in January 2026, and Delcy 
 [^worldbank-internet-use]: [World Bank: Using the internet, Venezuela](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=VE) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Venezuela](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=VE) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Venezuela](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ197864%20wd%3AQ5599744%20wd%3AQ339183%20wd%3AQ108389817%20wd%3AQ104041861%20wd%3AQ58368572%20wd%3AQ108855393%20wd%3AQ16150762%20wd%3AQ3727795%20wd%3AQ1336488%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22es%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22es%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

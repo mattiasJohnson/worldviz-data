@@ -155,12 +155,12 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
-| Exports | partner | USA | 353683376 | US dollars | 33.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 353683376 | US dollars | 33.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Iceland | 148888874 | US dollars | 14.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 137627168 | US dollars | 13.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Canada | 92927838 | US dollars | 8.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 68208053 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 40367198 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 40367198 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Barbados | 32227432 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 23242557 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Bahamas | 21037454 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
@@ -175,12 +175,12 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 | Exports | product | Baked goods and cereal foods | 32515364 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Prepared vegetables and fruit | 30512327 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 26746718 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 2513694330 | US dollars | 41.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 2513694330 | US dollars | 41.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 1080879845 | US dollars | 17.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 320554419 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 221448157 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Colombia | 213720035 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 117893412 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 117893412 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Dominican Republic | 116959181 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Spain | 104541741 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Canada | 90579231 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
@@ -248,7 +248,6 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^ipu-2020-09-03]: [IPU Parline: Jamaica, election of 2020-09-03](https://data.ipu.org/parliament/JM/JM-LC01/election/JM-LC01-E20200903) (checked 2026-12-23 by feed:ipu)
 [^ipu-2025-09-03]: [IPU Parline: Jamaica, election of 2025-09-03](https://data.ipu.org/parliament/JM/JM-LC01/election/JM-LC01-E20250903) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Jamaica, next expected election](https://data.ipu.org/parliament/JM/JM-LC01/election/JM-LC01-E20250903) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Jamaica, head of state](https://www.wikidata.org/wiki/Q766#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1430943%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^michael-manley]: [Wikipedia: Michael Manley](https://en.wikipedia.org/wiki/Michael_Manley) "Prime Minister of Jamaica In office 10 February 1989 – 30 March 1992" (checked 2026-12-23 by agent)
@@ -278,3 +277,4 @@ A constitutional monarchy where the prime minister and cabinet govern.[^power]
 [^worldbank-literacy]: [World Bank: Adult literacy, Jamaica](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=JM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Jamaica](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=JM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Jamaica](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=JM) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -148,7 +148,7 @@ A parliamentary democracy where the prime minister is head of government. The he
 | Exports | partner | Indonesia | 8287756 | US dollars | 20.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 5274843 | US dollars | 13.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | New Zealand | 5075508 | US dollars | 12.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 4848954 | US dollars | 12.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 4848954 | US dollars | 12.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Australia | 3835322 | US dollars | 9.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Israel | 3679000 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Fiji | 2034809 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
@@ -168,8 +168,8 @@ A parliamentary democracy where the prime minister is head of government. The he
 | Imports | partner | China | 111437107 | US dollars | 20.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | New Zealand | 104681386 | US dollars | 19.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 96681961 | US dollars | 17.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 55154981 | US dollars | 10.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 36023151 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 55154981 | US dollars | 10.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 36023151 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Australia | 35485284 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Fiji | 34898950 | US dollars | 6.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 17246143 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
@@ -224,7 +224,6 @@ A parliamentary democracy where the prime minister is head of government. The he
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Samoa](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=WS) (checked 2026-12-23 by feed:worldbank)
 [^ipu-next]: [IPU Parline: Samoa, next expected election](https://data.ipu.org/parliament/WS/WS-LC01/election/WS-LC01-E20250829) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Samoa](https://github.com/factbook/factbook.json/blob/master/australia-oceania/ws.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Samoa, head of state](https://www.wikidata.org/wiki/Q683#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (O le Ao o le Malo)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1258128%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ1277355%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -265,3 +264,4 @@ A parliamentary democracy where the prime minister is head of government. The he
 [^worldbank-internet-use]: [World Bank: Using the internet, Samoa](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=WS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Samoa](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=WS) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Samoa](https://www.wikidata.org/wiki/Q683) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

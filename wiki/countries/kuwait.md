@@ -145,15 +145,15 @@ A monarchy where the emir holds the most powerful office.[^power] The royal gove
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 11774803950 | US dollars | 17.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 8723540992 | US dollars | 13.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 8723540992 | US dollars | 13.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 8369250571 | US dollars | 12.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 7388224256 | US dollars | 11.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 3766970712 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Other Asia, nes | 3369101556 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Taiwan | 3369101556 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 3207294132 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Pakistan | 2075356104 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 1746119965 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 1427106331 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 1427106331 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 57219471447 | US dollars | 85.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Organic chemicals | 2932918173 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Cars and other vehicles | 1593214346 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
@@ -166,7 +166,7 @@ A monarchy where the emir holds the most powerful office.[^power] The royal gove
 | Exports | product | Dairy, eggs and honey | 153580521 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 6994426432 | US dollars | 18.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Arab Emirates | 3966085837 | US dollars | 10.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 3082596023 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 3082596023 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 2421585301 | US dollars | 6.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Saudi Arabia | 2099756308 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 1957318937 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
@@ -235,7 +235,6 @@ A monarchy where the emir holds the most powerful office.[^power] The royal gove
 [^worldbank-energy-use]: [World Bank: Energy use per person, Kuwait](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=KW) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Kuwait](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=KW) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Kuwait](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=KW) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Kuwait, head of state](https://www.wikidata.org/wiki/Q817#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (Emir)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ100877419%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6-earlier]: [Wikidata: people who held this office (Prime Minister)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30100649%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
@@ -267,3 +266,4 @@ A monarchy where the emir holds the most powerful office.[^power] The royal gove
 [^worldbank-internet-use]: [World Bank: Using the internet, Kuwait](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KW) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Kuwait](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=KW) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Kuwait](https://www.wikidata.org/wiki/Q817) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

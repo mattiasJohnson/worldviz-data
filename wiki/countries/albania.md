@@ -268,7 +268,7 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 | Exports | partner | Germany | 223350384 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 169836483 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 135482725 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 112756675 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 112756675 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Montenegro | 95856278 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | North Macedonia | 93590392 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 87603972 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
@@ -284,14 +284,14 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 | Exports | product | Iron and steel articles | 125538908 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 2003891229 | US dollars | 20.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 1188361978 | US dollars | 12.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 955558263 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 955558263 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Greece | 886202259 | US dollars | 9.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 594143084 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Serbia | 369645676 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Bulgaria | 280027961 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 209136876 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 209136876 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Saudi Arabia | 203349723 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 200965210 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 200965210 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 1114482152 | US dollars | 11.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Cars and other vehicles | 923835741 | US dollars | 9.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 792144177 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
@@ -350,7 +350,6 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 [^ipu-2021-04-25]: [IPU Parline: Albania, election of 2021-04-25](https://data.ipu.org/parliament/AL/AL-LC01/election/AL-LC01-E20210425) (checked 2026-12-23 by feed:ipu)
 [^ipu-2025-05-11]: [IPU Parline: Albania, election of 2025-05-11](https://data.ipu.org/parliament/AL/AL-LC01/election/AL-LC01-E20250511) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Albania, next expected election](https://data.ipu.org/parliament/AL/AL-LC01/election/AL-LC01-E20250511) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Albania](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AL) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Albania](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=AL) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Albania](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AL) (checked 2026-12-23 by feed:worldbank)
@@ -413,3 +412,4 @@ A republic where the prime minister and cabinet govern.[^power] The president's 
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Albania](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AL) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Albania](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ642882%20wd%3AQ845743%20wd%3AQ3301730%20wd%3AQ1533055%20wd%3AQ126915964%20wd%3AQ122926639%20wd%3AQ161395%20wd%3AQ1465719%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22sq%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22sq%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Albania](https://www.wikidata.org/wiki/Q222) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

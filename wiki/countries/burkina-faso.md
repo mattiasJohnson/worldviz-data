@@ -255,11 +255,11 @@ A country ruled by a military junta since September 2022, led by Captain Ibrahim
 | Exports | product | Cars and other vehicles | 24458558 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 1013555507 | US dollars | 16.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Côte d'Ivoire | 833594411 | US dollars | 13.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 751381598 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 751381598 | US dollars | 12.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Ghana | 573330479 | US dollars | 9.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 330545737 | US dollars | 5.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 316339687 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 159206448 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 159206448 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 150694455 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Senegal | 112431188 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Morocco | 108965764 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
@@ -326,7 +326,6 @@ A country ruled by a military junta since September 2022, led by Captain Ibrahim
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Burkina Faso](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BF) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-use]: [World Bank: Energy use per person, Burkina Faso](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=BF) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Burkina Faso](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=BF) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Burkina Faso, head of state](https://www.wikidata.org/wiki/Q965#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ20995488%20wd%3AQ1402561%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Burkina Faso, head of government](https://www.wikidata.org/wiki/Q965#P6) (checked 2026-12-23 by feed:wikidata)
@@ -366,3 +365,4 @@ A country ruled by a military junta since September 2022, led by Captain Ibrahim
 [^worldbank-internet-use]: [World Bank: Using the internet, Burkina Faso](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BF) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Burkina Faso](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BF) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Burkina Faso](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ21604403%20wd%3AQ1431782%20wd%3AQ592045%20wd%3AQ2494809%20wd%3AQ2646749%20wd%3AQ22079709%20wd%3AQ7886519%20wd%3AQ7101945%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22fr%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22fr%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

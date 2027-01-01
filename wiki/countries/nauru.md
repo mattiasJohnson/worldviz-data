@@ -176,13 +176,13 @@ A republic where parliament elects the president, who is both head of state and 
 | Exports | partner | Thailand | 141766832 | US dollars | 70.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Philippines | 9982355 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Senegal | 9545071 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 8835482 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 8835482 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 8324010 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | New Zealand | 5528689 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Brazil | 2756471 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Canada | 2710875 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 2564089 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 2284577 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 2284577 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fish and seafood | 153343145 | US dollars | 75.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Salt, stone and cement | 22592000 | US dollars | 11.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Cereals | 9502353 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
@@ -199,7 +199,7 @@ A republic where parliament elects the president, who is both head of state and 
 | Imports | partner | Fiji | 5070015 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 1573317 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | New Zealand | 1243695 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 868115 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 868115 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 651801 | US dollars | 1.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Indonesia | 633620 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Malaysia | 544640 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
@@ -262,7 +262,6 @@ A republic where parliament elects the president, who is both head of state and 
 [^ipu-next]: [IPU Parline: Nauru, next expected election](https://data.ipu.org/parliament/NR/NR-LC01/election/NR-LC01-E20251011) (checked 2026-12-23 by feed:ipu)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Nauru](https://github.com/factbook/factbook.json/blob/master/australia-oceania/nr.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Nauru, head of state](https://www.wikidata.org/wiki/Q697#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ628102%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Nauru, head of government](https://www.wikidata.org/wiki/Q697#P6) (checked 2026-12-23 by feed:wikidata)
@@ -298,3 +297,4 @@ A republic where parliament elects the president, who is both head of state and 
 [^worldbank-internet-use]: [World Bank: Using the internet, Nauru](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Nauru](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=NR) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Nauru](https://www.wikidata.org/wiki/Q697) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

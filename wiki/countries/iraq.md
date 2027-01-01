@@ -351,14 +351,14 @@ A republic where the prime minister holds executive power and heads the cabinet.
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | China | 38276938299 | US dollars | 35.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 29854872364 | US dollars | 27.4 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 9028466499 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 7662661271 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 9028466499 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 7662661271 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Greece | 5411792391 | US dollars | 5.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 4202702530 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 2686361266 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 2115498950 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 1838239711 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 1827058437 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 1827058437 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 108502403762 | US dollars | 99.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fruit and nuts | 103370957 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Ships | 92171346 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
@@ -370,13 +370,13 @@ A republic where the prime minister holds executive power and heads the cabinet.
 | Exports | product | Other chemicals | 15720903 | US dollars | 0.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Hides and leather | 14476091 | US dollars | 0.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 15983134642 | US dollars | 31.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 12995190502 | US dollars | 25.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 12995190502 | US dollars | 25.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 3263649256 | US dollars | 6.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 1906310360 | US dollars | 3.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Saudi Arabia | 1725826601 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 1590917277 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 1590917277 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 1414792112 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 1248799130 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 1248799130 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 1163234513 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 1036238094 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 6414940977 | US dollars | 12.4 | 2024 | [^baci-202601] | feed:trade |
@@ -448,7 +448,6 @@ A republic where the prime minister holds executive power and heads the cabinet.
 [^worldbank-energy-use]: [World Bank: Energy use per person, Iraq](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=IQ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Iraq](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=IQ) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Iraq](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=IQ) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Iraq, head of state](https://www.wikidata.org/wiki/Q796#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ889817%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Iraq, head of government](https://www.wikidata.org/wiki/Q796#P6) (checked 2026-12-23 by feed:wikidata)
@@ -494,3 +493,4 @@ A republic where the prime minister holds executive power and heads the cabinet.
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Iraq](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IQ) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Iraq](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ47487622%20wd%3AQ1971776%20wd%3AQ781221%20wd%3AQ17003538%20wd%3AQ43033568%20wd%3AQ101210235%20wd%3AQ47487535%20wd%3AQ28715319%20wd%3AQ114978717%20wd%3AQ1644886%20wd%3AQ18161820%20wd%3AQ2994636%20wd%3AQ1878844%20wd%3AQ179933%20wd%3AQ16825331%20wd%3AQ60763877%20wd%3AQ7141097%20wd%3AQ15980859%20wd%3AQ60763897%20wd%3AQ60763879%20wd%3AQ1377438%20wd%3AQ940293%20wd%3AQ1572765%20wd%3AQ4808699%20wd%3AQ2618800%20wd%3AQ1048242%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%2C%20%22ckb%22%2C%20%22ku%22%2C%20%22ku-latn%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%2C%20%22ckb%22%2C%20%22ku%22%2C%20%22ku-latn%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Iraq](https://www.wikidata.org/wiki/Q796) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

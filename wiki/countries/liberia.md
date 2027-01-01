@@ -243,7 +243,7 @@ A republic where the president is both head of state and head of government.[^po
 | Exports | partner | Denmark | 98946319 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 81346684 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 78254932 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 72504898 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 72504898 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Norway | 69980331 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 68859465 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Gold, gems and jewellery | 921026301 | US dollars | 37.8 | 2024 | [^baci-202601] | feed:trade |
@@ -257,14 +257,14 @@ A republic where the president is both head of state and head of government.[^po
 | Exports | product | Aluminium | 7456415 | US dollars | 0.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Copper | 5107803 | US dollars | 0.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 13064153258 | US dollars | 57.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 5215048853 | US dollars | 22.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 5215048853 | US dollars | 22.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 1666567207 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 457913883 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 444403087 | US dollars | 1.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 307285194 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 304431011 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 304431011 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Greece | 237817830 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 210232482 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 210232482 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | South Africa | 175197608 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Ships | 16772333639 | US dollars | 73.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 3108266413 | US dollars | 13.6 | 2024 | [^baci-202601] | feed:trade |
@@ -321,7 +321,6 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-under-15]: [World Bank: Aged under 15, Liberia](https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS?locations=LR) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-fertility]: [World Bank: Births per woman, Liberia](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=LR) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Liberia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=LR) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Liberia, head of state](https://www.wikidata.org/wiki/Q1014#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ19161825%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Liberia, head of government](https://www.wikidata.org/wiki/Q1014#P6) (checked 2026-12-23 by feed:wikidata)
@@ -355,3 +354,4 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-literacy]: [World Bank: Adult literacy, Liberia](https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=LR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Liberia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=LR) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Liberia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LR) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

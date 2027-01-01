@@ -150,7 +150,7 @@ A republic where parliament elects the president, who is both head of state and 
 | Exports | partner | Thailand | 101373834 | US dollars | 9.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Cyprus | 74489772 | US dollars | 7.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Norway | 64523610 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 59048868 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 59048868 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Indonesia | 50491022 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 47788159 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Pakistan | 47143037 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
@@ -166,11 +166,11 @@ A republic where parliament elects the president, who is both head of state and 
 | Exports | product | Fats and oils | 883599 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 614193 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 5309668374 | US dollars | 41.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 2594604325 | US dollars | 20.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 2594604325 | US dollars | 20.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 1265357315 | US dollars | 9.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 684307249 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 396914157 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 376513959 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 376513959 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Denmark | 360733640 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 319585057 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 230682590 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
@@ -214,7 +214,6 @@ A republic where parliament elects the president, who is both head of state and 
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Marshall Islands](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=MH) (checked 2026-12-23 by feed:worldbank)
 [^ipu-next]: [IPU Parline: Marshall Islands, next expected election](https://data.ipu.org/parliament/MH/MH-LC01/election/MH-LC01-E20231120) (checked 2026-12-23 by feed:ipu)
 [^factbook]: [CIA World Factbook, final edition: Marshall Islands](https://github.com/factbook/factbook.json/blob/master/australia-oceania/rm.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Marshall Islands, head of state](https://www.wikidata.org/wiki/Q709#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ3736673%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Marshall Islands, head of government](https://www.wikidata.org/wiki/Q709#P6) (checked 2026-12-23 by feed:wikidata)
@@ -243,3 +242,4 @@ A republic where parliament elects the president, who is both head of state and 
 [^worldbank-internet-use]: [World Bank: Using the internet, Marshall Islands](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MH) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Marshall Islands](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MH) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Marshall Islands](https://www.wikidata.org/wiki/Q709) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

@@ -237,8 +237,8 @@ A monarchy where the king holds wide executive and legislative powers, above all
 | Exports | partner | Germany | 4002319496 | US dollars | 5.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 2614333888 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 2563719481 | US dollars | 3.8 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 2073172995 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 2063508401 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 2073172995 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 2063508401 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 1982690846 | US dollars | 2.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 1460843095 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Brazil | 1398632804 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
@@ -255,9 +255,9 @@ A monarchy where the king holds wide executive and legislative powers, above all
 | Imports | partner | Spain | 14328301004 | US dollars | 16.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 10066987139 | US dollars | 11.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | France | 9133082229 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 7149272839 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 7149272839 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 4587493545 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 3753833573 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 3753833573 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 3618851396 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Saudi Arabia | 2873952674 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Portugal | 2674676541 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
@@ -330,7 +330,6 @@ A monarchy where the king holds wide executive and legislative powers, above all
 [^worldbank-energy-use]: [World Bank: Energy use per person, Morocco](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=MA) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Morocco](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=MA) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Morocco](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=MA) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Morocco, head of state](https://www.wikidata.org/wiki/Q1028#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (King)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ14566719%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Morocco, head of government](https://www.wikidata.org/wiki/Q1028#P6) (checked 2026-12-23 by feed:wikidata)
@@ -367,3 +366,4 @@ A monarchy where the king holds wide executive and legislative powers, above all
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Morocco](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MA) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Morocco](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1255232%20wd%3AQ784586%20wd%3AQ477273%20wd%3AQ1630297%20wd%3AQ1471276%20wd%3AQ2297130%20wd%3AQ3550065%20wd%3AQ1888857%20wd%3AQ3326668%20wd%3AQ2838048%20wd%3AQ3366317%20wd%3AQ3088478%20wd%3AQ3366781%20wd%3AQ3088555%20wd%3AQ692325%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Morocco](https://www.wikidata.org/wiki/Q1028) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

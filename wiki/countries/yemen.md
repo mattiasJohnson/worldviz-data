@@ -163,12 +163,12 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 | Exports | partner | Saudi Arabia | 174798074 | US dollars | 26.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Egypt | 55462757 | US dollars | 8.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Malaysia | 48035287 | US dollars | 7.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 37001843 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 37001843 | US dollars | 5.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 19970093 | US dollars | 3.0 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 15502512 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 15502512 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Thailand | 15302030 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Kuwait | 14072274 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 10241221 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 10241221 | US dollars | 1.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Fish and seafood | 183213874 | US dollars | 27.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Iron and steel | 113225329 | US dollars | 17.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Electronics and electrical equipment | 61500112 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
@@ -182,7 +182,7 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 | Imports | partner | China | 2471651014 | US dollars | 28.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Saudi Arabia | 1371655328 | US dollars | 15.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 843365366 | US dollars | 9.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 731795911 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 731795911 | US dollars | 8.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Brazil | 455072348 | US dollars | 5.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Australia | 452941577 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Egypt | 354111857 | US dollars | 4.0 | 2024 | [^baci-202601] | feed:trade |
@@ -249,7 +249,6 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 [^worldbank-energy-use]: [World Bank: Energy use per person, Yemen](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=YE) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Yemen](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=YE) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Yemen](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=YE) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p6]: [Wikidata: Yemen, head of government](https://www.wikidata.org/wiki/Q805#P6) (checked 2026-12-23 by feed:wikidata)
 [^ali-abdullah-saleh]: [Wikipedia: Ali Abdullah Saleh](https://en.wikipedia.org/wiki/Ali_Abdullah_Saleh) "President of Yemen In office 22 May 1990 – 25 February 2012" (checked 2026-12-23 by agent)
 [^abdrabbuh-mansur-hadi]: [Wikipedia: Abdrabbuh Mansur Hadi](https://en.wikipedia.org/wiki/Abdrabbuh_Mansur_Hadi) "President of Yemen In office 25 February 2012 – 7 April 2022" (checked 2026-12-23 by agent)
@@ -283,3 +282,4 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Yemen](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=YE) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Yemen](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1460677%20wd%3AQ285388%20wd%3AQ1149512%20wd%3AQ797513%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Yemen](https://www.wikidata.org/wiki/Q805) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

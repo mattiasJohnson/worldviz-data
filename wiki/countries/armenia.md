@@ -201,8 +201,8 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 | Flow | Kind | Name | Value | Unit | Share | Year | Ref | By |
 |---|---|---|---|---|---|---|---|---|
 | Exports | partner | United Arab Emirates | 5254746205 | US dollars | 39.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Russian Federation | 3135276014 | US dollars | 23.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 1787568019 | US dollars | 13.4 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Russia | 3135276014 | US dollars | 23.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 1787568019 | US dollars | 13.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 1097484674 | US dollars | 8.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Iraq | 246143191 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Georgia | 155214502 | US dollars | 1.2 | 2024 | [^baci-202601] | feed:trade |
@@ -220,16 +220,16 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 | Exports | product | Machinery and computers | 240531200 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Optical and medical instruments | 140166208 | US dollars | 1.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Aluminium | 121565322 | US dollars | 0.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 9237566939 | US dollars | 53.2 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 9237566939 | US dollars | 53.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 1668071093 | US dollars | 9.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Viet Nam | 881019083 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Vietnam | 881019083 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Iran | 628513686 | US dollars | 3.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 431204222 | US dollars | 2.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 359989425 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 319289977 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 293023425 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 319289977 | US dollars | 1.8 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 293023425 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 288562223 | US dollars | 1.7 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | CuraÃ§ao | 237103927 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Curaçao | 237103927 | US dollars | 1.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Gold, gems and jewellery | 7378487519 | US dollars | 42.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 1691271957 | US dollars | 9.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Machinery and computers | 1169197730 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
@@ -293,7 +293,6 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 [^ipu-2021-06-20]: [IPU Parline: Armenia, election of 2021-06-20](https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20210620) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-06-07]: [IPU Parline: Armenia, election of 2026-06-07](https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20260607) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Armenia, next expected election](https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20260607) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Armenia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Armenia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=AM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Armenia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=AM) (checked 2026-12-23 by feed:worldbank)
@@ -348,3 +347,4 @@ A republic where the prime minister is the most powerful office.[^power] Parliam
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Armenia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=AM) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Armenia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ58353776%20wd%3AQ887193%20wd%3AQ27972481%20wd%3AQ17305307%20wd%3AQ106833126%20wd%3AQ139265655%20wd%3AQ683458%20wd%3AQ1144610%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22hy%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22hy%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Armenia](https://www.wikidata.org/wiki/Q399) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

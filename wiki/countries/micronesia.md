@@ -150,8 +150,8 @@ A federation where the president and cabinet hold executive power.[^power]
 | Exports | partner | Philippines | 16780144 | US dollars | 5.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Japan | 6540055 | US dollars | 2.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Ecuador | 4451224 | US dollars | 1.3 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Rep. of Korea | 2516412 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 1959763 | US dollars | 0.6 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | South Korea | 2516412 | US dollars | 0.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 1959763 | US dollars | 0.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Malaysia | 457883 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 335062 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 217020 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
@@ -165,13 +165,13 @@ A federation where the president and cabinet hold executive power.[^power]
 | Exports | product | Other animal products | 277481 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Prepared meat and fish | 255785 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Other chemicals | 229302 | US dollars | 0.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 41415860 | US dollars | 26.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Other Asia, nes | 33163032 | US dollars | 20.9 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 41415860 | US dollars | 26.1 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Taiwan | 33163032 | US dollars | 20.9 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 29516722 | US dollars | 18.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Japan | 13936959 | US dollars | 8.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Philippines | 7205510 | US dollars | 4.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Australia | 6553547 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Rep. of Korea | 5642737 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | South Korea | 5642737 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Thailand | 4388663 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | New Zealand | 3867137 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Singapore | 3440546 | US dollars | 2.2 | 2024 | [^baci-202601] | feed:trade |
@@ -209,7 +209,6 @@ A federation where the president and cabinet hold executive power.[^power]
 [^worldbank-fertility]: [World Bank: Births per woman, Micronesia](https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=FM) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-life-expectancy]: [World Bank: Life expectancy at birth, Micronesia](https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=FM) (checked 2026-12-23 by feed:worldbank)
 [^factbook]: [CIA World Factbook, final edition: Micronesia](https://github.com/factbook/factbook.json/blob/master/australia-oceania/fm.json) (checked 2026-12-23 by feed:factbook)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Micronesia, head of state](https://www.wikidata.org/wiki/Q702#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ30133416%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Micronesia, head of government](https://www.wikidata.org/wiki/Q702#P6) (checked 2026-12-23 by feed:wikidata)
@@ -239,3 +238,4 @@ A federation where the president and cabinet hold executive power.[^power]
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, Micronesia](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=FM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, Micronesia](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=FM) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Micronesia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=FM) (checked 2026-12-28 by feed:worldbank)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

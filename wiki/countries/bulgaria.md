@@ -385,11 +385,11 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Exports | partner | Germany | 7238018759 | US dollars | 13.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Romania | 6139815639 | US dollars | 11.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Italy | 3501093532 | US dollars | 6.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | TÃ¼rkiye | 3230684957 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Türkiye | 3230684957 | US dollars | 6.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 3136896941 | US dollars | 6.0 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Greece | 2840960927 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 1683922046 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 1451011196 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 1451011196 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Czechia | 1362188612 | US dollars | 2.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | China | 1081147540 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | product | Oil, gas, coal and electricity | 5853509257 | US dollars | 11.3 | 2024 | [^baci-202601] | feed:trade |
@@ -404,7 +404,7 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Exports | product | Medicines | 1389420986 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | China | 5588732182 | US dollars | 10.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 5272561874 | US dollars | 9.8 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 4981234101 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 4981234101 | US dollars | 9.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Italy | 2884902144 | US dollars | 5.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Romania | 2558653892 | US dollars | 4.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Greece | 1750980817 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
@@ -486,7 +486,6 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^ipu-2024-10-27]: [IPU Parline: Bulgaria, election of 2024-10-27](https://data.ipu.org/parliament/BG/BG-LC01/election/BG-LC01-E20241027) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-04-19]: [IPU Parline: Bulgaria, election of 2026-04-19](https://data.ipu.org/parliament/BG/BG-LC01/election/BG-LC01-E20260419) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Bulgaria, next expected election](https://data.ipu.org/parliament/BG/BG-LC01/election/BG-LC01-E20260419) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Bulgaria](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Bulgaria](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BG) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Bulgaria](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=BG) (checked 2026-12-23 by feed:worldbank)
@@ -570,3 +569,4 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Bulgaria](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=BG) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Bulgaria](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ133968%20wd%3AQ752259%20wd%3AQ27499882%20wd%3AQ164242%20wd%3AQ98098908%20wd%3AQ108601789%20wd%3AQ28943121%20wd%3AQ111985616%20wd%3AQ116769868%20wd%3AQ126478515%20wd%3AQ130313846%20wd%3AQ126688908%20wd%3AQ138546752%20wd%3AQ928435%20wd%3AQ841253%20wd%3AQ3623127%20wd%3AQ2976213%20wd%3AQ1134127%20wd%3AQ8014913%20wd%3AQ903793%20wd%3AQ2918912%20wd%3AQ834016%20wd%3AQ1507295%20wd%3AQ2918361%20wd%3AQ155000%20wd%3AQ265322%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22bg%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22bg%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Bulgaria](https://www.wikidata.org/wiki/Q219) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

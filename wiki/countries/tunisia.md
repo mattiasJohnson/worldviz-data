@@ -251,7 +251,7 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 | Exports | partner | Italy | 3882058962 | US dollars | 16.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 3135921813 | US dollars | 13.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Spain | 1108478997 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | USA | 1094707707 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | United States | 1094707707 | US dollars | 4.7 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Libya | 788698567 | US dollars | 3.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 650846396 | US dollars | 2.8 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Algeria | 545104209 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
@@ -272,10 +272,10 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 | Imports | partner | China | 2998530901 | US dollars | 11.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Germany | 2047883656 | US dollars | 7.8 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Algeria | 1947233766 | US dollars | 7.4 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | Russian Federation | 1752726046 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | TÃ¼rkiye | 1210001775 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Russia | 1752726046 | US dollars | 6.6 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Türkiye | 1210001775 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Spain | 1035737041 | US dollars | 3.9 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | USA | 628599121 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | United States | 628599121 | US dollars | 2.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | India | 565619016 | US dollars | 2.1 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Oil, gas, coal and electricity | 4583756698 | US dollars | 17.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | product | Electronics and electrical equipment | 3395273194 | US dollars | 12.9 | 2024 | [^baci-202601] | feed:trade |
@@ -341,7 +341,6 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 [^worldbank-energy-use]: [World Bank: Energy use per person, Tunisia](https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE?locations=TN) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-fossil]: [World Bank: Energy from fossil fuels, Tunisia](https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS?locations=TN) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-energy-imported]: [World Bank: Energy imported, net, Tunisia](https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=TN) (checked 2026-12-23 by feed:worldbank)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Tunisia, head of state](https://www.wikidata.org/wiki/Q948#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p35-earlier]: [Wikidata: people who held this office (President)](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Foffice%20%7B%20wd%3AQ14911897%20%7D%20%3Fperson%20p%3AP39%20%3Ft.%20%3Ft%20ps%3AP39%20%3Foffice%3B%20pq%3AP580%20%3Ffrom.%20OPTIONAL%20%7B%20%3Ft%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3Ffrom) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Tunisia, head of government](https://www.wikidata.org/wiki/Q948#P6) (checked 2026-12-23 by feed:wikidata)
@@ -377,3 +376,4 @@ A republic where President Kais Saied suspended parliament and dismissed the pri
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Tunisia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=TN) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Tunisia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ929717%20wd%3AQ692022%20wd%3AQ1328991%20wd%3AQ382146%20wd%3AQ1460650%20wd%3AQ17197994%20wd%3AQ1630286%20wd%3AQ3326655%20wd%3AQ1969819%20wd%3AQ3366675%20wd%3AQ12184848%20wd%3AQ18618885%20wd%3AQ67263863%20wd%3AQ18205783%20wd%3AQ64245468%20wd%3AQ70395486%20wd%3AQ12183912%20wd%3AQ29059550%20wd%3AQ65227859%20wd%3AQ1507590%20wd%3AQ587187%20wd%3AQ1232615%20wd%3AQ1371752%20wd%3AQ1137248%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Tunisia](https://www.wikidata.org/wiki/Q948) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

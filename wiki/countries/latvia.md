@@ -267,7 +267,7 @@ A republic where the prime minister and cabinet govern, while the president's ro
 | Exports | partner | Estonia | 1807708914 | US dollars | 9.2 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 1212959501 | US dollars | 6.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 1134149187 | US dollars | 5.7 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | Russian Federation | 1086802738 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Russia | 1086802738 | US dollars | 5.5 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Sweden | 975005336 | US dollars | 4.9 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Denmark | 859803799 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Poland | 832886818 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
@@ -355,7 +355,6 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^ipu-2022-10-01]: [IPU Parline: Latvia, election of 2022-10-01](https://data.ipu.org/parliament/LV/LV-LC01/election/LV-LC01-E20221001) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-10-03]: [IPU Parline: Latvia, election of 2026-10-03](https://data.ipu.org/parliament/LV/LV-LC01/election/LV-LC01-E20261003) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Latvia, next expected election](https://data.ipu.org/parliament/LV/LV-LC01/election/LV-LC01-E20261003) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^worldbank-gdp]: [World Bank: GDP, Latvia](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=LV) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-gdp-per-person]: [World Bank: GDP per person, Latvia](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=LV) (checked 2026-12-23 by feed:worldbank)
 [^worldbank-exports]: [World Bank: Exports of goods and services, Latvia](https://data.worldbank.org/indicator/NE.EXP.GNFS.CD?locations=LV) (checked 2026-12-23 by feed:worldbank)
@@ -408,3 +407,4 @@ A republic where the prime minister and cabinet govern, while the president's ro
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Latvia](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=LV) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Latvia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ2167704%20wd%3AQ1576026%20wd%3AQ20575851%20wd%3AQ98104169%20wd%3AQ113163582%20wd%3AQ112227296%20wd%3AQ28966907%20wd%3AQ108096403%20wd%3AQ1573271%20wd%3AQ4157658%20wd%3AQ1807079%20wd%3AQ1474484%20wd%3AQ384826%20wd%3AQ1135496%20wd%3AQ15915441%20wd%3AQ79854%20wd%3AQ1507032%20wd%3AQ1250133%20wd%3AQ1479723%20wd%3AQ992046%20wd%3AQ1357342%20wd%3AQ11813060%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22lv%22%2C%20%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22lv%22%2C%20%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Latvia](https://www.wikidata.org/wiki/Q211) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)

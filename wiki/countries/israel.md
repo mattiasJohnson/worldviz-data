@@ -300,7 +300,7 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 | Exports | partner | Egypt | 2973079061 | US dollars | 4.6 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Germany | 2726718274 | US dollars | 4.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | Netherlands | 2223514576 | US dollars | 3.5 | 2024 | [^baci-202601] | feed:trade |
-| Exports | partner | China, Hong Kong SAR | 2136901893 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Exports | partner | Hong Kong | 2136901893 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | United Kingdom | 1958122285 | US dollars | 3.1 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | France | 1492424967 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
 | Exports | partner | India | 1472111935 | US dollars | 2.3 | 2024 | [^baci-202601] | feed:trade |
@@ -320,7 +320,7 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 | Imports | partner | Italy | 3798007998 | US dollars | 4.4 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Netherlands | 3626698960 | US dollars | 4.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Switzerland | 3533818519 | US dollars | 4.1 | 2024 | [^baci-202601] | feed:trade |
-| Imports | partner | China, Hong Kong SAR | 2812141008 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
+| Imports | partner | Hong Kong | 2812141008 | US dollars | 3.3 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | Belgium | 2765961845 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Arab Emirates | 2751666000 | US dollars | 3.2 | 2024 | [^baci-202601] | feed:trade |
 | Imports | partner | United Kingdom | 2309231521 | US dollars | 2.7 | 2024 | [^baci-202601] | feed:trade |
@@ -406,7 +406,6 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 [^ipu-2022-11-01]: [IPU Parline: Israel, election of 2022-11-01](https://data.ipu.org/parliament/IL/IL-LC01/election/IL-LC01-E20221101) (checked 2026-12-23 by feed:ipu)
 [^ipu-2026-10-27]: [IPU Parline: Israel, election of 2026-10-27](https://data.ipu.org/parliament/IL/IL-LC01/election/IL-LC01-E20261027) (checked 2026-12-23 by feed:ipu)
 [^ipu-next]: [IPU Parline: Israel, next expected election](https://data.ipu.org/parliament/IL/IL-LC01/election/IL-LC01-E20261027) (checked 2026-12-23 by feed:ipu)
-[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2026-12-23 by feed:trade)
 [^wikidata-p35]: [Wikidata: Israel, head of state](https://www.wikidata.org/wiki/Q801#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Israel, head of government](https://www.wikidata.org/wiki/Q801#P6) (checked 2026-12-23 by feed:wikidata)
 [^power]: [Wikipedia: Prime Minister of Israel](https://en.wikipedia.org/wiki/Prime_Minister_of_Israel) "the president's role is mostly ceremonial, while the prime minister is vested with de jure and de facto executive authority" (checked 2026-12-23 by agent)
@@ -440,3 +439,4 @@ A parliamentary republic led by the prime minister, with a mostly ceremonial pre
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Israel](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=IL) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Israel](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ187009%20wd%3AQ622716%20wd%3AQ1530720%20wd%3AQ904635%20wd%3AQ2813338%20wd%3AQ1466053%20wd%3AQ239951%20wd%3AQ60198488%20wd%3AQ210703%20wd%3AQ61794646%20wd%3AQ514442%20wd%3AQ65967237%20wd%3AQ105427043%20wd%3AQ104073895%20wd%3AQ249078%20wd%3AQ113516842%20wd%3AQ136306684%20wd%3AQ139567027%20wd%3AQ126948059%20wd%3AQ46559%20wd%3AQ1887828%20wd%3AQ1453052%20wd%3AQ2579409%20wd%3AQ39655%20wd%3AQ60226041%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22he%22%2C%20%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22he%22%2C%20%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Israel](https://www.wikidata.org/wiki/Q801) (checked 2027-01-01 by feed:place-names)
+[^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)
