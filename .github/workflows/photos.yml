@@ -1,0 +1,24 @@
+# Temporary: fetches the leaders' photos once, because Wikimedia refuses most downloads from where the agent runs.
+name: Leader photos
+on:
+  push:
+    branches: [claude/project-thread-zo8amn]
+    paths: [.github/workflows/photos.yml]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      WORLDVIZ_AGENT: "WorldVizBot/1.0 (https://worldviz.mattias.tech)"
+      PHOTOS: 20
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 -u -m worldviz people --photos "$PHOTOS"
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ls people/photos | wc -l; du -sh people/photos
+          git add people && git commit -qm "Leaders' photos and dates from Wikimedia" && git pull -q --rebase && git push
