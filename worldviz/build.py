@@ -2,8 +2,9 @@
 from __future__ import annotations
 
 import csv
-import html
 import hashlib
+import html
+import itertools
 import json
 import os
 import re
@@ -127,25 +128,45 @@ def by_hand(pages: list[Page]) -> dict:
     return out
 
 
+# Two sources can count differently, such as another exchange rate or other islands. Where the years of a supplement meet
+# the main source with a step larger than this, they are left off the map: the line would show a change that never happened.
+STEP = {"population": 1.2, "gdp": 2, "gdp-per-person": 2}
+
+
+def joined(name: str, rows: list[tuple]) -> list[tuple]:
+    """The (year, value, source, day) rows in order, without the supplements that do not fit the main source beside them."""
+    out, rows = [], sorted(rows)
+    for extra, run in itertools.groupby(rows, lambda r: supplemental(name, r[2])):
+        run = list(run)
+        i, j = rows.index(run[0]), rows.index(run[-1]) + 1
+        meets = [(rows[i - 1], run[0])] if extra and i else []
+        meets += [(run[-1], rows[j])] if extra and j < len(rows) else []
+        if all(max(a[1], b[1]) <= STEP[name] * min(a[1], b[1]) for a, b in meets):
+            out += run
+    return out
+
+
 def series(wanted, own: dict | None = None) -> dict:
-    """{page: {series: values}} for the files whose name `wanted` accepts, with the values in `own` put in place."""
-    out: dict = {}
+    """{page: {series: values}} for the files whose name `wanted` accepts, with the values in `own` put in place.
+
+    `source` and `retrieved` belong to the newest year. Where years differ, `sources` lists [first year, source, day] for each stretch.
+    """
+    found: dict = {}
     for path in sorted((DATA / "series").glob("*.csv")):
-        if not wanted(path.stem):
+        if not wanted(path.stem) or path.stem.endswith("-maddison"):  # the map has no view for Maddison's GDP yet
             continue
         with path.open(encoding="utf-8", newline="") as f:
             for r in csv.DictReader(f):
-                if supplemental(path.stem, r["source"]):  # the map names one source for a whole line, so it can't credit these yet
-                    continue
-                s = out.setdefault(r["country"], {}).setdefault(path.stem, {"source": r["source"], "retrieved": r["retrieved"], "rows": []})
-                s["rows"].append([int(r["year"]), float(r["value"])])
-    for file, found in (own or {}).items():
-        for slug, year, value, source, checked in found if wanted(file) else ():
-            s = out.setdefault(slug, {}).setdefault(file, {"rows": []})
-            s |= {"source": source, "retrieved": checked, "rows": [r for r in s["rows"] if r[0] != year] + [[year, value]]}
-    for c in out.values():
-        for s in c.values():
-            s["rows"].sort()
+                found.setdefault(r["country"], {}).setdefault(path.stem, {})[int(r["year"])] = (float(r["value"]), r["source"], r["retrieved"])
+    for file, rows in (own or {}).items():
+        for slug, year, value, source, checked in rows if wanted(file) else ():
+            found.setdefault(slug, {}).setdefault(file, {})[year] = (value, source, checked)
+    out: dict = {}
+    for slug, files in found.items():
+        for file, years in files.items():
+            rows = joined(file, [(y, *v) for y, v in years.items()])
+            stretches = [[y, *k] for k, g in itertools.groupby(rows, lambda r: r[2:]) for y in [next(g)[0]]]
+            out.setdefault(slug, {})[file] = {"source": rows[-1][2], "retrieved": rows[-1][3], "rows": [[y, v] for y, v, _, _ in rows]} | ({"sources": stretches} if len(stretches) > 1 else {})
     return out
 
 

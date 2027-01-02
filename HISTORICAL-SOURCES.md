@@ -1,6 +1,6 @@
 # Sources for historical and gap-filled population and GDP
 
-Imported 2027-01-02. These are supplemental observations, not forecasts or a new estimate made by WorldViz. Existing series observations remain unchanged. The CSV's `source` and `retrieved` fields identify each individual observation. The map's files leave these observations out, because the map names one source for a whole line; the wiki shows the newest one where a page had none.
+Imported 2027-01-02. These are supplemental observations, not forecasts or a new estimate made by WorldViz. Existing series observations remain unchanged. The CSV's `source` and `retrieved` fields identify each individual observation. The map names the source of the year it shows, and lists the sources of the other years on the line. It leaves out a place's added years where they meet the main source with too large a step, because the two count differently: `STEP` in `worldviz/build.py`. The wiki shows the newest added figure where a page had none.
 
 ## Population
 

@@ -32,9 +32,21 @@ class HistoricalImport(unittest.TestCase):
                 self.assertEqual(rows['1951']['retrieved'], '2027-01-03')
                 self.assertEqual(rows['1960']['value'], '301')
                 series = build.series(lambda n: n == 'population')['testland']['population']
-                # the map shows only the years its one named source covers
-                self.assertEqual(series['rows'], [[1951, 120.0], [1960, 301.0]])
+                self.assertEqual(series['rows'], [[1950, 100.0], [1951, 120.0], [1960, 301.0]])
+                # the source beside the line is the newest year's, and every stretch names its own
                 self.assertEqual(series['source'], primary)
+                self.assertEqual(series['sources'], [[1950, historical.WPP, '2027-01-02'], [1951, primary, '2027-01-03']])
+
+    def test_supplement_that_counts_differently_stays_off_the_map(self):
+        main, day = 'https://data.worldbank.org/x', '2027-01-02'
+        row = lambda year, value, source: (year, value, source, day)
+        fits = [row(1950, 100, historical.WPP), row(1951, 110, main)]
+        self.assertEqual(build.joined('population', fits), fits)
+        before = [row(1949, 400, historical.WPP), row(1950, 490, historical.WPP), row(1951, 1000, main), row(1952, 1010, historical.WPP)]
+        self.assertEqual(build.joined('population', before), before[2:])
+        # a step inside the main source itself is never touched
+        jump = [row(1950, 100, main), row(1951, 900, main)]
+        self.assertEqual(build.joined('population', jump), jump)
 
     def test_former_states_and_boundary_changes(self):
         by_slug = {p.slug: p for p in model.load_all()}
