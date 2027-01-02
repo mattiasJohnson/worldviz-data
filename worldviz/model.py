@@ -42,6 +42,14 @@ TABLES = {
     "Disputed places": ["Place", "Controlled by", "Claimed by", "From", "To", "Ref", "By"],
 }
 SERIES = ["country", "year", "value", "source", "retrieved"]  # columns of the files in series/
+# Pinned supplemental releases fill missing years, never supersede a fresh primary
+# observation. Keep them through normal World Bank, Eurostat and Factbook updates.
+SUPPLEMENTAL = ("https://doi.org/10.34894/INZBF2", "https://population.un.org/wpp/",
+                "https://data.un.org/Data.aspx?d=SNAAMA&", "https://eng.stat.gov.tw/News_Content.aspx?n=4302&s=232171")
+
+
+def supplemental(name: str, source: str) -> bool:
+    return name in ("population", "gdp", "gdp-per-person") and source.startswith(SUPPLEMENTAL)
 # What makes a row "the same row" when a feed updates it.
 KEYS = {
     "Names": ("Language",),
@@ -270,12 +278,16 @@ def write_series(name: str, fresh: dict[str, dict[str, str]], link: Callable[[st
         with path.open(encoding="utf-8", newline="") as f:
             old = list(csv.DictReader(f))
     before = {(r["country"], r["year"]): r for r in old}
-    rows = [r for r in old if not fresh.get(r["country"])]
+    rows = [r for r in old if not fresh.get(r["country"]) or
+            (supplemental(name, r["source"]) and r["year"] not in fresh[r["country"]])]
     for slug, years in fresh.items():
         for year, value in years.items():
             was = before.get((slug, year))
             # an unchanged value keeps its old date, so that the difference in git shows only news
-            rows.append(was if was and was["value"] == value else dict(zip(SERIES, (slug, year, value, link(slug), today))))
+            source = link(slug)
+            rows.append(was if was and was["value"] == value and
+                        (not supplemental(name, was["source"]) or was["source"] == source)
+                        else dict(zip(SERIES, (slug, year, value, source, today))))
     rows.sort(key=lambda r: (r["country"], r["year"]))
     with path.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, SERIES, lineterminator="\n")

@@ -80,6 +80,12 @@ A former state that joined West Germany on 3 October 1990. The leader of the Soc
 |---|---|---|---|---|---|
 | Warsaw Pact | founding member | 1955-05-14 | 1990-09-24 | [^in-warsaw-pact] | agent |
 
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population (historical census/statistics) | 16614000 | people | 1989 | [^historical-population] | feed:historical |
+
 [^ulbricht]: [Wikipedia: Walter Ulbricht](https://en.wikipedia.org/wiki/Walter_Ulbricht) "As the First Secretary of the Communist Socialist Unity Party from 1950 to 1971, he was the chief decision-maker in the country." (checked 2026-12-23 by agent)
 [^ulbricht-dates]: [Wikipedia: Walter Ulbricht](https://en.wikipedia.org/wiki/Walter_Ulbricht) "First Secretary of the Socialist Unity Party In office 25 July 1950 – 3 May 1971" (checked 2026-12-23 by agent)
 [^honecker]: [Wikipedia: Erich Honecker](https://en.wikipedia.org/wiki/Erich_Honecker) "As the leader of East Germany, Honecker was viewed as a dictator." (checked 2026-12-23 by agent)
@@ -97,3 +103,4 @@ A former state that joined West Germany on 3 October 1990. The leader of the Soc
 [^wikidata-parties]: [Wikidata: party membership of leaders, East Germany](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ2628%20wd%3AQ2610%20wd%3AQ2607%20wd%3AQ2602%20wd%3AQ57896%20wd%3AQ57241%20wd%3AQ57412%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-31 by feed:parties)
 [^wikidata-party-names]: [Wikidata: names of parties, East Germany](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ49750%20wd%3AQ49754%20wd%3AQ152554%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22de%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22de%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: East Germany](https://www.wikidata.org/wiki/Q16957) (checked 2027-01-01 by feed:place-names)
+[^historical-population]: [Historical census or statistical yearbook: East Germany: East Germany](https://www.gvoon.de/statistisches-jahrbuch-ddr-1990/-3/seite-1-815745.html) (checked 2027-01-02 by feed:historical)

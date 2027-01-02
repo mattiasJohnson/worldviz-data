@@ -17,7 +17,7 @@ from . import language, people
 from .feeds import worldbank
 from .feeds.party_names import CALLED
 from .feeds.wikidata import KNOWN, name as plain_name
-from .model import DATA, DELEGATES, LEADER, ROOT, TABLES, Page, Ref, cells, key_countries, load_all, refs_in
+from .model import DATA, DELEGATES, LEADER, ROOT, TABLES, Page, Ref, cells, key_countries, load_all, refs_in, supplemental
 
 # The website's own files live in a repository of their own, which normally sits beside this one.
 VIEW = Path(os.environ.get("WORLDVIZ_VIEW") or next((p for n in ("WorldViz", "worldviz") if (p := ROOT.parent / n / "view").is_dir()), ROOT.parent / "WorldViz" / "view"))
@@ -130,20 +130,32 @@ def by_hand(pages: list[Page]) -> dict:
 def series(wanted, own: dict | None = None) -> dict:
     """{page: {series: values}} for the files whose name `wanted` accepts, with the values in `own` put in place."""
     out: dict = {}
+    provenance: dict = {}
     for path in sorted((DATA / "series").glob("*.csv")):
         if not wanted(path.stem):
             continue
         with path.open(encoding="utf-8", newline="") as f:
             for r in csv.DictReader(f):
                 s = out.setdefault(r["country"], {}).setdefault(path.stem, {"source": r["source"], "retrieved": r["retrieved"], "rows": []})
-                s["rows"].append([int(r["year"]), float(r["value"])])
+                year = int(r["year"])
+                s["rows"].append([year, float(r["value"])])
+                provenance.setdefault((r["country"], path.stem), {})[year] = (r["source"], r["retrieved"])
     for file, found in (own or {}).items():
         for slug, year, value, source, checked in found if wanted(file) else ():
             s = out.setdefault(slug, {}).setdefault(file, {"rows": []})
             s |= {"source": source, "retrieved": checked, "rows": [r for r in s["rows"] if r[0] != year] + [[year, value]]}
-    for c in out.values():
-        for s in c.values():
+            provenance.setdefault((slug, file), {})[year] = (source, checked)
+    for slug, c in out.items():
+        for file, s in c.items():
             s["rows"].sort()
+            by_year = provenance[slug, file]
+            # Keep the existing rows contract for the website. A mixed series must
+            # not claim that all years use the first source. The documentation link
+            # also carries the original Maddison bibliography for graphical use.
+            if file.endswith("-maddison") or any(supplemental(file, source) for source, _ in by_year.values()):
+                s["sources"] = {year: [source, retrieved] for year, (source, retrieved) in sorted(by_year.items())}
+                s["source"] = "https://github.com/mattiasJohnson/worldviz-data/blob/main/HISTORICAL-SOURCES.md"
+                s["retrieved"] = max(retrieved for _, retrieved in by_year.values())
     return out
 
 

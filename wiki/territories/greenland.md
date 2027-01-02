@@ -77,6 +77,8 @@ factbook: north-america/gl.json
 | Value added by manufacturing | 2.72 | percent of GDP | 2023 | [^worldbank-manufacturing] | feed:worldbank |
 | Value added by services | 60.99 | percent of GDP | 2023 | [^worldbank-services] | feed:worldbank |
 | Inflation | 1.2 | percent in a year | 2022 | [^factbook] | feed:factbook |
+| GDP (UN national accounts) | 3466420635 | US dollars | 2024 | [^historical-gdp] | feed:historical |
+| GDP per person (UN national accounts) | 62078 | US dollars | 2024 | [^historical-gdp-per-person] | feed:historical |
 
 ## Energy
 
@@ -124,3 +126,5 @@ factbook: north-america/gl.json
 [^worldbank-internet-use]: [World Bank: Using the internet, Greenland](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GL) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Greenland](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GL) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-name]: [Wikidata: Greenland](https://www.wikidata.org/wiki/Q223) (checked 2027-01-01 by feed:place-names)
+[^historical-gdp]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: Greenland](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A0%3BitID%3A9%3BcrID%3A304) (checked 2027-01-02 by feed:historical)
+[^historical-gdp-per-person]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: Greenland](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A1%3BitID%3A9%3BcrID%3A304) (checked 2027-01-02 by feed:historical)

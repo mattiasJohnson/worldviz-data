@@ -64,14 +64,40 @@ the source covers every year between the earliest and latest observation.
 | [poverty](series/poverty.csv) | 171 | 2420 | 1963 | 2025 |
 | [services](series/services.csv) | 204 | 8445 | 1960 | 2025 |
 
+## Historical and missing population and GDP (2027-01-02)
+
+[Sources, units, mapping rules, original citations and import instructions](HISTORICAL-SOURCES.md).
+The supplemental import adds observations only where a country/year was missing;
+new World Bank observations take precedence and the nightly updates retain earlier
+supplements in the remaining gaps. Historical GDP estimates are exported separately
+in 2011 international dollars, not merged into nominal GDP or 2021 PPP.
+
+| Series | Observations added | Places receiving data | New total |
+|---|---:|---:|---:|
+| `population` | 5,026 | 137 | 18,339 |
+| `gdp` | 728 | 45 | 11,996 |
+| `gdp-per-person` | 733 | 45 | 12,025 |
+| `gdp-maddison` | 12,017 | 167 | 12,017 |
+| `gdp-per-person-maddison` | 12,193 | 167 | 12,193 |
+
+Adds historical observations for Czechoslovakia, the Soviet Union, Yugoslavia,
+Germany before 1945, East Germany, Austria-Hungary, the Kingdom of Serbia, Kingdom of Montenegro and the
+Ottoman Empire, and fills the population series for the Caribbean Netherlands.
+Taiwan now has published nominal GDP and GDP per person through 2025; UN national
+accounts fill many earlier or stale values, including those for South Sudan and
+North Korea. Some territories still lack comparable nominal figures; French
+territories already covered by Eurostat have their separate euro series. The
+separate website needs to offer the Maddison GDP layers with correct units and
+original-source attribution. Earlier historical state coverage remains incomplete.
+
 ## Next priorities (not yet imported)
 
 | Priority | Gap | Source to evaluate | Required work |
 |---|---|---|---|
-| High | Comparable government debt and fresher GDP for places with gaps (e.g. Taiwan and South Sudan) | [IMF World Economic Outlook](https://data.imf.org/datasets/WEO) and national statistical offices | Check reuse terms; keep central and general government separate; distinguish actual figures from estimates and forecasts using the source's latest-actual metadata. |
+| High | Comparable government debt and fresher GDP where gaps remain | [IMF World Economic Outlook](https://data.imf.org/datasets/WEO) and national statistical offices | Check reuse terms; keep central and general government separate; distinguish actual figures from estimates and forecasts using the source's latest-actual metadata. |
 | High | Political institutions, regime types, democracy, civil liberties | [V-Dem Country-Year dataset](https://www.v-dem.net/data/the-v-dem-dataset/) and constitutions | Expert-coded indices are not the same as formal constitutional government type. Verify dates and uncertainty. V-Dem uses [CC BY-SA 4.0](https://www.v-dem.net/about/faq/); keep its data/licence distinct from the NC-SA data and check compatibility before reuse. |
-| High | Historical GDP, population and GDP per person before WDI coverage, especially former states | [Maddison Project Database 2023](https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023?lang=en) | Explicitly map historical statistical entities to historical borders; keep the different price base distinct. CC BY 4.0; the project also requests citation of original papers for charting data or subsets of fewer than 12 countries. |
-| High | Population projections, median age and detailed age structure | [UN World Population Prospects](https://population.un.org/wpp/) | Establish terms of reuse, release and scenario metadata; separate estimates from future projections, and avoid mixing variants. |
+| High | Extend the historical GDP and population now imported from Maddison, especially remaining former states | [Maddison Project Database 2023](https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023?lang=en) | Explicitly map historical statistical entities to historical borders; keep the different price base distinct. CC BY 4.0; the project also requests citation of original papers for charting data or subsets of fewer than 12 countries. |
+| High | Population projections, median age and detailed age structure (historical estimates now imported) | [UN World Population Prospects](https://population.un.org/wpp/) | Establish terms of reuse, release and scenario metadata; separate estimates from future projections, and avoid mixing variants. |
 | Medium | Human development, schooling and inequality-adjusted HDI | [UNDP Human Development data and documentation](https://hdr.undp.org/data-center/documentation-and-downloads) | Check indicator-specific terms; preserve the index methodology/release (historical estimates may change across releases). |
 | Medium | Refugees, asylum seekers and internally displaced people | [UNHCR Refugee Data Finder](https://www.unhcr.org/refugee-statistics/) | Confirm redistribution terms, use origin and destination separately, distinguish population stocks from annual flows and missing from zero. |
 | Medium | Forest cover, land use, water access and sanitation | [FAOSTAT](https://www.fao.org/faostat/en/#data), [World Bank forest area](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.LND.FRST.ZS), [WHO/UNICEF JMP](https://washdata.org/) | Define environment and infrastructure views; check each indicator's licence and units. Do not silently classify forest coverage as economic activity. |
@@ -94,3 +120,15 @@ the source covers every year between the earliest and latest observation.
   Do not attach present-day territorial estimates to a former state's shape.
 - Preserve the existing review and source rules; a published source can be
   licensed differently from the repository that uses it.
+
+### Leadership gaps
+
+Added 54 individually sourced head-of-state terms across Egypt, Greece, Portugal,
+Germany before 1945, the Kingdom of Serbia, the Kingdom of Montenegro, Soviet
+Russia, Yugoslavia and San Marino. These distinguish formal offices from real
+power; existing feed rows and real-power timelines are left intact. For the
+rotating Yugoslav presidency, consecutive terms ending on 15 May and beginning
+on 16 May are represented with 16 May as the exclusive end. The 1991 vacancy is
+left blank. The San Marino row identifies both joint Captains Regent; its
+current source must be revisited at the next semester. All new manually written
+leadership citations await the independent second check required by AGENTS.md.

@@ -64,6 +64,7 @@ skip: worldbank
 | GDP | 409077000 | US dollars | 2024 | [^factbook] | feed:factbook |
 | GDP growth | 10.5 | percent in a year | 2022 | [^factbook] | feed:factbook |
 | Inflation | 10.6 | percent in a year | 2022 | [^factbook] | feed:factbook |
+| GDP per person (UN national accounts) | 30161 | US dollars | 2024 | [^historical-gdp-per-person] | feed:historical |
 
 ## Energy
 
@@ -84,3 +85,4 @@ skip: worldbank
 [^governed]: [Wikipedia: Cook Islands](https://en.wikipedia.org/wiki/Cook_Islands) "While self-governing, the country is in free association with New Zealand ... On 4 August 1965, a constitution was promulgated" (checked 2026-12-23 by agent)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Cook Islands](https://github.com/factbook/factbook.json/blob/master/australia-oceania/cw.json) (checked 2026-12-23 by feed:factbook)
+[^historical-gdp-per-person]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: Cook Islands](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A1%3BitID%3A9%3BcrID%3A184) (checked 2027-01-02 by feed:historical)

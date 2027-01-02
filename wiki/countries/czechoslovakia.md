@@ -122,6 +122,21 @@ A former state that split into Czechia and Slovakia at the end of 1992.[^about]
 |---|---|---|---|---|---|
 | Warsaw Pact | founding member | 1955-05-14 | 1991-07-01 | [^in-warsaw-pact] | agent |
 
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population (Maddison historical estimate) | 15536370 | people | 1992 | [^historical-population] | feed:historical |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP (UN national accounts) | 58084727114 | US dollars | 1990 | [^historical-gdp] | feed:historical |
+| GDP per person (UN national accounts) | 3731 | US dollars | 1990 | [^historical-gdp-per-person] | feed:historical |
+| GDP per person (Maddison historical estimate) | 11743 | constant 2011 international dollars | 1992 | [^historical-gdp-per-person-maddison] | feed:historical |
+| GDP (Maddison historical estimate) | 182442492470 | constant 2011 international dollars | 1992 | [^historical-gdp-maddison] | feed:historical |
+
 ## Presidential elections
 
 | Date | Winner | Ref | By |
@@ -158,3 +173,8 @@ A former state that split into Czechia and Slovakia at the end of 1992.[^about]
 [^wikidata-elections]: [Wikidata: presidential elections, Czechoslovakia](https://query.wikidata.org/#SELECT%20%3Fdate%20%3FelectionLabel%20%3FwinnerLabel%20WHERE%20%7B%20%3Felection%20wdt%3AP31%2Fwdt%3AP279%2A%20wd%3AQ858439%3B%20wdt%3AP17%20wd%3AQ33946%3B%20wdt%3AP991%20%3Fwinner%3B%20wdt%3AP585%20%3Fdate.%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fdate%29) (checked 2026-12-25 by feed:presidents)
 [^wikidata-party-names]: [Wikidata: names of parties, Czechoslovakia](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ341111%20wd%3AQ3790505%20wd%3AQ727724%20wd%3AQ341148%20wd%3AQ2568847%20wd%3AQ1755236%20wd%3AQ828099%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22cs%22%2C%20%22sk%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22cs%22%2C%20%22sk%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Czechoslovakia](https://www.wikidata.org/wiki/Q33946) (checked 2027-01-01 by feed:place-names)
+[^historical-population]: [Maddison Project Database 2023: Czechoslovakia](https://doi.org/10.34894/INZBF2) (checked 2027-01-02 by feed:historical)
+[^historical-gdp]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: Czechoslovakia](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A0%3BitID%3A9%3BcrID%3A200) (checked 2027-01-02 by feed:historical)
+[^historical-gdp-per-person]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: Czechoslovakia](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A1%3BitID%3A9%3BcrID%3A200) (checked 2027-01-02 by feed:historical)
+[^historical-gdp-per-person-maddison]: [Maddison Project Database 2023: Czechoslovakia](https://doi.org/10.34894/INZBF2) (checked 2027-01-02 by feed:historical)
+[^historical-gdp-maddison]: [Maddison Project Database 2023: Czechoslovakia](https://doi.org/10.34894/INZBF2) (checked 2027-01-02 by feed:historical)
