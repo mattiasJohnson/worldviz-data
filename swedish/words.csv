@@ -334,9 +334,15 @@ fact,,"Energy imported, net","Importerad energi, netto",agent
 fact,,Energy use per person,Energianvändning per person,agent
 fact,,Exports of goods and services,Export av varor och tjänster,agent
 fact,,GDP,BNP,agent
+fact,,GDP (DGBAS),BNP (Taiwans statistikmyndighet),agent
+fact,,GDP (Maddison historical estimate),BNP (Maddisons historiska uppskattning),agent
+fact,,GDP (UN national accounts),BNP (FN:s nationalräkenskaper),agent
 fact,,GDP at purchasing power parity,"BNP, köpkraftsjusterad",agent
 fact,,GDP growth,BNP-tillväxt,agent
 fact,,GDP per person,BNP per person,agent
+fact,,GDP per person (DGBAS),BNP per person (Taiwans statistikmyndighet),agent
+fact,,GDP per person (Maddison historical estimate),BNP per person (Maddisons historiska uppskattning),agent
+fact,,GDP per person (UN national accounts),BNP per person (FN:s nationalräkenskaper),agent
 fact,,GDP per person at constant prices,BNP per person i fasta priser,agent
 fact,,GDP per person at purchasing power parity,"BNP per person, köpkraftsjusterad",agent
 fact,,Imports of goods and services,Import av varor och tjänster,agent
@@ -350,6 +356,9 @@ fact,,Military spending,Militärutgifter,agent
 fact,,Net migration,Nettomigration,agent
 fact,,Nuclear warheads,Kärnstridsspetsar,agent
 fact,,Population,Befolkning,agent
+fact,,Population (Maddison historical estimate),Befolkning (Maddisons historiska uppskattning),agent
+fact,,Population (UN estimate),Befolkning (FN:s uppskattning),agent
+fact,,Population (historical census/statistics),Befolkning (historisk folkräkning/statistik),agent
 fact,,Population density,Befolkningstäthet,agent
 fact,,Population growth,Befolkningstillväxt,agent
 fact,,Unemployment,Arbetslöshet,agent
@@ -688,12 +697,15 @@ office,,Acting Chairman of the Revolutionary Council,Revolutionsrådets tillför
 office,,Acting Head of State,Tillförordnad statschef,agent
 office,,Acting President,Tillförordnad president,agent
 office,,Acting Prime Minister,Tillförordnad premiärminister,agent
+office,,Acting Reich President,Tillförordnad rikspresident,agent
+office,,Acting head of state,Tillförordnad statschef,agent
 office,,Brotherly Leader and Guide of the Revolution,Broderlig ledare och revolutionens vägvisare,agent
 office,,Captains Regent,Regerande kaptener,agent
 office,,Caretaker Prime Minister,Premiärminister i en expeditionsministär,agent
 office,,Chair of the Council of Ministers,Ministerrådets ordförande,agent
 office,,Chair of the Presidency,Presidentrådets ordförande,agent
 office,,Chairman of Sovnarkom,Folkkommissariernas råds ordförande,agent
+office,,Chairman of the All-Russian Central Executive Committee,Ordförande för allryska centrala exekutivkommittén,agent
 office,,Chairman of the Central Military Commission from 1981,Centrala militärkommissionens ordförande från 1981,agent
 office,,Chairman of the Communist Party,Kommunistpartiets ordförande,agent
 office,,Chairman of the Communist Party from October 1976,Kommunistpartiets ordförande från oktober 1976,agent
@@ -750,6 +762,7 @@ office,,First Secretary of the Party of Labour,Förstesekreterare i Arbetarparti
 office,,First Secretary of the Polish United Workers' Party,Förstesekreterare i Polska förenade arbetarpartiet,agent
 office,,First Secretary of the Socialist Unity Party,Socialistiska enhetspartiets förstesekreterare,agent
 office,,"Former president, called the supreme leader","Tidigare president, kallad högste ledare",agent
+office,,Führer and Reich Chancellor,Führer och rikskansler,agent
 office,,General Secretary of the Communist Party,Kommunistpartiets generalsekreterare,agent
 office,,General Secretary of the Communist Party of Vietnam,Generalsekreterare i Vietnams kommunistiska parti,agent
 office,,"General Secretary of the Communist Party, then President","Kommunistpartiets generalsekreterare, sedan president",agent
@@ -831,7 +844,10 @@ office,,President of the General National Congress,Allmänna nationalkongressens
 office,,President of the General National Congress (disputed from August 2014),Allmänna nationalkongressens ordförande (omstritt från augusti 2014),agent
 office,,President of the Government Junta,Regeringsjuntans ordförande,agent
 office,,President of the Governorate,Guvernementets president,agent
+office,,President of the Presidency,Ordförande för presidiet,agent
 office,,President of the Presidential Leadership Council,Presidentrådets ordförande,agent
+office,,President of the Presidium of the National Assembly,Ordförande för nationalförsamlingens presidium,agent
+office,,President of the Provisional Government,Ordförande för den provisoriska regeringen,agent
 office,,President of the Senate and Mayor,Senatspresident och borgmästare,agent
 office,,President of the Senate and Mayor (SPD),Senatspresident och borgmästare (SPD),agent
 office,,President of the Transitional Military Council,Militära övergångsrådets ordförande,agent
@@ -847,6 +863,7 @@ office,,"President, ruling by decree after a coup","President, styrde med dekret
 office,,"President, then king","President, sedan kung",agent
 office,,"President, then party leader","President, sedan partiledare",agent
 office,,Prime Minister,Premiärminister,agent
+office,,Reich President,Rikspresident,agent
 office,denmark,Prime Minister,Statsminister,agent
 office,finland,Prime Minister,Statsminister,agent
 office,iceland,Prime Minister,Statsminister,agent
@@ -1710,6 +1727,7 @@ unit,,US dollars,US-dollar,agent
 unit,,barrels a day,fat om dagen,agent
 unit,,carats,karat,agent
 unit,,children,barn,agent
+unit,,constant 2011 international dollars,internationella dollar i 2011 års priser,agent
 unit,,constant 2015 US dollars,US-dollar i 2015 års priser,agent
 unit,,constant 2021 international dollars,internationella dollar i 2021 års priser,agent
 unit,,cubic metres,kubikmeter,agent

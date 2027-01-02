@@ -67,6 +67,7 @@ factbook: central-america-n-caribbean/vi.json
 |---|---|---|---|---|---|
 | GDP | 1598000000 | US dollars | 2024 | [^factbook] | feed:factbook |
 | Inflation | 8.5 | percent in a year | 2022 | [^factbook] | feed:factbook |
+| GDP per person (UN national accounts) | 46358 | US dollars | 2024 | [^historical-gdp-per-person] | feed:historical |
 
 ## Energy
 
@@ -101,3 +102,4 @@ factbook: central-america-n-caribbean/vi.json
 [^worldbank-infant-mortality]: [World Bank: Infant mortality, British Virgin Islands](https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=VG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-internet-use]: [World Bank: Using the internet, British Virgin Islands](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=VG) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, British Virgin Islands](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=VG) (checked 2026-12-28 by feed:worldbank)
+[^historical-gdp-per-person]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: British Virgin Islands](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A1%3BitID%3A9%3BcrID%3A92) (checked 2027-01-02 by feed:historical)

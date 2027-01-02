@@ -140,6 +140,8 @@ A republic where the president is both head of state and head of government.[^po
 | Value added by industry including construction | 33.09 | percent of GDP | 2015 | [^worldbank-industry] | feed:worldbank |
 | Value added by manufacturing | 3.53 | percent of GDP | 2015 | [^worldbank-manufacturing] | feed:worldbank |
 | Value added by services | 56.55 | percent of GDP | 2015 | [^worldbank-services] | feed:worldbank |
+| GDP (UN national accounts) | 3522498212 | US dollars | 2024 | [^historical-gdp] | feed:historical |
+| GDP per person (UN national accounts) | 295 | US dollars | 2024 | [^historical-gdp-per-person] | feed:historical |
 
 ## Trade
 
@@ -258,3 +260,5 @@ A republic where the president is both head of state and head of government.[^po
 [^worldbank-internet-use]: [World Bank: Using the internet, South Sudan](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SS) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, South Sudan](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SS) (checked 2026-12-28 by feed:worldbank)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)
+[^historical-gdp]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: South Sudan](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A0%3BitID%3A9%3BcrID%3A728) (checked 2027-01-02 by feed:historical)
+[^historical-gdp-per-person]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: South Sudan](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A1%3BitID%3A9%3BcrID%3A728) (checked 2027-01-02 by feed:historical)

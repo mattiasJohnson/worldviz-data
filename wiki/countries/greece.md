@@ -51,10 +51,23 @@ A parliamentary republic where the prime minister and cabinet play the central r
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| George I | King | 1863-10-30 | 1913-03-18 | [^historical-leader-1863-10-30] | agent |
+| Constantine I | King | 1913-03-18 | 1917-06-12 | [^historical-leader-1913-03-18] | agent |
+| Alexander of Greece | King | 1917-06-12 | 1920-10-25 | [^historical-leader-1917-06-12] | agent |
+| Eleftherios Venizelos | President of the Council of Ministers | 1920-10-25 | 1920-10-28 | [^historical-leader-1920-10-25] | agent |
+| Pavlos Kountouriotis | Regent | 1920-10-28 | 1920-11-17 | [^historical-leader-1920-10-28] | agent |
+| Olga Constantinovna of Russia | Regent | 1920-11-17 | 1920-12-19 | [^historical-leader-1920-11-17] | agent |
+| Constantine I | King | 1920-12-19 | 1922-09-27 | [^historical-leader-1920-12-19] | agent |
+| George II | King | 1922-09-27 | 1923-12-19 | [^historical-leader-1922-09-27] | agent |
 | Pavlos Kountouriotis | Head of state | 1924-03-24 | 1926-03-15 | [^wikidata-p35] | feed:wikidata |
 | Theodoros Pangalos | Head of state | 1926-04-18 | 1926-08-22 | [^wikidata-p35] | feed:wikidata |
 | Pavlos Kountouriotis | Head of state | 1926-08-24 | 1929-12-09 | [^wikidata-p35] | feed:wikidata |
 | Alexandros Zaimis | Head of state | 1929-12-14 | 1935-10-10 | [^wikidata-p35] | feed:wikidata |
+| George II | King | 1946-09-27 | 1947-04-01 | [^historical-leader-1946-09-27] | agent |
+| Paul of Greece | King | 1947-04-01 | 1964-03-06 | [^historical-leader-1947-04-01] | agent |
+| Constantine II | King | 1964-03-06 | 1967-12-13 | [^historical-leader-1964-03-06] | agent |
+| Georgios Zoitakis | Regent | 1967-12-13 | 1972-03-21 | [^historical-leader-1967-12-13] | agent |
+| Georgios Papadopoulos | Regent | 1972-03-21 | 1973-06-01 | [^historical-leader-1972-03-21] | agent |
 | Georgios Papadopoulos | Head of state | 1973-06-01 | 1973-11-25 | [^wikidata-p35-earlier] | feed:wikidata |
 | Phaedon Gizikis | Head of state | 1973-11-25 | 1974-12-17 | [^wikidata-p35] | feed:wikidata |
 | Michail Stasinopoulos | Head of state | 1974-12-18 | 1975-06-19 | [^wikidata-p35] | feed:wikidata |
@@ -575,3 +588,16 @@ A parliamentary republic where the prime minister and cabinet play the central r
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Greece](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=GR) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Greece](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ222897%20wd%3AQ223153%20wd%3AQ82256%20wd%3AQ192406%20wd%3AQ15920068%20wd%3AQ3567209%20wd%3AQ50736163%20wd%3AQ61046702%20wd%3AQ46505372%20wd%3AQ119458066%20wd%3AQ118559247%20wd%3AQ24204945%20wd%3AQ937927%20wd%3AQ3366549%20wd%3AQ203934%20wd%3AQ19838806%20wd%3AQ782419%20wd%3AQ16919460%20wd%3AQ3544903%20wd%3AQ1343608%20wd%3AQ3558610%20wd%3AQ3563354%20wd%3AQ1371314%20wd%3AQ868748%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22el%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22el%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Greece](https://www.wikidata.org/wiki/Q41) (checked 2027-01-01 by feed:place-names)
+[^historical-leader-1863-10-30]: [Archontology: Greece, kings 1863–1924](https://www.archontology.org/nations/greece/00_1863_1924_s.php) "18/30 Oct 1863 - 5/18 Mar 1913 Geōrgios I" (checked 2027-01-02 by agent)
+[^historical-leader-1913-03-18]: [Archontology: Greece, kings 1863–1924](https://www.archontology.org/nations/greece/00_1863_1924_s.php) "5/18 Mar 1913 - 30 May/12 Jun 1917 Kōnstantinos I" (checked 2027-01-02 by agent)
+[^historical-leader-1917-06-12]: [Archontology: Greece, kings 1863–1924](https://www.archontology.org/nations/greece/00_1863_1924_s.php) "30 May/12 Jun 1917 - 12/25 Oct 1920 Alexandros" (checked 2027-01-02 by agent)
+[^historical-leader-1920-10-25]: [Archontology: Greece, kings 1863–1924](https://www.archontology.org/nations/greece/00_1863_1924_s.php) "12/25 Oct 1920 - 15/28 Oct 1920 Eleutherios Kyriakou Venizelos" (checked 2027-01-02 by agent)
+[^historical-leader-1920-10-28]: [Archontology: Greece, kings 1863–1924](https://www.archontology.org/nations/greece/00_1863_1924_s.php) "15/28 Oct 1920 - 4/17 Nov 1920 Paulos Theodōrou Kountouriōtēs" (checked 2027-01-02 by agent)
+[^historical-leader-1920-11-17]: [Archontology: Greece, kings 1863–1924](https://www.archontology.org/nations/greece/00_1863_1924_s.php) "4/17 Nov 1920 - 6/19 Dec 1920 Olga" (checked 2027-01-02 by agent)
+[^historical-leader-1920-12-19]: [Archontology: Greece, kings 1863–1924](https://www.archontology.org/nations/greece/00_1863_1924_s.php) "6/19 Dec 1920 - 14/27 Sep 1922 Kōnstantinos I" (checked 2027-01-02 by agent)
+[^historical-leader-1922-09-27]: [Archontology: Greece, kings 1863–1924](https://www.archontology.org/nations/greece/00_1863_1924_s.php) "14/27 Sep 1922 - 19 Dec 1923 Geōrgios II" (checked 2027-01-02 by agent)
+[^historical-leader-1946-09-27]: [Archontology: Greece, kings and regents 1946–1973](https://www.archontology.org/nations/greece/00_1946_1973_s.php) "27 Sep 1946 - 1 Apr 1947 Geōrgios II" (checked 2027-01-02 by agent)
+[^historical-leader-1947-04-01]: [Archontology: Greece, kings and regents 1946–1973](https://www.archontology.org/nations/greece/00_1946_1973_s.php) "1 Apr 1947 - 6 Mar 1964 Paulos" (checked 2027-01-02 by agent)
+[^historical-leader-1964-03-06]: [Archontology: Greece, kings and regents 1946–1973](https://www.archontology.org/nations/greece/00_1946_1973_s.php) "6 Mar 1964 - 13 Dec 1967 Kōnstantinos II" (checked 2027-01-02 by agent)
+[^historical-leader-1967-12-13]: [Archontology: Greece, kings and regents 1946–1973](https://www.archontology.org/nations/greece/00_1946_1973_s.php) "13 Dec 1967 - 21 Mar 1972 Geōrgios Kōnstantinou Zōitakēs" (checked 2027-01-02 by agent)
+[^historical-leader-1972-03-21]: [Archontology: Greece, kings and regents 1946–1973](https://www.archontology.org/nations/greece/00_1946_1973_s.php) "21 Mar 1972 - 1 Jun 1973 Geōrgios Chrēstou Papadopoulos" (checked 2027-01-02 by agent)

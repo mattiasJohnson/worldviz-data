@@ -27,7 +27,8 @@ A republic with two heads of state, the Captains Regent, who change every six mo
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
-| Two Captains Regent, changed every six months | Captains Regent | 1243 |  | [^captains][^captains-since] | agent |
+| Two Captains Regent, changed every six months | Captains Regent | 1243 | 2026-10-01 | [^captains][^captains-since] | agent |
+| Gerardo Giovagnoli and William Casali | Captains Regent | 2026-10-01 |  | [^historical-leader-2026-10-01] | agent |
 
 ## Head of government
 
@@ -108,6 +109,8 @@ A republic with two heads of state, the Captains Regent, who change every six mo
 | Value added by industry including construction | 35.77 | percent of GDP | 2023 | [^worldbank-industry] | feed:worldbank |
 | Value added by manufacturing | 31.77 | percent of GDP | 2023 | [^worldbank-manufacturing] | feed:worldbank |
 | Value added by services | 56.9 | percent of GDP | 2023 | [^worldbank-services] | feed:worldbank |
+| GDP (UN national accounts) | 2082455238 | US dollars | 2024 | [^historical-gdp] | feed:historical |
+| GDP per person (UN national accounts) | 62013 | US dollars | 2024 | [^historical-gdp-per-person] | feed:historical |
 
 ## Trade
 
@@ -204,3 +207,6 @@ A republic with two heads of state, the Captains Regent, who change every six mo
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, San Marino](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=SM) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, San Marino](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ44282%20wd%3AQ39056971%20wd%3AQ44102%20wd%3AQ126946890%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22it%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22it%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)
+[^historical-gdp]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: San Marino](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A0%3BitID%3A9%3BcrID%3A674) (checked 2027-01-02 by feed:historical)
+[^historical-gdp-per-person]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: San Marino](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A1%3BitID%3A9%3BcrID%3A674) (checked 2027-01-02 by feed:historical)
+[^historical-leader-2026-10-01]: [Regency of the Republic of San Marino: current Captains Regent](https://reggenzadellarepubblica.sm/pub2/ReggenzaSM/en/Capitani_Reggenti/Capitani_Reggenti_In_Carica.html) "Regential Semester 1/10/2026 - 1/04/2027 HIS EXCELLENCY Gerardo Giovagnoli ... Regential Semester 1/10/2026 - 1/04/2027 HIS EXCELLENCY William Casali" (checked 2027-01-02 by agent)

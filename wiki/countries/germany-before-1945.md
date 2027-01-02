@@ -39,6 +39,12 @@ Germany as an empire until 1918, then a republic, and from 1933 a dictatorship u
 | Wilhelm I | Head of state | 1871-01-01 | 1888-03-09 | [^wikidata-p35] | feed:wikidata |
 | Frederick III, German Emperor | Head of state | 1888-03-09 | 1888-06-15 | [^wikidata-p35] | feed:wikidata |
 | Wilhelm II | Head of state | 1888-06-15 | 1918-11-09 | [^wikidata-p35] | feed:wikidata |
+| Friedrich Ebert | Reich President | 1919-02-11 | 1925-02-28 | [^historical-leader-1919-02-11] | agent |
+| Hans Luther | Acting Reich President | 1925-02-28 | 1925-03-12 | [^historical-leader-1925-02-28] | agent |
+| Walter Simons | Acting Reich President | 1925-03-12 | 1925-05-12 | [^historical-leader-1925-03-12] | agent |
+| Paul von Hindenburg | Reich President | 1925-05-12 | 1934-08-02 | [^historical-leader-1925-05-12] | agent |
+| Adolf Hitler | Führer and Reich Chancellor | 1934-08-02 | 1945-04-30 | [^historical-leader-1934-08-02] | agent |
+| Karl Dönitz | Reich President | 1945-04-30 | 1945-05-08 | [^historical-leader-1945-04-30] | agent |
 
 ## Head of government
 
@@ -96,6 +102,12 @@ Germany as an empire until 1918, then a republic, and from 1933 a dictatorship u
 | Christian Democratic Union of Germany | Christlich Demokratische Union Deutschlands | German | [^wikidata-party-names] | feed:party-names |
 | Nazi Party | Nationalsozialistische Deutsche Arbeiterpartei | German | [^wikidata-party-names] | feed:party-names |
 
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population (historical census/statistics) | 65218000 | people | 1933 | [^historical-population] | feed:historical |
+
 [^wilhelm]: [Wikipedia: Wilhelm II](https://en.wikipedia.org/wiki/Wilhelm_II) "In March 1890, the young Kaiser dismissed longtime Chancellor Otto von Bismarck and assumed direct control over his nation's policies" (checked 2026-12-23 by agent)
 [^wilhelm-end]: [Wikipedia: Wilhelm II](https://en.wikipedia.org/wiki/Wilhelm_II) "By August 1916, his broad delegation of power gave rise to a de facto military dictatorship that dominated the country's policies in his place for the rest of the conflict." (checked 2026-12-23 by agent)
 [^army-rule]: [Wikipedia: Paul von Hindenburg](https://en.wikipedia.org/wiki/Paul_von_Hindenburg) "he and his deputy, General Erich Ludendorff , took advantage of Kaiser Wilhelm II 's immense delegation of authority to the Supreme Army Command to establish a de facto military dictatorship" (checked 2026-12-23 by agent)
@@ -114,3 +126,10 @@ Germany as an empire until 1918, then a republic, and from 1933 a dictatorship u
 [^wikidata-parties]: [Wikidata: party membership of leaders, Germany before 1945](https://query.wikidata.org/#SELECT%20%3FpersonLabel%20%3FpartyLabel%20%3Ffrom%20%3Fto%20WHERE%20%7B%20VALUES%20%3Fperson%20%7B%20wd%3AQ161084%20wd%3AQ2646%20wd%3AQ70581%20wd%3AQ57159%20wd%3AQ57158%20wd%3AQ77156%20wd%3AQ77179%20wd%3AQ103955%20wd%3AQ77183%20wd%3AQ60909%20wd%3AQ155398%20wd%3AQ150552%20wd%3AQ57133%20wd%3AQ57136%20%7D%20%3Fperson%20p%3AP102%20%3Fm.%20%3Fm%20ps%3AP102%20%3Fparty.%20OPTIONAL%20%7B%20%3Fm%20pq%3AP580%20%3Ffrom%20%7D%20OPTIONAL%20%7B%20%3Fm%20pq%3AP582%20%3Fto%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%20%7D%20ORDER%20BY%20%3FpersonLabel%20%3Ffrom) (checked 2026-12-31 by feed:parties)
 [^wikidata-party-names]: [Wikidata: names of parties, Germany before 1945](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ157537%20wd%3AQ49768%20wd%3AQ316533%20wd%3AQ328195%20wd%3AQ49762%20wd%3AQ7320%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22de%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22de%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Germany before 1945](https://www.wikidata.org/wiki/Q43287) (checked 2027-01-01 by feed:place-names)
+[^historical-population]: [Historical census or statistical yearbook: Germany before 1945: Germany before 1945](https://www.destatis.de/DE/Themen/Querschnitt/Jahrbuch/jb-bevoelkerung.pdf?__blob=publicationFile&v=7#page=4) (checked 2027-01-02 by feed:historical)
+[^historical-leader-1919-02-11]: [Archontology: Germany, heads of state 1919–1945](https://archontology.org/nations/german/germ_1919_45a/) "11 Feb 1919 - 28 Feb 1925 Friedrich Ebert" (checked 2027-01-02 by agent)
+[^historical-leader-1925-02-28]: [Archontology: Germany, heads of state 1919–1945](https://archontology.org/nations/german/germ_1919_45a/) "28 Feb 1925 - 12 Mar 1925 Hans Luther" (checked 2027-01-02 by agent)
+[^historical-leader-1925-03-12]: [Archontology: Germany, heads of state 1919–1945](https://archontology.org/nations/german/germ_1919_45a/) "12 Mar 1925 - 12 May 1925 Walter Simons" (checked 2027-01-02 by agent)
+[^historical-leader-1925-05-12]: [Archontology: Germany, heads of state 1919–1945](https://archontology.org/nations/german/germ_1919_45a/) "12 May 1925 - 2 Aug 1934 Paul von Hindenburg" (checked 2027-01-02 by agent)
+[^historical-leader-1934-08-02]: [Archontology: Germany, heads of state 1919–1945](https://archontology.org/nations/german/germ_1919_45a/) "2 Aug 1934 - 30 Apr 1945 Adolf Hitler" (checked 2027-01-02 by agent)
+[^historical-leader-1945-04-30]: [Archontology: Germany, heads of state 1919–1945](https://archontology.org/nations/german/germ_1919_45a/) "30 Apr 1945 - 23 May 1945 Karl Dönitz" (checked 2027-01-02 by agent)
