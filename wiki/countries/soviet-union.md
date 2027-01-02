@@ -105,6 +105,21 @@ A former state, from 1922 to 1991. The person who led it did not always hold the
 |---|---|---|---|---|---|
 | Warsaw Pact | founding member | 1955-05-14 | 1991-07-01 | [^in-warsaw-pact] | agent |
 
+## Demographics
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| Population (Maddison historical estimate) | 288361000 | people | 1990 | [^historical-population] | feed:historical |
+
+## Economy
+
+| Fact | Value | Unit | Year | Ref | By |
+|---|---|---|---|---|---|
+| GDP (UN national accounts) | 790484356842 | US dollars | 1990 | [^historical-gdp] | feed:historical |
+| GDP per person (UN national accounts) | 2716 | US dollars | 1990 | [^historical-gdp-per-person] | feed:historical |
+| GDP per person (Maddison historical estimate) | 10989 | constant 2011 international dollars | 1990 | [^historical-gdp-per-person-maddison] | feed:historical |
+| GDP (Maddison historical estimate) | 3168799029000 | constant 2011 international dollars | 1990 | [^historical-gdp-maddison] | feed:historical |
+
 [^wikidata-p35]: [Wikidata: Soviet Union, head of state](https://www.wikidata.org/wiki/Q15180#P35) (checked 2026-12-23 by feed:wikidata)
 [^wikidata-p6]: [Wikidata: Soviet Union, head of government](https://www.wikidata.org/wiki/Q15180#P6) (checked 2026-12-23 by feed:wikidata)
 [^leader-lenin]: [Wikipedia: List of leaders of the Soviet Union](https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union) "Vladimir Lenin ... 30 December 1922 ... 21 January 1924" (checked 2026-12-23 by agent)
@@ -119,3 +134,8 @@ A former state, from 1922 to 1991. The person who led it did not always hold the
 [^in-warsaw-pact]: [Wikipedia: Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact) "Soviet Union ... Treaty disestablished 1 July 1991 ... the Warsaw Pact was established and signed on 14 May 1955 ... The founding signatories of the Pact consisted of" (checked 2026-12-23 by agent)
 [^wikidata-party-names]: [Wikidata: names of parties, Soviet Union](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ79854%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ru%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ru%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Soviet Union](https://www.wikidata.org/wiki/Q15180) (checked 2027-01-01 by feed:place-names)
+[^historical-population]: [Maddison Project Database 2023: Soviet Union](https://doi.org/10.34894/INZBF2) (checked 2027-01-02 by feed:historical)
+[^historical-gdp]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: Soviet Union](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A0%3BitID%3A9%3BcrID%3A810) (checked 2027-01-02 by feed:historical)
+[^historical-gdp-per-person]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: Soviet Union](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A1%3BitID%3A9%3BcrID%3A810) (checked 2027-01-02 by feed:historical)
+[^historical-gdp-per-person-maddison]: [Maddison Project Database 2023: Soviet Union](https://doi.org/10.34894/INZBF2) (checked 2027-01-02 by feed:historical)
+[^historical-gdp-maddison]: [Maddison Project Database 2023: Soviet Union](https://doi.org/10.34894/INZBF2) (checked 2027-01-02 by feed:historical)

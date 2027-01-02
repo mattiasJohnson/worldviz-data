@@ -61,6 +61,7 @@ skip: worldbank
 | GDP | 84537000 | US dollars | 2024 | [^factbook] | feed:factbook |
 | Imports of goods and services | 15300000 | US dollars | 2021 | [^factbook] | feed:factbook |
 | Inflation | 4 | percent in a year | 2022 | [^factbook] | feed:factbook |
+| GDP per person (UN national accounts) | 18451 | US dollars | 2024 | [^historical-gdp-per-person] | feed:historical |
 
 ## Energy
 
@@ -80,3 +81,4 @@ skip: worldbank
 [^governed]: [Wikipedia: Montserrat](https://en.wikipedia.org/wiki/Montserrat) "English settlement 1632 ... is a British Overseas Territory" (checked 2026-12-23 by agent)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Montserrat](https://github.com/factbook/factbook.json/blob/master/central-america-n-caribbean/mh.json) (checked 2026-12-23 by feed:factbook)
+[^historical-gdp-per-person]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: Montserrat](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A1%3BitID%3A9%3BcrID%3A500) (checked 2027-01-02 by feed:historical)

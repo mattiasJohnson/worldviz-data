@@ -154,6 +154,8 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 | Value added by agriculture, forestry and fishing | 28.75 | percent of GDP | 2018 | [^worldbank-agriculture] | feed:worldbank |
 | Value added by industry including construction | 25.44 | percent of GDP | 2018 | [^worldbank-industry] | feed:worldbank |
 | Value added by services | 41.81 | percent of GDP | 2018 | [^worldbank-services] | feed:worldbank |
+| GDP (UN national accounts) | 14303921174 | US dollars | 2024 | [^historical-gdp] | feed:historical |
+| GDP per person (UN national accounts) | 352 | US dollars | 2024 | [^historical-gdp-per-person] | feed:historical |
 
 ## Trade
 
@@ -283,3 +285,5 @@ A country in a civil war since 2015. The Presidential Leadership Council leads t
 [^wikidata-party-names]: [Wikidata: names of parties, Yemen](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ1460677%20wd%3AQ285388%20wd%3AQ1149512%20wd%3AQ797513%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Yemen](https://www.wikidata.org/wiki/Q805) (checked 2027-01-01 by feed:place-names)
 [^baci-202601]: [CEPII, BACI trade data, version 202601](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37) (checked 2027-01-01 by feed:trade)
+[^historical-gdp]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: Yemen](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A0%3BitID%3A9%3BcrID%3A887) (checked 2027-01-02 by feed:historical)
+[^historical-gdp-per-person]: [UN Statistics Division: National Accounts Estimates of Main Aggregates: Yemen](https://data.un.org/Data.aspx?d=SNAAMA&f=grID%3A101%3BcurrID%3AUSD%3BpcFlag%3A1%3BitID%3A9%3BcrID%3A887) (checked 2027-01-02 by feed:historical)

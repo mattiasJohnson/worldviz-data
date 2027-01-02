@@ -40,6 +40,10 @@ A republic led in practice by the prime minister.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Luís I | King | 1861-11-11 | 1889-10-19 | [^historical-leader-1861-11-11] | agent |
+| Carlos I | King | 1889-10-19 | 1908-02-01 | [^historical-leader-1889-10-19] | agent |
+| Manuel II | King | 1908-02-01 | 1910-10-05 | [^historical-leader-1908-02-01] | agent |
+| Teófilo Braga | President of the Provisional Government | 1910-10-05 | 1911-08-24 | [^historical-leader-1910-10-05] | agent |
 | Manuel de Arriaga | Head of state | 1911-08-24 | 1915-05-26 | [^wikidata-p35-earlier] | feed:wikidata |
 | Teófilo Braga | Head of state | 1915-05-29 | 1915-10-05 | [^wikidata-p35-earlier] | feed:wikidata |
 | Bernardino Machado | Head of state | 1915-10-05 | 1917-12-05 | [^wikidata-p35-earlier] | feed:wikidata |
@@ -515,3 +519,7 @@ A republic led in practice by the prime minister.[^power]
 [^worldbank-internet-use]: [World Bank: Using the internet, Portugal](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Portugal](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=PT) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Portugal](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ847263%20wd%3AQ884840%20wd%3AQ572998%20wd%3AQ595575%20wd%3AQ2054840%20wd%3AQ46122950%20wd%3AQ19694667%20wd%3AQ1783440%20wd%3AQ1513692%20wd%3AQ1720273%20wd%3AQ954010%20wd%3AQ10332801%20wd%3AQ2054740%20wd%3AQ2054732%20wd%3AQ847883%20wd%3AQ3366682%20wd%3AQ1054298%20wd%3AQ980864%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22pt%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22pt%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
+[^historical-leader-1861-11-11]: [Archontology: Portugal, kings and queens 1826–1910](https://archontology.org/nations/portugal/port009/) "11 Nov 1861 - 19 Oct 1889 Luís I" (checked 2027-01-02 by agent)
+[^historical-leader-1889-10-19]: [Archontology: Portugal, kings and queens 1826–1910](https://archontology.org/nations/portugal/port009/) "19 Oct 1889 - 1 Feb 1908 Carlos I" (checked 2027-01-02 by agent)
+[^historical-leader-1908-02-01]: [Archontology: Portugal, kings and queens 1826–1910](https://archontology.org/nations/portugal/port009/) "1 Feb 1908 - 5 Oct 1910 Manuel II" (checked 2027-01-02 by agent)
+[^historical-leader-1910-10-05]: [Archontology: Portugal, heads of state 1910–1974](https://www.archontology.org/nations/portugal/port010/) "5 Oct 1910 - 24 Aug 1911 Teófilo Braga" (checked 2027-01-02 by agent)

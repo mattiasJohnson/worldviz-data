@@ -49,6 +49,7 @@ skip: worldbank
 |---|---|---|---|---|---|
 | Population | 3142 | people | 2021 | [^factbook] | feed:factbook |
 | Living in towns and cities | 79.7 | percent | 2023 | [^factbook] | feed:factbook |
+| Population (UN estimate) | 3477 | people | 2023 | [^historical-population] | feed:historical |
 
 ## Energy
 
@@ -68,3 +69,4 @@ skip: worldbank
 [^governed]: [Wikipedia: Falkland Islands](https://en.wikipedia.org/wiki/Falkland_Islands) "British rule reasserted 3 January 1833 ... The Falkland Islands are a self-governing British Overseas Territory" (checked 2026-12-23 by agent)
 [^ember-electricity]: [Ember, yearly electricity data, via Our World in Data](https://ourworldindata.org/electricity-mix) (checked 2026-12-23 by feed:electricity)
 [^factbook]: [CIA World Factbook, final edition: Falkland Islands](https://github.com/factbook/factbook.json/blob/master/south-america/fk.json) (checked 2026-12-23 by feed:factbook)
+[^historical-population]: [UN DESA: World Population Prospects 2024, mid-year estimates: Falkland Islands](https://population.un.org/wpp/) (checked 2027-01-02 by feed:historical)

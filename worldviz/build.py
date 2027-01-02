@@ -17,7 +17,7 @@ from . import language, people
 from .feeds import worldbank
 from .feeds.party_names import CALLED
 from .feeds.wikidata import KNOWN, name as plain_name
-from .model import DATA, DELEGATES, LEADER, ROOT, TABLES, Page, Ref, cells, key_countries, load_all, refs_in
+from .model import DATA, DELEGATES, LEADER, ROOT, TABLES, Page, Ref, cells, key_countries, load_all, refs_in, supplemental
 
 # The website's own files live in a repository of their own, which normally sits beside this one.
 VIEW = Path(os.environ.get("WORLDVIZ_VIEW") or next((p for n in ("WorldViz", "worldviz") if (p := ROOT.parent / n / "view").is_dir()), ROOT.parent / "WorldViz" / "view"))
@@ -135,6 +135,8 @@ def series(wanted, own: dict | None = None) -> dict:
             continue
         with path.open(encoding="utf-8", newline="") as f:
             for r in csv.DictReader(f):
+                if supplemental(path.stem, r["source"]):  # the map names one source for a whole line, so it can't credit these yet
+                    continue
                 s = out.setdefault(r["country"], {}).setdefault(path.stem, {"source": r["source"], "retrieved": r["retrieved"], "rows": []})
                 s["rows"].append([int(r["year"]), float(r["value"])])
     for file, found in (own or {}).items():

@@ -42,6 +42,9 @@ A republic led by its president.[^power]
 
 | Name | Office | From | To | Ref | By |
 |---|---|---|---|---|---|
+| Fuad I | King | 1922-03-16 | 1936-04-28 | [^historical-leader-1922-03-16] | agent |
+| Farouk I | King | 1936-04-28 | 1952-07-26 | [^historical-leader-1936-04-28] | agent |
+| Fuad II | King | 1952-07-26 | 1953-06-18 | [^historical-leader-1952-07-26] | agent |
 | Mohamed Naguib | Head of state | 1953-06-18 | 1954-11-14 | [^wikidata-p35-earlier] | feed:wikidata |
 | Gamal Abdel Nasser | Head of state | 1956-06-23 | 1970-09-28 | [^wikidata-p35-earlier] | feed:wikidata |
 | Zakaria Mohieddin | Head of state | 1967-06-09 | 1967-06-11 | [^wikidata-p35-earlier] | feed:wikidata |
@@ -435,3 +438,6 @@ A republic led by its president.[^power]
 [^worldbank-energy-electricity-access]: [World Bank: Access to electricity, Egypt](https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=EG) (checked 2026-12-28 by feed:worldbank)
 [^wikidata-party-names]: [Wikidata: names of parties, Egypt](https://query.wikidata.org/#SELECT%20%3Fparty%20%3Fenglish%20%3Fname%20%3Farticle%20WHERE%20%7B%20VALUES%20%3Fparty%20%7B%20wd%3AQ20982186%20wd%3AQ24715937%20wd%3AQ131646346%20wd%3AQ15980860%20wd%3AQ767012%20wd%3AQ253911%20wd%3AQ250155%20wd%3AQ1346851%20wd%3AQ210461%20wd%3AQ1966909%20wd%3AQ1568357%20wd%3AQ104666616%20wd%3AQ5500590%20wd%3AQ17460678%20wd%3AQ5163059%20wd%3AQ624111%20wd%3AQ841133%20wd%3AQ685715%20wd%3AQ19895457%20wd%3AQ748617%20wd%3AQ253876%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fenglish%20FILTER%28lang%28%3Fenglish%29%20%3D%20%22en%22%29%20%7D%20OPTIONAL%20%7B%20%3Fparty%20rdfs%3Alabel%20%3Fname%20FILTER%28lang%28%3Fname%29%20IN%20%28%22ar%22%29%29%20%7D%20OPTIONAL%20%7B%20%3Fa%20schema%3Aabout%20%3Fparty%3B%20schema%3Aname%20%3Farticle%20FILTER%28lang%28%3Farticle%29%20IN%20%28%22ar%22%29%29%20%7D%20%7D) (checked 2027-01-01 by feed:party-names)
 [^wikidata-name]: [Wikidata: Egypt](https://www.wikidata.org/wiki/Q79) (checked 2027-01-01 by feed:place-names)
+[^historical-leader-1922-03-16]: [Archontology: Egypt, kings 1922–1953](https://archontology.org/nations/egypt/00_1922_53_s.php) "16 Mar 1922 - 28 Apr 1936 Fuʾād I" (checked 2027-01-02 by agent)
+[^historical-leader-1936-04-28]: [Archontology: Egypt, kings 1922–1953](https://archontology.org/nations/egypt/00_1922_53_s.php) "28 Apr 1936 - 16 Oct 1951 Fārūq I ... 16 Oct 1951 - 26 Jul 1952 Fārūq I" (checked 2027-01-02 by agent)
+[^historical-leader-1952-07-26]: [Archontology: Egypt, kings 1922–1953](https://archontology.org/nations/egypt/00_1922_53_s.php) "26 Jul 1952 - 18 Jun 1953 Aḥmad Fuʾād II" (checked 2027-01-02 by agent)
